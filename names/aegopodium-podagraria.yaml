@@ -49,6 +49,7 @@ names:
   - name: goutweed
     sources:
     - col:catalogue-of-life
+    - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vascular-plants-in-korea
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
@@ -420,5 +421,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

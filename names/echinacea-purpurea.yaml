@@ -37,6 +37,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
+    - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:the-iucn-red-list-of-threatened-species
   - name: eastern purple coneflower
@@ -259,5 +260,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

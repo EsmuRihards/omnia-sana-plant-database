@@ -202,6 +202,7 @@ names:
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:the-swedish-red-list-2020
     - gbif:the-swedish-red-list-2025
+    - wikidata:Q163927
     - wikipedia:sv
   - name: Praktkungsljus
     sources:
@@ -292,5 +293,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

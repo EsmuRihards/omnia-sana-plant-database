@@ -297,7 +297,7 @@
   "pt": 120,
   "ro": 70,
   "sk": 138,
-  "sl": 123,
+  "sl": 124,
   "es": 132,
   "sv": 173,
   "ru": 147,
@@ -400,6 +400,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -1334,6 +1335,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:martha-s-vineyard-species-checklist",
@@ -2339,6 +2341,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -2876,6 +2879,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -3949,6 +3953,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
@@ -4777,6 +4782,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:grin-taxonomy",
        "wikidata:Q158496"
@@ -6217,6 +6223,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -6573,6 +6580,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -7107,6 +7115,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -8197,6 +8206,7 @@
       "name": "common wormwood",
       "preferred": false,
       "sources": [
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:martha-s-vineyard-species-checklist",
        "gbif:world-register-of-marine-species"
@@ -8524,6 +8534,14 @@
       "sources": [
        "gbif:checklist-of-vermont-species",
        "gbif:integrated-taxonomic-information-system-",
+       "gbif:martha-s-vineyard-species-checklist"
+      ]
+     },
+     {
+      "name": "common mugwort",
+      "preferred": false,
+      "sources": [
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:martha-s-vineyard-species-checklist"
       ]
      },
@@ -8862,6 +8880,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:grin-taxonomy",
        "gbif:martha-s-vineyard-species-checklist"
@@ -10391,6 +10410,7 @@
       "name": "Common borage",
       "preferred": false,
       "sources": [
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:global-register-of-introduced-and-invasi",
        "gbif:integrated-taxonomic-information-system-",
@@ -11915,6 +11935,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -12330,6 +12351,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -12890,6 +12912,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species"
       ]
      },
@@ -13930,20 +13953,19 @@
     ],
     "no": [
      {
-      "name": "paprika",
-      "preferred": true,
-      "sources": [
-       "gbif:backbone",
-       "gbif:red-list-vascular-plants-2021-norway-r-d",
-       "wikipedia:no"
-      ]
-     },
-     {
       "name": "spansk pepar",
-      "preferred": false,
+      "preferred": true,
       "sources": [
        "col:catalogue-of-life",
        "gbif:backbone"
+      ]
+     },
+     {
+      "name": "paprika",
+      "preferred": false,
+      "sources": [
+       "gbif:backbone",
+       "gbif:red-list-vascular-plants-2021-norway-r-d"
       ]
      },
      {
@@ -14063,6 +14085,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -15880,6 +15903,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -18537,6 +18561,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -20755,6 +20780,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:the-iucn-red-list-of-threatened-species"
       ]
@@ -21421,8 +21447,8 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:checklist-dutch-species-register-nederla",
-       "gbif:world-register-of-introduced-marine-spec",
        "gbif:world-register-of-marine-species",
+       "gbif:wrims",
        "wikipedia:nl"
       ]
      },
@@ -21522,8 +21548,8 @@
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
        "gbif:martha-s-vineyard-species-checklist",
-       "gbif:world-register-of-introduced-marine-spec",
        "gbif:world-register-of-marine-species",
+       "gbif:wrims",
        "wikidata:Q276262"
       ]
      },
@@ -22281,6 +22307,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -22843,6 +22870,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -23184,6 +23212,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -25159,6 +25188,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -26142,6 +26172,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -27511,6 +27542,7 @@
       "name": "purple avens",
       "preferred": false,
       "sources": [
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -28991,6 +29023,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -30394,6 +30427,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:flora-e-funga-do-brasil-lista-oficial",
@@ -31730,6 +31764,7 @@
       "name": "Hyssop",
       "preferred": true,
       "sources": [
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:flora-e-funga-do-brasil-lista-oficial",
        "gbif:global-register-of-introduced-and-invasi",
@@ -32240,6 +32275,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -32636,10 +32672,11 @@
       ]
      },
      {
-      "name": "ground juniper",
+      "name": "Ground Juniper",
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:martha-s-vineyard-species-checklist",
@@ -33052,6 +33089,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:taxref",
@@ -34551,6 +34589,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:taxref",
        "gbif:united-kingdom-species-inventory-uksi"
@@ -34918,6 +34957,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -35366,6 +35406,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
@@ -35816,6 +35857,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:integrated-taxonomic-information-system-"
@@ -36567,6 +36609,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -37060,6 +37103,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:global-register-of-introduced-and-invasi",
        "gbif:grin-taxonomy",
@@ -37509,6 +37553,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:grin-taxonomy",
        "wikidata:Q28437"
@@ -38142,6 +38187,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:martha-s-vineyard-species-checklist",
@@ -39544,6 +39590,7 @@
       "name": "Catnip",
       "preferred": true,
       "sources": [
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -40689,6 +40736,7 @@
       "preferred": false,
       "sources": [
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:integrated-taxonomic-information-system-",
        "gbif:martha-s-vineyard-species-checklist",
@@ -42309,6 +42357,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -43928,6 +43977,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -44796,6 +44846,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:grin-taxonomy",
        "gbif:martha-s-vineyard-species-checklist",
@@ -44828,7 +44879,6 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
-       "gbif:the-finbif-checklist-of-finnish-species",
        "wikidata:Q133128"
       ]
      }
@@ -45502,6 +45552,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -46230,6 +46281,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:grin-taxonomy",
        "gbif:martha-s-vineyard-species-checklist"
@@ -47361,6 +47413,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:martha-s-vineyard-species-checklist"
@@ -47961,6 +48014,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -48627,6 +48681,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -49334,6 +49389,16 @@
       ]
      }
     ],
+    "sl": [
+     {
+      "name": "Navadni pljučnik",
+      "preferred": true,
+      "sources": [
+       "wikidata:Q324331",
+       "wikipedia:sl"
+      ]
+     }
+    ],
     "sv": [
      {
       "name": "fläcklungört",
@@ -49515,6 +49580,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -49623,7 +49689,6 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:nordic-crop-wild-relative-cwr-checklist",
-       "gbif:the-finbif-checklist-of-finnish-species",
        "wikidata:Q18421053",
        "wikipedia:fi"
       ]
@@ -49969,6 +50034,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy"
@@ -50723,6 +50789,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va"
       ]
@@ -51313,6 +51380,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -51924,6 +51992,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -52004,7 +52073,6 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:nordic-crop-wild-relative-cwr-checklist",
-       "gbif:the-finbif-checklist-of-finnish-species",
        "wikidata:Q634975",
        "wikipedia:fi"
       ]
@@ -52442,6 +52510,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -52868,6 +52937,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -53992,6 +54062,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va"
       ]
@@ -54638,6 +54709,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:grin-taxonomy",
@@ -55016,6 +55088,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy"
@@ -56322,6 +56395,7 @@
       "name": "Blue skullcap",
       "preferred": true,
       "sources": [
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:integrated-taxonomic-information-system-",
@@ -56694,6 +56768,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
@@ -57278,6 +57353,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:daisie-inventory-of-alien-invasive-speci",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -57909,6 +57985,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -59423,6 +59500,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy"
@@ -59760,7 +59838,7 @@
     ],
     "sl": [
      {
-      "name": "Navadni gabez",
+      "name": "navadni gabez",
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
@@ -60607,6 +60685,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -61200,6 +61279,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:integrated-taxonomic-information-system-",
@@ -63196,7 +63276,6 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:nordic-crop-wild-relative-cwr-checklist",
-       "gbif:the-finbif-checklist-of-finnish-species",
        "wikidata:Q158746",
        "wikipedia:fi"
       ]
@@ -63478,10 +63557,11 @@
     ],
     "fi": [
      {
-      "name": "intiankumina",
+      "name": "Intiankumina",
       "preferred": true,
       "sources": [
-       "col:catalogue-of-life"
+       "col:catalogue-of-life",
+       "wikipedia:fi"
       ]
      }
     ],
@@ -63508,7 +63588,8 @@
       "name": "Ajovan",
       "preferred": true,
       "sources": [
-       "col:catalogue-of-life"
+       "col:catalogue-of-life",
+       "wikipedia:hu"
       ]
      }
     ],
@@ -63553,7 +63634,8 @@
       "name": "Ажгон",
       "preferred": true,
       "sources": [
-       "col:catalogue-of-life"
+       "col:catalogue-of-life",
+       "wikipedia:ru"
       ]
      },
      {
@@ -63773,6 +63855,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:belgian-species-list",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vascular-plants-in-korea",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
@@ -64943,6 +65026,7 @@
       "preferred": true,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -66247,6 +66331,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:martha-s-vineyard-species-checklist",
        "gbif:united-kingdom-species-inventory-uksi"
@@ -67307,6 +67392,7 @@
       "name": "Cranberry",
       "preferred": false,
       "sources": [
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:grin-taxonomy",
        "gbif:integrated-taxonomic-information-system-",
@@ -68072,10 +68158,11 @@
       ]
      },
      {
-      "name": "garden heliotrope",
+      "name": "Garden Heliotrope",
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:integrated-taxonomic-information-system-",
@@ -69002,6 +69089,7 @@
        "gbif:nordic-crop-wild-relative-cwr-checklist",
        "gbif:the-swedish-red-list-2020",
        "gbif:the-swedish-red-list-2025",
+       "wikidata:Q163927",
        "wikipedia:sv"
       ]
      },
@@ -69210,6 +69298,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -70446,6 +70535,7 @@
       "preferred": false,
       "sources": [
        "col:catalogue-of-life",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:global-register-of-introduced-and-invasi",
@@ -71045,6 +71135,7 @@
       "name": "Guelder-rose",
       "preferred": false,
       "sources": [
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:grin-taxonomy",
@@ -72647,7 +72738,8 @@
       "name": "Витания снотворная",
       "preferred": true,
       "sources": [
-       "col:catalogue-of-life"
+       "col:catalogue-of-life",
+       "wikipedia:ru"
       ]
      }
     ]
@@ -72751,6 +72843,7 @@
       "sources": [
        "col:catalogue-of-life",
        "gbif:checklist-dutch-caribbean-species-regist",
+       "gbif:checklist-of-the-vascular-plants-tracheo",
        "gbif:checklist-of-vermont-species",
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:flora-e-funga-do-brasil-lista-oficial",
@@ -72826,7 +72919,8 @@
        "gbif:database-of-vascular-plants-of-canada-va",
        "gbif:flora-e-funga-do-brasil-lista-oficial",
        "gbif:iucn-red-list-vascular-plants-2018-metro",
-       "wikidata:Q11575"
+       "wikidata:Q11575",
+       "wikipedia:fr"
       ]
      },
      {

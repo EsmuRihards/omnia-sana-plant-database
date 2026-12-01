@@ -95,6 +95,7 @@ names:
   - name: Plantain
     sources:
     - col:catalogue-of-life
+    - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:grin-taxonomy
     - gbif:martha-s-vineyard-species-checklist
@@ -724,5 +725,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

@@ -220,9 +220,10 @@ names:
     status: needs-review
   sl:
   - name: Navadni pljučnik
+    preferred: true
     sources:
+    - wikidata:Q324331
     - wikipedia:sl
-    status: needs-review
   sv:
   - name: fläcklungört
     preferred: true
@@ -345,5 +346,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

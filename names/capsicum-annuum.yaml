@@ -531,13 +531,8 @@ names:
     - wikipedia:uk
     status: needs-review
   'no':
-  - name: paprika
-    preferred: true
-    sources:
-    - gbif:backbone
-    - gbif:red-list-vascular-plants-2021-norway-r-d
-    - wikipedia:no
   - name: spansk pepar
+    preferred: true
     sources:
     - col:catalogue-of-life
     - gbif:backbone
@@ -545,6 +540,10 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:backbone
+  - name: paprika
+    sources:
+    - gbif:backbone
+    - gbif:red-list-vascular-plants-2021-norway-r-d
   sr:
   - name: Паприка
     preferred: true
@@ -613,5 +612,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

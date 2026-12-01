@@ -280,11 +280,6 @@ names:
     sources:
     - wikidata:Q101815
     status: needs-review
-  be:
-  - name: Гарбата кітайская
-    sources:
-    - wikipedia:be
-    status: needs-review
   tr:
   - name: Çay
     preferred: true
@@ -332,5 +327,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

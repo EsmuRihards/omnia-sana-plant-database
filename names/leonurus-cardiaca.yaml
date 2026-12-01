@@ -67,6 +67,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:belgian-species-list
+    - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
@@ -207,6 +208,11 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
+  ro:
+  - name: talpa gâștei
+    sources:
+    - wikidata:Q161130
+    status: needs-review
   sk:
   - name: Srdcovník obyčajný
     preferred: true
@@ -356,5 +362,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

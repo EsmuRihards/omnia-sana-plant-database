@@ -39,6 +39,10 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:grin-taxonomy
+  - name: Golden-seal
+    sources:
+    - gbif:checklist-of-the-vascular-plants-tracheo
+    status: needs-review
   fi:
   - name: Hurmejuuri
     preferred: true
@@ -184,5 +188,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

@@ -64,6 +64,7 @@ names:
     - wikidata:Q149397
   - name: Cranberry
     sources:
+    - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:grin-taxonomy
     - gbif:integrated-taxonomic-information-system-
@@ -300,5 +301,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

@@ -129,6 +129,10 @@ names:
     - gbif:martha-s-vineyard-species-checklist
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
+  - name: Queen Annes Lace
+    sources:
+    - gbif:checklist-of-the-vascular-plants-tracheo
+    status: needs-review
   et:
   - name: Metsporgand
     preferred: true
@@ -528,5 +532,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

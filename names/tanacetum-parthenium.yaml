@@ -75,6 +75,10 @@ names:
     sources:
     - gbif:martha-s-vineyard-species-checklist
     status: needs-review
+  - name: Matricary Daisy
+    sources:
+    - gbif:checklist-of-the-vascular-plants-tracheo
+    status: needs-review
   et:
   - name: Lõhnav neitsikummel
     preferred: true
@@ -415,5 +419,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

@@ -143,6 +143,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
+    - wikipedia:ru
   uk:
   - name: Вітанія снодійна
     sources:
@@ -203,5 +204,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

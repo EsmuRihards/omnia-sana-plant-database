@@ -126,6 +126,10 @@ names:
     sources:
     - gbif:checklist-of-vascular-plants-in-korea
     - gbif:checklist-of-vermont-species
+  - name: Johnny Jump-Up
+    sources:
+    - gbif:checklist-of-the-vascular-plants-tracheo
+    status: needs-review
   - name: Three-colored Violet
     sources:
     - wikidata:Q190326
@@ -397,5 +401,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

@@ -83,6 +83,10 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
+  - name: European Meadow-Sweet
+    sources:
+    - gbif:checklist-of-the-vascular-plants-tracheo
+    status: needs-review
   et:
   - name: Harilik angervaks
     preferred: true
@@ -427,5 +431,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

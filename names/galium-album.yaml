@@ -17,6 +17,10 @@ names:
     - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
     - wikidata:Q160265
+  - name: Tall Bedstraw
+    sources:
+    - gbif:checklist-of-the-vascular-plants-tracheo
+    status: needs-review
   fi:
   - name: paimenmatara
     preferred: true
@@ -78,6 +82,11 @@ names:
   - name: Przytulia biała
     sources:
     - wikipedia:pl
+    status: needs-review
+  sl:
+  - name: bela lakota
+    sources:
+    - wikidata:Q160265
     status: needs-review
   sv:
   - name: Stormåra
@@ -159,5 +168,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-11-01'
-last_verified: '2026-11-01'
+  last_run: '2026-12-01'
+last_verified: '2026-12-01'

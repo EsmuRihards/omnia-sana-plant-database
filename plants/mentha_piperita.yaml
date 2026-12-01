@@ -368,6 +368,13 @@ contraindications:
   reference_ids:
   - REF-5505
   status: verified
+- note: 'Iron: in adults given a bread meal, peppermint tea drunk with the meal reduced the iron absorbed
+    from it by about 84%; in the same study black tea (79-94%), cocoa and the other herb teas tested also
+    reduced it (radio-iron study).'
+  severity: info
+  reference_ids:
+  - REF-5680
+  status: verified
 references:
 - REF-1203
 - REF-1204
@@ -480,4 +487,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   PONV and 2024 cancer-nausea aromatherapy MAs (not peppermint-specific pooled; nausea already 6),
   colonoscopy antispasmodic trials (procedural), vs-lidocaine migraine trial (active comparator),
   lemon/ginger/lavender blends, menthol-only studies (not species-specific), 2025 hepatotoxicity
-  letter, 2005 chemical-burn report and cheilitis letters (no abstract).'
+  letter, 2005 chemical-burn report and cheilitis letters (no abstract).
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Cross-plant addition from batch
+  34 (linden): the 1999 radio-iron study (Hurrell et al.) tested peppermint alongside lime flower
+  and other drinks; added as an iron-absorption note.'

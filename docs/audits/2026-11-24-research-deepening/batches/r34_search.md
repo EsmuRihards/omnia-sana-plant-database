@@ -1,0 +1,1311 @@
+# Research-deepening batch 34 - search
+
+## thymus-serpyllum (Thymus serpyllum) - name clause: "Thymus serpyllum"[tiab] OR "wild thyme"[tiab] OR "creeping thyme"[tiab] OR "Serpylli herba"[tiab]
+
+### PubMed HT - 3 hits, 3 not already listed above, 2 new
+- HELD REF-3796 | 2026 | 42930530 | Randomized Controlled Trial/Multicenter Study | Thymus serpyllum Extract Improves Gastrointestinal Symptoms and Modulates Fecal Gut Microbiome Composition in a Multicenter, Randomized, Placebo-Controlled Clinical Trial. | Med Sci (Basel)
+- new | 2026 | 42652447 |  | Bee Visitation to Three Clover Species (Trifolium spp.) and Common Selfheal (Prunella vulgaris) and Establishment of These Floral Resources in Turf. | Insects
+- new | 2024 | 39409620 |  | Women's Knowledge of Local Plants and Their Gastronomic Heritage in Chitral, NW Pakistan. | Plants (Basel)
+
+### PubMed SR - 1 hits, 1 not already listed above, 0 new
+- HELD REF-1094 | 2024 | 38846542 | Systematic Review | Wild thyme (Thymus serpyllum L.): a review of the current evidence of nutritional and preventive health benefits. | Front Nutr
+
+### PubMed SAFE - 12 hits, 11 not already listed above, 11 new
+- new | 2025 | 40741370 |  | Safety and efficacy of a feed additive consisting of a tincture derived from the leaves or aerial parts of Thymus serpyllum L. (wild thyme tincture) for use in all animal species ( | EFSA J
+- new | 2025 | 41404140 |  | Drought, herbivory and combined stress caused treatment-specific changes in phytohormones, but species-specific changes in secondary metabolite profiles in thyme. | Front Plant Sci
+- new | 2024 | 38345516 |  | Antifungal and genotoxic effects of Thymus serpyllum as a root canal irrigant. | Clin Exp Dent Res
+- new | 2024 | 37154530 | Research Support, Non-U.S. Gov't | Evaluation of phytochemicals from Thymus serpyllum as potential drug candidates to manage oxidative stress in transition dairy cows. | J Biomol Struct Dyn
+- new | 2023 | 36903258 |  | Toxicity and Physiological Effects of Nine Lamiaceae Essential Oils and Their Major Compounds on Reticulitermes dabieshanensis. | Molecules
+- new | 2022 | 35956652 |  | Evaluation of Antidiabetic Activity of Biogenic Silver Nanoparticles Using Thymus serpyllum on Streptozotocin-Induced Diabetic BALB/c Mice. | Polymers (Basel)
+- new | 2021 | 34306988 | Review | Phytocompounds of Rheum emodi, Thymus serpyllum, and Artemisia annua Inhibit Spike Protein of SARS-CoV-2 Binding to ACE2 Receptor: In Silico Approach. | Curr Pharmacol Rep
+- new | 2020 | 32588313 |  | Toxicity of the essential oil from Thymus serpyllum and thymol to larvae and pupae of the housefly Musca domestica L. (Diptera: Muscidae). | Environ Sci Pollut Res Int
+- new | 2019 | 31592594 |  | Impact of Phytobacterial Agent on the Toxic Damage to the Liver and Ileum of White Rats. | Arch Razi Inst
+- new | 2017 | 26783019 | Randomized Controlled Trial | Open-field study comparing an essential oil-based shampoo with miconazole/chlorhexidine for haircoat disinfection in cats with spontaneous microsporiasis. | J Feline Med Surg
+- new | 2017 | 29169731 |  | A composition of medicinal plants with an enhanced ability to suppress microsomal lipid peroxidation and a protective activity against carbon tetrachloride-induced hepatotoxicity. | Biomed Pharmacother
+
+### PubMed OBS - 0 hits, 0 not already listed above, 0 new
+
+### PubMed REV - 7 hits, 6 not already listed above, 5 new
+- new | 2026 | 42005330 | Review | Phytochemistry and Bioactivities of Thymol and Carvacrol: Molecular Pathways, Metabolism, and Therapeutic Insights. | Food Sci Nutr
+- new | 2025 | 40059214 | Review | Trends in plant tissue culture, production, and secondary metabolites enhancement of medicinal plants: a case study of thyme. | Planta
+- new | 2024 | 39723027 | Review | Phytochemical Profiling and Therapeutic Potential of Thyme (Thymus spp.): A Medicinal Herb. | Food Sci Nutr
+- new | 2023 | 38174535 | Review | A comprehensive review on traditional applications, phytochemistry, pharmacology, and toxicology of Thymus serpyllum. | Indian J Pharmacol
+- new | 2017 | 30166897 | Review | The antioxidant and antimicrobial activity of essential oils against Pseudomonas spp. isolated from fish. | Saudi Pharm J
+- HELD REF-1099 | 2015 | 26265920 | Review | Review of Ethnobotanical, Phytochemical, and Pharmacological Study of Thymus serpyllum L. | Evid Based Complement Alternat Med
+
+### ClinicalTrials.gov - 3 registered studies
+- NCT04116151 | COMPLETED | results=False | NA | Effectiveness of a Cream for Treatment of Dermatitis in Patients Whith Breast Cancer | conds: DERMATITIS INDUCED BY RADIOTHERAPY IN PATIENTS WHITH BREAST CANCER | intr: Cosmetic cream (Alantel (R): aloe vera, chamomile and thime), Usual treatment | pubs: ['38273379:DERIVED (new)']
+- NCT06639126 | UNKNOWN | results=False | NA | Intervention Study Focused on the Intestinal Microbiome to Evaluate the Impact of a Wild Thyme Extract (Thymus Serpyllum) Extract With Anti- | conds: Functional Gastrointestinal Disorders | intr: Wild thyme extract, Placebo | pubs: ['42930530:DERIVED (HELD REF-3796)']
+- NCT07939425 | ENROLLING_BY_INVITATION | results=False | NA | Effects of Wild Thyme Extract on Overweight and Obesity | conds: Overweight, Obesity | intr: Wild Thyme extract, Placebo
+
+### OpenAlex no-PMID trial-worded - 287 hits, 70 without PMID, 69 new
+- new | None | https://openalex.org/W7236901743 | article | Сравнение эффективности применения препаратов Коделак® Бронхо с чабрецом и Амбробене® при острых респираторных заболеваниях у детей с малопродуктивным кашлем | CyberLeninK (CyberLeninka)
+- HELD REF-3796 | 2026 | 10.6084/m9.figshare.32727798 | article | Thymus serpyllum extract improves gastrointestinal symptoms and modulates fecal microbiome composition in a multicenter, randomized, placebo-controlled clinical trial | Figshare
+- new | 2026 | 10.65641/afmnai-2026-114 | article | CLINICAL SIGNIFICANCE OF THYMUS SERPYLLUM L. ESSENTIAL OIL IN PATIENTS WITH SYNCOPE | AFMN Biomedicine
+- new | 2026 | 10.5281/zenodo.21381310 | article | Thymus serpyllum toxicity, pharmacology, traditional uses, and phytochemical analysis | International Research Journal of Pharma
+- new | 2026 | 10.1055/s-0045-1815393 | conference-paper | Pre-formulation test: Impact of Thymus serpyllum L botanical extract (360GUT®) on probiotic viability | Planta Medica
+- new | 2026 | 10.1055/s-0045-1815388 | conference-paper | Comparison of the extraction efficiency of phytochemicals from plants used to support respiratory system function | Planta Medica
+- new | 2026 | 10.1080/1828051x.2026.2692766 | article | Performance indices, serum oxidative status, blood metabolites, and intestinal health of broiler chickens supplemented with a mixed phytogenic as an alternative to antibiotics | Italian Journal of Animal Science
+- new | 2026 | 10.61308/lgez8885 | article | Addition of wild thyme in the rations of Awassi lambs and its impact on nutrient digestion coefficients and some rumen and blood traits | Bulgarian Journal of Agricultural Scienc
+- new | 2026 | 10.26182/6cvd-1920 | dissertation | Developing a solid dosage form for the oral mucosal delivery of edaravone to MND patients | UWA Profiles and Research Repository (Un
+- new | 2026 | 10.53022/oarjbp.2026.16.2.0034 | article | Association between intestinal parasitic infections and biochemical markers of malnutrition among pediatric patients | Open Access Research Journal of Biology 
+- new | 2026 | 10.12775/qs.2026.72.75081 | article | Thymus Vulgaris in Respiratory Diseases: Mechanisms and Clinical Evidence | Quality in Sport
+- new | 2025 | 10.37766/inplasy2025.3.0134 | study-registration | The safety of herbal medicine in pediatric randomized controlled trials | 
+- new | 2025 | 10.37766/inplasy2025.3.0130 | study-registration | Herbal Medicine in Pediatrics: A Systematic Review of Randomized Controlled Trials | 
+- new | 2025 | 10.33545/26180723.2025.v8.i10b.2519 | article | The Effect of different concentrations of Indole Butyric Acid IBA on some growth and rooting characteristics of cuttings taken from the stem of the thymus vulgaris plant spread in  | International Journal of Agriculture Ext
+- new | 2025 | 10.51699/ajbns.v2i10.1533 | article | Comprehensive Evaluation of TLR4 and Cytokine Profiles in Patients Infected with Entamoeba histolytica | American Journal of Biology and Natural 
+- new | 2025 | 10.25040/ntsh2025.02.03 | article | AROMATIC PLANTS AS ANTIFUNGAL AGENTS AGAINST ORAL CANDIDA STRAINS | Proceedings of the Shevchenko Scientific
+- new | 2025 | 10.56714/bjrs.51.1.2 | article | Medicinal Plants for Managing Post-COVID-19 Complications | Basrah Researches Sciences
+- new | 2025 | 10.12681/jhvms.37592 | article | Current Approaches in the Diagnosis and Treatment of Canine Otitis | Journal of the Hellenic Veterinary Medic
+- new | 2024 | 10.22268/ajpp-001254 | article | Effect of Some Medicinal Plants Aqueous Extracts on Two Species of Two Plant Pathogenic Bacteria Pseudomonas savastanoi and Xanthomonas campestris | Arab Journal Of Plant Protection
+- new | 2024 | 10.19044/esj.2024.v20n30p34 | article | Lamiaceae Family Plants as Natural Solutions for Inflammation and Blood Sugar Management | European Scientific Journal ESJ
+- new | 2024 | 10.1007/s11368-024-03902-x | article | Potential of excavated materials to construct Technosols for ornamental plant covers and green lawns | Journal of Soils and Sediments
+- new | 2024 | 10.59628/jast.v2i5.1096 | article | Investigation of Edaphic and Climatic Factors for Thymus laevigatus in Utmah Natural Reserve, Yemen | مجلة جامعة صنعاء للعلوم التطبيقية والتكن
+- new | 2024 | 10.32894/medip.24.3.6 | article | Role of Mycorrhiza and Some Plant Extracts in improving the Germination and Growth of two thyme varieties | Journal of Medicinal and Industrial Plan
+- new | 2024 | 10.1007/s44187-024-00180-x | article | A novel beverage with functional potential incorporating cascara (Coffea arabica), roselle (Hibiscus sabdariffa), and red ginger (Zingiber officinale Rosc. var. rubrum) extracts: c | Discover Food
+- new | 2024 | 10.55355/snv2024131101 | article | Ecological and floristic features of modern plant groupings on the territory of the Kipchak archaeological complex | Samara Journal of Science
+- new | 2024 | 10.34689/sh.2024.26.2.012 | article | ПОСТМАРКЕТИНГОВОЕ ИССЛЕДОВАНИЕ КЛИНИЧЕСКОЙ ЭФФЕКТИВНОСТИ И БЕЗОПАСНОСТИ ПРЕПАРАТА ГРИПМАКС НОС В ЛЕЧЕНИИ ОСТРЫХ РЕСПИРАТОРНЫХ ИНФЕКЦИЙ ВЕРХНИХ ДЫХАТЕЛЬНЫХ ПУТЕЙ | Ġylym men densaulyķ saķtau.
+- new | 2023 | 10.23860/thesis-vieira-julia-2023 | dissertation | BEE VISITATION TO THREE CLOVER SPECIES (TRIFOLIUM SPP.), COMMON SELFHEAL (PRUNELLA VULGARIS) AND CREEPING THYME (THYMUS SERPYLLUM) | Digital Commons - URI (University of Rho
+- new | 2023 | 10.17116/anaesthesiology202301119 | article | Russian multicenter observational clinical study “Register of respiratory therapy for patients with stroke (RETAS)”: infectious complications of mechanical ventilation | Russian Journal of Anesthesiology and Re
+- new | 2023 | 10.21802/acm.2023.1.12 | article | Influence of Medicinal Plants Extracts from the Flora of Ukraine on the Growth of Cultures of Candida Yeast Fungi Selected from Dental Patients | Archive of Clinical Medicine
+- new | 2023 | 10.21802/artm.2023.2.26.51 | article | THE INFLUENCE OF MEDICINAL AND AROMATIC PLANTS EXTRACTS ON THE ANTIFUNGAL EFFECT OF FLUCONAZOLE REGARDING C. ALBICANS AND C. TROPICALIS ISOLATED FROM PATIENTS WITH DENTURE STOMATIT | Art of Medicine
+- new | 2023 | 10.22616/dissertation/2023.002 | dissertation | Rezistentā Escherichia coli izplatība cūkām, tā samazināšanas iespējas = Prevalence and reduction possibilities of resistant Escherichia coli in pigs | 
+- new | 2023 | 10.4167/jbv.2023.53.2.061 | article | Current Advances in Antiviral Potential of Artemisia Against Major Viral Infections | Journal of Bacteriology and Virology
+- new | 2022 | 10.4236/fns.2022.1311065 | article | Effects of a Food Supplement with a Wild Thyme (Thymus serpyllum L.) Extract on Gut Health and the Microbiome in Humans: A Randomized, Double-Blinded, Placebo-Controlled Clinical T | Food and Nutrition Sciences
+- new | 2022 | 10.1055/s-0042-1759323 | article | Improvement of gastrointestinal discomfort and inflammatory status with a proprietary Wild Thyme extract | Planta Medica
+- new | 2022 | https://openalex.org/W7132223998 | conference-paper | Evaluation of Polyphenolic Profile and Antioxidant Potential of Selected Plants Growing wild in Lithuania | Lithuanian University of Health Sciences
+- new | 2022 | 10.19159/tutad.1018404 | article | Evaluation of Antioxidant Activity of Garden Thyme (Thymus vulgaris L.) Affected by Humic Acid Under Urmia-Iran Condition | Türkiye Tarımsal Araştırmalar Dergisi
+- new | 2022 | 10.51699/cajmns.v3i6.1216 | article | An Improvised Virtual Queue Algorithm to Manipulate the Congestion in High-Speed Network | CENTRAL ASIAN JOURNAL OF MEDICAL AND NAT
+- new | 2021 | 10.26897/978-5-9675-1855-3-2021-101 | conference-paper | PLANTS OF THE BOTSAD OF I.M. SECHENOV MOSCOW STATE MEDICAL UNIVERSITY, CAPABLE OF SUPPRESSING DENSITY-DEPENDENT COMMUNICATION OF MICROORGANISMS. | Russian State Agrarian University-Moscow
+- new | 2021 | 10.26415/2008-5842-vol3iss4p7875-7883 | article | Efficiency of Herbal Medicines in Containment of COVID-19 | Electronic physician
+- new | 2021 | https://openalex.org/W3156174975 | article | Effect of peppermint (Mentha Piperita L.) in broiler chicken diet on production parameters, slaughter characteristics and gut microbial composition | Large animals review
+- new | 2021 | 10.17762/turcomat.v12i2.1106 | article | Ecofriendly Antimicrobial Dyeing for Cotton Fabric Using Natural Extract of Marigold | Türk bilgisayar ve matematik eğitimi der
+- new | 2020 | 10.28941/pjwsr.v26i4.898 | article | THYMUS SERPYLLUM – A NOVEL BIOCONTROL AGENT AGAINST LEAF SPOT PATHOGENS OF SOLANUM MELONGENA | JOURNAL OF WEED SCIENCE RESEARCH
+- new | 2020 | 10.1200/jco.2020.38.15_suppl.e21657 | conference-abstract | Do herbal drinks augment the cytotoxic effect against different cancer cells? Are they potent stimulators of innate and acquired immunity? | Journal of Clinical Oncology
+- new | 2020 | 10.34172/jhp.2020.31 | article | The effects of aqueous extract ofOriganum vulgareon learning and memory in male rats | Journal of Herbmed Pharmacology
+- new | 2019 | 10.38093/cupmap.656156 | article | The Determination of the Effects of Wild Thyme (Thymbra spicata L.) and Cumin (Cuminum cyminum L.) Extracts on SCE (Sister Chromatid Exchange) in Human Lymphocyte Chromosomes | Current Perspectives on Medicinal and Ar
+- new | 2019 | 10.3897/pharmacia.66.e37954 | article | Phytotherapeutic approaches to treatment and prophylaxis in pediatric practice | Pharmacia
+- new | 2019 | 10.1590/0102-33062018abb0386 | article | Medicinal plants for the "nerves": a review of ethnobotanical studies carried out in South Brazil | Acta Botanica Brasilica
+- new | 2018 | https://openalex.org/W7221224995 | article | A thorough analysis of Thymus serpyllum's traditional uses, phytochemistry, pharmacology, and toxicity | International Journal of Pharmacetical S
+- new | 2018 | https://openalex.org/W4407241100 | article | INFLUENCE OF MEDICINAL PLANTS MIXTURES (Artemisia absinthium, Thymus vulgaris, Menthae piperitae and Thymus serpyllum) IN BROILERS NUTRITION ON BIOCHEMICAL BLOOD STATUS | Journal of Agronomy Technology and Engin
+- new | 2018 | https://openalex.org/W7221216008 | article | A tertiary care hospital's drug resistance profile in instances of gastrointestinal and postbiliary surgical-site infections | International Journal of Pharmacetical S
+- new | 2018 | 10.1016/j.cropro.2018.02.007 | article | Influence of living mulches on vole populations and feeding damage to apple trees | Crop Protection
+- new | 2018 | 10.21273/horttech04122-18 | article | The Slide Hammer Seeder: A Novel Tool for Planting Small Seeds | HortTechnology
+- new | 2017 | https://openalex.org/W7132125267 | conference-paper | Phenolics and triterpenes profiles in cultivated Thymus L. species | Lithuanian University of Health Sciences
+- new | 2016 | 10.22100/ijhs.v2i0.97 | article | Effect of Thymus Vulgaris Ethanol Extract, on Serum Total Antioxidant in Experimental Induced Poly Cystic Ovarian Syndrome (PCOs) Rats | Shahroud Journal of Medical Sciences
+- new | 2016 | 10.5937/nabepo21-11888 | article | Polymers in criminalistics: Latent fingerprint detection and enhancement: From idea to practical application | Nauka bezbednost policija
+- new | 2015 | https://openalex.org/W2237922463 | article | DEVELOPMENT AND APLICATION OF NEW HERBAL PESSARIES FOR THE TREATMENT OF SQUAMOUS ENDOCERVICAL METAPLASIA | 
+- new | 2015 | 10.1201/b18539 | book | Antioxidants in Health and Disease | CRC Press eBooks
+- new | 2014 | 10.5350/dajpn2014270314 | article | Smoking of Thyme Herb in a Psychotic Patient: A Case Report | Dusunen Adam The Journal of Psychiatry a
+- new | 2013 | 10.2298/hemind130513051p | article | Chemical composition and antioxidative activity of essential oil of Thymus serpyllum L. | Hemijska industrija
+- new | 2013 | https://openalex.org/W63238694 | article | Vegetation Type and Degredation Classification on the Mongolian Steppe Using Random Forests | Deep Blue (University of Michigan)
+- new | 2013 | 10.2147/btat.s44217 | article | Phytothermotherapy in osteoarthritis: new evidence for an old therapy | Botanics Targets and Therapy
+- new | 2012 | https://openalex.org/W2304264241 | dissertation | Exploration Of Floral Diversity Of District Kotli (Azad Jammu And Kashmir) And Evaluation Of Ethnopharmacological Effects Of Some Medicinal Plants Of The Area | HEC National Digital Library
+- new | 2011 | 10.1016/s0985-0562(11)70262-x | conference-abstract | La supplémentation en vitamine B12 après chirurgie de l’obésité, validation d’une stratégie de supplémentation orale chez 596 patients opérés d’un gastric-by-pass | Nutrition Clinique et Métabolisme
+- new | 2010 | 10.5194/hess-14-675-2010 | article | Process identification of soil erosion in steep mountain regions | Hydrology and earth system sciences
+- new | 2009 | 10.24310/abm.v34i0.6885 | article | A contribution to ex-situ conservation of Mediterranean thymes: Germination trials | Acta Botanica Malacitana
+- new | 2006 | https://openalex.org/W2121059217 | report | Marktäckande, lågväxt vegetation på ställverksmark | Epsilon Open Archive (Sveriges lantbruks
+- new | 2005 | 10.17221/3773-hortsci | article | Determination of yield and yield components in wild thyme (Thymbra spicata L. var. spicata) as influenced by development stages | Horticultural Science
+- new | 2003 | 10.5194/we-4-7-2003 | article | The discrepancy between food plant preferance and suitability in the moth Dysauxes ancilla | Web Ecology
+- new | 1963 | 10.5962/p.249470 | article | Results of Trials in the Gound Cover Demonstration Plots | Arnoldia.
+- new | 1963 | 10.1111/j.1438-8677.1963.tb00115.x | article | CHROMOSOME NUMBERS OF FLOWERING PLANTS IN THE NETHERLANDS | Acta Botanica Neerlandica
+
+## thymus-vulgaris (Thymus vulgaris) - name clause: "Thymus vulgaris"[tiab] OR "common thyme"[tiab] OR "garden thyme"[tiab] OR "thyme extract"[tiab] OR "thyme oil"[tiab] OR "thyme essential oil"[tiab] OR "Thymi herba"[tiab] OR "thyme"[ti]
+
+### PubMed HT - 91 hits, 91 not already listed above, 85 new
+- new | 2026 | 42196994 | Review | A Review of the Properties of Clinically Evaluated Plant-Derived Agents in the Treatment of Respiratory Infections. | Nutrients
+- new | 2026 | 42638338 |  | The Effects of Aromatherapy With Thyme Oil on Disease Symptoms, Vital Findings, and Hemodynamic Parameters in COVID-19 Patients: Erratum. | Holist Nurs Pract
+- new | 2026 | 41981720 | Randomized Controlled Trial/Comparative Study | Evaluating the Effectiveness of Thyme Versus Chlorhexidine Mouthwash on Oral Health in Ventilated ICU Patients: A Randomized Controlled Study. | Oral Dis
+- new | 2026 | 40262016 | Randomized Controlled Trial | The Effects of Aromatherapy With Thyme Oil on Disease Symptoms, Vital Findings, and Hemodynamic Parameters in COVID-19 Patients: A Randomized Controlled Trial. | Holist Nurs Pract
+- new | 2026 | 41987844 | Review | Evaluating the Therapeutic Effects of Thymus vulgaris on Primary Dysmenorrhea Adolescent and Young Girls (Qualitative Evidence Synthesis). | Pediatric Health Med Ther
+- new | 2026 | 43037903 |  | Protact versus chlorhexidine mouthwash for reducing streptococcus mutans on orthodontic elastomeric ligatures: a double-blind randomized clinical trial. | Saudi Dent J
+- new | 2026 | 42980616 |  | Essential oils for acute cystitis: a real-world experience in primary care settings. | Minerva Med
+- new | 2026 | 42662224 |  | Effects of Thymus vulgaris, Euphorbia hirta, and Allium sativum as phytogenic feed additives on nutrient digestibility, gut microbiota, and performance of Kabir chickens in cameroo | Vet Anim Sci
+- new | 2026 | 41192795 | Randomized Controlled Trial | The efficacy of thyme honey mouth rinse on polypharmacy-induced xerostomia: A randomized controlled clinical trial with a biochemical assessment. | J Stomatol Oral Maxillofac Surg
+- new | 2026 | 42253835 |  | Effect of an Herbal Mouthwash Derived from Pedicough Syrup on Plaque, Gingival and Bleeding Indices in Patients with Gingivitis: A Randomized Controlled Trial. | J Dent (Shiraz)
+- new | 2026 | 42577822 |  | Effects of post-feed restriction of thyme, oregano and probiotics supplementation on growth, carcass characteristics, intestinal morphology and ileal digestibility in broiler chick | Vet Res Forum
+- HELD REF-3796 | 2026 | 42930530 | Randomized Controlled Trial/Multicenter Study | Thymus serpyllum Extract Improves Gastrointestinal Symptoms and Modulates Fecal Gut Microbiome Composition in a Multicenter, Randomized, Placebo-Controlled Clinical Trial. | Med Sci (Basel)
+- new | 2025 | 40512457 |  | Natural antitussive products for children and adolescents: darkness and shadow. | Minerva Pediatr (Torino)
+- new | 2025 | 40154893 |  | Vaginal formulation development: A strategy based on aptamer-guided liposome for human papillomavirus-induced lesions. | Eur J Pharm Biopharm
+- new | 2025 | 40898197 |  | How thyme thrives under drought: insights into photosynthetic and membrane-protective mechanisms. | BMC Biotechnol
+- new | 2025 | 40430571 |  | Efficacy and Safety of a Single Ivy Extract Versus Two Herbal Extract Combinations in Patients with Acute Bronchitis: A Multi-Center, Randomized, Open-Label Clinical Trial. | Pharmaceuticals (Basel)
+- new | 2025 | 41200104 |  | Effect of thyme-ivy syrup on antiviral immune response in patients with mild COVID-19: a prospective, open-label, randomized pilot study. | Front Med (Lausanne)
+- new | 2025 | 39723829 | Randomized Controlled Trial | Efficacy of thyme honey in the management of oral aphthous ulcers: A randomized controlled clinical trial. | Eur J Oral Sci
+- new | 2025 | 41150097 |  | In Vitro Screening of Antibacterial Efficacy of Moringa oleifera and Thymus vulgaris Methanolic Extracts Against Different Escherichia coli Strains and Their In Vivo Effects Agains | Vet Sci
+- new | 2025 | 40225418 |  | Comparative LC-MS-based metabolite profiling of the Peppermint, Rosemary, Savory, and Thyme extracts and their potential role in germination and early growth of Adenium arabicum an | 3 Biotech
+- new | 2025 | 40340750 |  | Role of melatonin in promoting growth attributes, thymol, rosmarinic acid and biochemical properties in Thymus vulgaris L. under water deficiency. | BMC Plant Biol
+- new | 2025 | 39880641 |  | Medicinal Plants Exhibited Promising Potential to Inhibit Biofilm Formation by Catheter-Associated Bacteria in UTI Patients from Lahore, Pakistan. | J Oleo Sci
+- new | 2025 | 40346138 |  | Time course of physiological and biochemical responses of Thymus vulgaris to short-term salinity stress in hydroponics. | Sci Rep
+- new | 2025 | 40573815 |  | Alternative Plant Protection Strategies Using Bacteria and Thyme to Improve Strawberry (cv. Elsanta) Yield and Quality. | Plants (Basel)
+- HELD REF-3797 | 2024 | 38186189 | Randomized Controlled Trial | Thymus vulgaris ameliorates cough in children with asthma exacerbation: a randomized, triple-blind, placebo-controlled clinical trial. | Allergol Immunopathol (Madr)
+- new | 2024 | 38129231 | Randomized Controlled Trial | The effects of aromatherapy with thyme oil on disease symptoms, vital findings, and hemodynamic parameters in COVID-19 patients. | Explore (NY)
+- new | 2024 | 38273379 | Randomized Controlled Trial/Multicenter Study | Efficacy of an aloe vera, chamomile, and thyme cosmetic cream for the prophylaxis and treatment of mild dermatitis induced by radiation therapy in breast cancer patients: a control | Trials
+- new | 2024 | 38616815 |  | Efficacy of an aloe vera, chamomile, and thyme cosmetic cream for the prophylaxis and treatment of mild dermatitis induced by radiation therapy in breast cancer patients (the Alant | Contemp Clin Trials Commun
+- HELD REF-3800 | 2023 | 36760146 | Randomized Controlled Trial | Effects of thyme on halitosis in gingivitis patients: Can thyme mouthwash prevent halitosis-A randomized trial. | Int J Dent Hyg
+- new | 2023 | 38290025 |  | EVALUATION OF THE ANTIHYPERTENSIVE EFFECT OF THE THYME AMONG PATIENTS SUFFERING FROM HYPERTENSION IN IRAQ. | Wiad Lek
+- HELD REF-3799 | 2023 | 38039009 | Randomized Controlled Trial | Effects of orally administered Thymus vulgaris leaves on memory, anxiety, depression, and sleep quality in university students: a randomized controlled trial. | Eur Rev Med Pharmacol Sci
+- new | 2023 | 37361940 | Review | Efficacy and Safety of Add-On Plant-Based Drugs for COVID-19 Patients: A Review of the Randomized Control Trials. | Infect Drug Resist
+- new | 2023 | 36978304 |  | Pilot Study on the Action of Thymus vulgaris Essential Oil in Treating the Most Common Bacterial Contaminants and Salmonella enterica subsp. enterica Serovar Derby in Poultry Litte | Antibiotics (Basel)
+- new | 2023 | 37050048 |  | Improvement in Essential Oil Quantity and Quality of Thyme (Thymus vulgaris L.) by Integrative Application of Chitosan Nanoparticles and Arbuscular Mycorrhizal Fungi under Water St | Plants (Basel)
+- new | 2023 | 37805605 | Randomized Controlled Trial | Effectiveness of thyme honey in the management of xerostomia in geriatric patients with end-stage renal disease: a randomized controlled clinical trial with a biochemical assessmen | Eur J Med Res
+- new | 2023 | 37505326 |  | Assessment of thyme honey oral gel for the prevention of adriamycin and cyclophosphamide chemotherapy-induced oral mucositis in patients with breast cancer. | Support Care Cancer
+- new | 2022 | 36140971 |  | The Impact of Thyme, Rosemary and Basil Extracts on the Chemical, Sensory and Microbiological Quality of Vacuumed Packed Mackerel Balls. | Foods
+- new | 2022 | 35251587 |  | A Pilot Study on the Effect of Thyme Microemulsion Compared with Antibiotic as Treatment of Salmonella Enteritidis in Broiler. | Vet Med Int
+- new | 2022 | 36359189 |  | The Impact of Thyme and Oregano Essential Oils Dietary Supplementation on Broiler Health, Growth Performance, and Prevalence of Growth-Related Breast Muscle Abnormalities. | Animals (Basel)
+- new | 2022 | 35341944 | Randomized Controlled Trial | Aromatherapy blend of thyme, orange, clove bud, and frankincense boosts energy levels in post-COVID-19 female patients: A randomized, double-blinded, placebo controlled clinical tr | Complement Ther Med
+- new | 2022 | 35320013 | Randomized Controlled Trial | A Complex of Cirsium japonicum var. maackii (Maxim.) Matisum. and Thymus vulgaris L. Improves Menopausal Symptoms and Supports Healthy Aging in Women. | J Med Food
+- new | 2022 | 36201485 | Research Support, Non-U.S. Gov't | Hydrothermal assisted biogenic synthesis of silver nanoparticles: A potential study on virulent candida isolates from COVID-19 patients. | PLoS One
+- new | 2021 | 33521350 |  | Utilization of environmentally friendly essential oils on enhancing the postharvest characteristics of Chrysanthemum morifolium Ramat cut flowers. | Heliyon
+- new | 2021 | 34377137 |  | Shirazi thyme (Zataria multiflora) extract can alleviate allergic rhinitis: a randomized clinical trial. | Postepy Dermatol Alergol
+- new | 2021 | 33169920 | Randomized Controlled Trial | A new phytocosmetic preparation from Thymus vulgaris stimulates adipogenesis and controls skin aging process: In vitro studies and topical effects in a double-blind placebo-control | J Cosmet Dermatol
+- new | 2021 | 33918077 |  | Effects of Cornus and Its Mixture with Oregano and Thyme Essential Oils on Dairy Sheep Performance and Milk, Yoghurt and Cheese Quality under Heat Stress. | Animals (Basel)
+- new | 2021 | 33459247 |  | Changes in Essential Oil Profile of Thymus daenensis Celak., Thymus fedtschenkoi Ronniger., and Thymus vulgaris L. Under Methyl Jasmonate Treatment. | Antiinflamm Antiallergy Agents Med Chem
+- new | 2021 | 34340607 | Observational Study/Research Support, Non-U.S. Gov't | Effectiveness and tolerability of the thyme/ivy herbal fluid extract BNO 1200 for the treatment of acute cough: an observational pharmacy-based study. | Curr Med Res Opin
+- new | 2020 | 33178378 | Review | The Use of Natural Ingredients in the Treatment of Alopecias with an Emphasis on Central Centrifugal Cicatricial Alopecia: A Systematic Review. | J Clin Aesthet Dermatol
+- new | 2020 | 33102379 |  | Herbal Supplement Use and Herb-drug Interactions among Patients with Kidney Disease. | J Res Pharm Pract
+- new | 2020 | 32617109 |  | Concomitant Use of Herbal and Conventional Medicines among Patients with Diabetes Mellitus in Public Hospitals of Addis Ababa, Ethiopia: A Cross-Sectional Study. | Evid Based Complement Alternat Med
+- new | 2020 | 32582799 |  | Effect of Treatment with Thyme Extract on Urinary Levels of Melatonin in an Experimental Autoimmune Encephalomyelitis Mouse Model. | Rep Biochem Mol Biol
+- new | 2019 | 30957134 |  | Prevalence of herbal medicines in patients with chronic allergic disorders in Western Saudi Arabia. | Saudi Med J
+- new | 2019 | 31357534 | Comparative Study/Randomized Controlled Trial | A Functional Virgin Olive Oil Enriched with Olive Oil and Thyme Phenolic Compounds Improves the Expression of Cholesterol Efflux-Related Genes: A Randomized, Crossover, Controlled  | Nutrients
+- new | 2018 | 30417147 |  | Effect of pennyroyal, savory and thyme essential oils on Japanese quail physiology. | Heliyon
+- new | 2018 | 30021361 |  | Thyme extract increases mucociliary-beating frequency in primary cell lines from chronic obstructive pulmonary disease patients. | Biomed Pharmacother
+- new | 2018 | 29766004 |  | Oral Administration of Zataria multiflora Extract Decreases IL-17 Expression in Perennial Allergic Rhinitis. | Rep Biochem Mol Biol
+- new | 2018 | 30477827 | Randomized Controlled Trial | The effects of Zataria multiflora Boiss. (Shirazi thyme) on nonalcoholic fatty liver disease and insulin resistance: A randomized double-blind placebo-controlled clinical trial. | Complement Ther Med
+- new | 2018 | 29784145 | Randomized Controlled Trial | The effect of the use of thyme honey in minimizing radiation - induced oral mucositis in head and neck cancer patients: A randomized controlled trial. | Eur J Oncol Nurs
+- new | 2018 | 29874389 | Clinical Trial/Multicenter Study | Thymol, eugenol and lactobacilli in a medical device for the treatment of bacterial vaginosis and vulvovaginal candidiasis. | New Microbiol
+- new | 2017 | 28839937 | Review | Proteomic and transcriptomic analyses to explain the pleiotropic effects of Ankaferd blood stopper. | SAGE Open Med
+- new | 2017 | 26541328 | Randomized Controlled Trial | Effect of virgin olive oil and thyme phenolic compounds on blood lipid profile: implications of human gut microbiota. | Eur J Nutr
+- new | 2017 | 28279391 | Randomized Controlled Trial | The effectiveness of thyme honey for the management of treatment-induced xerostomia in head and neck cancer patients: A feasibility randomized control trial. | Eur J Oncol Nurs
+- new | 2016 | 27515877 | Randomized Controlled Trial | Sage tea-thyme-peppermint hydrosol oral rinse reduces chemotherapy-induced oral mucositis: A randomized controlled pilot study. | Complement Ther Med
+- new | 2016 | 25823507 | Clinical Trial, Phase IV | Evaluation of Blood Alcohol Concentrations after Oral Administration of a Fixed Combination of Thyme Herb and Primrose Root Fluid Extract to Children with Acute Bronchitis. | Drug Res (Stuttg)
+- new | 2016 | 26848802 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The Natural Substance MS-10 Improves and Prevents Menopausal Symptoms, Including Colpoxerosis, in Clinical Research. | J Med Food
+- new | 2016 | 26889783 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Virgin Olive Oil Enriched with Its Own Phenols or Complemented with Thyme Phenols Improves DNA Protection against Oxidation and Antioxidant Enzyme Activity in Hyperlipidemic Subjec | J Agric Food Chem
+- new | 2015 | 26665978 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Potential of native Thai aromatic plant extracts in antiwrinkle body creams. | J Cosmet Sci
+- new | 2015 | 25106547 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effect of thyme honey nasal spray on chronic rhinosinusitis: a double-blind randomized controlled clinical trial. | Eur Arch Otorhinolaryngol
+- new | 2015 | 25782722 | Research Support, Non-U.S. Gov't | Improving communication with palliative care cancer patients at home - A pilot study of SAGE & THYME communication skills model. | Eur J Oncol Nurs
+- HELD REF-3798 | 2014 | 24778782 |  | Comparative effect of thymus vulgaris and ibuprofen on primary dysmenorrhea: A triple-blind clinical study. | Caspian J Intern Med
+- new | 2013 | 25049871 |  | The effects of thyme and cinnamon essential oils on performance, rumen fermentation and blood metabolites in holstein calves consuming high concentrate diet. | Asian-Australas J Anim Sci
+- new | 2013 | 23933314 |  | Use of herbal medicines during pregnancy in a group of Palestinian women. | J Ethnopharmacol
+- new | 2013 | 25414880 |  | Effects of Zataria Multi-Flora, Shirazi thyme, on the Severity of Premenstrual Syndrome. | Nurs Midwifery Stud
+- new | 2013 | 23724529 | Randomized Controlled Trial | Ankaferd blood stopper in episiotomy repair. | Clin Exp Obstet Gynecol
+- new | 2012 | 22715822 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Researching accessible and affordable treatment for common dermatological problems in developing countries. An Ethiopian experience. | Int J Dermatol
+- new | 2012 | 23798928 |  | The impact of a novel herbal Shirazi Thymus Vulgaris on primary dysmenorrhea in comparison to the classical chemical Ibuprofen. | J Res Med Sci
+- new | 2011 | 22654224 | Evaluation Study | Haemostatic effect of Ankaferd Blood Stopper(®) seen during adenoidectomy. | Afr J Tradit Complement Altern Med
+- new | 2010 | 22069409 |  | Investigating the therapeutic effect of vaginal cream containing garlic and thyme compared to clotrimazole cream for the treatment of mycotic vaginitis. | Iran J Nurs Midwifery Res
+- new | 2008 | 18854801 | Randomized Controlled Trial | SOPHY project: an observational study of vaginal pH, lifestyle and correct intimate hygiene in women of different ages and in different physiopathological conditions. Part II. | Minerva Ginecol [eng,ita]
+- new | 2007 | 17619603 | Clinical Trial/Multicenter Study | [Treatment of acute bronchitis in children and adolescents. Non-interventional postmarketing surveillance study confirms the benefit and safety of a syrup made of extracts from thy | MMW Fortschr Med [ger]
+- new | 2007 | 17966760 | Clinical Trial, Phase IV/Multicenter Study/Randomized Controlled Trial | Evaluation of efficacy and tolerability of a fixed combination of dry extracts of thyme herb and primrose root in adults suffering from acute bronchitis with productive cough. A pr | Arzneimittelforschung
+- new | 2006 | 17009838 | Clinical Trial, Phase IV/Multicenter Study/Randomized Controlled Trial | Evaluation of the non-inferiority of a fixed combination of thyme fluid- and primrose root extract in comparison to a fixed combination of thyme fluid extract and primrose root tin | Arzneimittelforschung
+- SEEN | 2006 | 17063641 | Randomized Controlled Trial | Efficacy and tolerability of a fluid extract combination of thyme herb and ivy leaves and matched placebo in adults suffering from acute bronchitis with productive cough. A prospec | Arzneimittelforschung
+- new | 2005 | 16366041 | Multicenter Study/Randomized Controlled Trial | Efficacy and tolerability of a fixed combination of thyme and primrose root in patients with acute bronchitis. A double-blind, randomized, placebo-controlled clinical trial. | Arzneimittelforschung
+- new | 2005 | 16391481 | Clinical Trial/Research Support, Non-U.S. Gov't | Open trial to assess aspects of safety and efficacy of a combined herbal cough syrup with ivy and thyme. | Forsch Komplementarmed Klass Naturheilkd
+- new | 2004 | 15253846 | Clinical Trial/Controlled Clinical Trial/Research Support, Non-U.S. Gov't | A controlled trial of aromatherapy for agitation in nursing home patients with dementia. | J Altern Complement Med
+- new | 2004 | 15056410 | Research Support, Non-U.S. Gov't | [Consumption of medicinal herbs in patients attending a gastroenterology outpatient clinic]. | Gastroenterol Hepatol [spa]
+- new | 2002 | 12092740 | Clinical Trial/Research Support, Non-U.S. Gov't | Systemic availability and pharmacokinetics of thymol in humans. | J Clin Pharmacol
+- new | 2000 | 11345032 |  | Retrospective study of Ukrain treatment in 203 patients with advanced-stage tumors. | Drugs Exp Clin Res
+- new | 2000 | 10617990 |  | Dark adaptation, motor skills, docosahexaenoic acid, and dyslexia. | Am J Clin Nutr
+
+### PubMed SR - 20 hits, 17 not already listed above, 16 new
+- new | 2026 | 42317276 | Review | Mitigating lipid oxidation in meat products using nano-formulated essential oils and plant extracts: a systematic review. | Food Chem X
+- new | 2026 | 41257434 | Systematic Review/Research Support, Non-U.S. Gov't | Shrubs and trees as natural insect protection for grazing animals in Switzerland and the alpine region: A systematic review of in vitro, in vivo and clinical trials. | Med Vet Entomol
+- new | 2026 | 41747782 | Systematic Review | Phytochemicals as inhibitors of pathogenesis to combat ostertagiosis, toxocariasis, trichostrongylosis and trichuriasis in cattle: A systematic review. | Microb Pathog
+- new | 2025 | 41458132 | Review | Reducing acrylamide in bread with plant additives: a systematic review. | Food Chem X
+- new | 2025 | 40939106 | Meta-Analysis/Systematic Review | Effects of Dietary Thymus vulgaris on Laying Hens: A Systematic Review and Meta-Analysis of Productive Performance and Egg Quality. | Vet Med Sci
+- new | 2025 | 40529497 | Review | An artificial intelligence-aided scoping review of medicinal plant research in the Fertile Crescent. | Front Pharmacol
+- new | 2024 | 38435393 | Review | Essential oils: a systematic review on revolutionizing health, nutrition, and omics for optimal well-being. | Front Med (Lausanne)
+- HELD REF-1094 | 2024 | 38846542 | Systematic Review | Wild thyme (Thymus serpyllum L.): a review of the current evidence of nutritional and preventive health benefits. | Front Nutr
+- new | 2022 | 35332625 | Meta-Analysis/Review | Meta-analysis of the antifungal activities of three essential oils as alternative therapies in dermatophytosis infections. | J Appl Microbiol
+- new | 2022 | 35490427 | Systematic Review | Native Iranian Medicinal Plants with Anti-Vaginal Infection Properties: A Systematic Review. | Infect Disord Drug Targets
+- new | 2021 | 34125485 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | An overview of research of essential oils by self-organizing maps: A novel approach for meta-analysis study. | Compr Rev Food Sci Food Saf
+- new | 2021 | 34041399 |  | A systematic review on ethnopharmacology, phytochemistry and pharmacological aspects of Thymus vulgaris Linn. | Heliyon
+- new | 2020 | 33488385 | Review | A Systematic Review of Plants With Antibacterial Activities: A Taxonomic and Phylogenetic Perspective. | Front Pharmacol
+- new | 2020 | 33383896 |  | The Power of Wild Plants in Feeding Humanity: A Meta-Analytic Ethnobotanical Approach in the Catalan Linguistic Area. | Foods
+- new | 2017 | 28794869 | Review | Medicinal plants with promising antileishmanial activity in Iran: a systematic review and meta-analysis. | Ann Med Surg (Lond)
+- new | 2016 | 27268043 | Research Support, Non-U.S. Gov't/Systematic Review | Medicinal plants--prophylactic and therapeutic options for gastrointestinal and respiratory diseases in calves and piglets? A systematic review. | BMC Vet Res
+- new | 2004 | 15273078 | Systematic Review | Thyme (Thymus vulgaris L.), thymol. | J Herb Pharmacother
+
+### PubMed SAFE - 210 hits, 167 not already listed above, 163 new
+- new | 2026 | 42188891 | Review | Targeting Mycotoxin Toxicity: From Molecular Mechanisms to Nutritional Interventions. | Vet Sci
+- new | 2026 | 42721865 | Published Erratum | Corrigendum to "Structural dynamics and environmental safety of thyme essential oil-based nanoemulsions: a look at nanoscale organization and ecotoxicological outcomes" [Int. J. Ph | Int J Pharm
+- new | 2026 | 42984761 |  | Thyme essential oil nanoemulsion enhances fluconazole efficacy in resistant Candida glabrata and Candida krusei. | Curr Med Mycol
+- new | 2026 | 41548643 |  | RIFM Natural Complex Substance (NCS) fragrance ingredient safety assessment, thyme oil, red, CAS Registry Number 8007-46-3, RIFM ID 471.E2.12. | Food Chem Toxicol
+- new | 2026 | 42492641 |  | Structural dynamics and environmental safety of thyme essential oil-based nanoemulsions: a look at nanoscale organization and ecotoxicological outcomes. | Int J Pharm
+- new | 2026 | 41724756 |  | Synthesis, characterization, and evaluation of antimicrobial double-layer mat incorporating nisin and thyme essential oil to enhance food safety. | Sci Rep
+- new | 2026 | 42227392 |  | Transcript-Level Modulation of Drug-Metabolizing Enzymes by Echinacea, Salvia, and Thymus in Adult Male Rats: Implications for Herb-Drug Interactions. | Curr Pharm Des
+- new | 2026 | 41970263 |  | Seed priming with lavender essential oil increases germination and seedling growth in saline and potentially toxic elements-contaminated soils. | PeerJ
+- new | 2026 | 41619486 |  | Synergistic effects of Moringa oleifera and Thymus vulgaris methanolic extracts on growth performance, Gut acid-base balance, Humoral immunity, and nutrient digestibility in broile | Poult Sci
+- new | 2026 | 41901219 |  | Optimization of Thyme, Cinnamon, and Black Seed Oil Combinations for Enhanced Antibacterial and Antioxidant Efficacy: Mixture Design and In Silico Insights. | Pharmaceuticals (Basel)
+- new | 2026 | 42245620 |  | Evaluation of the combined cytotoxic and apoptotic potential of green-synthesized zinc oxide nanoparticles (from Thymus vulgaris) and tamoxifen on MCF-7 breast cancer cells. | Cytotechnology
+- new | 2025 | 40188599 |  | Neuroprotective effect of Thymus vulgaris on paraquat induced Parkinson's disease. | Biochem Biophys Res Commun
+- new | 2025 | 41300500 |  | Protective Effects of Thyme Leaf Extract Against Particulate Matter-Induced Pulmonary Injury in Mice. | Antioxidants (Basel)
+- new | 2025 | 39805459 |  | Development of a gum tragacanth-coated nanoparticle system for controlled release of plant extracts against Erwinia amylovora. | Int J Biol Macromol
+- new | 2025 | 40115002 |  | The effect of thyme essential oil on duodenal toxicity induced by subacute exposure to voliam targo® insecticide in male rabbits. | Toxicol Rep
+- new | 2025 | 40318398 |  | Optimization of aerosolizable and bioactive essential oils-based nanoemulsions: Physico-chemical and biological characterization. | Colloids Surf B Biointerfaces
+- new | 2025 | 39747211 |  | Computational and GC-MS screening of bioactive compounds from Thymus Vulgaris targeting mycolactone protein associated with Buruli ulcer. | Sci Rep
+- new | 2025 | 41193534 |  | Thyme oil mitigates cadmium-induced oxidative and genotoxic stress in Vicia faba root meristem cells under in vitro conditions. | Sci Rep
+- new | 2025 | 41425764 |  | Safety and efficacy of a feed additive consisting of an essential oil obtained from the flowering aerial parts of Thymus vulgaris L. and/or Thymus zygis L. (thyme oil) for use in a | EFSA J
+- new | 2025 | 40752661 |  | Mechanisms of PDC-induced testicular Toxicity: Oxidative stress, steroidogenic suppression, and modulation by ZnO-NP/TEO synergy. | Food Chem Toxicol
+- new | 2025 | 40283944 |  | Role of Thymus ciliatus (Thyme) to Ameliorate the Acute Neurotoxicity Induced by Bisphenol A: In Vivo Supported with Virtual Study. | Pharmaceuticals (Basel)
+- new | 2025 | 38217280 | Research Support, Non-U.S. Gov't | Bioactive metabolites of licorice and thyme as potential inhibitors of Cox1 enzyme of phytopathogens of Capsicum annuum L.: In-silico approaches. | J Biomol Struct Dyn
+- new | 2025 | 41199799 |  | In vitro protoscolicidal effects of Hypericum perforatum, Thymus vulgaris, Pimenta racemosa, and Mentha piperita against Echinococcus granulosus protoscoleces. | Helminthologia
+- new | 2025 | 40741370 |  | Safety and efficacy of a feed additive consisting of a tincture derived from the leaves or aerial parts of Thymus serpyllum L. (wild thyme tincture) for use in all animal species ( | EFSA J
+- new | 2025 | 39611385 |  | Impact of Dried Thyme Leaf Meal on Production Performance, Egg Quality and Blood Parameters of Laying Hens. | Vet Med Sci
+- new | 2025 | 41480107 |  | Integrated in silico-in vitro and pharmacokinetic profiling of Thymus vulgaris-derived metabolites targeting multidrug resistance pathways in extensively drug-resistant Acinetobact | Front Microbiol
+- new | 2025 | 39252190 | Review | A critical insight into the physicochemical stability of macular carotenoids with respect to their industrial production, safety profile, targeted tissue delivery, and bioavailabil | Toxicol Mech Methods
+- new | 2025 | 41404140 |  | Drought, herbivory and combined stress caused treatment-specific changes in phytohormones, but species-specific changes in secondary metabolite profiles in thyme. | Front Plant Sci
+- new | 2024 | 38234537 | Retraction Notice | Retracted: Thyme Oil and Thymol Counter Doxorubicin-Induced Hepatotoxicity via Modulation of Inflammation, Apoptosis, and Oxidative Stress. | Oxid Med Cell Longev
+- new | 2024 | 39409863 |  | Thyme and Oregano Oil Potential Therapeutics against Malathion Toxicity through Biochemical, Histological, and Cytochrome P450 1A2 Activities in Male Wistar Rats. | Animals (Basel)
+- new | 2024 | 39202765 |  | Antiviral Efficacy of Coridothymus capitatus Essential Oil Against HSV-1 and HSV-2. | Life (Basel)
+- new | 2024 | 38489316 | Research Support, Non-U.S. Gov't | The genomic and enzymatic basis for iridoid biosynthesis in cat thyme (Teucrium marum). | Plant J
+- new | 2024 | 38801455 | Research Support, Non-U.S. Gov't | Non-clinical investigations about cytotoxic and anti-platelet activities of gamma-terpinene. | Naunyn Schmiedebergs Arch Pharmacol
+- HELD REF-1439 | 2024 | 39123180 |  | Evaluation of the antibacterial and antifungal properties of oleuropein, olea Europea leaf extract, and thymus vulgaris oil. | BMC Complement Med Ther
+- new | 2024 | 39479629 |  | Antioxidative properties, phenolic compounds, and in vitro protective efficacy of multi-herbal hydro-alcoholic extracts of ginger, turmeric, and thyme against the toxicity of aflat | Food Sci Nutr
+- new | 2024 | 39728433 | Review | Exploring the Therapeutic Potential for Breast Cancer of Phytochemicals and Secondary Metabolites in Marjoram, Thyme, and Persimmon. | Metabolites
+- new | 2024 | 38688382 |  | Investigating the effects of Thymus vulgaris essential oil, Allium cepa extract, and their active compounds (thymol and quercetin) on expression profile of genes related to Alzheim | Brain Res
+- new | 2024 | 38257205 |  | The Effect of Peppermint and Thyme Oils on Stabilizing the Fatty Acid Profile of Sunflower Oil. | Molecules
+- new | 2024 | 38847831 | Review | Thymol as adjuvant in oncology: molecular mechanisms, therapeutic potentials, and prospects for integration in cancer management. | Naunyn Schmiedebergs Arch Pharmacol
+- new | 2024 | 39204199 |  | Thymol Protects against 5-Fluorouracil-Induced Hepatotoxicity via the Regulation of the Akt/GSK-3β Pathway in In Vivo and In Silico Experimental Models. | Pharmaceuticals (Basel)
+- new | 2024 | 38958374 |  | Investigation of the Antitrichomonal Activity of Cinnamaldehyde, Carvacrol and Thymol and Synergy with Metronidazole. | Turkiye Parazitol Derg
+- new | 2024 | 38223730 |  | Zingiber officinale and thymus vulgaris extracts co-loaded polyvinyl alcohol and chitosan electrospun nanofibers for tackling infection and wound healing promotion. | Heliyon
+- new | 2024 | 38792237 |  | Impact of Various Essential Oils on the Development of Pathogens of the Fusarium Genus and on Health and Germination Parameters of Winter Wheat and Maize. | Molecules
+- new | 2023 | 38138621 | Review | Mediterranean Shrub Species as a Source of Biomolecules against Neurodegenerative Diseases. | Molecules
+- new | 2023 | 37101730 | Review | A Comprehensive Review of Herbal Supplements Used for Persistent Symptoms Attributed to Lyme Disease. | Integr Med (Encinitas)
+- new | 2023 | 36903396 |  | Savory, Oregano and Thyme Essential Oil Mixture (HerbELICO(®)) Counteracts Helicobacter pylori. | Molecules
+- new | 2023 | 37233079 |  | Genotoxic Potential of Thymol on Honey Bee DNA in the Comet Assay. | Insects
+- new | 2023 | 38628881 | Review | Herbal Treatment of COPD and Asthma According to Persian Medicine: a Review of Current Evidence. | Tanaffos
+- new | 2023 | 36866556 |  | Anti-Candida and Antibiofilm Activity of Selected Lamiaceae Essential Oils. | Front Biosci (Landmark Ed)
+- new | 2023 | 37476879 |  | Drug interaction potential of Ankaferd blood stopper® in human hepatocarcinoma cells. | Turk J Med Sci
+- new | 2023 | 37056637 |  | Comparative Effect of the Active Substance of Thyme with N-Acetyl Cysteine on Hematological Parameters and Histopathological Changes of Bone Marrow and Liver in Rat Models of Aceta | Anal Cell Pathol (Amst)
+- new | 2023 | 35124796 | Randomized Controlled Trial, Veterinary | Supplementary Prebiotics, Probiotics, and Thyme (Thymus vulgaris) Essential Oil for Broilers: Performance, Intestinal Morphology, and Fecal Nutrient Composition. | Probiotics Antimicrob Proteins
+- new | 2023 | 37404365 |  | Virtual screening of natural ligands from five resources to target Ralstonia solanacearum polygalacturonase and endoglucanase. | 3 Biotech
+- new | 2023 | 37888715 |  | Mitigation of Benzene-Induced Haematotoxicity in Sprague Dawley Rats through Plant-Extract-Loaded Silica Nanobeads. | Toxics
+- new | 2023 | 37377663 |  | Safety and efficacy of a feed additive consisting of a preparation of essential oils of thyme and star anise, and quillaja bark powder (BIOSTRONG® 510 all natural) for all poultry  | EFSA J
+- new | 2023 | 37628072 |  | Thyme (Thymus quinquecostatus Celak) Polyphenol-Rich Extract (TPE) Alleviates HFD-Induced Liver Injury in Mice by Inactivating the TLR4/NF-κB Signaling Pathway through the Gut-Live | Foods
+- new | 2023 | 35837738 |  | Comparison monoterpene and sesquiterpene, herbage yield of Satureja hortensis, Thymus vulgaris, and Salvia officinalis from the Fars province of Iran. | Nat Prod Res
+- new | 2022 | 35178158 | Retracted Publication | Thyme Oil and Thymol Counter Doxorubicin-Induced Hepatotoxicity via Modulation of Inflammation, Apoptosis, and Oxidative Stress. | Oxid Med Cell Longev
+- new | 2022 | 35082072 |  | Inactivation of Escherichia coli K12 on raw almonds using supercritical carbon dioxide and thyme oil. | Food Microbiol
+- new | 2022 | 36364354 | Review | Recent Advances in Herbal-Derived Products with Skin Anti-Aging Properties and Cosmetic Applications. | Molecules
+- new | 2022 | 36464385 |  | Effect of thyme essential oil and its two components on toxicity and some physiological parameters in mulberry pyralid Glyphodes pyloalis Walker. | Pestic Biochem Physiol
+- new | 2022 | 36379445 |  | Immune-antioxidant trait, growth, splenic cytokines expression, apoptosis, and histopathological alterations of Oreochromis niloticus exposed to sub-lethal copper toxicity and fed  | Fish Shellfish Immunol
+- new | 2022 | 36230218 |  | Investigation of Chemical Compounds and Evaluation of Toxicity, Antibacterial, and Anti-Inflammatory Activities of Three Selected Essential Oils and Their Mixtures with Moroccan Th | Foods
+- new | 2022 | 35909468 |  | In-Depth Study of Thymus vulgaris Essential Oil: Towards Understanding the Antibacterial Target Mechanism and Toxicological and Pharmacological Aspects. | Biomed Res Int
+- new | 2022 | 36554850 | Research Support, Non-U.S. Gov't | Protective Effect of Thyme and Chestnut Honeys Enriched with Bee Products against Benzo(a)pyrene-Induced DNA Damage. | Int J Environ Res Public Health
+- new | 2022 | 35804716 |  | Application of Quantitative Microbiology and Challenge Tests to Reach a Suggested Food Safety Objective in a Middle Eastern-Style Ready-to-Cook Chicken Product. | Foods
+- new | 2022 | 35715054 |  | Biochemical and insecticidal effects of plant essential oils on insecticide resistant and susceptible populations of Musca domestica L. point to a potential cross-resistance risk. | Pestic Biochem Physiol
+- new | 2022 | 36141033 |  | Preliminary Assessment of Repellency and Toxicity of Essential Oils against Sitophilus zeamais Motschulsky (Coleoptera: Curculionidae) on Stored Organic Corn Grains. | Foods
+- new | 2022 | 36500601 |  | HPLC, FTIR and GC-MS Analyses of Thymus vulgaris Phytochemicals Executing In Vitro and In Vivo Biological Activities and Effects on COX-1, COX-2 and Gastric Cancer Genes Computatio | Molecules
+- new | 2022 | 34954264 | Comparative Study | Chemical characterization and bioactive potential of Thymus×citriodorus (Pers.) Schreb. preparations for anti-acne applications: Antimicrobial, anti-biofilm, anti-inflammatory and  | J Ethnopharmacol
+- new | 2022 | 35753172 |  | Improvement of the antioxidant activity of thyme essential oil against biosynthesized titanium dioxide nanoparticles-induced oxidative stress, DNA damage, and disturbances in gene  | J Trace Elem Med Biol
+- new | 2022 | 34911876 |  | Amelioration of oxidative damage parameters by carvacrol on methanol-induced liver injury in rats. | Exp Anim
+- new | 2022 | 35464036 |  | Carvacrol Arrests the Proliferation of Hypopharyngeal Carcinoma Cells by Suppressing Ornithine Decarboxylase and Hyaluronidase Activities. | Front Nutr
+- new | 2022 | 33769578 | Research Support, Non-U.S. Gov't | Impact of Thymus vulgaris extract on sodium nitrite-induced alteration of renal redox and oxidative stress: Biochemical, molecular, and immunohistochemical study. | J Food Biochem
+- new | 2022 | 35745094 |  | Assessing the Health Risk and the Metal Content of Thirty-Four Plant Essential Oils Using the ICP-MS Technique. | Nutrients
+- new | 2022 | 35841150 | Research Support, Non-U.S. Gov't | Chromosome-level assembly and analysis of the Thymus genome provide insights into glandular secretory trichome formation and monoterpenoid biosynthesis in thyme. | Plant Commun
+- new | 2022 | 36284969 | Research Support, Non-U.S. Gov't | Evaluation of Microencapsulated Essential Oils in Broilers Challenged with Salmonella Enteritidis: A Focus on the Body's Antioxidant Status, Gut Microbiology, and Morphology. | Arch Razi Inst
+- new | 2021 | 32758061 |  | Thyme (Thymus vulgaris [Lamiaceae]) Leaves Inhibit Contraction of the Nonpregnant Mouse Uterus. | J Med Food
+- new | 2021 | 34900147 |  | Molecular Mechanisms of Anti-Inflammatory Activities of the Extracts of Ocimum gratissimum and Thymus vulgaris. | Avicenna J Med Biotechnol
+- new | 2021 | 34228958 | Review | Exploration of plant products and phytochemicals against aflatoxin toxicity in broiler chicken production: Present status. | Toxicon
+- new | 2021 | 33688502 |  | Protective Effect of Thyme Honey against Valproic Acid Hepatotoxicity in Wistar Rats. | Biomed Res Int
+- new | 2021 | 34704580 | Review | Dietary agents in mitigating chemotherapy-related cognitive impairment (chemobrain or chemofog): first review addressing the benefits, gaps, challenges and ways forward. | Food Funct
+- new | 2021 | 33642817 |  | Chemical composition and antioxidant content of Thymus vulgaris honey and Origanum vulgare essential oil; their effect on carbon tetrachloride-induced toxicity. | Vet World
+- new | 2021 | 34217738 |  | FEMA GRAS assessment of natural flavor complexes: Origanum oil, thyme oil and related phenol derivative-containing flavoring ingredients. | Food Chem Toxicol
+- new | 2021 | 34089164 |  | Elimination of oxidative stress and genotoxicity of biosynthesized titanium dioxide nanoparticles in rats via supplementation with whey protein-coated thyme essential oil. | Environ Sci Pollut Res Int
+- new | 2021 | 34543231 | Research Support, Non-U.S. Gov't | Thymus hirtus sp. algeriensis Boiss. and Reut. volatile oil enhances TRAIL/Apo2L induced apoptosis and inhibits colon carcinogenesis through upregulation of death receptor pathway. | Aging (Albany NY)
+- new | 2020 | 31599970 |  | Genital allergic contact dermatitis in response to contact to thyme in a sanitary pad. | Contact Dermatitis
+- new | 2020 | 32069976 |  | Antimicrobial Activity of Essential Oils against Staphylococcus and Malassezia Strains Isolated from Canine Dermatitis. | Microorganisms
+- new | 2020 | 32489284 |  | Anti-saprolegnia potency of some plant extracts against Saprolegnia diclina, the causative agent of saprolengiasis. | Saudi J Biol Sci
+- new | 2020 | 32074490 |  | Assessing the cytotoxic/genotoxic activity and estrogenic/antiestrogenic potential of essential oils from seven aromatic plants. | Food Chem Toxicol
+- new | 2020 | 33298942 |  | Toxicity evaluation of an essential oil mixture from the Cretan herbs thyme, Greek sage and Cretan dittany. | NPJ Sci Food
+- new | 2020 | 32691032 |  | Effect of replacement of antibiotics with thyme and celery seed mixture on the feed intake and digestion, ruminal fermentation, blood chemistry, and milk lactation of lactating Bar | Food Funct
+- new | 2020 | 32874338 |  | Safety and efficacy of DSP(®) (Na(2)EDTA, tannin-rich extract of Castanea sativa, thyme oil and origanum oil) for pigs for fattening. | EFSA J
+- new | 2020 | 32700853 |  | Induction of Biosynthetic Genes Related to Rosmarinic Acid in Plant Callus Culture and Antiproliferative Activity Against Breast Cancer Cell Line. | Pak J Biol Sci
+- new | 2020 | 32583781 |  | Synergistic antimicrobial action and effect of active chitosan-gelatin biopolymeric films containing Thymus vulgaris, Ocimum basilicum and Origanum majorana essential oils against  | Cell Mol Biol (Noisy-le-grand)
+- new | 2020 | 32165248 |  | Dual immunological and oxidative responses in Oreochromis niloticus fish exposed to lambda cyhalothrin and concurrently fed with Thyme powder (Thymus vulgaris L.): Stress and immun | Fish Shellfish Immunol
+- new | 2019 | 31172438 |  | The remedial effect of Thymus vulgaris extract against lead toxicity-induced oxidative stress, hepatorenal damage, immunosuppression, and hematological disorders in rats. | Environ Sci Pollut Res Int
+- new | 2019 | 30970626 |  | Anticancer Activities of Thymus vulgaris L. in Experimental Breast Carcinoma in Vivo and in Vitro. | Int J Mol Sci
+- new | 2019 | 31341551 |  | Acute and Repeated 28-Day Oral Dose Toxicity Studies of Thymus vulgaris L. Essential Oil in Rats. | Toxicol Res
+- new | 2019 | 31441113 | Randomized Controlled Trial, Veterinary | Administration of ginger and/or thyme has ameliorative effects on liver and kidney functions of V-line rabbits: Histological and biochemical studies. | J Anim Physiol Anim Nutr (Berl)
+- new | 2019 | 35515536 |  | The potential of Thymus vulgaris aqueous extract to protect against delayed gastric emptying and colonic constipation in rats. | RSC Adv
+- new | 2018 | 30095430 |  | Effects of surface sterilisation with green synthesised silver nanoparticles on Lamiaceae seeds. | IET Nanobiotechnol
+- new | 2018 | 29716876 |  | Screening and characterization of selected drugs having antibacterial potential. | Pak J Pharm Sci
+- new | 2018 | 28534439 |  | Hypolipidemic and hepatoprotective activities of rosemary and thyme in gentamicin-treated rats. | Hum Exp Toxicol
+- new | 2018 | 28990669 | Evaluation Study | Effect of thyme oil-alginate-based coating on quality and microbial safety of fresh-cut apples. | J Sci Food Agric
+- new | 2018 | 29517825 |  | Combination of essential oil and ciprofloxacin to inhibit/eradicate biofilms in multidrug-resistant Klebsiella pneumoniae. | J Appl Microbiol
+- new | 2018 | 29770558 |  | Pharmacokinetic and antimicrobial activity of a new carvacrol-based product against a human pathogen, Campylobacter jejuni. | J Appl Microbiol
+- new | 2018 | 30564761 |  | Thyme oil inclusion levels in a rabbit ration: Evaluation of productive performance, carcass criteria and meat quality under hot environmental conditions. | Anim Nutr
+- new | 2018 | 29471237 |  | Quantifying the harmful potential of ten essential oils on immature Trichogramma pretiosum stages. | Chemosphere
+- new | 2018 | 29472791 |  | Antimicrobial activity of some plant extracts against bacterial strains causing food poisoning diseases. | Saudi J Biol Sci
+- new | 2018 | 29504372 |  | In-vitro antibacterial and antioxidant potential of winged prickly ash, green tea and thyme. | J Biol Regul Homeost Agents
+- HELD REF-1241 | 2018 | 29724221 |  | Use of Pinus sylvestris L. (Pinaceae), Origanum vulgare L. (Lamiaceae), and Thymus vulgaris L. (Lamiaceae) essential oils and their main components to enhance itraconazole activity | BMC Complement Altern Med
+- new | 2018 | 29852891 | Video-Audio Media | Biogenic Synthesis and Characterization of Silver Nanoparticles Using Some Medical Plants and Evaluation of Their Antibacterial and Toxicity Potential. | J AOAC Int
+- new | 2017 | 28543097 | Review | Contact dermatitis as an adverse reaction to some topically used European herbal medicinal products - part 4: Solidago virgaurea-Vitis vinifera. | Contact Dermatitis
+- new | 2017 | 29611658 |  | Antimicrobial activity of some plant extracts against bacterial pathogens isolated from faeces of red deer (Cervus elaphus). | Pol J Vet Sci
+- new | 2017 | 27973970 |  | Potential Renoprotective Effects of Rosemary and Thyme Against Gentamicin Toxicity in Rats. | J Diet Suppl
+- new | 2017 | 28683409 |  | Thymus vulgaris L. extract has antimicrobial and anti-inflammatory effects in the absence of cytotoxicity and genotoxicity. | Arch Oral Biol
+- new | 2017 | 28552106 |  | The protection of Thymus vulgaris leaves alcoholic extract against hepatotoxicity of alcohol in rats. | Asian Pac J Trop Med
+- new | 2017 | 28755700 |  | Effects of rosemary, thyme and lemongrass oils and their major constituents on detoxifying enzyme activity and insecticidal activity in Trichoplusia ni. | Pestic Biochem Physiol
+- new | 2017 | 28365519 |  | Tissue-specific gene-expression patterns of genes associated with thymol/carvacrol biosynthesis in thyme (Thymus vulgaris L.) and their differential changes upon treatment with abi | Plant Physiol Biochem
+- new | 2017 | 29473381 |  | Effectiveness on mild stress and mixed urinary incontinence and impact on Quality of Life of a phytotherapic product containing astragalus, thyme, lavender, hop, equisetum, red clo | Arch Ital Urol Androl
+- HELD REF-1311 | 2016 | 27854151 |  | Essential Oils from Thyme (Thymus vulgaris): Chemical Composition and Biological Effects in Mouse Model. | J Med Food
+- new | 2016 | 27511359 |  | Intraarticular Ankaferd blood stopper application increases cartilagedegeneration: an experimental study. | Turk J Med Sci
+- new | 2016 | 27650960 |  | In vitro and in vivo efficacy of carvacrol against Echinococcus granulosus. | Acta Trop
+- new | 2016 | 27860473 |  | Use of plant extracts as an efficient alternative therapy of respiratory tract infections. | Ceska Slov Farm
+- new | 2016 | 27023828 |  | Effects of UV Rays and Thymol/Thymus vulgaris L. Extract in an ex vivo Human Skin Model: Morphological and Genotoxicological Assessment. | Cells Tissues Organs
+- new | 2016 | 42109446 |  | Safety and efficacy of Diarr-Stop S Plus(®) (Na(2)EDTA, tannin-rich extract of Castanea sativa, thyme oil and oregano oil) as a feed additive for pigs for fattening. | EFSA J
+- new | 2016 | 30475513 |  | Essential Oils and Their Vapors as Potential Antibacterial Agents against Respiratory Tract Pathogens. | Nat Prod Commun
+- new | 2016 | 26297740 | Research Support, Non-U.S. Gov't | Enriching the drinking water of rats with extracts of Salvia officinalis and Thymus vulgaris increases their resistance to oxidative stress. | Mutagenesis
+- new | 2015 | 26159138 |  | [Effects of Blending Oil of Lavender and Thyme on Oxidative Stress, Immunity, and Skin Condition in Atopic Dermatitis Induced Mice]. | J Korean Acad Nurs [kor]
+- new | 2015 | 26338540 |  | Thymol and Thymus Vulgaris L. activity against UVA- and UVB-induced damage in NCTC 2544 cell line. | Mutat Res Genet Toxicol Environ Mutagen
+- new | 2015 | 25458622 | Research Support, Non-U.S. Gov't | In vitro safety assessment of food ingredients in canine renal proximal tubule cells. | Toxicol In Vitro
+- new | 2015 | 25599420 | Research Support, Non-U.S. Gov't | Antibacterial Investigation of Thyme Essential Oil and Its Main Constituents in Combination with Tetracycline. | J Med Food
+- new | 2015 | 26683486 | Research Support, Non-U.S. Gov't | Effects of pharmaceutical formulations containing thyme on carbon tetrachloride-induced liver injury in rats. | BMC Complement Altern Med
+- new | 2015 | 25148969 | Research Support, Non-U.S. Gov't | Decoction, infusion and hydroalcoholic extract of cultivated thyme: antioxidant and antibacterial activities, and phenolic characterisation. | Food Chem
+- new | 2015 | 26010088 | Research Support, Non-U.S. Gov't | Plant Essential Oils Synergize and Antagonize Toxicity of Different Conventional Insecticides against Myzus persicae (Hemiptera: Aphididae). | PLoS One
+- new | 2014 | 24785965 | Research Support, Non-U.S. Gov't | Thymol attenuates allergic airway inflammation in ovalbumin (OVA)-induced mouse asthma. | Fitoterapia
+- new | 2014 | 24096837 |  | Ameliorative effects of thyme and calendula extracts alone or in combination against aflatoxins-induced oxidative stress and genotoxicity in rat liver. | Cytotechnology
+- new | 2014 | 24600990 | Case Reports | An interesting newborn case of fructose 1-6 diphosphatase deficiency triggered after thyme juice ingestion. | Clin Lab
+- new | 2014 | 24616649 | Research Support, Non-U.S. Gov't | An in vitro synergistic interaction of combinations of Thymus glabrescens essential oil and its main constituents with chloramphenicol. | ScientificWorldJournal
+- new | 2014 | 24574060 | Comparative Study | Prospective evaluation of potential toxicity of repeated doses of Thymus vulgaris L. extracts in rats by means of clinical chemistry, histopathology and NMR-based metabonomic appro | Drug Test Anal
+- new | 2014 | 25194985 | Research Support, Non-U.S. Gov't | In vitro inhibition of human leukemia THP-1 cells by Origanum syriacum L. and Thymus vulgaris L. extracts. | BMC Res Notes
+- new | 2013 | 23472485 | Research Support, Non-U.S. Gov't/Review | Adverse effects of herbal medicines: an overview of systematic reviews. | Clin Med (Lond)
+- new | 2013 | 22918066 | Case Reports | An unusual cause of factitious arthritis. | Hum Exp Toxicol
+- new | 2012 | 21999332 |  | Evaluation of essential oils for maintaining postharvest quality of Thompson seedless table grape. | Nat Prod Res
+- new | 2012 | 22928313 | Comparative Study/Evaluation Study/Research Support, Non-U.S. Gov't | Fumigant toxicity of plant essential oils against Camptomyia corticalis (Diptera: Cecidomyiidae). | J Econ Entomol
+- new | 2011 | 22056445 |  | Effective cytochrome P450 (CYP) inhibitor isolated from thyme (Thymus saturoides) purchased from a Japanese market. | Biosci Biotechnol Biochem
+- new | 2011 | 20677211 | Case Reports/Letter | Upper gastrointestinal bleeding in a patient with defective hemostasis successfully treated with ankaferd blood stopper. | Phytother Res
+- new | 2010 | 21053691 | Research Support, Non-U.S. Gov't | Development and in vitro evaluation of biopolymers as a delivery system against periodontopathogen microorganisms. | Acta Odontol Latinoam
+- new | 2010 | 20628993 | Comparative Study/Research Support, Non-U.S. Gov't | Evaluation of the toxicity of 17 essential oils against Choristoneura rosaceana (Lepidoptera: Tortricidae) and Trichoplusia ni (Lepidoptera: Noctuidae). | Pest Manag Sci
+- new | 2010 | 21462837 | Research Support, Non-U.S. Gov't | Antimicrobial activity of plant essential oils against bacterial and fungal species involved in food poisoning and/or food decay. | Roum Arch Microbiol Immunol
+- new | 2009 | 19136911 |  | Chemical composition of essential oils of Thymus and Mentha species and their antifungal activities. | Molecules
+- new | 2009 | 19477215 | Research Support, Non-U.S. Gov't | Antioxidant activities of major thyme ingredients and lack of (oxidative) DNA damage in V79 Chinese hamster lung fibroblast cells at low levels of carvacrol and thymol. | Food Chem Toxicol
+- new | 2008 | 18330128 |  | Toxicity of plant essential oils and their components against Lycoriella ingenua (Diptera: Sciaridae). | J Econ Entomol
+- new | 2008 | 19028335 |  | Self-therapy practices among university students in Palestine: focus on herbal remedies. | Complement Ther Med
+- new | 2008 | 18830054 | Research Support, Non-U.S. Gov't | Inhibitory effects of Iranian Thymus vulgaris extracts on in vitro growth of Entamoeba histolytica. | Korean J Parasitol
+- new | 2007 | 17177715 | Case Reports | Concomitant allergic contact dermatitis due to Rosmarinus officinalis (rosemary) and Thymus vulgaris (thyme). | Contact Dermatitis
+- new | 2007 | 17210444 | Research Support, Non-U.S. Gov't | Modulation of pregnane X receptor- and electrophile responsive element-mediated gene expression by dietary polyphenolic compounds. | Free Radic Biol Med
+- new | 2005 | 15725604 | Research Support, Non-U.S. Gov't | The effects of thyme volatiles on the induction of DNA damage by the heterocyclic amine IQ and mitomycin C. | Mutat Res
+- new | 2004 | 14751681 | Research Support, Non-U.S. Gov't | Control of Aeromonas on minimally processed vegetables by decontamination with lactic acid, chlorinated water, or thyme essential oil solution. | Int J Food Microbiol
+- new | 2004 | 15229712 | Review | [Antioxidants and oxidative stress]. | Tidsskr Nor Laegeforen [nor]
+- new | 2003 | 13678264 | Research Support, Non-U.S. Gov't | Isolation of volatile oil from thyme (Thymbra spicata) by steam distillation. | Nahrung
+- new | 2003 | 12641580 | Case Reports | Photoaggravated allergic contact dermatitis due to Rosmarinus officinalis cross-reactive with Thymus vulgaris. | Contact Dermatitis
+- new | 2000 | 10736000 | Research Support, Non-U.S. Gov't | Antimicrobial agents from plants: antibacterial activity of plant volatile oils. | J Appl Microbiol
+- HELD REF-5546 | 1996 | 8630713 | Case Reports | Labiatae allergy: systemic reactions due to ingestion of oregano and thyme. | Ann Allergy Asthma Immunol
+- new | 1991 | 1910178 |  | Studies on the genotoxic properties of essential oils with Bacillus subtilis rec-assay and Salmonella/microsome reversion assay. | Planta Med
+- new | 1981 | 7338201 |  | [Investigation of contact allergies in 100 cases of ulcus cruris (author's transl)]. | Derm Beruf Umwelt [fre]
+
+### PubMed OBS - 19 hits, 6 not already listed above, 6 new
+- new | 2025 | 40284746 |  | Potential Use of Selected Natural Anti-Microbials to Control Listeria monocytogenes in Vacuum Packed Beef Burgers and Their Impact on Quality Attributes. | Microorganisms
+- new | 2024 | 38233343 |  | Medicinal herbs consumption in relation to cardiometabolic indices and coronary artery stenosis in participants undergoing coronary angiography: A cross-sectional study. | Phytother Res
+- new | 2023 | 37417200 |  | Applications of Dietary Supplements and Aromatherapy for Prophylactic and Treatment Purposes During COVID-19 Pandemic. | Turk J Pharm Sci
+- new | 2022 | 36289975 |  | In Silico Study for Algerian Essential Oils as Antimicrobial Agents against Multidrug-Resistant Bacteria Isolated from Pus Samples. | Antibiotics (Basel)
+- new | 2020 | 33117031 |  | Thyme Tea and Primary Dysmenorrhea Among Young Female Students. | Adolesc Health Med Ther
+- new | 2020 | 32312131 |  | Reduced antibiotic use after initial treatment of acute respiratory infections with phytopharmaceuticals- a retrospective cohort study. | Postgrad Med
+
+### PubMed REV - 87 hits, 18 not already listed above, 14 new
+- new | 2024 | 39500772 | Review | Aromatic plants as cosmeceuticals: benefits and applications for skin health. | Planta
+- new | 2024 | 38645751 | Review | Mitigating digestive disorders: Action mechanisms of Mediterranean herbal active compounds. | Open Life Sci
+- new | 2024 | 39723027 | Review | Phytochemical Profiling and Therapeutic Potential of Thyme (Thymus spp.): A Medicinal Herb. | Food Sci Nutr
+- new | 2024 | 38455203 | Review | Effects of Lamiaceae family plants and their bioactive ingredients on coronavirus-induced lung inflammation. | Food Sci Nutr
+- new | 2023 | 37108100 | Review | Anti-Inflammatory and Antimicrobial Properties of Thyme Oil and Its Main Constituents. | Int J Mol Sci
+- new | 2022 | 35810693 | Review | The effects of thymoquinone on pancreatic cancer: Evidence from preclinical studies. | Biomed Pharmacother
+- new | 2022 | 35456919 | Review | Nutraceutical Concepts and Dextrin-Based Delivery Systems. | Int J Mol Sci
+- new | 2022 | 36381138 | Review | Antiparasitic treatment using herbs and spices: A review of the literature of the phytotherapy. | Braz J Vet Med
+- new | 2021 | 34981485 | Review | Role of Herbal Medicines in the Management of Brain Injury. | Adv Exp Med Biol
+- new | 2021 | 34063007 | Review | Plant Preparations and Compounds with Activities against Biofilms Formed by Candida spp. | J Fungi (Basel)
+- HELD REF-1305 | 2020 | 32917001 | Review | Thymol and Thyme Essential Oil-New Insights into Selected Therapeutic Applications. | Molecules
+- new | 2020 | 32110403 | Review | Pharmacobiological management of hemostasis within clinical backgrounds via Ankaferd hemostat (Ankaferd blood stopper). | SAGE Open Med
+- new | 2019 | 30848570 | Review | The Stimulatory Effects of Medicinal Plants on β2-adrenoceptors of Tracheal Smooth Muscle. | Iran J Allergy Asthma Immunol
+- new | 2019 | 30963044 | Review | Neuroprotective potency of some spice herbs, a literature review. | J Tradit Complement Med
+- HELD REF-1304 | 2018 | 29785774 | Review | Thymol, thyme, and other plant sources: Health and potential uses. | Phytother Res
+- HELD REF-0486 | 2018 | 29744941 | Review | Carvacrol and human health: A comprehensive review. | Phytother Res
+- HELD REF-1303 | 2017 | 27994215 | Review | Antimicrobial Activity of Basil, Oregano, and Thyme Essential Oils. | J Microbiol Biotechnol
+- new | 2012 | 22474979 | Review | Phytotherapy of alcoholism. | Nat Prod Commun
+
+### ClinicalTrials.gov - 63 registered studies
+- NCT07905456 | NOT_YET_RECRUITING | results=False | PHASE2 | Efficacy of Thymus Vulgaris Mouthwash in the Management of Biofilm-Induced Gingivitis | conds: Plaque-Induced Gingivitis | intr: 0.2% Thymus vulgaris mouthwash, Chlorhexidine 0,12%, Placebo mouthwash
+- NCT07922304 | COMPLETED | results=False | NA | Aroma Inhalation and Exam Stress: Role of Emotional Intelligence and Stress Biomarkers | conds: Exam-induced Psychological Stress, Emotional Intelligence, Physiological Stress Responses in Healthy University Students | intr: Juniper Aromatherapy, Thyme Aromatherapy
+- NCT03369132 | UNKNOWN | results=False | NA | Efficacy of Natural Seawater Based Throat Spray in Acute Sore Throat Relief | conds: Sore Throat | intr: Angiflash, Placebo
+- NCT03934281 | COMPLETED | results=False | NA | Study of the Value of Using a Honey Dressing Compared to the Use of a Standard Dressing on the Toe Amputation Wound in the Diabetic Patient | conds: Diabete Mellitus, Amputation, Amputation Wound, Toe (Toes); Wound | intr: Honey dressing Melectis G, HAS recommendation dressing
+- NCT05855369 | RECRUITING | results=False | PHASE2,PHASE3 | Study of Chemosensory Enhancement Through Neuromodulation Training (SCENT for Long COVID) | conds: Smell Dysfunction, Olfactory Disorder, Long COVID | intr: Trigeminal Nerve Stimulation (TNS), Active Smell Training (ST), Placebo Smell Training (PBO)
+- NCT07826871 | RECRUITING | results=False | PHASE2 | Targeting HealthY Eating to Maintain Energy While Living With Cancer | conds: Fatigue in Cancer Survivors | intr: Nutrition counseling, Time-restricted eating
+- NCT05276375 | COMPLETED | results=False | PHASE2 | Effect of Bronchipret on Antiviral Immune Response in Patients With Mild COVID-19 | conds: COVID-19 | intr: Bronchipret
+- NCT06664671 | COMPLETED | results=False | NA | The Effect of Thyme Oil in Asthmatic Patients | conds: Asthma, Asthma Patients | intr: Experimental, Placebo, Control (Standard treatment) | pubs: ['29299436:RESULT (new)']
+- NCT06403306 | COMPLETED | results=False | NA | Evaluation of Pulpotomy Success of Different Methods | conds: Pulpal Bleeding; Staining, Primary Teeth, Pulpotomy | intr: Ferric Sulfate (Viskostat; Ultradent, Utah, USA), Ankaferd Blood Stopper (Ankaferd Blood Stopper, An
+- NCT05375175 | UNKNOWN | results=False | NA | Study of the Satiating Properties of a Hybrid Protein Snack Mainly From Chickpeas | conds: Healthy Nutrition | intr: Hybrid Snack, Meat snack
+- NCT04719247 | COMPLETED | results=False | NA | Clinical and Radiographic Evaluation of Turmeric, Thymus Vulgaris, Nigella Sativa and Aloe Vera as Pulpotomy Medicaments in Primary Teeth | conds: Pulpitis - Irreversible | intr: Pulpotomy
+- NCT05648682 | COMPLETED | results=False | NA | Comparison of the Effectiveness of Three Different Gargates in Radiotherapy-Associated Oral Mucositis | conds: Head and Neck Cancers, Oral Mucositis | intr: Salin, Sodium bicarbonate, Thyme honey, Control
+- NCT04994262 | COMPLETED | results=False | NA | The Effect on Thirst, Nausea-Vomiting and Comfort Levels of Menthol Lozenge Applied After Extubation | conds: Nausea, Vomiting, Thirst | intr: Menthol Lozenge
+- NCT07030855 | ENROLLING_BY_INVITATION | results=False | PHASE4 | Efficacy of Elixirium Thymi Compositum in the Treatment of Acute Bronchitis in Pediatric Patients | conds: Acute Bronchitis | intr: Elixirium thymi compositum (FoNo VIII.), Elixirium thymi compositum (FoNo VIII.) placebo | pubs: ['41764365:DERIVED (new)']
+- NCT06156449 | UNKNOWN | results=False | NA | Effect of Thyme Oil on Respiratory Symptoms and Hemodynamic Parameters in COPD Patients | conds: Patient Engagement | intr: Thyme oil
+- NCT05652959 | COMPLETED | results=False |  | Real-world Performance and Safety of Cerviron® in the Treatment of Vaginitis | conds: Vaginitis, Bacterial Vaginosis | intr: Cerviron®
+- NCT02983669 | COMPLETED | results=False | NA | The Effects of Zataria Multiflora Boiss (Shirazi's Thyme) on Nonalcoholic Fatty Liver Disease | conds: Fatty Liver, Fatty Liver, Nonalcoholic | intr: Thyme, Placebo
+- NCT05291195 | COMPLETED | results=False | NA | Treatment of Young Permanent Teeth With Different Adjuvant Approaches | conds: Treatment, Periodontitis, Apical, Necrotic Pulp | intr: Laser-device group, Essential Oil, Sodium hypochlorite group
+- NCT06715800 | COMPLETED | results=False | NA | Honey Against Sore Throat | conds: Sore Throat, Honey | intr: Honey
+- NCT01898091 | COMPLETED | results=True | PHASE2 | Herbal Mouthrinse for Oral Mucositis Study | conds: Oral Mucositis | intr: Neem Mouthrinse, Placebo Mouthrinse | pubs: ['18973181:RESULT (new)']
+- NCT05885906 | UNKNOWN | results=False | PHASE3 | Aloe Vera Versus Thyme Honey Mouthwash in Management of Xerostomia in Type 2 Diabetics | conds: Xerostomia | intr: Aloevera, Thyme honey, Saline
+- NCT03681899 | COMPLETED | results=False |  | Evaluation of Rupture of Galenic Practices at Home in a Population Aged 65 or Older | conds: Geriatric Assessment | intr: Questionnaires
+- NCT07190911 | COMPLETED | results=False | NA | Efficacy of Olfactive Training on Loss of Smell and Taste Caused by SARS CoV2 COVID-19 (Covid-Smell) | conds: COVID - 19 | intr: Olfactory rehabilitation consists of smelling a series of spices every day for 2 months
+- NCT04880148 | UNKNOWN | results=False | NA | The Effectiveness of a Thyme and Honey Spray for Oral Toxicities | conds: Cancer of the Head and Neck, Xerostomia, Oral Mucositis, Radiation Toxicity | intr: Thyme and Honey-based oral spray, Placebo oral spray | pubs: ['29784145:RESULT (new)', '28279391:RESULT (new)']
+- NCT07358494 | COMPLETED | results=False | NA | Effect of Diluted Thyme Honey On Dry Mouth In Intensive Care Unit Patients Exposed to Oxygen Flow Therapy | conds: Nursing Care | intr: diluted thyme honey arm, Mouth wash | pubs: [':RESULT (-)', '28540272:RESULT (new)', ':RESULT (-)', ':RESULT (-)', ':RESULT (-)', '27478847:RESULT (new)', '17141973:RESULT (new)', '6584462:RESULT (new)', '34594393:RESULT (new)', '15990024:RESULT (new)', '27912937:RESULT (new)', ':RESULT (-)', '17992096:RESULT (new)', '25106547:RESULT (new)', '25322971:RESULT (new)', ':RESULT (-)', '26566515:RESULT (new)', '32977063:RESULT (new)', ':RESULT (-)', ':RESULT (-)', '26631691:RESULT (new)', '21333924:RESULT (new)', '19294365:RESULT (new)', '29784145:RESULT (new)', '28279391:RESULT (new)', ':RESULT (-)', ':RESULT (-)', ':RESULT (-)', ':RESULT (-)', '21636188:RESULT (new)', '18808626:RESULT (new)', ':RESULT (-)', ':RESULT (-)', '36494157:RESULT (new)', '26568850:RESULT (new)']
+- NCT06201923 | COMPLETED | results=False | PHASE4 | The Efficacy of Thyme Honey Mouth Rinse on Polypharmacy-induced Xerostomia | conds: Xerostomia | intr: Honey Mouthwash, Normal saline | pubs: ['11208206:RESULT (new)', '14697016:RESULT (new)', '12108756:RESULT (new)', '19639449:RESULT (new)', '29017448:RESULT (new)', '30187289:RESULT (new)', '28279391:RESULT (new)', '29784145:RESULT (new)', '12673463:RESULT (new)', '22959491:RESULT (new)', '17824884:RESULT (new)', '23464573:RESULT (new)', '31809967:RESULT (new)', '33742692:RESULT (new)', '41192795:DERIVED (new)']
+- NCT07806838 | RECRUITING | results=False | NA | Effects of Dietary Supplements on Muscle Mass and Function While Using GLP-1 Medication | conds: Obesity & Overweight, Muscle Mass and Strength, Muscle Function | intr: Whey Protein Supplementation, Maltodextrin Placebo Capsules, Mixed Spice Capsules
+- NCT06421038 | UNKNOWN | results=False | NA | Efficacy of Thyme Honey in The Management of Oral Aphthous Ulcers | conds: Aphthous Stomatitis (Major) (Minor), Treatment Compliance | intr: Thyme honey, Kenalog
+- NCT05668806 | COMPLETED | results=False |  | RWE Study in the Treatment of Cervical Lesions of Various Etiology | conds: Cervical Lesion, Vaginal Bleeding | intr: Cerviron | pubs: ['37546352:DERIVED (new)']
+- NCT06184906 | NOT_YET_RECRUITING | results=False | PHASE3 | Preventing Celiac Disease by Weaning With Mediterranean Diet | conds: Weaning Failure | intr: Weaning by Mediterranean Diet
+- NCT04431804 | COMPLETED | results=False |  | THYME AND CARVACROLL Nanoparticle Effect on Fungi | conds: Aspergillosis | intr: silver nanoparticle
+- NCT06201975 | UNKNOWN | results=False | NA | Efficacy of Thyme Honey as a Novel Adjunct to Non-surgical Periodontal Therapy | conds: Periodontal Diseases | intr: Thyme honey
+- NCT02486835 | COMPLETED | results=False | NA | Efficacy & Tolerability of a Specific Plantain,Thyme and Honey Cough Syrup vs Placebo in Child Cough Due to Common Cold | conds: Cough | intr: Cough syrup for adults and children, Placebo
+- NCT06609746 | UNKNOWN | results=False | NA | Effectiveness of Thyme in the Management of Clinical Symptoms in Patients with Irritable Bowel Syndrome | conds: Irritable Bowel Syndrome (IBS) | intr: Thyme extract, Placebo
+- NCT05729204 | COMPLETED | results=False | NA | Washing COVID-19 Away With a Hypertonic Seawater Nasal Irrigation Solution | conds: SARS-CoV2 Infection | intr: Hypertonic seawater solution
+- NCT03331757 | COMPLETED | results=False | NA | Determination of Glycemic Index of Six Greek Honey Grades | conds: Potential Abnormality of Glucose Tolerance, Appetitive Behavior | intr: Glucose as reference food, Fir honey, Heather honey, Citrus honey
+- NCT01561235 | COMPLETED | results=False | NA | Protein Dose-repsonse Effect on GLP-1, PYY and Appetite in Male Subjects | conds: Obesity | intr: Dose-reponse effect of protein on appetite and appetite-regulating hormones | pubs: ['23466396:DERIVED (new)']
+- NCT03064958 | COMPLETED | results=False | NA | The Acute Effect of Spices on Vascular Health | conds: Oxidative Stress | intr: Herbs and spices, High fat meal | pubs: ['32211803:DERIVED (new)']
+- NCT05247008 | COMPLETED | results=False | NA | Effectiveness of Thyme Honey in Management of Xerostomia in ESRD | conds: Xerostomia | intr: Thyme honey | pubs: ['37805605:DERIVED (new)']
+- NCT06129097 | COMPLETED | results=False | NA | Thyme Honey Mouthwash in Management of Periodontitis in Renal Patients | conds: Periodontal Diseases, Periodontal Pocket, Periodontal Attachment Loss, Periodontal Inflammation | intr: Thyme honey mouthwash
+- NCT06889961 | RECRUITING | results=False | NA | Effect of Daily Mixed Spice Consumption on Memory Function | conds: Memory, Cognitive Function | intr: Mixed spices, Placebo
+- NCT07922278 | COMPLETED | results=False | NA | Aromatherapy Effects of Juniper and Thyme on Exam-Related Anxiety in Medical Students | conds: Examination Anxiety, Test Anxiety, Situational Anxiety, Psychological Stress | intr: Juniper Essential Oil Inhalation, Thyme Essential Oil Inhalation
+- NCT06295874 | UNKNOWN | results=False | NA | The Effect of Aromatherapy Massage on Pain, Anxiety and Comfort | conds: Respiratory Insufficiency, Pulmonary Disease, Chronic Obstructive, Diabetes Mellitus, Type 2, High Blood Pressure | intr: Effect of aromatherapy massage on vital signs, pain, anxiety and comfort level
+- NCT03738917 | COMPLETED | results=False | PHASE4 | Effectiveness of Antitussives, Anticholinergics and Honey Versus Usual Care in Adults With Acute Bronchitis. | conds: Acute Bronchitis | intr: Dextromethorphan 15 milligrams, Ipratropium Bromide 20Micrograms Inhaler, Honey 30 g (full tablespoo | pubs: ['36239199:DERIVED (new)', '31101700:DERIVED (new)']
+- NCT07429227 | RECRUITING | results=False | NA | Evaluation Through Innovative Examinations of Intestinal Dysbiosis Status in Patients Diagnosed With Cardiovascular Diseases and Evaluation  | conds: Acute Coronary Syndromes (ACS) | intr: Tea tree (Melaleuca alternifolia), Cinnamon (Cynnamomum zeylanicum) bark, Clove carnation (Eugenia c
+- NCT06904742 | COMPLETED | results=False | PHASE4 | Clinical and Microbiological Evaluation Of The Efficacy Of Herbal Mouthwashes in Gingivitis | conds: Periodontal Diseases | intr: Tea tree oil, Thyme oil hydrosol, LISTERINE ZERO Alcohol Mouthwash COOL MINT, Placebo
+- NCT07518394 | COMPLETED | results=False | PHASE4 | Oral Essential Oils Efficacy in Acute Respiratory Symptoms | conds: Respiratory Inflammation | intr: essential oils of eucalyptus, thyme, cinnamon, lavender, winter savory, tea tree, camphor tree, plac
+- NCT06639126 | UNKNOWN | results=False | NA | Intervention Study Focused on the Intestinal Microbiome to Evaluate the Impact of a Wild Thyme Extract (Thymus Serpyllum) Extract With Anti- | conds: Functional Gastrointestinal Disorders | intr: Wild thyme extract, Placebo | pubs: ['42930530:DERIVED (HELD REF-3796)']
+- NCT06726876 | RECRUITING | results=False | PHASE3 | Therapeutic Effect of Manuka Honey Oral Rinse in Periodontitis Patients Undergoing Hemodialysis | conds: Periodontitis, Hemodialysis | intr: Manuka honey oral rinse., Normal saline rinses. | pubs: ['42556897:DERIVED (new)']
+- NCT07535229 | COMPLETED | results=False | NA | Frankincense and Herbal Extracts for Plaque-Induced Gingivitis: A Double-Blind RCT | conds: Gingivitis | intr: Frankinscence and coconut Oil based mouthwash, Frankinscence and Thyme essence/ water based mouthwas | pubs: ['41488228:RESULT (new)', '34466501:RESULT (new)', ':RESULT (-)']
+- NCT03517644 | COMPLETED | results=False | NA | Investigating Hope and Expectations in Open-Label Placebos | conds: Pain | intr: DP, OLP Hope, OLP Expectation, Placebo cream
+- NCT05987228 | COMPLETED | results=False | NA | Effects of Orally Administered Thymus Vulgaris Leaves on Memory, Anxiety, Depression, and Sleep Quality in University Students: A Randomized | conds: Memory Dysfunction, Anxiety, Depression, Sleep | intr: Thymus vulgaris
+- NCT06757179 | COMPLETED | results=False | NA | The ELYAR (Elysium Against Rhinitis) Project | conds: Rhinitis Viral | intr: Elysium Naso Gola, Placebo
+- NCT05859711 | COMPLETED | results=False | PHASE4 | Effectiveness of Thyme Honey in Management of Xerostomia in Post Radiation Cancer Patients | conds: Head and Neck Cancer Patients | intr: thyme honey mouth rinse, saline mouth rinse
+- NCT01643096 | UNKNOWN | results=False | NA | The Effect of Thyme and Sumac on the Thermic Effect of Food and Comparison Between Warm and Cold Temperament People | conds: Effects of; Food, Allergic | intr: Zataria multiflora Boiss, Sumac
+- NCT07939425 | ENROLLING_BY_INVITATION | results=False | NA | Effects of Wild Thyme Extract on Overweight and Obesity | conds: Overweight, Obesity | intr: Wild Thyme extract, Placebo
+- NCT03218696 | UNKNOWN | results=False | NA | Comparison of a Protective Cough Syrup Against Placebo on Night Cough in Children 1-5 Years Coughing Since 1- 2 Days Due to Common Cold | conds: Cough, Acute Upper Respiratory Tract Infection | intr: Cough Syrup for adults and children, Placebo
+- NCT02981147 | COMPLETED | results=False | PHASE4 | PEACe: Ivy, Thyme and Cisti Extract (Phytus) Efficacy in Acute Cough | conds: Cough, Common Cold | intr: Phytus (Cisti, Thyme and Ivy Leaves)
+- NCT05197569 | COMPLETED | results=False | NA | The Effect of Aromatherapy With Thyme Oil on Disease Symptoms, Vital Signs, Hemodynamic Parameters in COVID-19 Patients | conds: Patient Engagement | intr: thyme oil
+- NCT05734703 | UNKNOWN | results=False | EARLY_PHASE1 | Skin Rejuvenation With Topical Extract and Other Nutraceuticals | conds: Wrinkle, Spot Pigmented, Lines Skin | intr: Nutraceutical Topical | pubs: ['33169920:RESULT (new)', '36364354:RESULT (new)', '35274096:RESULT (new)']
+- NCT01584271 | UNKNOWN | results=False | PHASE2 | Study of Ear Comfort Ear Drops to Treat AOE Cases Compared to DexOtic & Otidin(R) | conds: Acute Otitis Externa | intr: Natural Ear Comfort(TM), a botanical ear drops product
+- NCT04093128 | UNKNOWN | results=False | NA | Investigate Beneficial Effect of Herbal Tea in Jordanian Adults | conds: Diet, Healthy | intr: herbal tea intervention
+- NCT06810752 | UNKNOWN | results=False | PHASE1,PHASE2 | Thyme Honey for Management of Oral Lichen Planus | conds: Oral Lichen Planus | intr: thyme honey, Triamcinolone Acetonide
+
+### OpenAlex no-PMID trial-worded - 4167 hits, 40 without PMID, 40 new
+- new | 2026 | 10.21203/rs.3.rs-11091898/v1 | preprint | Efficacy of Topical 5% Doxepin Cream Compared with Diclofenac Gel and Placebo for Knee Osteoarthritis: A Randomized Double-Blind Clinical Trial | Research Square
+- new | 2026 | 10.3389/fmed.2026.1952231 | article | Teaching placebo analgesia to undergraduate students through a simulated clinical trial: a pedagogical approach to experiential learning in pharmacology | Frontiers in Medicine
+- new | 2025 | 10.3390/app15094878 | article | Therapeutic Efficacy of an Isotonic Saline Solution Enriched with Mullein, Thyme, and Long-Chain Polyphosphates in Pediatric Acute Rhinitis: A Randomized Controlled Trial | Applied Sciences
+- new | 2025 | 10.4103/bvjd.bvjd_4_25 | article | Antimicrobial Activity of Aloe vera and Thymus vulgaris Gel Extracts against Oral Dysbiosis in Hospitalized Patients - An In vitro Study | Bharati Vidyapeeth Journal of Dentistry 
+- new | 2024 | 10.56936/18290825-18.2024-113 | article | The effect of a thyme-ivy fluid extract combination on the severity of cough in children: randomized controlled trial | THE NEW ARMENIAN MEDICAL JOURNAL
+- new | 2023 | 10.47391/jpma.iq-16 | article | The effectiveness of eucalyptus globulus and thymus vulgaris in reducing COVID-19 symptoms among COVID-19 patients at Al- Nasiriya City | Journal of the Pakistan Medical Associat
+- new | 2023 | 10.26682/sjuod.2023.26.2.22 | article | Clinical And Anti-inflammatory Effects of Thymus Extract Mouthwash in Patients with Gingivitis | The Journal of The University of Duhok
+- new | 2023 | 10.4236/ojst.2023.1311035 | article | Combination of Diclofenac Potassium and Propolis in the Therapy of Oral Aphthosis: A Randomized, Clinical, Double-Blind, Placebo-Controlled Study | Open Journal of Stomatology
+- new | 2022 | 10.4236/fns.2022.1311065 | article | Effects of a Food Supplement with a Wild Thyme (Thymus serpyllum L.) Extract on Gut Health and the Microbiome in Humans: A Randomized, Double-Blinded, Placebo-Controlled Clinical T | Food and Nutrition Sciences
+- new | 2021 | 10.30699/jambs.29.133.83 | article | Therapeutic Effect of Thyme (Thymus Vulgaris) Essential Oil on Patients with COVID19: A Randomized Clinical Trial | Journal of Advances in Medical and Biome
+- new | 2021 | 10.1016/b978-0-323-85852-6.00020-2 | book-chapter | Clinical trials of herbal biomolecules | Elsevier eBooks
+- new | 2021 | 10.47363/jpmrs/2021(3)145 | article | Efficacy and Tolerance of Thymus Vulgaris Extract in Patients with Covid-19 | Journal of Physical Medicine Rehabilitat
+- new | 2021 | https://openalex.org/W7217762290 | article | Nutritional intervention to investigate the postprandial consumption of innovative biscuit fortified with olive paste in the blood of healthy volunteers | Institutional Repository Hellanicus
+- new | 2020 | 10.1016/j.aimed.2020.08.007 | article | The effects of Thymus vulgaris inhalation therapy on airway status and oxygen saturation of patients under mechanical ventilation: A randomized clinical trial | Advances in Integrative Medicine
+- new | 2020 | 10.22038/jmds.2020.45802.1871 | article | Comparison of the Effect of Herbal Mouthwashes and Chlorhexidine on Gingival Healing After Crown Lengthening Surgery (A Clinical Trial) | DOAJ (DOAJ: Directory of Open Access Jou
+- new | 2018 | 10.1016/j.hermed.2018.10.007 | article | The effect of a mixture of Nigella sativa and Thymus vulgaris extracts in children with refractory epilepsies: A randomized trial | Journal of Herbal Medicine
+- new | 2018 | https://openalex.org/W2788343684 | article | Effect of Thymus Vulgaris Inhaling on Wheezing and Respiratory Rate in Patients with Acute Exacerbation of Chronic Obstructive Pulmonary Disease | Quarterly of Horizon of Medical Sciences
+- new | 2018 | 10.1016/j.indcrop.2018.05.064 | article | Exogenous putrescine changes redox regulations and essential oil constituents in field-grown Thymus vulgaris L. under well-watered and drought stress conditions | Industrial Crops and Products
+- new | 2018 | 10.1016/j.agwat.2018.03.020 | article | Water use efficiency of three mycorrhizal Lamiaceae species (Lavandula officinalis, Rosmarinus officinalis and Thymus vulgaris) | Agricultural Water Management
+- new | 2017 | 10.7897/2277-4343.083150 | article | MEDICINAL BENEFITS OF ANISE SEEDS (PIMPINELLA ANISUM) AND THYMUS VULGARIS IN A SAMPLE OF HEALTHY VOLUNTEERS | International Journal of Research in Ayu
+- new | 2017 | 10.17533/udea.rccp.v30n1a01 | article | Prebiotics, probiotics and thyme (Thymus vulgaris) for broilers: performance, carcass traits and blood variables | Revista Colombiana de Ciencias Pecuarias
+- new | 2017 | 10.1016/j.jbiotec.2017.06.1038 | conference-abstract | Antimycotic activity of Thymus vulgaris essential oil against cereals storage moulds | Journal of Biotechnology
+- new | 2016 | https://openalex.org/W2600992513 | article | Comparison of the effects of mycocin vaginal cream and metronidazole vaginal gel on treatment of bacterial vaginosis: A randomized clinical trial | DOAJ (DOAJ: Directory of Open Access Jou
+- new | 2016 | 10.5812/pedinfect.35495 | article | Comparison of Zataria multiflora Extract Syrup and Diphenhydramine in the Treatment of Common Cold-Induced Cough in Children: A Double-Blind, Randomized, Clinical Trial | Archives of Pediatric Infectious Disease
+- new | 2016 | 10.1016/j.jff.2016.10.032 | article | Virgin olive oil enriched with its own phenolic compounds or complemented with thyme improves endothelial function: The potential role of plasmatic fat-soluble vitamins. A double b | Journal of Functional Foods
+- new | 2016 | 10.4172/2327-5162.1000219 | article | Anti-Haemorrhagic Activity of Polyherbal Formulation in Menorrhagia: A Randomized Controlled Trial | Alternative & Integrative Medicine
+- new | 2012 | 10.4999/uhod.10124 | article | A Placebo-Controlled, Randomized, Double-Blinded, Cross-Over Phase-I Clinical Study Indicating the Safety of Topical Ankaferd Hemostat in Healthy Volunteers | International Journal of Hematology and 
+- new | 2012 | 10.1080/11263504.2012.727882 | article | Determination of genetic variation and relationship in Thymus vulgaris populations in Syria by random RAPD markers | Plant Biosystems - An International Jour
+- new | 2012 | 10.5897/ajar11.2347 | article | Biofertilizers effects on quantitative and qualitative yield of Thyme (Thymus vulgaris) | African Journal of Agricultural Research
+- new | 2012 | https://openalex.org/W2189525414 | article | EVALUATION EFFICIENCY OF THYMUS VULGARIS L.PLANT EXTRACT ON SOME FUNGI ISOLATED FROM MOUTH AND NOSE OF PATIENT CHILDREN IN MATERNITY AND CHILDREN HOSPITAL IN BABYLON PROVINCE | 
+- new | 2011 | https://openalex.org/W2189622850 | article | The Potential of Honey to Promote Wound Healing in Periodontology: a Pilot Randomized Clinical Trial | Medical Journal of the Islamic Republic 
+- new | 2011 | https://openalex.org/W2253265304 | article | IN VITRO ANTIFUNGAL EFFECT OF THYMUS VULGARIS ESSENCE ON CANDIDA ALBICANS ISOLATED FROM PATIENTS WITH ORAL CANDIDIASIS | Journal of Shahrekord University of Medi
+- new | 2011 | 10.1007/s11627-011-9347-6 | article | In vitro propagation from young and mature explants of thyme (Thymus vulgaris and T. longicaulis) resulting in genetically stable shoots | In Vitro Cellular & Developmental Biolog
+- new | 2010 | 10.3844/ajavsp.2010.151.154 | article | Adding Medicinal Herbs Including Garlic (Allium sativum) and Thyme (Thymus vulgaris) to Diet of Laying Hens and Evaluating Productive Performance and Egg Quality Characteristics | American Journal of Animal and Veterinar
+- new | 2009 | 10.1016/j.indcrop.2009.07.008 | article | Plant growth strategies of Thymus vulgaris L. in response to population density | Industrial Crops and Products
+- new | 2007 | 10.1055/s-2007-987338 | article | Treatment of the Kidney Stone by a Herbal Medicine Complex, STONREEZ: A Clinical Trial | Planta Medica
+- new | 2007 | 10.3923/pjn.2007.310.312 | article | Use of Herbs by the Patients with Diabetes in Kayseri, Turkey | Pakistan Journal of Nutrition
+- new | 2007 | https://openalex.org/W2243678075 | article | EFFECT OF DIETARY THYME (THYMUS VULGARIS) ON LAYING HENS PERFORMANCE AND ESCHERICHIA COLI (E. COLI) CONCENTRATION IN FECES | International Journal of Natural and Eng
+- new | 2003 | 10.1016/j.indcrop.2003.10.005 | article | Effects of spacing and harvesting time on herbage yield and quality/quantity of oil in thyme, Thymus vulgaris L. | Industrial Crops and Products
+- new | 1991 | 10.1002/ffj.2730060316 | article | Composition of the essential oil of an italian thymus vulgaris L. ecotype | Flavour and Fragrance Journal
+
+## tilia-cordata (Tilia cordata) - name clause: "Tilia cordata"[tiab] OR "small-leaved lime"[tiab] OR "small-leaved linden"[tiab] OR "linden flower"[tiab] OR "linden flowers"[tiab] OR "lime flower"[tiab] OR "lime flowers"[tiab] OR "Tiliae flos"[tiab] OR "linden"[ti]
+
+### PubMed HT - 6 hits, 6 not already listed above, 5 new
+- new | 2023 | 38249078 | Research Support, Non-U.S. Gov't | Enhancing Sleep Quality: Assessing the Efficacy of a Fixed Combination of Linden, Hawthorn, Vitamin B1, and Melatonin. | Med Sci (Basel)
+- new | 2022 | 36417646 |  | Self-medication practices with conventional and herbal drugs among ear, nose, and throat patients. | Rev Assoc Med Bras (1992)
+- new | 2011 | 22059234 | Retraction Notice | Retraction: De Hert SG, Lorsomradee S, vanden Eede H, Cromheecke S, Van der Linden PJ. A randomized trial evaluating different modalities of levosimendan administration in cardiac  | J Cardiothorac Vasc Anesth
+- HELD REF-0332 | 2008 | 18037151 | Review | Risks and benefits of commonly used herbal medicines in Mexico. | Toxicol Appl Pharmacol
+- new | 2006 | 17182483 |  | The use of medicinal herbs by diabetic Jordanian patients. | J Herb Pharmacother
+- new | 1999 | 10999016 | Clinical Trial/Comparative Study/Research Support, Non-U.S. Gov't | Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages. | Br J Nutr
+
+### PubMed SR - 1 hits, 0 not already listed above, 0 new
+
+### PubMed SAFE - 23 hits, 20 not already listed above, 18 new
+- new | 2024 | 37302092 |  | Impact of photoperiod and functional clock on male diapause in cryptochrome and pdf mutants in the linden bug Pyrrhocoris apterus. | J Comp Physiol A Neuroethol Sens Neural 
+- new | 2024 | 39350930 |  | In Vitro Antioxidant Activity and Anticonvulsant Properties on Zebrafish PTZ-Induced Seizure Model of a Tilia viridis Aqueous Extract. | J Pharmacopuncture
+- HELD REF-0554 | 2021 | 32619207 |  | Radical Scavenging and Antiacetylcholinesterase Activities of Ethanolic Extracts of Carob, Clove, and Linden. | Altern Ther Health Med
+- new | 2021 | 34247352 |  | Toxicity of wood leachate to algae Desmodesmus subspicatus and plant Lemna minor. | Environ Sci Pollut Res Int
+- new | 2017 | 29169731 |  | A composition of medicinal plants with an enhanced ability to suppress microsomal lipid peroxidation and a protective activity against carbon tetrachloride-induced hepatotoxicity. | Biomed Pharmacother
+- new | 2015 | 26016029 |  | [The use of the parameters of chlorophyll a fluorescence induction for assessment of plant state under anthropogenic load]. | Biofizika [rus]
+- new | 2014 | 25065352 |  | Allergen of the month--Little-leaf linden. | Ann Allergy Asthma Immunol
+- new | 2012 | 22579431 | Research Support, Non-U.S. Gov't | Prevalence and use of herbal products in the Czech Republic: over-the-counter survey among adult pharmacies clients. | Complement Ther Med
+- new | 2010 | 20615178 | Review | Patterns of self-medication with medicinal plants and related adverse events--a South American survey. | Curr Drug Saf
+- new | 2005 | 15998989 | Research Support, Non-U.S. Gov't | [Development of cough-relieving herbal teas]. | Medicina (Kaunas) [lit]
+- new | 2005 | 16045856 |  | Aeroallergens sensitization in an allergic paediatric population of Cova da Beira, Portugal. | Allergol Immunopathol (Madr)
+- new | 2005 | 15949986 | Research Support, Non-U.S. Gov't | Control of cytochrome b6f at low and high light intensity and cyclic electron transport in leaves. | Biochim Biophys Acta
+- new | 2005 | 16005256 |  | Genotoxicity and anti-genotoxicity of some traditional medicinal herbs. | Mutat Res
+- new | 2004 | 15291831 | Case Reports | Occupational contact dermatitis with rhinoconjunctivitis due to Tilia cordata and colophonium exposure in a cosmetician. | Contact Dermatitis
+- new | 2003 | 14678218 | Case Reports | Occupational contact dermatitis, with asthma and rhinitis, from camomile in a cosmetician also with contact urticaria from both camomile and lime flowers. | Contact Dermatitis
+- new | 2002 | 11814859 |  | Hepatoprotective principles from the flowers of Tilia argentea (linden): structure requirements of tiliroside and mechanisms of action. | Bioorg Med Chem
+- new | 2002 | 12112294 | Research Support, Non-U.S. Gov't | Peroxynitrite scavenging activity of herb extracts. | Phytother Res
+- HELD REF-1319 | 2001 | 11350317 | Case Reports | Allergy to linden pollen (Tilia cordata). | Allergy
+- new | 1983 | 6836079 | Case Reports | [Psychiatry in the urban sector--results of an empirical study and experiences at the counseling center for social and psychiatric problems in Linden (Hannover)]. | Psychiatr Prax [ger]
+- new | 1958 | 13547727 |  | [Dermatitis & eczema caused by indoor linden]. | Dermatologica [ger]
+
+### PubMed OBS - 4 hits, 2 not already listed above, 2 new
+- new | 2018 | 30243345 | Letter/Comment | Re: Lindén et al.: Normal-tension glaucoma has normal intracranial pressure: a prospective study of intracranial pressure and intraocular pressure in different body positions (Opht | Ophthalmology
+- new | 2018 | 29784102 | Letter/Comment | Re: Lindén et al.: Normal-tension glaucoma has normal intracranial pressure: a prospective study of intracranial pressure and intraocular pressure in different body positions (Opht | Ophthalmology
+
+### PubMed REV - 9 hits, 7 not already listed above, 7 new
+- new | 2026 | 41388764 | Review | Phytoremediation as a nature-based solution for air pollution mitigation: a review. | Int J Phytoremediation
+- new | 2025 | 40845699 | Review | Arsenic uptake and accumulation in trees: Evaluating potential of dendroremediation for contaminated environments. | Sci Total Environ
+- new | 2025 | 40270271 | Review | Development of G-Ag and C-Ag Nanoparticle-Based Biosensor for Benzoic Acid Detection. | ChemistryOpen
+- new | 2021 | 34611494 | Review | Memory, Future Thinking, and the Self. In Honour of Martial Van Der Linden. | Psychol Belg
+- new | 2017 | 28954857 | Review | Do linden trees kill bees? Reviewing the causes of bee deaths on silver linden (Tilia tomentosa). | Biol Lett
+- new | 2006 | 42903788 | Review | Linden. | 
+- new | 2002 | 12027081 | Research Support, Non-U.S. Gov't/Review | American linden, Tilia americana. | Ann Allergy Asthma Immunol
+
+### ClinicalTrials.gov - 5 registered studies
+- NCT01630525 | COMPLETED | results=False |  | " The Eyes Have it " : Ocular Saccade Abnormalities in Prodromal Alzheimer's Disease | conds: Alzheimer's Disease | intr: Neuropsychological assessment, ophthalmologic checkup, Automated non-invasive oculometry
+- NCT06715800 | COMPLETED | results=False | NA | Honey Against Sore Throat | conds: Sore Throat, Honey | intr: Honey
+- NCT06061666 | UNKNOWN | results=False | NA | Treatment of Insomnia in Patients With Breast Cancer | conds: Breast Cancer, Insomnia | intr: Tilia tomentosa Concentrated - Glycerine macerate (C-GM) vs Placebo (1 gtt/10 kg/day before bedtime 
+- NCT05816967 | WITHDRAWN | results=False | NA | Rationalisation of Polypharmacy by the RASP-instrument and Discharge Counselling of Geriatric Inpatients | conds: Polypharmacy | intr: Medication review and discharge counseling
+- NCT04617340 | COMPLETED | results=False | NA | Effect of a trAnSitional Pharmacist Intervention in geRiatric Inpatients on Hospitals Visits After dischargE | conds: Drug-Related Side Effects and Adverse Reactions | intr: Multifaceted clinical pharmacy intervention | pubs: ['41619153:DERIVED (new)', '35842106:DERIVED (new)']
+
+### OpenAlex no-PMID trial-worded - 513 hits, 80 without PMID, 80 new
+- new | 2026 | 10.64943/ajhas.2026.020175 | article | Evaluation of the Inhibitory Activity of Aqueous and Ethanolic Extracts of Tilia cordata Against Antibiotic-Resistant Escherichia coli Strains Isolated from Urinary Tract Infection | Al-imad Journal of Humanities and Applie
+- new | 2026 | 10.5281/zenodo.20033758 | report | Vliv konzumace MUUD Yerba Mate Prime Time na zmírnění příznaků ADHD | Zenodo (CERN European Organization for N
+- new | 2026 | 10.1016/j.agrformet.2026.111381 | article | Disentangling species-specific controls on urban tree transpiration: A Bayesian framework | Agricultural and Forest Meteorology
+- new | 2026 | https://openalex.org/W7161220772 | report | Report on the design of next-generation common garden trials for future tree adaptation | DiRROS repository (University of Maribor
+- new | 2026 | 10.1007/s11104-026-09175-2 | article | Using recovered road sweepings in manufactured soils: a Betula pendula growth trial | Plant and Soil
+- new | 2026 | 10.12899/asr-821 | article | Results 3 decades after the plantation trials with palebark pine in the mountain of the coastal chain in Calabria | Annals of Silvicultural Research
+- new | 2026 | https://openalex.org/W7217219758 | article | Hepcidin Overexpression and Hypotestosteronemia in Middle-Aged Atherosclerosis Patients | Journal of Scientific Research in Medica
+- new | 2026 | 10.5114/fmpcr.2026.164653 | article | The course of upper respiratory tract infections (common colds) in patients prescribed linden, elderberry, willow, and mullein syrup | Family Medicine & Primary Care Review
+- new | 2026 | 10.31407/ijees16.214 | article | ASSESSMENT OF PHYTO DIVERSITY IN THE FORESTS OF THE FOREST-STEPPE ZONE OF UKRAINE | International Journal of Ecosystems and 
+- new | 2025 | 10.5281/zenodo.17839659 | other | NeuroStress Complex (TrueMedicalCare, Romania) for generalized anxiety symptoms: a randomized, double-blind, placebo-controlled trial | Zenodo (CERN European Organization for N
+- new | 2025 | 10.1016/j.nbsj.2025.100247 | article | Targeted irrigation to improve the cooling potential of urban trees as a nature-based solution: Insights from a field trial in Hanover | Nature-Based Solutions
+- new | 2025 | 10.36906/2311-4444/25-4/09 | article | NATURAL REGENERATION IN THE SUBURBAN BROAD-LEAVED STANDS IN UFA | Bulletin of Nizhnevartovsk State Univers
+- new | 2025 | 10.2478/ffp-2025-0001 | article | Comparing the effectiveness of random forest and generalized linear models in predicting ungulate browsing impact on Kyiv Polissya’s young pine forests | Folia Forestalia Polonica
+- new | 2025 | 10.15287/afr.2025.3504 | article | Forest recreation and well-being - a survey of sanatorium patients' opinions | Annals of Forest Research
+- new | 2025 | 10.4274/cjms.2025.2024-83 | article | Assessment of Herbal Interactions with Anti-Cancer Drugs Using Two Drug Interaction Checker Databases and Attitudes of Cancer Patients Toward the Use of Herbal Products/Medicines:  | Cyprus Journal of Medical Sciences
+- new | 2025 | 10.34736/fnc.2025.128.1.005/35-41 | article | Ландшафтно-экологическое обоснование рекреационного лесопользования в зеленой зоне Брянской области | Naučno-agronomičeskij žurnal.
+- new | 2024 | 10.33245/2310-9270-2024-191-2-14-20 | article | Spatial organization of the main park-forming species in landscapes of the «Оlexandria» state dendrological park of the National Academy of Sciences of Ukraine | Agrobìologìâ
+- new | 2024 | 10.5336/jtracom.2023-98025 | article | The Relationship Between Pain and Use of Complementary and Integrative Therapy in Patients with Kidney and Ureteral Stones: A Descriptive Study | Journal of Traditional Medical Complemen
+- new | 2024 | 10.26897/1997-6011-2024-3-99-105 | article | Natural reforestation in forest plantations in the core of the «Kologrivsky forest» nature reserve | Prirodoobustrojstvo
+- new | 2024 | 10.25128/2078-2357.24.1.1 | article | ДИНАМІКА РОСЛИННОГО ПОКРИВУ НА БОТАНІЧНИХ ПРОБНИХ ПЛОЩАХ ПРИРОДНОГО ЗАПОВІДНИКА «МЕДОБОРИ» | Scientific Issue Ternopil Volodymyr Hnat
+- new | 2023 | 10.34220/issn.2222-7962/2023.1/4 | article | The influence of microclimatic urban conditions on the growth of Tilia cordata Mill. (Ufa city example) | Forestry Engineering Journal
+- new | 2023 | 10.5194/egusphere-egu23-2593 | conference-abstract | Coarse and fine root development of street-tree species in different planting soil substrate | EGU General Assembly Conference Abstract
+- new | 2023 | 10.18698/2542-1468-2023-5-82-91 | article | Influence of plantings taxation indicators on linden trees flowering in Udmurt Republic | Лесной вестник / Forestry bulletin
+- new | 2022 | 10.3389/fevo.2022.832442 | article | Honey-Bearing Potential of Tilia cordata Mill. Forests in the Southern Urals | Frontiers in Ecology and Evolution
+- new | 2022 | 10.46490/bf592 | article | The lower storeys of main tree species in deciduous pioneer tree stands of fertile sites: case of Lithuania | BALTIC FORESTRY
+- new | 2022 | 10.47856/ijaast.2022.v09i01.004 | article | EFFECT OF INM PRACTICES ON THE MORPHOLOGICAL, PHYSIOLOGICAL AND BIOCHEMICAL PARAMETER OF ARJUN LEAF PRIMARY HOST PLANT OF Antheraea mylitta D. | International Journal of Advances in Agr
+- new | 2022 | 10.1016/j.ecolind.2022.109446 | article | Prediction of forest nutrient and moisture regimes from understory vegetation with random forest classification models | Ecological Indicators
+- new | 2022 | https://openalex.org/W7126534606 | dissertation | Investigation of the effects of drinking warm water on gastrointestinal system functions in patients undergoing laparoscopic cholecystectomy surgery | Hasan Kalyoncu University Institutional 
+- new | 2022 | 10.3390/ijgi11040259 | article | Analyzing Air Pollutant Reduction Possibilities in the City of Zagreb | ISPRS International Journal of Geo-Infor
+- new | 2022 | 10.1093/amt/tsac025 | article | Systemic Insecticide Efficacy Against Japanese Beetle, 2021 | Arthropod management tests
+- new | 2021 | 10.1016/j.istruc.2021.07.095 | article | Natural fiber alfa/epoxy randomly reinforced composite mechanical properties identification | Structures
+- new | 2021 | 10.17957/ijab/15.1857 | article | Estimation of Diameters by Stump Measurements for Natural and Artificial Small-Leaved Linden (Tilia cordata) | International Journal of Agriculture and
+- new | 2021 | 10.2478/fsmu-2021-0014 | article | Changes in the forest structure of the Bashkortostan Republic over two decades | Forestry Studies / Metsanduslikud Uurimu
+- new | 2021 | 10.35885/1684-7318-2020-4-459-476 | article | Tree Change in Nemoral Spruce Forests of the Central Forest Reserve | Povolzhskiy Journal of Ecology
+- new | 2021 | 10.14198/jhse.2021.16.proc2.23 | conference-paper | Patient-oriented approach in public health as a factor in the formation of a model of healthy behaviour (formation of sports lifestyle, introduction of individual physical activity | Autumn Conferences of Sports Science
+- new | 2020 | 10.36632/mejas/2020.10.4.68 | article | Influence of different chromium applications on vegetative growth and chemical constituents of Tilia cordataseedlings | Middle East Journal of Applied Sciences
+- new | 2020 | 10.1016/j.ecoleng.2020.105798 | article | Use of coarse substrate to increase the rate of water infiltration and the bearing capacity in tree plantings | Ecological Engineering
+- new | 2020 | https://openalex.org/W7165703803 | article | Определение диаметров деревьев липы по замерам пней | Proceedings of the Saint Petersburg Fore
+- new | 2020 | 10.17223/978-5-94621-956-3-2020-70 | conference-paper | Inventory of urban trees in Tomsk: case of “Landscape volunteers” | Botanical Gardens as Centers for Study a
+- new | 2020 | 10.5194/egusphere-egu2020-5029 | conference-abstract | On the traits of the nitrogen cycle in natural and anthropogenically disturbed ecosystems of the Sokol'i Mountains (Samara Region, Russia) | 
+- new | 2020 | 10.22270/ujpr.v5i3.412 | article | PHYTOCHEMICAL PROFILE WITH ANTI-TUMOR ACTIVITY ESTIMATION OF CRUDE EXTRACT, ESSENTIAL OIL AND D-LIMONENE FROM CITRUS AURANTIUM L. AGAINST EHRLICH CARCINOMA | Universal Journal of Pharmaceutical Rese
+- new | 2019 | 10.31563/1684-7628-2019-52-4-70-73 | article | ON COMPETITIVENESS OF THE PEDUNCULATE OAK IN BROAD-LEAVED FORESTS OF THE SOUTHERN URALS | VESTNIK OF THE BASHKIR STATE AGRARIAN UN
+- new | 2019 | 10.3390/f10010050 | article | Drought Impact on Leaf Phenology and Spring Frost Susceptibility in a Quercus robur L. Provenance Trial | Forests
+- new | 2018 | https://openalex.org/W3023040839 | article | СОСНА ОБЫКНОВЕННАЯ (PíNUS SYLVéSTRIS L.) В НАСАЖДЕНИЯХ СТАВРОПОЛЬСКОГО ЛЕСНИЧЕСТВА САМАРСКОЙ ОБЛАСТИ | Леса России и хозяйство в них
+- new | 2018 | 10.1515/forj-2017-0031 | article | Impact of applied silvicultural systems on spatial pattern of hornbeam-oak forests | Central European Forestry Journal
+- new | 2018 | https://openalex.org/W2903623970 | dissertation | Enquête sur l’usage des plantes médicinales par les patientes atteintes de cancer du sein au niveau du service d’oncologie, CHU-Tlemcen | Dépôt Institutionnel de lUniversité de T
+- new | 2017 | 10.1007/s11676-017-0506-4 | article | Group planting of cherry (Prunus avium L.) fosters growth and tree quality is superior to conventional row planting in Germany | Journal of Forestry Research
+- new | 2017 | 10.22364/eeb.15.28 | article | Tree regeneration in noble broadleaved tree stands at their northern limit: implications for conservation management | Environmental and Experimental Biology
+- new | 2017 | https://openalex.org/W3158516570 | conference-paper | Urban ethnobotany study in Telsiai district, Lithuania | Lithuanian University of Health Sciences
+- new | 2017 | https://openalex.org/W2753221937 | dissertation | Evaluating Multitemporal Sentinel-2 data for Forest Mapping using Random Forest | DiVA (Stockholm University)
+- new | 2016 | https://openalex.org/W7135554446 | dissertation | Impact of adjacent trees to mensurational characteristics of yew | Digital Repository (National Repository 
+- new | 2016 | 10.1139/cjfr-2016-0265 | article | Lessons learned from oak cluster planting trials in central Europe | Canadian Journal of Forest Research
+- new | 2016 | 10.5287/bodleian:eqznwj7r9 | dataset | Merged abundance dataset from myForest and the Countryside Survey | Oxford University Research Archive (ORA)
+- new | 2015 | https://openalex.org/W2518866504 | dissertation | Uso de infusiones al 10% de hierba luisa cymbopogon citratus oreganón plectranthus amboinicus y tilo tilia cordata mill en el control de escherichia coli en pollos broilers | 
+- new | 2015 | 10.4129/ifm.2015.2.01 | article | Deer impact on silver fir artificial regeneration. First results of a cluster planting trial | L’Italia forestale e montana
+- new | 2014 | 10.1080/02827581.2014.980316 | article | Comparison of tree volume equations for small-leaved lime (Tilia cordataMill.) in the Czech Republic | Scandinavian Journal of Forest Research
+- new | 2013 | https://openalex.org/W3150257049 | dissertation | Vegetation dynamics and restoration trials in limestone quarries: the botticino case study (Brescia, Italy) | BOA (University of Milano-Bicocca)
+- new | 2013 | 10.1127/0340-269x/2013/0043-0511 | article | Tree species used for low-intensity production of charcoal and wood-tar in the 18th-century Białowieża Primeval Forest, Poland | Phytocoenologia
+- new | 2012 | https://openalex.org/W2460789404 | dissertation | Økologisk restaurering av kalklindeskog i forbindelse med bygging av tunnel gjennom Løkkeåsen : innledende fase før og etter oppstart av anleggsarbeider | NVA (Nasjonalt vitenarkiv)
+- new | 2012 | https://openalex.org/W3094092569 | dissertation | Etat des lieux de la consommation d'hypnotiques au sein d'une officine. Mise en place d'une démarche éducative pour des patients atteints d'insomnie chronique. | HAL
+- new | 2011 | 10.1111/j.1654-109x.2010.01114.x | article | Evaluating the effects of climate change on tree species abundance and distribution in the Italian peninsula | Applied Vegetation Science
+- new | 2011 | 10.1289/isee.2011.00904 | conference-abstract | ASSESSING LITTLELEAF LINDEN (TILIA CORDATA) AND NORWAY MAPLE (ACER PLATANOIDES) LEAVES AS MEDIA FOR MONITORING HEAVY METAL AIR POLLUTION IN WINDSOR, ONTARIO, CANADA | ISEE Conference Abstracts
+- new | 2010 | 10.21273/hortsci.45.12.1824 | article | Effect of Container Design on Plant Growth and Root Deformation of Littleleaf Linden and Field Elm | HortScience
+- new | 2008 | 10.1016/j.foreco.2008.03.044 | article | Effects of flooding on the recruitment, damage and mortality of riparian tree species: A field and simulation study on the Rhine floodplain | Forest Ecology and Management
+- new | 2007 | https://openalex.org/W2040876034 | article | Host tree preferences of hermit beetles [Osmoderma eremita Scop., Coleoptera: Scarabaeidae] in a network of rural avenues in Poland | Polish Journal of Ecology
+- new | 2007 | 10.48044/jauf.2007.045 | article | Does Imidacloprid Reduce Defoliation by Japanese Beetles on Linden for More Than One Growing Season? | Arboriculture & Urban Forestry
+- new | 2007 | 10.25675/3.020649 | article | Woody plant evaluation in Colorado | Digital Collections of Colorado (Colorad
+- new | 2007 | 10.1007/4-431-32185-3_2 | book-chapter | Species Richness of Eriophyid Mites on Finnish Trees and Shrubs | Springer eBooks
+- new | 2007 | 10.1016/b978-0-323-02998-8.50024-x | book-chapter | Veterinary Herbal Medicine: A Systems-Based Approach | Elsevier eBooks
+- new | 2006 | 10.21273/hortsci.41.4.1039d | article | (109) The Kentucky State University Pawpaw Regional Variety Trial: 1998–2005 Overview | HortScience
+- new | 2004 | 10.1023/b:vege.0000048095.29961.c5 | article | Vegetation structure and diversity of an ancient temperate deciduous forest in SW Denmark | Plant Ecology
+- new | 2003 | 10.1016/j.foreco.2003.10.027 | article | Herbivory by the pine weevil (Hylobius abietis L.) and short-snouted weevils (Strophosoma melanogrammum Forst. and Otiorhynchus scaber L.) during the conversion of a wind-thrown No | Forest Ecology and Management
+- new | 2002 | 10.1016/s0091-6749(02)81210-6 | article | Aeroallergens sensitisation in asthmatic patients from cova da beira, portugal | Journal of Allergy and Clinical Immunolo
+- new | 2002 | 10.51415/10321/1960 | dissertation | A homoeopathic drug proving of the fungus Pycnoporus sanguineus | DUT Open Scholar (Durban University of T
+- new | 1996 | 10.48044/jauf.1996.010 | article | The Use of Volunteer Initiatives in Conducting Urban Forest Resource Inventories | Arboriculture & Urban Forestry
+- new | 1995 | 10.21273/hortsci.30.4.799 | article | Root Penetration in Heavily Compacted Soil Systems | HortScience
+- new | 1993 | 10.21273/hortsci.28.5.540c | article | 622 (PS 3) STUDY ON THE PRODUCTION OF TREES GROWN IN CONTAINERS | HortScience
+- new | 1993 | https://openalex.org/W3094086697 | dissertation | The Relationship Between Street Tree Growth and Projected Pruning and Waste Wood Management Costs | Minds at UW (University of Wisconsin)
+- new | 1968 | 10.1093/jee/61.3.778 | article | Trunk-Implanted Systemics for Control of Foliage Insects on Shade Trees in California | Journal of Economic Entomology
+- new | 1960 | https://openalex.org/W1536735651 | article | Underplanting trials with Tilia cordata, Beech and Hornbeam at various spacings under pole-sized Quercus robur. | Forstarchiv
+
+## trachyspermum-ammi (Trachyspermum ammi) - name clause: "Trachyspermum ammi"[tiab] OR "Trachyspermum copticum"[tiab] OR "Carum copticum"[tiab] OR "Ammi copticum"[tiab] OR "ajwain"[tiab] OR "ajowan"[tiab]
+
+### PubMed HT - 29 hits, 29 not already listed above, 25 new
+- new | 2026 | 41963782 |  | Intercropping ajowan (Trachyspermum ammi L.) and Securigera (Securigera securidaca L.) enhances soil quality, biodiversity, and land use efficiency under integrated phosphorus mana | BMC Plant Biol
+- new | 2026 | 42865382 | Systematic Review | Topical herbal medicine as treatment for chemotherapy-induced peripheral neuropathy: a systematic review of randomized controlled trials. | Front Oncol
+- new | 2026 | 42318567 | Clinical Trial | Antibacterial effectiveness of novel polyherbal gel, chlorhexidine gluconate, and calcium hydroxide as intracanal medicaments in infected root canals using real-time PCR: a randomi | Front Dent Med
+- new | 2026 | 41815945 |  | Evaluation of the antibacterial effects of four essential oils on antibiotic-resistant bacteria isolated from ventilator-dependent patients. | GMS Hyg Infect Control
+- new | 2025 | 41278183 |  | Study on the Impact of Herbal Shampoo with Gharaghorot, Vinegar, and Ajwain against Head Lice. | J Arthropod Borne Dis
+- new | 2025 | 39880641 |  | Medicinal Plants Exhibited Promising Potential to Inhibit Biofilm Formation by Catheter-Associated Bacteria in UTI Patients from Lahore, Pakistan. | J Oleo Sci
+- HELD REF-3801 | 2025 | 40989143 |  | Effectiveness of topical ajwain oil in reducing pain during local anaesthesia administration in paediatric dental patients: A randomized controlled trial. | J Oral Biol Craniofac Res
+- new | 2024 | 38794141 | Scoping Review | The Therapeutic Potential of Essential Oils in Managing Inflammatory Skin Conditions: A Scoping Review. | Pharmaceuticals (Basel)
+- new | 2024 | 39055999 |  | Clinical and microbial evaluation of mouthwash containing Achyranthes aspera and Trachyspermum ammi: A randomized controlled non-inferiority trial. | J Oral Biol Craniofac Res
+- new | 2024 | 39610502 |  | Effectiveness of acupuncture and a cumin-based herbal formula on anthropometric indices of overweight patients: a randomized double-blind placebo-controlled clinical trial. | J Diabetes Metab Disord
+- new | 2024 | 39086868 |  | Investigation the effect of a herbal composition based on blackseed on patients with primary hypothyroidism: A randomized controlled trial. | Avicenna J Phytomed
+- new | 2024 | 39683147 |  | The Application of Stress Modifiers as an Eco-Friendly Approach to Alleviate the Water Scarcity in Ajwain (Carum copticum L.) Plants. | Plants (Basel)
+- HELD REF-3802 | 2024 | 38633679 |  | Exploring the Effectiveness of Ajwain Cream in Treating Taxane-induced Peripheral Neuropathy in Cancer Patients: A Pilot, Randomised and Double-blind Clinical Trial. | Indian J Palliat Care
+- new | 2023 | 38116546 |  | Effects of Komouni Formulation (Herbal Product of Persian Medicine) With a Low-Calorie Diet on Cardiometabolic Risk Factors in Overweight and Obese Women: A Triple-Blinded Randomiz | Iran J Pharm Res
+- new | 2023 | 36716715 | Randomized Controlled Trial/Retracted Publication | Efficacy and Safety of a Persian Medicine Formula on Functional Dyspepsia Symptoms: A Randomized Double-Blind Active-Control Clinical Trial. | Complement Med Res
+- new | 2022 | 36120261 | Review | The Effectiveness of Herbal Versus Non-Herbal Mouthwash for Periodontal Health: A Literature Review. | Cureus
+- new | 2022 | 34969608 | Randomized Controlled Trial | Clinical evaluation of the effect of Zataria multiflora Boiss and Trachyspermum copticum (L.) on the patients with irritable bowel syndrome. | Explore (NY)
+- new | 2020 | 32565786 |  | Efficacy and Safety of a Novel Herbal Medicine in the Treatment of Irritable Bowel Syndrome: A Randomized Double-Blinded Clinical Trial. | Gastroenterol Res Pract
+- new | 2020 | 33273914 |  | Comparison of a Novel Herbal Medicine and Omeprazole in the Treatment of Functional Dyspepsia: A Randomized Double-Blinded Clinical Trial. | Gastroenterol Res Pract
+- new | 2019 | 31201146 | Randomized Controlled Trial | The efficacy of a Persian herbal formulation on functional bloating: A double-blind randomized controlled trial. | J Integr Med
+- new | 2018 | 30034656 |  | Comparing the efficacy of therapeutic packages in Persian Medicine with Classical Medicine in overweight patients: a randomized clinical trial. | Electron Physician
+- new | 2016 | 28476713 |  | Efficacy of differently applied tyrosine and tryptophan for modulation of phenolic metabolism in Trachyspermum ammi (L.) sprague seedlings. | Pak J Pharm Sci
+- HELD REF-1920 | 2016 | 27166709 | Randomized Controlled Trial | Trachyspermum ammi 10 % topical cream versus placebo on neuropathic pain, a randomized, double-blind, placebo-controlled trial. | Neurol Sci
+- new | 2014 | 25204048 | Research Support, Non-U.S. Gov't | Response of Ajowan to water stress induced by polyethylene glycol (PEG) 6000 during seed germination and seedling growth. | J Environ Biol
+- new | 2011 | 22368358 |  | Comparison of the effectiveness of a commercially available herbal mouthrinse with chlorhexidine gluconate at the clinical and patient level. | J Indian Soc Periodontol
+- HELD REF-3803 | 2007 | 17374344 |  | Bronchodilatory effect of Carum copticum in airways of asthmatic patients. | Therapie
+- new | 2003 | 14653510 | Comparative Study | Development, acceptability and nutrient composition of traditional supplementary foods consumed by lactating women in India. | Nutr Health
+- new | 2001 | 11746845 | Clinical Trial/Multicenter Study | Evaluation of Ophthacare eye drops--a herbal formulation in the management of various ophthalmic disorders. | Phytother Res
+- new | 1988 | 12316746 |  | Nutritional composition of traditional supplementary foods consumed by lactating women. | Indian J Nutr Diet
+
+### PubMed SR - 6 hits, 4 not already listed above, 4 new
+- new | 2024 | 38473052 | Review | A Polyherbal Mixture with Nutraceutical Properties for Ruminants: A Meta-Analysis and Review of BioCholine Powder. | Animals (Basel)
+- new | 2024 | 39110055 | Systematic Review | Medicinal Plants Cultivated in Egypt with Antiviral Potential: A Systematic Review. | Altern Ther Health Med
+- new | 2024 | 39306065 | Systematic Review | Heavy metals in spices and herbs from worldwide markets: A systematic review and health risk assessment. | Environ Pollut
+- new | 2019 | 30932202 | Systematic Review | Therapeutic potential of medicinal plants for the management of urinary tract infection: A systematic review. | Clin Exp Pharmacol Physiol
+
+### PubMed SAFE - 45 hits, 36 not already listed above, 36 new
+- new | 2026 | 42081074 |  | Pharmacological and mechanistic assessment of Trachyspermum ammi hydrosol: antimicrobial and anti-biofilm efficacy against Staphylococcus aureus and Listeria monocytogenes. | Folia Microbiol (Praha)
+- new | 2026 | 41558263 |  | Systematic investigation of aflatoxigenic Aspergillus flavus inhibition: Integrating essential oils-based formulation with mathematical modeling and transcriptomic analysis. | Int J Food Microbiol
+- new | 2025 | 40873461 |  | Bioactive compounds from plant sources: profiling and anti-blight efficacy against phytopathogens. | 3 Biotech
+- new | 2025 | 40510228 |  | Evaluation of Antibacterial and Cytotoxic Potency of Polyherbal Gel Formulation Containing Achyranthes Aspera and Trachyspermum Ammi as Intracanal Medicament: An in vitro Study. | J Dent (Shiraz)
+- new | 2025 | 40595254 |  | Improving food packaging safety through cold plasma-treated edible films with Carum copticum extracts. | Sci Rep
+- new | 2024 | 39689077 | Retracted Publication | Structure-based virtual screening of Trachyspermum ammi metabolites targeting acetylcholinesterase for Alzheimer's disease treatment. | PLoS One
+- new | 2024 | 39427482 |  | Antibacterial and cytotoxicity properties of a polyherbal mouthwash containing Achyranthes aspera and Trachyspermum ammi against selected periodontal pathogens. | J Ayurveda Integr Med
+- new | 2023 | 35792130 | Review/Research Support, Non-U.S. Gov't | Carvacrol as a Prospective Regulator of Cancer Targets/Signalling Pathways. | Curr Mol Pharmacol
+- new | 2023 | 37159686 | Review | A comprehensive review on clinically proven natural products in the management of nerve pain, with mechanistic insights. | Heliyon
+- new | 2023 | 37754703 |  | Acaricidal Toxicity of Four Essential Oils, Their Predominant Constituents, Their Mixtures against Varroa Mite, and Their Selectivity to Honey Bees (Apis cerana and A. mellifera). | Insects
+- new | 2022 | 35595904 |  | Ultrasound-assisted nanoemulsion of Trachyspermum ammi essential oil and its constituent thymol on toxicity and biochemical aspect of Aedes aegypti. | Environ Sci Pollut Res Int
+- new | 2022 | 34191208 |  | Combination effect of red light irradiation and Traychspermum ammi essential oil on colorectal cancer cells (SW480). | Lasers Med Sci
+- new | 2022 | 34997337 |  | Effects of four herbs as a dietary on properties of egg and immune response against Newcastle and avian influenza vaccine in Japanese laying quail. | Trop Anim Health Prod
+- new | 2022 | 36197601 |  | Ion contents, physiological characteristics and growth of Carum copticum as influenced by salinity and alkalinity stresses. | Biol Futur
+- new | 2021 | 34323770 |  | Intercrop mulch affects soil biology and microbial diversity in rainfed transgenic Bt cotton hybrids. | Sci Total Environ
+- new | 2021 | 34708419 |  | Ajwain oil attenuates allergic response of ovalbumin-induced allergic rhinitis via alteration of inflammatory, oxidative stress, and Th1/Th2 responses. | J Food Biochem
+- new | 2021 | 33864211 |  | Evaluation of the acute toxicity of Thymus linearis ethanol extract and its effect on the hemato-biochemical and behavioural response of the Golden mahseer, Tor putitora (Hamilton, | Environ Sci Pollut Res Int
+- new | 2021 | 32957888 |  | Acute and Sub-Acute Toxicity Studies and Pharmacodynamic Studies of Standardized Extract of Trachyspermum ammi (L.) Sprague (Fruits) Against Chemically Induced Inflammation in Rats | Curr Drug Discov Technol
+- new | 2021 | 34834740 |  | Apiaceae Essential Oils: Boosters of Terbinafine Activity against Dermatophytes and Potent Anti-Inflammatory Effectors. | Plants (Basel)
+- new | 2020 | 32547009 |  | Toxicological and Anti-Rheumatic Potential of Trachyspermum ammi Derived Biogenic Selenium Nanoparticles in Arthritic Balb/c Mice. | Int J Nanomedicine
+- new | 2020 | 32184646 |  | The Effect of Aqueous Extract of Trachyspermum ammi Seeds and Ibuprofen on Inflammatory Gene Expression in the Cartilage Tissue of Rats with Collagen-Induced Arthritis. | J Inflamm Res
+- new | 2020 | 32447114 |  | Toxicity and physiological effects of ajwain (Carum copticum, Apiaceae) essential oil and its major constituents against Tuta absoluta (Meyrick) (Lepidoptera: Gelechiidae). | Chemosphere
+- new | 2020 | 32526909 |  | Insecticidal Activity of Plant Powders against the Parasitoid, Pteromalus venustus, and Its Host, the Alfalfa Leafcutting Bee. | Insects
+- new | 2020 | 31657682 |  | The Chemical Composition and Anti-mycobacterial Activities of Trachyspermum copticum and Pelargonium graveolens Essential Oils. | Recent Pat Antiinfect Drug Discov
+- new | 2018 | 30194320 |  | Comparative transcriptome analysis to identify putative genes involved in thymol biosynthesis pathway in medicinal plant Trachyspermum ammi L. | Sci Rep
+- new | 2016 | 27064492 |  | Structural Elucidation and Toxicity Assessment of Degraded Products of Aflatoxin B1 and B2 by Aqueous Extracts of Trachyspermum ammi. | Front Microbiol
+- new | 2015 | 26381237 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Potent Chemopreventive/Antioxidant Activity Detected in Common Spices of the Apiaceae Family. | Nutr Cancer
+- new | 2015 | 25818661 | Research Support, Non-U.S. Gov't/Review | A Review Study on the Effect of Iranian Herbal Medicines on Opioid Withdrawal Syndrome. | J Evid Based Complementary Altern Med
+- new | 2012 | 22536188 |  | Evaluation of 15 Local Plant Species as Larvicidal Agents Against an Indian Strain of Dengue Fever Mosquito, Aedes aegypti L. (Diptera: Culicidae). | Front Physiol
+- new | 2012 | 22620984 |  | Larvicidal activity of ajowan ( Trachyspermum ammi ) and Peru balsam ( Myroxylon pereira ) oils and blends of their constituents against mosquito, Aedes aegypti , acute toxicity on | J Agric Food Chem
+- new | 2012 | 22245070 |  | In vitro lethal effect of ajowan (Trachyspermum ammi L.) essential oil on hydatid cyst protoscoleces. | Vet Parasitol
+- new | 2012 | 21515038 | Research Support, Non-U.S. Gov't | Role of Carum copticum seeds in modulating chromium-induced toxicity on human bronchial epithelial cells and human peripheral blood lymphocytes. | Exp Toxicol Pathol
+- new | 2012 | 22875395 | Research Support, Non-U.S. Gov't | Anti-leishmanial and toxicity activities of some selected Iranian medicinal plants. | Parasitol Res
+- new | 2010 | 20043262 | Research Support, Non-U.S. Gov't | Chemomodulatory effect of Trachyspermum ammi on murine skin and forestomach papillomagenesis. | Nutr Cancer
+- new | 2008 | 18270466 | Comparative Study | Fumigant toxicity of essential oils from some common spices against pulse beetle, Callosobruchus chinensis (Coleoptera: Bruchidae). | J Oleo Sci
+- new | 2008 | 18190993 | Research Support, Non-U.S. Gov't | Antimycotoxigenic characteristics of Rosmarinus officinalis and Trachyspermum copticum L. essential oils. | Int J Food Microbiol
+
+### PubMed OBS - 1 hits, 1 not already listed above, 1 new
+- new | 2010 | 21381554 |  | Trend of complementary therapies in paediatric age group. | J Pak Med Assoc
+
+### PubMed REV - 21 hits, 15 not already listed above, 14 new
+- new | 2026 | 41547697 | Review | Biomedical and industrial applications of Trachyspermum ammi-derived nanoparticles: a comprehensive review. | Discov Nano
+- new | 2025 | 40809176 | Review | Herbal medicine approach to relieving dyspnea: A narrative review of efficacy and mechanisms. | Iran J Basic Med Sci
+- new | 2023 | 37701635 | Review | A comprehensive review on genomic resources in medicinally and industrially important major spices for future breeding programs: Status, utility and challenges. | Curr Res Food Sci
+- new | 2022 | 36014186 | Review | Chitosan Nanoparticle Encapsulation of Antibacterial Essential Oils. | Micromachines (Basel)
+- new | 2021 | 34926691 | Review | Antiviral Potential of Selected Medicinal Herbs and Their Isolated Natural Products. | Biomed Res Int
+- new | 2021 | 33882591 | Review | Proposals for Antimicrobial Testing Guidelines Applied on Ajowan and Spanish Lavender Essential Oils. | Planta Med
+- new | 2021 | 33023434 | Review | Efficacy of Six Plants of Apiaceae Family for Body Weight Management: A Review from the Perspective of Modern and Traditional Persian Medicine. | Curr Drug Discov Technol
+- new | 2021 | 34222532 | Review | Treatment of opium addiction in persian medicine: A review study. | J Educ Health Promot
+- new | 2018 | 30065392 | Review | Antioxidant properties and anti-quorum sensing potential of Carum copticum essential oil and phenolics against Chromobacterium violaceum. | J Food Sci Technol
+- new | 2017 | 26682768 | Review | Listeriosis Phytotherapy: A Review Study on the Effectiveness of Iranian Medicinal Plants in Treatment of Listeriosis. | J Evid Based Complementary Altern Med
+- new | 2014 | 24991093 | Review | Revisiting "Vegetables" to combat modern epidemic of imbalanced glucose homeostasis. | Pharmacogn Mag
+- HELD REF-0031 | 2014 | 25089273 | Review | Carum copticum L.: a herbal medicine with various pharmacological effects. | Biomed Res Int
+- new | 2014 | 25044318 | Review | Antiinflammatory, antioxidant, and immunological effects of Carum copticum L. and some of its constituents. | Phytother Res
+- new | 2013 | 24799849 | Review | Evaluation of Zataria MultiFlora Boiss and Carum copticum antibacterial activity on IMP-type metallo-beta-lactamase-producing Pseudomonas aeruginosa. | Ann Burns Fire Disasters
+- new | 2012 | 22030309 | Review | Food components with anticaries activity. | Curr Opin Biotechnol
+
+### ClinicalTrials.gov - 0 registered studies
+
+### OpenAlex no-PMID trial-worded - 1124 hits, 72 without PMID, 72 new
+- new | 2026 | 10.17485/ijst/v19i8.1904 | article | Cardiac Autonomic Effects of Ajwain (Trachyspermum ammi) in Hypertension: A Randomized Controlled Study | Indian Journal of Science and Technology
+- new | 2026 | 10.64388/irev10i1-1719465 | article | Formulation and Evaluation of Trachyspermum Ammi Oil Roll-On for Migraine Relife | Iconic Research and Engineering Journals
+- new | 2026 | 10.33545/26174693.2026.v10.i9d.9929 | article | Annotation and seasonal incidence of insect pests on Ajwain (Trachyspermum ammi L.) | International Journal of Advanced Bioche
+- new | 2026 | 10.5281/zenodo.18801465 | article | PHARMACOLOGICAL AND INDUSTRIAL POTENTIAL OF CAROM LEAVES (TRACHYSPERMUM AMMI): A COMPREHENSIVE REVIEW | Zenodo (CERN European Organization for N
+- new | 2026 | 10.62226/ijarst20262753 | article | Effect of Integrated Nutrient Management Practices on Growth, Yield of Trachyspermum ammi (Ajwain) | International Journal of Advanced Resear
+- new | 2026 | 10.25258/ijddt.16.55s.37 | article | Trachyspermum ammi and Vitamin C in Inflammatory Signaling: Mechanistic Basis and Rationale for Combination Approaches | International Journal of Drug Delivery T
+- new | 2026 | 10.66856/ijees.2026.8.4.8110 | article | Effect of seed priming with organics and inorganics on seed quality in ajwain (Trachyspermum ammi L.) | International Journal of Ecology and Env
+- new | 2026 | 10.22186/jyi.29.8.1.1 | report | Investigating the Neuroprotective Effects of Trachyspermum Ammi on Parkinson's Disease via the Gut-Brain Axis | 
+- new | 2025 | 10.9775/kvfd.2025.33594 | article | Anticoccidial Effects of Trachyspermum ammi Essential Oil Against Caecal Coccidiosis in Broiler Chickens | Kafkas Universitesi Veteriner Fakultesi 
+- new | 2025 | 10.2174/0126668629357338250113095001 | article | Emerging Traditional and Pharmacological Health Benefits of Trachyspermum ammi (Ajwain): Future Aspects | Current Functional Foods
+- new | 2025 | 10.56093/sr.v53i1.8 | article | Impact of Temperature Regimes on Germination and Seed Quality Attributes in Ajwain (Trachyspermum ammi L.) | Seed Research
+- new | 2025 | 10.22442/jlumhs.2024.01178 | article | Unlocking the Nootropic Effect of Trachyspermum ammi Seeds against Scopolamine-induced Memory Deficits in Rodents | Journal of Liaquat University of Medical
+- new | 2024 | 10.5812/jjnpp-148163 | article | The Efficacy of a Traditional Herbal Medicine Compound for Functional Dyspepsia: A Randomized, Double-Blind, Placebo-Controlled Trial | Jundishapur Journal of Natural Pharmaceu
+- new | 2024 | 10.31579/2639-4162/123 | article | Medical Constituents of Ajwain (Trachyspermum ammi) for Human Benefits | General medicine and Clinical Practice
+- new | 2024 | 10.1002/fsh3.12043 | article | Unlocking the food treasures: Trachyspermum ammi–A comprehensive exploration from field to pharmacology | Food Safety and Health
+- new | 2024 | 10.36348/merjbs.2024.v04i01.001 | article | Medical Constituents of Ajwain (Trachyspermum ammi) for Human Benefits | Middle East Research Journal of Biologic
+- new | 2024 | 10.9734/ijpss/2024/v36i14324 | article | Effect of Seed Priming Treatments on Germination, Growth and Yield of Ajwain (Trachyspermum ammi L.) | International Journal of Plant & Soil Sc
+- new | 2024 | 10.56093/ijss.v12i1.5 | article | Bio-priming : a precision approach to augment seed emergence and yield in Ajwain (Trachyspermum ammi) | International Journal of Seed Spices
+- new | 2024 | 10.1080/23311932.2024.2322603 | article | Evaluation of Ethiopian White Cumin (Trachyspermum ammi L.) accessions for agronomic and quality traits in the Central Highlands of Ethiopia | Cogent Food & Agriculture
+- new | 2024 | 10.56093/ijss.v92i1.10 | article | Effect of date of sowing and crop geometry on growth, yield and quality of ajwain (Trachyspermum ammi L.) | International Journal of Seed Spices
+- new | 2024 | 10.35629/4494-090611541166 | article | [Anorectal Disease Reversal Therapy in Patients Suffering From Piles, Fistula, and Fissure with Known History of Chronic Constipation] | International Journal of Pharmaceutical 
+- new | 2023 | 10.18502/tim.v8i2.13078 | article | A Comparison of the Effect of Ajwain (Trachyspermum ammi (L.) Sprague) and Mefenamic Acid for Alleviating the Symptoms of Primary Dysmenorrhea: An Open-Label Randomized Controlled  | Traditional and Integrative Medicine
+- new | 2023 | 10.6084/m9.figshare.21975890 | supplementary-materials | Supplementary Material for: Efficacy and Safety of a Persian Medicine Formula on Functional Dyspepsia Symptoms: A Randomized Double-blind Active-control Clinical Trial | Figshare
+- new | 2023 | 10.1016/j.hermed.2023.100818 | article | Effect of Trachyspermum ammi Syrup on the Prevention of Ventilator-Associated Pneumonia | Journal of Herbal Medicine
+- new | 2023 | 10.22271/tpi.2023.v12.i4e.19640 | article | Diversity analysis in ajwain (Trachyspermum ammi L.) | The Pharma Innovation
+- new | 2023 | 10.52711/0975-4385.2023.00050 | article | Overview of Trachyspermum ammi and its Medicinal applications | Research Journal of Pharmacognosy and Ph
+- new | 2023 | 10.4103/jrum.jrum_3_26 | article | Clinical efficacy of Ravghan-i-Ikseer in the amelioration of wajaʿ al-Asnān (toothache): A prospective clinical trial | Journal of Research in Unani Medicine
+- new | 2023 | 10.20546/ijcmas.2023.1203.028 | article | Selection Indices Studies in Ajwain (Trachyspermum ammi L. Sprague) | International Journal of Current Microbi
+- new | 2023 | 10.22270/jddt.v13i9.6210 | article | A double-blind, placebo-controlled, randomized clinical trial to evaluate the efficacy and safety of Virulina® along with standard treatment as per hospital protocol for the treatm | Journal of Drug Delivery and Therapeutic
+- new | 2023 | 10.25081/josac.2023.v32.i2.8874 | article | Ajwain (Trachyspermum ammi L. Sprague) based intercropping for higher system productivity of semiarid tropics of Northern Karnataka | Journal of Spices and Aromatic Crops
+- new | 2023 | 10.23910/1.2023.3310a | article | Weed Management in Ajwain (Trachyspermum ammi L.) at Farmer’s Fields in South East Rajasthan | International Journal of Bio-resource an
+- new | 2022 | 10.31080/asgis.2022.05.0501 | article | Evaluation of the Safety and Efficacy of Herbal Formulation on Gastrointestinal Health - A Randomized, Double-Blind, Placebo-Controlled Study | Acta Scientific Gastrointestinal Disorde
+- new | 2022 | 10.18805/ajdfr.dr-1866 | article | Effect of Dietary Inclusion of Trachyspermum ammi on Growth Performance and Carcass Characteristics of Broiler Chickens | Asian Journal of Dairy and Food Research
+- new | 2021 | 10.5812/hepatmon.110488 | article | Evaluating the Efficacy of Carum Copticum Seeds on the Treatment of Patients with Nonalcoholic Fatty Liver Disease: A Multi-Center, Randomized, Triple–Blind, Placebo-Controlled Cli | Hepatitis Monthly
+- new | 2021 | 10.22037/ijps.v17.40273 | article | The Clinical Efficacy of Tiban Syrup as Adjuvant Treatment in Patients with COVID-19: A Randomized, Double-Blind Clinical Trial: The clinical efficacy of Tiban syrup on COVID-19 | Iranian journal of pharmaceutical scienc
+- new | 2021 | 10.11648/j.pst.20210501.11 | article | An Overview on Ajwain (Trachyspermum ammi) Pharmacological Effects: Current and Conventional | Pharmaceutical Science and Technology
+- new | 2021 | 10.1016/j.jksus.2021.101747 | article | Terpinen-4-ol from Trachyspermum ammi is a potential and safer candidate molecule for fungicide development against Alternaria solani | Journal of King Saud University - Scienc
+- new | 2021 | 10.5958/0975-6892.2021.00074.5 | article | Influence of organics on productivity and economics of ajwain (Trachyspermum ammi) cultivation under Melia dubia based agroforestry system | Medicinal Plants - International Journal
+- new | 2020 | 10.46624/ajphr.2020.v8.i9.005 | article | Management of Obesity through Luk Maghsul,Ajwain Desi and Zeera Siyah: A Randomized Trial | American Journal Of Pharmacy And Health 
+- new | 2020 | https://openalex.org/W3198261420 | article | Comparing the Efficacy of Cumin Sofouf With Mebeverine on Irritable Bowel Syndrome Severity and Quality of Life: A Double-blind Randomized Clinical Trial | Crescent Journal of Medical and Biologic
+- new | 2020 | 10.7176/fsqm/97-06 | article | Stability Analysis of Seed Yield of Ethiopian Caraway (Trachyspermum ammi L. Sprague ex Turrill) Genotypes in Multi-Environment Trials | Food science and quality management
+- new | 2020 | 10.1007/978-3-030-16807-0_187 | book-chapter | Trachyspermum ammi (L.) Sprague (Apiaceae/Umbelliferae) | Springer eBooks
+- new | 2020 | https://openalex.org/W3112400127 | article | Broad-spectrum antimicrobials from the essential oil of Trachyspermum ammi | Ethiopian journal of public health and n
+- new | 2019 | 10.5812/ircmj.91024 | article | Effect of an Herbal Product on the Serum Level of Liver Enzymes in Patients with Non-Alcoholic Fatty Liver Disease: A Randomized, Double-Blinded, Placebo-Controlled Trial | Iranian Red Crescent Medical Journal
+- new | 2019 | 10.22317/jcms.v5i2.569 | article | The efficacy of traditional formulation on quality of life and fatigue in multiple sclerosis patients: a randomized double-blind placebo-control clinical trial | Journal of Contemporary Medical Sciences
+- new | 2019 | https://openalex.org/W3133506922 | article | The effect of Trachyspermum ammi on functional dyspepsia, severity liver steatosis and liver enzymes in patients with nonalcoholic fatty liver disease: A double blind randomized cl | مجله طب سنتی اسلام و ایران
+- new | 2019 | 10.15520/jmrhs.v2i7.68 | article | Placebo controlled research on herbs for prevention of coronary artery disease | Journal of Medical Research and Health S
+- new | 2019 | 10.17660/actahortic.2019.1241.24 | conference-paper | Genetic analysis of ajowan (Trachyspermum ammi L.) | Acta Horticulturae
+- new | 2019 | 10.56093/ijans.v89i4.89144 | article | Effect of supplementing total mixed ration with ajwain (Trachyspermum ammi) oil on the performance of buffalo calves | The Indian Journal of Animal Sciences
+- new | 2018 | https://openalex.org/W2792000790 | article | Complete Heart Block in a Patient Taking Trachyspermum ammi and Zingiber officinale | Journal of Pharmaceutical Care
+- new | 2018 | 10.5219/953 | article | The effect of explant, BAP and 2,4-D on callus induction of Trachyspermum ammi | Potravinarstvo Slovak Journal of Food Sc
+- new | 2018 | 10.20546/ijcmas.2018.705.370 | article | Effect of Supplementation of Ajwain (Trachyspermum ammi L.) on the Growth of Pratapdhan Chicken | International Journal of Current Microbi
+- new | 2018 | 10.18782/2320-7051.7247 | article | Effect of Ajwain (Trachyspermum ammi) Supplementation on Production Indices, Cost of Production and Mortality Pattern of Broiler Chicken | International Journal of Pure & Applied 
+- new | 2017 | 10.18782/2320-7051.5640 | article | Weed Management in Ajwain (Trachyspermum ammi) | International Journal of Pure & Applied 
+- new | 2017 | 10.5958/0974-8180.2017.00001.0 | article | Effect of Ajwain (Trachyspermum ammi) supplementation on morphometry of intestine of broiler chicken | Indian Journal of Poultry Science
+- new | 2017 | 10.20546/ijcmas.2017.612.047 | article | Effect of Nitrogen and Plant Growth Regulators on Growth and Yield of Ajwain (Trachyspermum ammi L. Sprague) | International Journal of Current Microbi
+- new | 2017 | 10.31254/phyto.2017.6203 | article | Anti cancer activity of Trachyspermum ammi against MCF-7 cell lines mediates by p53 and Bcl-2 mRNA levels | The Journal of Phytopharmacology
+- new | 2017 | https://openalex.org/W3088876749 | article | Effect of nitrogen and plant growth regulators on yield and economics of ajwain (Trachyspermum ammi L. sprague) | International Journal of Chemical Studie
+- new | 2015 | https://openalex.org/W1498692921 | article | Weed management in ajwain ( Trachyspermum ammi L.) | Journal of Spices and Aromatic Crops
+- new | 2015 | https://openalex.org/W2188866518 | article | Ethnobotany and Research Trends in Trachyspermum ammi L. (Ajowan); A Popular Folklore Remedy | 
+- new | 2015 | https://openalex.org/W2537758336 | article | Arginine induced photosynthetic adaptability of ajwain (Trachyspermum ammi) under osmotic stress | 
+- new | 2014 | 10.12692/ijb/5.9.372-378 | article | Evaluation of efficacy of carum copticum seeds on gaseous symptoms in patients with abdominal bloating, a randomized clinical trial | International Journal of Biosciences (IJ
+- new | 2014 | https://openalex.org/W2227240759 | article | Antimicrobial activity of Trachyspermum ammi essential oil against human bacterial | International Journal of Advanced Biolog
+- new | 2013 | 10.18311/jnr/2014/96 | article | An Overview on Ajwain (Trachyspermum ammi) Pharmacological Effects; Modern and Traditional | Journal of Natural Remedies
+- new | 2013 | https://openalex.org/W2285400900 | article | Chemical Composition and Anti-candida Activity of Trachyspermum ammi Essential Oil on Azoles Resistant Candida albicans Isolates from Oral Cavity of HIV+ Patients | DOAJ (DOAJ: Directory of Open Access Jou
+- new | 2013 | https://openalex.org/W2182837912 | article | Effect of foliar application of plant growth regulators on growth, yield and essential oil components of Ajwain (Trachyspermum ammi L.) | 
+- new | 2013 | https://openalex.org/W2173739766 | article | Antibacterial activity of essential oils from Thymus vulgaris, Trachyspermum ammi and Mentha aquatica against Erwinia carotovora in vitro | Journal of Herbal Drugs: International J
+- new | 2013 | https://openalex.org/W2303105554 | article | Effect of Cattle Manure Application, Phosphate Solubilizing Bacteria and Different Phosphrous Levels on Yield and Essence Components of Trachyspermum ammi L. | 
+- new | 2011 | https://openalex.org/W2600664622 | article | The effect of different irrigation intervals and mineral nutrition on seed yieldof Ajowan (Trachyspermum Ammi) | Annals of biological research
+- new | 2005 | https://openalex.org/W3096681453 | article | A PROSPECTIVE OPEN LABEL RANDOMIZED CLINICAL STUDY OF LUK MUGHSUL (TACHARDIA LACCCA), AJWAIN DESI (TRACHYSPERMUM AMMI) & ZEERA SIYAH (CARUM CARVI) IN THE CASES OF SAMANE MUFRIT (OB | World Journal of Advance Healthcare Rese
+- new | 2001 | 10.59797/ija.v65i3.2977 | article | Plant population is crucial to yield enhancement of white cumin (Trachyspermum ammi) in northwestern Ethiopia | Indian Journal of Agronomy
+- new | 1980 | 10.1007/bf02858635 | article | Fungitoxic activity of some essential oils | Economic Botany
+
+## trametes-versicolor (Trametes versicolor) - name clause: "Trametes versicolor"[tiab] OR "Coriolus versicolor"[tiab] OR "turkey tail"[tiab] OR "polysaccharide-K"[tiab] OR "polysaccharide K"[tiab] OR "Krestin"[tiab] OR "polysaccharopeptide"[tiab] OR "yun zhi"[tiab] OR "PSK"[ti]
+
+### PubMed HT - 145 hits, 145 not already listed above, 141 new
+- new | 2026 | 41797457 | Review | Clinical evidence on a Coriolus versicolor-based vaginal gel for HPV-related cervical disease: a narrative review. | Chin Clin Oncol
+- new | 2026 | 41507892 | Scoping Review | Effect of coriolus versicolor-based vaginal gel on clearance of human papillomavirus and cervical dysplasia - a scoping review. | BMC Womens Health
+- new | 2026 | 42512825 | Consensus Statement/Systematic Review | Rapid Systematic Review-Informed Multidisciplinary Expert Consensus on the Management of HPV-Positive Women with Low-Grade Cervical Lesions and the Role of a Coriolus versicolor-Ba | Medicina (Kaunas)
+- new | 2026 | 42185782 | Observational Study | Genomic and phenotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from patients and trolleys and their potential connections in an intensive care uni | BMC Microbiol
+- new | 2026 | 42187868 |  | High-Risk Human Papillomavirus Clearance with a Coriolus versicolor-Based Vaginal Gel. | Diseases
+- new | 2026 | 42677467 | Practice Guideline/Consensus Statement | FIGO/IGCS statement on the efficacy of topical treatments for high-risk human papillomavirus in preventing CIN 3+ lesions. | Int J Gynaecol Obstet
+- new | 2026 | 41620671 | Randomized Controlled Trial | Polypore mushroom mycelia as an adjunct to COVID-19 vaccination: a randomized clinical trial. | BMC Immunol
+- new | 2026 | 41883943 |  | Changes of Swede Score in Low-Grade Cervical Precancerous Lesions After Administration of Coriolus versicolor Vaginal Gel: A Prospective Single-Arm Pilot Study in Indonesia. | Int J Womens Health
+- new | 2026 | 42680632 | Review | FIGO/IGCS Statement on the efficacy of topical treatments for high-risk human papillomavirus in preventing CIN 3+ lesions. | Int J Gynecol Cancer
+- new | 2026 | 42738285 |  | Clinical Outcomes of a Multi-Ingredient Coriolus versicolor-Based Vaginal Gel in Greek Women with Low-Grade Cervical Lesions: The PAPILOBS-GR Real-Life Prospective Study. | Cancers (Basel)
+- new | 2025 | 41150756 | Review | Exploring the Anticancer Potential of Coriolus versicolor in Breast Cancer: A Review. | Curr Issues Mol Biol
+- new | 2025 | 39778884 | Observational Study | Clinical Benefit of a Conservative Treatment for High-Risk Human Papillomavirus Lesions in Patients with HIV. | AIDS Res Hum Retroviruses
+- new | 2024 | 38307591 | Clinical Trial, Phase II/Randomized Controlled Trial | Adjuvant Chemotherapy With UFT/LV Versus UFT/LV Plus PSK in Stage II/III Colorectal Cancer. | Anticancer Res
+- new | 2024 | 38697129 | Scoping Review | A Scoping Review of Complementary and Alternative Medicine for Human Papillomavirus Infections and Cervical Dysplasia. | J Low Genit Tract Dis
+- new | 2023 | 36995535 | Systematic Review | Medicinal Mushroom Supplements in Cancer: A Systematic Review of Clinical Studies. | Curr Oncol Rep
+- new | 2023 | 37193480 | Scoping Review | Therapeutic Effects of Medicinal Mushrooms on Gastric, Breast, and Colorectal Cancer: A Scoping Review. | Cureus
+- new | 2023 | 37568678 |  | Effect of a Multi-Ingredient Coriolus-versicolor-Based Vaginal Gel in Women with HPV-Dependent Cervical Lesions: The Papilobs Real-Life Prospective Study. | Cancers (Basel)
+- new | 2023 | 38047360 | Review/Research Support, Non-U.S. Gov't | The Importance of Traditional Chinese Medicine in the Intervention and Treatment of HIV while Considering its Safety and Efficacy. | Curr HIV Res
+- new | 2022 | 35866836 |  | Protein-bound polysaccharide K prolonged overall survival in gastric cancer patients from a non-Japanese Asian country who received gastrectomy and adjuvant chemotherapy. | Medicine (Baltimore)
+- HELD REF-1582 | 2022 | 36445793 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Systematic Review | Coriolus (Trametes) versicolor mushroom to reduce adverse effects from chemotherapy or radiotherapy in people with colorectal cancer. | Cochrane Database Syst Rev
+- new | 2022 | 36294699 |  | Efficacy of a Coriolusversicolor-Based Vaginal Gel in Human Papillomavirus-Positive Women Older Than 40 Years: A Sub-Analysis of PALOMA Study. | J Pers Med
+- new | 2021 | 33746195 | Multicenter Study/Randomized Controlled Trial | Efficacy of a Coriolus versicolor-Based Vaginal Gel in Women With Human Papillomavirus-Dependent Cervical Lesions: The PALOMA Study. | J Low Genit Tract Dis
+- new | 2021 | 33367986 | Observational Study/Research Support, Non-U.S. Gov't | Therapeutic Efficacy of a Coriolus versicolor-Based Vaginal Gel in Women with Cervical Uterine High-Risk HPV Infection: A Retrospective Observational Study. | Adv Ther
+- new | 2020 | 33424591 | Review | Significance of Medicinal Mushrooms in Integrative Oncology: A Narrative Review. | Front Pharmacol
+- new | 2020 | 32916239 |  | Effect of Pleurotus ostreatus and Trametes versicolor on triclosan biodegradation and activity of laccase and manganese peroxidase enzymes. | Microb Pathog
+- new | 2019 | 31333449 | Systematic Review | Coriolus Versicolor and Ganoderma Lucidum Related Natural Products as an Adjunct Therapy for Cancers: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. | Front Pharmacol
+- new | 2019 | 31906226 | Clinical Trial | Nutritional Mushroom Treatment in Meniere's Disease with Coriolus versicolor: A Rationale for Therapeutic Intervention in Neuroinflammation and Antineurodegeneration. | Int J Mol Sci
+- new | 2019 | 30696178 |  | Digital coherent PSK Y-00 quantum stream cipher with 2(17) randomized phase levels. | Opt Express
+- new | 2018 | 28634730 | Clinical Trial, Phase III/Comparative Study/Multicenter Study/Equivalence Trial | Phase III trial comparing UFT + PSK to UFT + LV in stage IIB, III colorectal cancer (MCSGO-CCTG). | Surg Today
+- new | 2018 | 29094178 | Clinical Trial, Phase III/Comparative Study/Multicenter Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Randomized phase III trial comparing surgery alone to UFT + PSK for stage II rectal cancer (JFMC38 trial). | Cancer Chemother Pharmacol
+- new | 2017 | 28302110 |  | Beneficial effects of a Coriolus versicolor-based vaginal gel on cervical epithelization, vaginal microbiota and vaginal health: a pilot study in asymptomatic women. | BMC Womens Health
+- new | 2017 | 29179503 |  | Can polysaccharide K improve therapeutic efficacy and safety in gastrointestinal cancer? a systematic review and network meta-analysis. | Oncotarget
+- new | 2017 | 28375640 | Randomized Controlled Trial | Coriolus versicolor (Yunzhi) Use as Therapy in Advanced Hepatocellular Carcinoma Patients with Poor Liver Function or Who Are Unfit for Standard Therapy. | J Altern Complement Med
+- new | 2017 | 28501128 | Clinical Trial/Research Support, Non-U.S. Gov't | Immunochemotherapy benefits in gastric cancer patients stratified by programmed death-1 ligand-1. | J Surg Res
+- HELD REF-1584 | 2015 | 25784670 | Research Support, Non-U.S. Gov't/Systematic Review | Polysaccharide K and Coriolus versicolor extracts for lung cancer: a systematic review. | Integr Cancer Ther
+- new | 2015 | 25887287 |  | Clinical efficacy of protein-bound polysaccharide K in patients with gastric cancer undergoing chemotherapy with an oral fluoropyrimidine (S-1). | Eur J Surg Oncol
+- new | 2015 | 26805271 |  | [The Clinical Role of the Neutrophil/Lymphocyte Ratio in Patients with Advanced Gastric Cancer Treated with Protein-Bound Polysaccharide K and Chemotherapy]. | Gan To Kagaku Ryoho [jpn]
+- new | 2014 | 25006989 | Randomized Controlled Trial/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Effects of polysaccharopeptide from Trametes versicolor and amoxicillin on the gut microbiome of healthy volunteers: a randomized clinical trial. | Gut Microbes
+- new | 2014 | 25271984 | Randomized Controlled Trial | Control of oral human papillomavirus (HPV) by medicinal mushrooms, Trametes versicolor and Ganoderma lucidum: a preliminary clinical trial. | Int J Med Mushrooms
+- new | 2013 | 23921761 | Randomized Controlled Trial | 5-Fluorouracil, mitomycin-c, and polysaccharide-k versus uracil-ftorafur and polysaccharide-K as adjuvant chemoimmunotherapy for patients with locally advanced gastric cancer with  | Onkologie
+- new | 2013 | 23627468 | Research Support, Non-U.S. Gov't | Direct human DNA protection by Coriolus versicolor (Yunzhi) extract. | Pharm Biol
+- new | 2013 | 23802631 | Clinical Trial/Research Support, Non-U.S. Gov't | A study on the immunomodulation of polysaccharopeptide through the TLR4-TIRAP/MAL-MyD88 signaling pathway in PBMCs from breast cancer patients. | Immunopharmacol Immunotoxicol
+- new | 2013 | 24335363 | Randomized Controlled Trial | [Subset analysis of preoperative lymphocyte ratio in stage II or III colorectal cancer patients treated with oral tegafur-uracil and protein-bound polysaccharide K]. | Gan To Kagaku Ryoho [jpn]
+- new | 2013 | 24100378 |  | Protein-bound polysaccharide-K augments the anticancer effect of fluoropyrimidine derivatives possibly by lowering dihydropyrimidine dehydrogenase expression in gastrointestinal ca | Oncol Rep
+- new | 2013 | 24394021 |  | [Clinical significance of neutrophil to lymphocyte ratio in colorectal cancer patients receiving adjuvant chemotherapy combined with polysaccharide-K]. | Gan To Kagaku Ryoho [jpn]
+- new | 2013 | 24393859 |  | [Analysis of the eligibility of elderly colorectal cancer patients for adjuvant chemotherapy combined with polysaccharide K]. | Gan To Kagaku Ryoho [jpn]
+- new | 2012 | 22988473 |  | Single agent polysaccharopeptide delays metastases and improves survival in naturally occurring hemangiosarcoma. | Evid Based Complement Alternat Med
+- HELD REF-3804 | 2012 | 22185453 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Efficacy of Yun Zhi (Coriolus versicolor) on survival in cancer patients: systematic review and meta-analysis. | Recent Pat Inflamm Allergy Drug Discov
+- new | 2012 | 22701186 |  | Phase 1 Clinical Trial of Trametes versicolor in Women with Breast Cancer. | ISRN Oncol
+- new | 2012 | 22843926 |  | Impact of adjuvant immunochemotherapy using protein-bound polysaccharide-K on overall survival of patients with gastric cancer. | Anticancer Res
+- new | 2012 | 22504680 |  | [A retrospective study of UFT and oral leucovorin plus PSK combination adjuvant chemotherapy in patients with stage III colon cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 2012 | 21425257 |  | Helicobacter pylori infection as an independent prognostic factor for locally advanced gastric cancer patients treated with adjuvant chemotherapy after curative resection. | Int J Cancer
+- new | 2011 | 21566440 |  | [PSK decreased FOLFOX4-induced peripheral neuropathy and bone marrow suppression in patients with metastatic colorectal cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 2011 | 22202239 | Case Reports | [S-1/krestin immunochemotherapy for patients with advanced gastric cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 2011 | 22202235 | Clinical Trial, Phase II/Comparative Study/Randomized Controlled Trial | [Randomized phase II trial to compare S-1 and S-1/PSK for advanced or recurrent gastric cancer-lessons from the results]. | Gan To Kagaku Ryoho [jpn]
+- new | 2010 | 20229169 | Randomized Controlled Trial | PSK may suppress CD57(+) T cells to improve survival of advanced gastric cancer patients. | Int J Clin Oncol
+- new | 2010 | 21224532 |  | [Immunoregulatory effects of PSK on the Th1/Th2 balance and regulatory T-cells in patients with colorectal cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 2009 | 20037296 |  | [Administration of polysaccharide K (PSK) for stage III rectal cancer in clinical practice]. | Gan To Kagaku Ryoho [jpn]
+- new | 2009 | 19243246 |  | Efficacy of postoperative UFT (Tegafur/Uracil) plus PSK therapies in elderly patients with resected colorectal cancer. | Cancer Biother Radiopharm
+- new | 2008 | 18708731 | Randomized Controlled Trial | Protein-bound polysaccharide K partially prevents apoptosis of circulating T cells induced by anti-cancer drug S-1 in patients with gastric cancer. | Oncology
+- new | 2008 | 18366723 | Research Support, Non-U.S. Gov't | The immunomodulator PSK induces in vitro cytotoxic activity in tumour cell lines via arrest of cell cycle and induction of apoptosis. | BMC Cancer
+- new | 2007 | 17106715 | Meta-Analysis | Efficacy of adjuvant immunochemotherapy with polysaccharide K for patients with curative resections of gastric cancer. | Cancer Immunol Immunother
+- new | 2007 | 17594986 | Controlled Clinical Trial/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | In vivo effect of I'm-Yunity on hepatic cytochrome P450 3A4. | J Herb Pharmacother
+- new | 2007 | 17347903 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Adjuvant immunochemotherapy with protein-bound polysaccharide K for colon cancer in relation to oncogenic beta-catenin activation. | Dis Colon Rectum
+- new | 2006 | 16133112 | Meta-Analysis/Research Support, Non-U.S. Gov't | Efficacy of adjuvant immunochemotherapy with polysaccharide K for patients with curatively resected colorectal cancer: a meta-analysis of centrally randomized controlled clinical t | Cancer Immunol Immunother
+- new | 2006 | 16803844 | Clinical Trial, Phase III/Multicenter Study/Randomized Controlled Trial | A randomized phase III trial of postoperative adjuvant therapy with S-1 alone versus S-1 plus PSK for stage II/IIIA gastric cancer: Hokuriku-Kinki Immunochemo-Therapy Study Group-G | Jpn J Clin Oncol
+- new | 2006 | 16525672 | Randomized Controlled Trial | Beneficial effects of protein-bound polysaccharide K plus tegafur/uracil in patients with stage II or III colorectal cancer: analysis of immunological parameters. | Oncol Rep
+- new | 2005 | 15816609 |  | Effects of PSK on T and dendritic cells differentiation in gastric or colorectal cancer patients. | Anticancer Res
+- new | 2005 | 15865094 | Clinical Trial/Comparative Study/Randomized Controlled Trial | Preoperative CEA and PPD values as prognostic factors for immunochemotherapy using PSK and 5-FU. | Anticancer Res
+- new | 2005 | 16315871 |  | [Usefulness in predicting parameters for the selection of responders who received immunochemotherapy with PSK in patients with colorectal cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 2005 | 16047556 | Clinical Trial/Multicenter Study/Research Support, Non-U.S. Gov't | Immunomodulatory activities of Yunzhi and Danshen in post-treatment breast cancer patients. | Am J Chin Med
+- new | 2004 | 14996412 | Clinical Trial/Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Immunomodulatory effects of yun zhi and danshen capsules in health subjects--a randomized, double-blind, placebo-controlled, crossover study. | Int Immunopharmacol
+- new | 2004 | 15161006 |  | Enhancing effect of PS-K on IL-2-induced lymphocyte activation: possible involvement of antagonistic action against TGF-beta. | Anticancer Res
+- new | 2004 | 15305190 | Letter/Comment | Adjuvant immunochemotherapy with oral Tegafur/Uracil plus PSK in patients with stage II or III colorectal cancer. | Br J Cancer
+- new | 2004 | 14997197 | Clinical Trial/Randomized Controlled Trial | Adjuvant immunochemotherapy with oral Tegafur/Uracil plus PSK in patients with stage II or III colorectal cancer: a randomised controlled study. | Br J Cancer
+- new | 2004 | 13680286 | Clinical Trial/Comparative Study/Randomized Controlled Trial | Long-term effect of 5-fluorouracil enhanced by intermittent administration of polysaccharide K after curative resection of colon cancer. A randomized controlled trial for 7-year fo | Int J Colorectal Dis
+- HELD REF-1585 | 2003 | 12814145 | Clinical Trial/Clinical Trial, Phase II/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Coriolus versicolor polysaccharide peptide slows progression of advanced non-small cell lung cancer. | Respir Med
+- new | 2003 | 12907900 | Clinical Trial/Randomized Controlled Trial | Adjuvant therapy with protein-bound polysaccharide K and tegafur uracil in patients with stage II or III colorectal cancer: randomized, controlled trial. | Dis Colon Rectum
+- new | 2002 | 12168863 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S./Review | Anticancer effects and mechanisms of polysaccharide-K (PSK): implications of cancer immunotherapy. | Anticancer Res
+- new | 2002 | 12470440 | Research Support, Non-U.S. Gov't | Effects of extracts of Coriolus versicolor (I'm-Yunity) on cell-cycle progression and expression of interleukins-1 beta,-6, and -8 in promyelocytic HL-60 leukemic cells and mitogen | J Altern Complement Med
+- new | 2002 | 11901535 | Clinical Trial | Immunomodulatory effects of low dose cis-Diaminedichloroplatinum (cisplatin) combined with UFT and PSK in patients with advanced colorectal cancer. | Cancer Invest
+- new | 2002 | 11788909 | Clinical Trial | Significance of postoperative adjuvant immunochemotherapy after curative resection of colorectal cancers: Association between host or tumor factors and survival. | Int J Oncol
+- new | 2000 | 10696116 | Review | The use of mushroom glucans and proteoglycans in cancer treatment. | Altern Med Rev
+- new | 2000 | 11057326 | Case Reports | [Two patients with liver metastasis from gastric cancer who responded remarkably to combined therapy of 5'-DFUR and PSK]. | Gan To Kagaku Ryoho [jpn]
+- new | 1999 | 10385364 | Clinical Trial/Randomized Controlled Trial | Impact of splenectomy and immunochemotherapy on survival following gastrectomy for carcinoma: covariate interaction with immunosuppressive acidic protein, a serum marker for the ho | Surg Today
+- new | 1997 | 9043766 | Clinical Trial/Research Support, Non-U.S. Gov't | Effect of Krestin as adjuvant treatment following radical radiotherapy in non-small cell lung cancer patients. | Cancer Detect Prev
+- new | 1997 | 9219507 | Clinical Trial/Randomized Controlled Trial | Dose intensity of uracil and tegafur in postoperative chemotherapy for patients with poorly differentiated gastric cancer. | Cancer Chemother Pharmacol
+- new | 1997 | 9252721 | Clinical Trial/Randomized Controlled Trial | HLA antigen as predictive index for the outcome of breast cancer patients with adjuvant immunochemotherapy with PSK. | Anticancer Res
+- new | 1997 | 9353427 | Clinical Trial/Research Support, Non-U.S. Gov't | HLA-A2 antigen status predicts metastasis and response to immunotherapy in gastric cancer. | Cancer Immunol Immunother
+- new | 1996 | 8635085 | Meta-Analysis | Prognostic value of preoperative immunosuppressive acidic protein in patients with gastric carcinoma. Findings from three independent clinical trials. Tumor Marker Committee for th | Cancer
+- new | 1996 | 8908555 |  | The beneficial effect of tamoxifen therapy in patients with resected adenocarcinoma of the pancreas. | Hepatogastroenterology
+- new | 1995 | 8572620 |  | In vitro reactivity to a protein-bound polysaccharide PSK of peripheral blood lymphocytes from patients with gastrointestinal cancer. | Anticancer Res
+- new | 1995 | 7728773 |  | Induction of gene expression for immunomodulating cytokines in peripheral blood mononuclear cells in response to orally administered PSK, an immunomodulating protein-bound polysacc | Cancer Immunol Immunother
+- new | 1994 | 7910230 | Clinical Trial/Multicenter Study/Randomized Controlled Trial | Efficacy of immunochemotherapy as adjuvant treatment after curative resection of gastric cancer. Study Group of Immunochemotherapy with PSK for Gastric Cancer. | Lancet
+- new | 1993 | 8267386 | Research Support, Non-U.S. Gov't | Effect of krestin (PSK) as adjuvant treatment on the prognosis after radical radiotherapy in patients with non-small cell lung cancer. | Anticancer Res
+- new | 1993 | 8361472 | Clinical Trial/Randomized Controlled Trial | [Hormone therapy of tamoxifen in resected carcinoma of the pancreas]. | Nihon Geka Gakkai Zasshi [jpn]
+- new | 1993 | 8261578 |  | Postoperative PSK and OK-432 immunochemotherapy for patients with gastric cancer. | Cancer Chemother Pharmacol
+- new | 1992 | 1508143 |  | [Immunological competence and effect of PSK in patients with gastric cancer and colon cancer: preliminary report]. | Nihon Geka Gakkai Zasshi [jpn]
+- new | 1992 | 1622733 | Clinical Trial/Randomized Controlled Trial | Immunomodulation by orally administered protein-bound polysaccharide PSK in patients with gastrointestinal cancer. | Biotherapy
+- new | 1992 | 1423177 | Clinical Trial/Randomized Controlled Trial | Randomized adjuvant trial to evaluate the addition of tamoxifen and PSK to chemotherapy in patients with primary breast cancer. 5-Year results from the Nishi-Nippon Group of the Ad | Cancer
+- new | 1992 | 1735313 | Clinical Trial/Randomized Controlled Trial | Randomized, controlled study on adjuvant immunochemotherapy with PSK in curatively resected colorectal cancer. The Cooperative Study Group of Surgical Adjuvant Immunochemotherapy f | Dis Colon Rectum
+- new | 1992 | 1627273 | Research Support, Non-U.S. Gov't | Mimicking of superoxide dismutase activity by protein-bound polysaccharide of Coriolus versicolor QUEL, and oxidative stress relief for cancer patients. | Mol Biother
+- new | 1992 | 1472793 | Clinical Trial/Randomized Controlled Trial | Preoperative serum immunosuppressive acidic protein (IAP) test for the prognosis of gastric cancer: a statistical study of the threshold level and evaluation of the effect of the b | Surg Today
+- new | 1992 | 1301976 | Research Support, Non-U.S. Gov't | Antigen-binding diversity of human hybridoma autoantibodies derived from splenocytes of patients with SLE. | Lupus
+- new | 1991 | 1802023 |  | A protein-bound polysaccharide immunomodulator, PSK, does not suppress the conversion from 1-(2-tetrahydrofuryl)-5-fluorouracil to 5-fluorouracil in patients with gastric cancer. | Anticancer Drugs
+- new | 1991 | 1901030 |  | In vitro immunomodulating effect of protein-bound polysaccharide, PSK on peripheral blood, regional nodes, and spleen lymphocytes in patients with gastric cancer. | Cancer Immunol Immunother
+- new | 1991 | 2016797 |  | Activation by the protein-bound polysaccharide PSK (krestin) of cytotoxic lymphocytes that act on fresh autologous tumor cells and T24 human urinary bladder transitional carcinoma  | J Urol
+- new | 1991 | 1786194 | Clinical Trial/Comparative Study/Multicenter Study/Randomized Controlled Trial | Alternating immunochemotherapy of advanced gastric carcinoma: a randomized comparison of carbazilquinone and PSK to carbazilquinone in patients with curative gastric resection. | Biotherapy
+- new | 1990 | 2111414 | Clinical Trial/Multicenter Study/Randomized Controlled Trial | Postoperative adjuvant immunochemotherapy with mitomycin C, tegafur, PSK and/or OK-432 for gastric cancer, with special reference to the change in stimulation index after gastrecto | Jpn J Surg
+- new | 1990 | 2198088 | Clinical Trial/Randomized Controlled Trial | Significant prolongation of disease-free period gained by oral polysaccharide K (PSK) administration after curative surgical operation of colorectal cancer. | Cancer Immunol Immunother
+- new | 1990 | 1977861 |  | Enhanced natural killer cell activity in patients with cervical carcinoma by postoperative PS-K immunotherapy. | J Formos Med Assoc
+- new | 1990 | 2404455 | Clinical Trial/Comparative Study/Randomized Controlled Trial | [A randomized controlled study of PSK combined immuno-chemotherapy for adenocarcinoma of the lung. The Advanced Lung Cancer Immuno-chemotherapy Study Group]. | Gan To Kagaku Ryoho [jpn]
+- new | 1989 | 2505682 | Clinical Trial/Comparative Study/Multicenter Study/Randomized Controlled Trial | [An effect of adjuvant immunochemotherapy using krestin and 5-FU on gastric cancer patients with radical surgery (first report)--a randomized controlled trial by the cooperative st | Gan To Kagaku Ryoho [jpn]
+- new | 1989 | 2610006 | Research Support, Non-U.S. Gov't | The effect and distribution of a protein-bound polysaccharide preparation, PSK (Krestin), intratumorally injected prior to surgery into gastric cancer patients. | Acta Med Okayama
+- new | 1989 | 2656331 | Clinical Trial/Controlled Clinical Trial | Adjuvant PSK immunotherapy in patients with carcinoma of the nasopharynx. | J Int Med Res
+- new | 1989 | 2496668 | Clinical Trial/Comparative Study/Controlled Clinical Trial/Multicenter Study | [Multi-institutional cooperative study of adjuvant immunochemotherapy in gastric cancer--five-year survival rate]. | Gan To Kagaku Ryoho [jpn]
+- new | 1989 | 2500070 | Clinical Trial/Multicenter Study/Randomized Controlled Trial | [Randomized controlled study on adjuvant immunochemotherapy with PSK in curatively resected colorectal cancer. The Cooperative Study Group of Surgical Adjuvant Immunochemotherapy f | Gan To Kagaku Ryoho [jpn]
+- new | 1989 | 2586437 |  | [Clinical effects of PSK on esophageal and gastric cancer patients and usefulness of serum levels of glycoproteins and HLA antigens as prognostic indicators]. | Nihon Geka Gakkai Zasshi [jpn]
+- new | 1989 | 2492184 |  | [Long-term administration of tegafur in postoperative adjuvant chemotherapy in gastric cancer patients. Serial analysis of serum tegafur and 5-fluorouracil concentrations, and infl | Gan To Kagaku Ryoho [jpn]
+- new | 1988 | 3150019 | Clinical Trial/Randomized Controlled Trial | Postoperative adjuvant immunochemotherapy with mitomycin C, futraful and PSK for gastric cancer. An analysis of data on 579 patients followed for five years. | Jpn J Surg
+- new | 1988 | 3289503 | Clinical Trial | [The minimization method in a medium size clinical trial. Study of immunochemotherapy with PSK in gastric cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 1988 | 3128500 | Research Support, Non-U.S. Gov't | Effects of PSK on interleukin-2 production by peripheral lymphocytes of patients with advanced ovarian carcinoma during chemotherapy. | Jpn J Cancer Res
+- new | 1988 | 3136695 | Clinical Trial/Randomized Controlled Trial | [Clinical effect of postoperative adjuvant immunochemotherapy with the FT-207 suppository and PSK in colorectal cancer patients. Colorectal Cancer Chemotherapy Group in Hokuriku]. | Gan To Kagaku Ryoho [jpn]
+- new | 1988 | 3056280 | Clinical Trial/Multicenter Study | [Evaluation of immunotherapy with PSK in esophageal cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 1987 | 3307635 | Clinical Trial/Randomized Controlled Trial | [Clinical results of a randomized controlled trial on the effect of adjuvant immunochemotherapy using Esquinon and Krestin in patients with curatively resected gastric cancer--7-ye | Gan To Kagaku Ryoho [jpn]
+- new | 1987 | 3501452 |  | [Effects of cimetidine and PSK on interleukin-2 production by PBL in patients with advanced ovarian carcinoma during the course of chemotherapy]. | Nihon Sanka Fujinka Gakkai Zasshi [jpn]
+- new | 1987 | 3301096 | Research Support, Non-U.S. Gov't | The sera of patients with Klebsiella infections contain a common anti-DNA idiotype (16/6) Id and anti-polynucleotide activity. | Clin Exp Immunol
+- new | 1987 | 3322700 | Clinical Trial | PSK immunotherapy in cancer patients--a preliminary report. | Zhonghua Min Guo Wei Sheng Wu Ji Mian Yi
+- new | 1986 | 3947108 | Clinical Trial/Randomized Controlled Trial | [Clinical results of a randomized controlled trial on the effect of adjuvant immunochemotherapy using Esquinon and Krestin in patients with curatively resected gastric cancer. Coop | Gan To Kagaku Ryoho [jpn]
+- new | 1986 | 3485203 | Clinical Trial/Controlled Clinical Trial | [The effect of immunochemotherapy with PSK in malignant tumors of the female reproductive organs]. | Gan No Rinsho [jpn]
+- new | 1986 | 2938549 |  | [Suppression of phosphofructokinase (PFK) by sera from cancer patients, and mechanism of the antagonistic effect of PSK]. | Gan To Kagaku Ryoho [jpn]
+- new | 1986 | 3959339 |  | [The effects of PS-K on long-term survival of uterine cervical cancer patients treated with radiation]. | Gan No Rinsho [jpn]
+- new | 1985 | 3920975 | Case Reports/Clinical Trial | [A clinical trial of cis-platinum (II) in combination with PSK and FT-207 in advanced stomach cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 1985 | 2417925 |  | [The restration effect of PSK on the postoperative immunosuppression in patients with gastric cancer]. | Fukuoka Igaku Zasshi [jpn]
+- new | 1984 | 6238674 | Clinical Trial/Review | Krestin (PSK). | Cancer Treat Rev
+- new | 1984 | 6333212 |  | [Long-term survival of patients with brain tumors treated with ACNU and PSK after surgery--with special reference to there immunological follow-up]. | Gan To Kagaku Ryoho [jpn]
+- new | 1983 | 6411001 |  | [Effect of PSK on cell-mediated immune status in the patients of stomach cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 1982 | 7184410 |  | [Clinical effect of long-term administration of PSK in a combination in patients with malignant urologic cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 1981 | 7302997 | Clinical Trial/Randomized Controlled Trial | Chemoimmunotherapy with Krestin in acute leukemia. | Tokai J Exp Clin Med
+- new | 1981 | 6973921 |  | [Immunological effects of protein-bound polysaccharide, PSK, in the patients with retinoblastoma--changes of T cell and B cell subpopulation of the lymphocytes (author's transl)]. | Nippon Ganka Gakkai Zasshi [jpn]
+- new | 1980 | 7401377 |  | Sister chromatid exchanges in children treated with azathioprine and cyclophosphamide, and effect of protein-bound polysaccharide (PS-K). | Jinrui Idengaku Zasshi
+- new | 1979 | 470251 |  | Clinical value of immunochemotherapy with OK-432 or PS-K for stomach cancer patients. | Jpn J Surg
+- new | 1979 | 376911 |  | Post-operative long-term adjuvant immunochemotherapy with mitomycin-C, PSK and FT-207 in gastric cancer patients. | Jpn J Surg
+- new | 1977 | 331065 |  | Special O:K:H serotypes among enterotoxigenic E. coli strains from diarrhea in adults and children. Occurrence of the CF (colonization factor) antigen and of hemagglutinating abili | Med Microbiol Immunol
+- new | 1977 | 66470 |  | Frequency of E. coli K antigens in urinary-tract infections in children. | Lancet
+
+### PubMed SR - 26 hits, 11 not already listed above, 10 new
+- new | 2026 | 41525325 | Meta-Analysis | Distribution of capsule and O types in Klebsiella pneumoniae causing neonatal sepsis in Africa and South Asia: A meta-analysis of genome-predicted serotype prevalence to inform pot | PLoS Med
+- new | 2025 | 40543199 | Systematic Review | Barriers and guidelines in the use of fungi in pesticide bioremediation: A global overview. | Sci Total Environ
+- new | 2025 | 41045561 | Meta-Analysis/Review | Insights into bioremediation of pharmaceuticals from wastewater streams: A meta-analysis of build type and organism selection. | J Environ Manage
+- HELD REF-2598 | 2023 | 37373268 | Review | Anti-Cancer Potential of Edible/Medicinal Mushrooms in Breast Cancer. | Int J Mol Sci
+- new | 2020 | 33685191 | Review | Immunostimulatory and anticancer effect of Reishi and Coriol extracts at the level of clinical studies and their implementation in practice. | Klin Onkol
+- new | 2020 | 32724333 | Review | Herb-drug interactions between the medicinal mushrooms Lingzhi and Yunzhi and cytotoxic anticancer drugs: a systematic review. | Chin Med
+- new | 2012 | 22139128 | Research Support, Non-U.S. Gov't/Review | Biological mechanism and clinical effect of protein-bound polysaccharide K (KRESTIN(®)): review of development and future perspectives. | Surg Today
+- new | 2010 | 21087484 | Systematic Review | Immunomodulatory dietary polysaccharides: a systematic review of the literature. | Nutr J
+- new | 2008 | 19098413 | Case Reports | [Regression of metastatic hepatic cancer from gastric cancer by polysaccharide K and UFT administration--a case report]. | Gan To Kagaku Ryoho [jpn]
+- new | 2007 | 17419278 |  | 5-fluorouracil, mitomycin-C, and polysaccharide-K adjuvant chemoimmunotherapy for locally advanced gastric cancer: the prognostic significance of frequent perineural invasion. | Hepatogastroenterology
+- new | 1993 | 8279851 | Review | [Evaluation of adjuvant immunochemotherapy in advanced gastric cancer]. | Gan To Kagaku Ryoho [jpn]
+
+### PubMed SAFE - 226 hits, 168 not already listed above, 167 new
+- new | 2026 | 42737664 |  | Individual and Cooperative Photochemical-Enzymatic Processes for the Degradation of the Dye Bromothymol Blue: Kinetic and Eco-Toxicity Analysis. | Int J Mol Sci
+- new | 2026 | 42397491 |  | Trametes versicolor laccase induces apoptosis and DNA damage in colorectal cancer via reactive oxygen species-mediated signaling disruption. | Mol Biol Rep
+- new | 2026 | 43079641 |  | Transcriptional reprogramming in Trametes versicolor reveals gene candidates involved in universal stress response to hydrothermal liquefaction aqueous phase. | Biotechnol Biofuels Bioprod
+- new | 2026 | 41952145 |  | Heterologous expression of 1,4-benzoquinone reductases from white-rot fungi in Saccharomyces cerevisiae confers protection against p-benzoquinone toxicity. | Microb Cell Fact
+- new | 2026 | 41468823 | Research Support, Non-U.S. Gov't | Mechanistic insights into the enhancement of azithromycin biodegradation by extracellular polymeric substances: Roles of metabolic activity, electron transfer, and reactive oxygen  | J Hazard Mater
+- new | 2025 | 40733125 | Review | Recent Advances in the Use of Ganoderma lucidum and Coriolus versicolor Mushrooms to Enhance the Anticancer Efficacy of EGFR-Targeted Drugs in Lung Cancer. | Pharmaceutics
+- new | 2025 | 41230556 |  | A toxicological assessment of Hericium erinaceus (Lion's mane) and Trametes versicolor (Turkey tail) mushroom powders. | Front Toxicol
+- new | 2025 | 41302443 | Review | Fungal Polysaccharides as Modulators of Molecular Pathways in Liver Health. | Molecules
+- new | 2025 | 39997379 |  | Ganoderma lucidum Immobilized on Wood Demonstrates High Persistence During the Removal of OPFRs in a Trickle-Bed Bioreactor. | J Fungi (Basel)
+- new | 2025 | 40412637 |  | Eliminating antibiotics by white-rot-fungi Trametes versicolor from manure solids and synthetic wastewater. | Environ Pollut
+- new | 2025 | 40507156 | Review | Critical Review on the Anti-Tumor Activity of Bioactive Compounds from Edible and Medicinal Mushrooms over the Last Five Years. | Nutrients
+- new | 2025 | 40286584 |  | Functional analysis of cytochrome P450 monooxygenases from the white-rot basidiomycete Trametes versicolor: CYP502B15 decorates cadinane-type sesquiterpenoids. | Enzyme Microb Technol
+- new | 2025 | 40004020 |  | Enhanced Anti-Cancer Potential: Investigating the Combined Effects with Coriolus versicolor Extract and Phosphatidylinositol 3-Kinase Inhibitor (LY294002) In Vitro. | Int J Mol Sci
+- new | 2025 | 40085415 |  | Anticancer potential of purified laccase enzyme from Trametes versicolor: specific cytotoxicity against thyroid and endometrial cancer cells. | Mol Biol Rep
+- new | 2024 | 39678632 | Review | Role of white rot fungi in sustainable remediation of heavy metals from the contaminated environment. | Mycology
+- new | 2024 | 38372925 | Review | Under explored roles of microbial ligninolytic enzymes in aerobic polychlorinated biphenyl transformation. | Environ Sci Pollut Res Int
+- new | 2024 | 38676752 |  | Biodegradation of Trichloroethylene by Trametes versicolor and its Physiological Response to Contaminant Stress. | Bull Environ Contam Toxicol
+- new | 2024 | 38224413 |  | Immobilization of recombinant Trametes versicolor aflatoxin B(1)-degrading enzyme (TV-AFB(1)D) with montmorillonite for absorption and in situ degradation of aflatoxin B(1). | Mycotoxin Res
+- new | 2024 | 39598781 |  | Identification and Analysis of Anticancer Therapeutic Targets from the Polysaccharide Krestin (PSK) and Polysaccharopeptide (PSP) Using Inverse Docking. | Molecules
+- new | 2024 | 38963450 | Letter | Enhanced biodegradation of benzo[a]pyrene with Trametes versicolor stimulated by citric acid. | Environ Geochem Health
+- new | 2024 | 38851371 |  | Toxicological study on ibuprofen and selenium in freshwater mussel Lamellidens marginalis and exploring the microbial cytochrome through modelling and quantum mechanics approaches  | Environ Res
+- new | 2024 | 39326745 |  | Removal of the cytostatic drugs bleomycin and vincristine by white-rot fungi under various conditions, and determination of enzymes involved, degradation by-products, and toxicity. | Sci Total Environ
+- new | 2024 | 39137875 |  | Laccase mediated transformation of fluoroquinolone antibiotics: Analyzing degradation pathways and assessing algal toxicity. | Environ Pollut
+- new | 2024 | 38799738 |  | Valorizing fungal diversity for the degradation of fluoroquinolones. | Heliyon
+- new | 2023 | 37622371 |  | [Decolorization and biodegradation of acid orange 7 by white-rot fungi]. | Sheng Wu Gong Cheng Xue Bao [chi]
+- new | 2023 | 37121037 | Research Support, Non-U.S. Gov't | Performance enhancement of white rot fungi extracellular enzymes via new hydrogel microenvironments for remediation of benzo[a]pyrene contaminated soil. | J Hazard Mater
+- new | 2023 | 37947062 |  | Detection of Mitogenic and Genotoxic Effects of the Turkey Tail Medicinal Mushroom (Trametes versicolor, Agaricomycetes) Extracts from Mexico on Human Lymphocyte Cultures. | Int J Med Mushrooms
+- new | 2023 | 37446658 |  | Creating a Vaccine-like Supplement against Respiratory Infection Using Recombinant Bacillus subtilis Spores Expressing SARS-CoV-2 Spike Protein with Natural Products. | Molecules
+- new | 2023 | 37105422 |  | Effects of dietary co-exposure to fungal and herbal functional feed additives on immune parameters and microbial intestinal diversity in rainbow trout (Oncorhynchus mykiss). | Fish Shellfish Immunol
+- new | 2023 | 37004788 |  | In-situ synchrotron imaging, experimental, and computational investigations on the efficiency of Trametes versicolor laccase on detoxification of P-Cresyl Sulfate (PCS) Protein Bou | J Biotechnol
+- new | 2022 | 35682916 |  | Laccase Mediator Cocktail System as a Sustainable Skin Whitening Agent for Deep Eumelanin Decolorization. | Int J Mol Sci
+- new | 2022 | 35450034 |  | Polysaccharide Peptide Extract From Coriolus versicolor Increased T(max) of Tamoxifen and Maintained Biochemical Serum Parameters, With No Change in the Metabolism of Tamoxifen in  | Front Pharmacol
+- new | 2022 | 35792528 |  | Novel laccase from Xylaria polymorpha and its efficiency in the biotransformation of pharmaceuticals: Optimization of operational conditions, comparative effect of redox-mediators  | Colloids Surf B Biointerfaces
+- new | 2022 | 36217258 |  | Bioremediation of bisphenol A found in industrial wastewater using Trametes versicolor (TV) laccase nanoemulsion-based bead organogel in packed bed reactor. | Water Environ Res
+- new | 2022 | 33860335 |  | Fungal degradation of selected medium to highly polar pesticides by Trametes versicolor: kinetics, biodegradation pathways, and ecotoxicity of treated waters. | Anal Bioanal Chem
+- new | 2021 | 33921959 |  | Biodegradation of Chloroxylenol by Cunninghamella elegans IM 1785/21GP and Trametes versicolor IM 373: Insight into Ecotoxicity and Metabolic Pathways. | Int J Mol Sci
+- new | 2021 | 34068167 | Research Support, Non-U.S. Gov't | Recombinant Expression of Trametes versicolor Aflatoxin B(1)-Degrading Enzyme (TV-AFB(1)D) in Engineering Pichia pastoris GS115 and Application in AFB(1) Degradation in AFB(1)-Cont | Toxins (Basel)
+- new | 2021 | 33243640 | Research Support, Non-U.S. Gov't | Remediation of bentazone contaminated water by Trametes versicolor: Characterization, identification of transformation products, and implementation in a trickle-bed reactor under n | J Hazard Mater
+- new | 2021 | 34656057 |  | Musarin, a novel protein with tyrosine kinase inhibitory activity from Trametes versicolor, inhibits colorectal cancer stem cell growth. | Biomed Pharmacother
+- new | 2020 | 31709470 | Comparative Study | Trametes versicolor laccase production using agricultural wastes: a comparative study in Erlenmeyer flasks, bioreactor and tray. | Bioprocess Biosyst Eng
+- new | 2020 | 32957062 |  | Biodegradation of aflatoxin B(1) with cell-free extracts of Trametes versicolor and Bacillus subtilis. | Res Vet Sci
+- new | 2020 | 31931990 | Research Support, Non-U.S. Gov't | Use of functionalized carbon nanotubes for the development of robust nanobiocatalysts. | Methods Enzymol
+- new | 2020 | 32143156 |  | Investigation of reactive Blue 19 biodegradation and byproducts toxicity assessment using crude laccase extract from Trametes versicolor. | J Hazard Mater
+- new | 2020 | 33058392 |  | Bioactive Phenolic Compounds of Two Medicinal Mushroom Species Trametes versicolor and Stereum subtomentosum as Antioxidant and Antiproliferative Agents. | Chem Biodivers
+- new | 2020 | 32182526 |  | Ecotoxicological test based on inhibition of fungal laccase activity: Application to agrochemicals and the monitoring of pesticide degradation processes. | Ecotoxicol Environ Saf
+- new | 2020 | 33260615 |  | Extract from the Coriolus versicolor Fungus as an Anti-Inflammatory Agent with Cytotoxic Properties against Endothelial Cells and Breast Cancer Cells. | Int J Mol Sci
+- new | 2020 | 31422312 |  | Fungal biodegradation and multi-level toxicity assessment of vinasse from distillation of winemaking by-products. | Chemosphere
+- new | 2020 | 32559360 |  | Protein-Bound Polysaccharides from Coriolus Versicolor Fungus Disrupt the Crosstalk Between Breast Cancer Cells and Macrophages through Inhibition of Angiogenic Cytokines Productio | Cell Physiol Biochem
+- new | 2020 | 32556413 | Review | Anticancer potentiality and mode of action of low-carbohydrate proteins and peptides from mushrooms. | Appl Microbiol Biotechnol
+- new | 2019 | 31340545 | Case Reports | Metastatic Cardiac Hemangiosarcoma in a 6 Year Old Wheaten Terrier Mix. | Vet Sci
+- new | 2019 | 31030754 | Research Support, Non-U.S. Gov't/Review | Coriolus versicolor polysaccharopeptide as an immunotherapeutic in China. | Prog Mol Biol Transl Sci
+- new | 2019 | 30863708 |  | Simultaneous laccase production and transformation of bisphenol-A and triclosan using Trametes versicolor. | 3 Biotech
+- new | 2019 | 31276724 |  | Structural characterization and anti-alcoholic liver injury activity of a polysaccharide from Coriolus versicolor mycelia. | Int J Biol Macromol
+- new | 2019 | 30577003 |  | Fungal biodegradation of the N-nitrosodimethylamine precursors venlafaxine and O-desmethylvenlafaxine in water. | Environ Pollut
+- new | 2019 | 31567464 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Review | Practical Application of "About Herbs" Website: Herbs and Dietary Supplement Use in Oncology Settings. | Cancer J
+- new | 2019 | 30552631 |  | Transcriptome analysis of differential gene expression in Dichomitus squalens during interspecific mycelial interactions and the potential link with laccase induction. | J Microbiol
+- new | 2018 | 30058314 |  | [Expression and characterization of NADPH-cytochrome P450 reductase from Trametes versicolor in Escherichia coli]. | Sheng Wu Gong Cheng Xue Bao [chi]
+- new | 2018 | 29955437 | Case Reports | Hemangiosarcoma in a Dog: Unusual Presentation and Increased Survival Using a Complementary/Holistic Approach Combined with Metronomic Chemotherapy. | Case Rep Vet Med
+- new | 2018 | 29169218 |  | Laccase Fermentation of Clove Extract Increases Content of Dehydrodieugenol, Which Has Neuroprotective Activity against Glutamate Toxicity in HT22 Cells. | J Microbiol Biotechnol
+- new | 2018 | 29525684 |  | Biochemical responses of Gammarus pulex to malachite green solutions decolorized by Coriolus versicolor as a biosorbent under batch adsorption conditions optimized with response su | Ecotoxicol Environ Saf
+- new | 2017 | 28595034 | Review/Research Support, Non-U.S. Gov't | Preclinical and clinical studies of Coriolus versicolor polysaccharopeptide as an immunotherapeutic in China. | Discov Med
+- new | 2017 | 29122174 |  | Differential gene expression profiling analysis in Pleurotus ostreatus during interspecific antagonistic interactions with Dichomitus squalens and Trametes versicolor. | Fungal Biol
+- new | 2017 | 28412218 |  | Evaluation of the combined use of metronomic zoledronic acid and Coriolus versicolor in intratibial breast cancer mouse model. | J Ethnopharmacol
+- new | 2017 | 28634367 | Research Support, Non-U.S. Gov't | Proteomic analysis reveals large amounts of decomposition enzymes and major metabolic pathways involved in algicidal process of Trametes versicolor F21a. | Sci Rep
+- new | 2016 | 26969586 |  | A safety assessment of Coriolus versicolor biomass as a food supplement. | Food Nutr Res
+- new | 2016 | 27233048 |  | Biological removal of pharmaceutical compounds using white-rot fungi with concomitant FAME production of the residual biomass. | J Environ Manage
+- new | 2016 | 27649725 |  | Mushroom Extracts Decrease Bone Resorption and Improve Bone Formation. | Int J Med Mushrooms
+- new | 2016 | 27878568 |  | Bioremoval of humic acid from water by white rot fungi: exploring the removal mechanisms. | AMB Express
+- new | 2016 | 27521787 |  | Removal of antibiotics in wastewater by enzymatic treatment with fungal laccase - Degradation of compounds does not always eliminate toxicity. | Bioresour Technol
+- new | 2016 | 27722395 |  | Metabolization and degradation kinetics of the urban-use pesticide fipronil by white rot fungus Trametes versicolor. | Environ Sci Process Impacts
+- new | 2016 | 27539046 | Case Reports | [A Case of Rectal Neuroendocrine Carcinoma with Metachronous Liver Metastasis Treated with Multimodality Therapy]. | Gan To Kagaku Ryoho [jpn]
+- new | 2016 | 27210098 | Case Reports | [A Case of Advanced Colon Cancer with Long-Term and Re-Administration of Regorafenib]. | Gan To Kagaku Ryoho [jpn]
+- new | 2015 | 26189508 | Research Support, Non-U.S. Gov't | Aroma Characterization and Safety Assessment of a Beverage Fermented by Trametes versicolor. | J Agric Food Chem
+- new | 2015 | 25226834 |  | Biochemical response of crayfish Astacus leptodactylus exposed to textile wastewater treated by indigenous white rot fungus Coriolus versicolor. | Environ Sci Pollut Res Int
+- new | 2015 | 26805356 | Case Reports | [Total Pelvic Exenteration for Local Recurrence of Rectal Cancer Appearing 12 Years after Curative Operation--A Case Report]. | Gan To Kagaku Ryoho [jpn]
+- new | 2015 | 26413897 | Research Support, Non-U.S. Gov't | A Ca-alginate particle co-immobilized with Phanerochaete chrysosporium cells and the combined cross-linked enzyme aggregates from Trametes versicolor. | Bioresour Technol
+- new | 2015 | 25614677 | Review | [Immunomodulatory and antitumor properties of polysaccharide peptide (PSP)]. | Postepy Hig Med Dosw (Online) [pol]
+- new | 2014 | 25073817 | Research Support, Non-U.S. Gov't | The genome of the Tiger Milk mushroom, Lignosus rhinocerotis, provides insights into the genetic basis of its medicinal properties. | BMC Genomics
+- new | 2014 | 24393565 | Research Support, Non-U.S. Gov't | Use of stable isotope probing to assess the fate of emerging contaminants degraded by white-rot fungus. | Chemosphere
+- new | 2014 | 25217998 | Research Support, Non-U.S. Gov't | Degradation of selected agrochemicals by the white rot fungus Trametes versicolor. | Sci Total Environ
+- new | 2014 | 23979847 |  | Enhanced reduction of phenol content and toxicity in olive mill wastewaters by a newly isolated strain of Coriolopsis gallica. | Environ Sci Pollut Res Int
+- new | 2014 | 24804981 | Research Support, Non-U.S. Gov't | Electroactive nanobiomolecular architectures of laccase and cytochrome c on electrodes: applying silica nanoparticles as artificial matrix. | Langmuir
+- new | 2013 | 23508144 | Comparative Study/Evaluation Study/Research Support, Non-U.S. Gov't | Removal of trace organic contaminants by nitrifying activated sludge and whole-cell and crude enzyme extract of Trametes versicolor. | Water Sci Technol
+- new | 2013 | 23424216 | Research Support, Non-U.S. Gov't | Cytotoxic, genotoxic and antigenotoxic potencies of oligorutins. | Hum Exp Toxicol
+- new | 2013 | 23665417 | Research Support, Non-U.S. Gov't | Toxicity of organic and inorganic nanoparticles to four species of white-rot fungi. | Sci Total Environ
+- new | 2013 | 23796223 | Research Support, Non-U.S. Gov't | Preliminary results on antigenotoxic effects of dried mycelia of two medicinal mushrooms in Drosophila melanogaster somatic mutation and recombination test. | Int J Med Mushrooms
+- new | 2012 | 27257526 | Case Reports | Trametes versicolor (Turkey Tail Mushrooms) and the Treatment of Breast Cancer. | Glob Adv Health Med
+- new | 2012 | 27257525 | Case Reports | Patient Perspective: An Interview. | Glob Adv Health Med
+- new | 2012 | 22305191 |  | Polysaccharide peptides from Coriolus versicolor competitively inhibit model cytochrome P450 enzyme probe substrates metabolism in human liver microsomes. | Phytomedicine
+- new | 2012 | 22390957 | Research Support, Non-U.S. Gov't | Continuous degradation of a mixture of sulfonamides by Trametes versicolor and identification of metabolites from sulfapyridine and sulfathiazole. | J Hazard Mater
+- new | 2012 | 22755541 | Research Support, Non-U.S. Gov't | Dechlorination of chlorinated compounds by Trametes versicolor ATCC 200801 crude laccase and quantitative structure-activity relationship of toxicity. | J Environ Sci Health A Tox Hazard Subst 
+- new | 2012 | 27257524 | Case Reports | Successful Treatment of HER2-neu-positive Breast Cancer With Paclitaxel and Trastuzumab Supplemented With Turkey Tail Mushrooms and Community Support. | Glob Adv Health Med
+- new | 2012 | 22487399 | Research Support, Non-U.S. Gov't | Degradation of UV filters in sewage sludge and 4-MBC in liquid medium by the ligninolytic fungus Trametes versicolor. | J Environ Manage
+- new | 2012 | 23510251 | Research Support, Non-U.S. Gov't | Assessment of anti-inflammatory, lipid peroxidation and acute toxicity of extracts obtained from wild higher basidiomycetes mushrooms collected from Akure (southwest Nigeria). | Int J Med Mushrooms
+- new | 2012 | 23267885 | Case Reports | [Two cases of long-term survival of metastatic colorectal cancer following treatment with polysaccharide K and mFOLFOX6 therapy]. | Gan To Kagaku Ryoho [jpn]
+- new | 2012 | 23267881 | Case Reports | [A case of far-advanced gastric cancer successfully treated with S-1/paclitaxel/krestin immunochemotherapy, followed by curative resection]. | Gan To Kagaku Ryoho [jpn]
+- new | 2011 | 21767625 | Research Support, Non-U.S. Gov't | Acute and subchronic oral toxicity of Coriolus versicolor standardized water extract in Sprague-Dawley rats. | J Ethnopharmacol
+- new | 2011 | 21376580 | Research Support, Non-U.S. Gov't | Solid-phase treatment with the fungus Trametes versicolor substantially reduces pharmaceutical concentrations and toxicity from sewage sludge. | Bioresour Technol
+- new | 2011 | 21757329 |  | Polysaccharide peptides from Coriolus versicolor competitively inhibit tolbutamide 4-hydroxylation in specific human CYP2C9 isoform and pooled human liver microsomes. | Phytomedicine
+- new | 2011 | 21937221 | Research Support, Non-U.S. Gov't | Degradation of the antibiotics norfloxacin and ciprofloxacin by a white-rot fungus and identification of degradation products. | Bioresour Technol
+- new | 2011 | 21944200 | Research Support, Non-U.S. Gov't | Biodegradation of sulfamethazine by Trametes versicolor: Removal from sewage sludge and identification of intermediate products by UPLC-QqTOF-MS. | Sci Total Environ
+- new | 2011 | 22135874 | Research Support, Non-U.S. Gov't | 28-day oral safety evaluation of extracellular polysaccharopeptides produced in submerged culture from the turkey tail medicinal mushroom Trametes versicolor (L.:Fr.) Pilát LH-1 in | Int J Med Mushrooms
+- new | 2010 | 20031320 | Research Support, Non-U.S. Gov't | Degradation of the drug sodium diclofenac by Trametes versicolor pellets and identification of some intermediates by NMR. | J Hazard Mater
+- new | 2010 | 20004093 | Research Support, Non-U.S. Gov't | Biodegradation of the analgesic naproxen by Trametes versicolor and identification of intermediates using HPLC-DAD-MS and NMR. | Bioresour Technol
+- new | 2010 | 19913277 | Research Support, Non-U.S. Gov't | White-rot fungus-mediated degradation of the analgesic ketoprofen and identification of intermediates by HPLC-DAD-MS and NMR. | Chemosphere
+- new | 2010 | 21084827 | Case Reports | [A case with local recurrence of rectal cancer that responded to S-1 and PSK with long-term complete response]. | Gan To Kagaku Ryoho [jpn]
+- new | 2009 | 19179004 | Research Support, Non-U.S. Gov't | Dechlorination of 1,2,3- and 1,2,4-trichlorobenzene by the white-rot fungus Trametes versicolor. | J Hazard Mater
+- new | 2009 | 19564104 | Research Support, U.S. Gov't, Non-P.H.S. | Oxidation of anthracene by immobilized laccase from Trametes versicolor. | Bioresour Technol
+- new | 2008 | 17697698 | Research Support, Non-U.S. Gov't | Mechanistics of trichloroethylene mineralization by the white-rot fungus Trametes versicolor. | Chemosphere
+- new | 2007 | 17940258 | Research Support, Non-U.S. Gov't | Investigation of the toxicity of the products of decoloration of Amaranth by Trametes versicolor. | J Environ Qual
+- new | 2007 | 16517156 | Research Support, Non-U.S. Gov't | Fungal bio-treatment of spruce wood with Trametes versicolor for pitch control: influence on extractive contents, pulping process parameters, paper quality and effluent toxicity. | Bioresour Technol
+- new | 2007 | 17253627 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S. | Biodegradation of benzo[a]pyrene with immobilized laccase: genotoxicity of the products in HaCat and A3 cells. | Environ Mol Mutagen
+- new | 2006 | 16698162 | Research Support, Non-U.S. Gov't | Modulation of antipyrine clearance by polysaccharide peptide (PSP) isolated from Coriolus versicolor in the rat. | Food Chem Toxicol
+- new | 2006 | 16865263 | Research Support, Non-U.S. Gov't | Coriolus versicolor (Yunzhi) extract attenuates growth of human leukemia xenografts and induces apoptosis through the mitochondrial pathway. | Oncol Rep
+- new | 2006 | 16607512 | Research Support, Non-U.S. Gov't | Amaranth decoloration by Trametes versicolor in a rotating biological contacting reactor. | J Ind Microbiol Biotechnol
+- new | 2006 | 16724667 | Comparative Study/Research Support, N.I.H., Extramural | Effects of VPS extract of Coriolus versicolor on cancer of the large intestine using a serial sacrifice technique. | In Vivo
+- new | 2006 | 16297519 | Research Support, Non-U.S. Gov't | Effects of polysaccharide peptide (PSP) from Coriolus versicolor on the pharmacokinetics of cyclophosphamide in the rat and cytotoxicity in HepG2 cells. | Food Chem Toxicol
+- new | 2006 | 16698161 | Research Support, Non-U.S. Gov't | Polysaccharide peptides from COV-1 strain of Coriolus versicolor inhibit tolbutamide 4-hydroxylation in the rat in vitro and in vivo. | Food Chem Toxicol
+- new | 2006 | 17016654 | Research Support, Non-U.S. Gov't | Differential control of growth, cell cycle progression, and gene expression in human estrogen receptor positive MCF-7 breast cancer cells by extracts derived from polysaccharopepti | Int J Oncol
+- new | 2006 | 17256530 | Research Support, Non-U.S. Gov't | Novel aerobic perchloroethylene degradation by the white-rot fungus Trametes versicolor. | Environ Sci Technol
+- new | 2005 | 15870943 | Comparative Study/Research Support, Non-U.S. Gov't | The cell death process of the anticancer agent polysaccharide-peptide (PSP) in human promyelocytic leukemic HL-60 cells. | Oncol Rep
+- new | 2005 | 16010435 | Comparative Study/Research Support, Non-U.S. Gov't | Molecular characterization of Coriolus versicolor PSP-induced apoptosis in human promyelotic leukemic HL-60 cells using cDNA microarray. | Int J Oncol
+- new | 2005 | 15984533 | Case Reports | [A case of metastatic submandibular lymphnode treated successfully with palliative oral (5-FU + PSK) chemotherapy in the elderly]. | Gan To Kagaku Ryoho [jpn]
+- new | 2004 | 14987072 | Review | Biologically active compounds from Aphyllophorales (polypore) fungi. | J Nat Prod
+- new | 2003 | 15259434 | Review | Treatment of cancer with mushroom products. | Arch Environ Health
+- new | 2003 | 12571066 | Research Support, Non-U.S. Gov't | Dibenzyl sulfide metabolism by white rot fungi. | Appl Environ Microbiol
+- new | 2003 | 12692403 | Research Support, Non-U.S. Gov't | Opposite effects of the maternal immune system activated by interleukin-1beta vs. PSK and OK432 on 5-azacytidine-induced birth defects. | Congenit Anom (Kyoto)
+- HELD REF-0052 | 2002 | 12211223 | Review | Coriolus versicolor: a medicinal mushroom with promising immunotherapeutic values. | J Clin Pharmacol
+- new | 2002 | 11831480 | Research Support, Non-U.S. Gov't | Identification and characterization of novel cytochrome P450 genes from the white-rot basidiomycete, Coriolus versicolor. | Appl Microbiol Biotechnol
+- new | 2002 | 12226721 | Research Support, Non-U.S. Gov't | Identification and heterologous expression of the cytochrome P450 oxidoreductase from the white-rot basidiomycete Coriolus versicolor. | Appl Microbiol Biotechnol
+- new | 2002 | 12094075 | Research Support, Non-U.S. Gov't | PSK, a biological response modifier, modifies p53 expression, mitosis and apoptosis in X-ray irradiated mouse embryos: possible cellular mechanism of the anti-teratogenic effect. | Congenit Anom (Kyoto)
+- new | 2001 | 11762605 | Research Support, Non-U.S. Gov't | Degradation of diphenyl ether herbicides by the lignin-degrading basidiomycete Coriolus versicolor. | Appl Microbiol Biotechnol
+- new | 2001 | 11329790 | Case Reports | [Chemotherapy by combination of low-dose CPT-11 and PSK in an elderly man with liver metastasis from gastric cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 2001 | 11115542 | Research Support, Non-U.S. Gov't | Cell growth and gene modulatory activities of Yunzhi (Windsor Wunxi) from mushroom Trametes versicolor in androgen-dependent and androgen-insensitive human prostate cancer cells. | Int J Oncol
+- new | 1999 | 10328816 | Research Support, U.S. Gov't, Non-P.H.S. | Cloning and characterization of a thermostable cellobiose dehydrogenase from Sporotrichum thermophile. | Arch Biochem Biophys
+- new | 1999 | 10426820 |  | In vitro chemopreventive effects of plant polysaccharides (Aloe barbadensis miller, Lentinus edodes, Ganoderma lucidum and Coriolus versicolor). | Carcinogenesis
+- new | 1999 | 10441362 |  | Bioconversion of recalcitrant 4-methyldibenzothiophene to water-extractable products using lignin-degrading basidiomycete coriolus versicolor. | Biotechnol Prog
+- new | 1997 | 9251912 |  | Polysaccharopeptide from the mushroom Coriolus versicolor possesses analgesic activity but does not produce adverse effects on female reproductive or embryonic development in mice. | Gen Pharmacol
+- new | 1997 | 9170529 | Case Reports | [A case of inoperable advanced gastric cancer remarkably responding to combined chemotherapy with UFT-E, MMC and PSK]. | Gan To Kagaku Ryoho [jpn]
+- new | 1997 | 9570394 |  | Potent suppressing activity of the non-polyphenolic fraction of green tea (Camellia sinensis) against genotoxin-induced umu C gene expression in Salmonella typhimurium (TA 1535/pSK | Cancer Lett
+- new | 1996 | 8830802 |  | Suppressive effects of chlorophyllin on mutagen-induced umu C gene expression in Salmonella typhimurium (TA 1535/pSK 1002) and tumor promoter-dependent ornithine decarboxylase indu | Mutat Res
+- new | 1996 | 16535468 |  | Oxidation of Anthracene and Benzo[a]pyrene by Laccases from Trametes versicolor. | Appl Environ Microbiol
+- new | 1996 | 8684403 |  | Suppressive effects of retinoids, carotenoids and antioxidant vitamins on heterocyclic amine-induced umu C gene expression in Salmonella typhimurium (TA 1535/pSK 1002). | Mutat Res
+- new | 1995 | 7606203 | Review | Antimetastatic effects of PSK (Krestin), a protein-bound polysaccharide obtained from basidiomycetes: an overview. | Cancer Epidemiol Biomarkers Prev
+- new | 1994 | 8157822 |  | Effects of krestin (PSK) on tumorigenesis induced by two-stage and complete chemical carcinogenesis. | J Dermatol
+- new | 1994 | 7723471 |  | Effect of polysaccharide peptide (PSP) on glutathione and protection against paracetamol-induced hepatotoxicity in the rat. | Methods Find Exp Clin Pharmacol
+- new | 1993 | 8237367 | Comparative Study | Effect of PSK, a protein-bound polysaccharide preparation, on liver tumors of Syrian hamsters induced by Thorotrast injection. | Acta Pathol Jpn
+- new | 1993 | 8318880 | Review | PSK as a chemopreventive agent. | Cancer Epidemiol Biomarkers Prev
+- new | 1992 | 16348831 |  | Toxicity of pentachlorophenol to six species of white rot fungi as a function of chemical dose. | Appl Environ Microbiol
+- new | 1991 | 2041169 | Case Reports | [Adult T cell leukemia/lymphoma with hyperprolactinemia: successful treatment by OK432 and PSK]. | Rinsho Ketsueki [jpn]
+- new | 1990 | 1690825 | Case Reports | [A case of remission in metastatic lung tumor from hepatocellular carcinoma after combined CDDP and PSK therapy]. | Gan No Rinsho [jpn]
+- new | 1988 | 3139576 |  | Effect of PSK, a protein-bound polysaccharide from Coriolus versicolor, on drug-metabolizing enzymes in sarcoma-180 bearing and normal mice. | Int J Immunopharmacol
+- new | 1988 | 3169374 |  | Effects of the protein-bound polysaccharide preparation, PSK on spontaneous breast cancer in mice. | J Int Med Res
+- new | 1988 | 3137877 | Case Reports | [AUFRAP therapy: combined modality treatment of malignant gliomas with intraarterial infusion of ACNU]. | Gan To Kagaku Ryoho [jpn]
+- new | 1988 | 3137892 | Case Reports | [Successful treatment with tegafur and PSK in a patient with gallbladder cancer]. | Gan To Kagaku Ryoho [jpn]
+- new | 1988 | 2851065 | Case Reports | [Disappearance of lung metastases from hepatocellular carcinoma following PSK administration]. | Rinsho Hoshasen [jpn]
+- new | 1987 | 3113343 | Case Reports | [A case report of successful immunochemotherapy of metastatic renal cell carcinoma using UFT and PSK]. | Gan To Kagaku Ryoho [jpn]
+- new | 1987 | 3109332 | Case Reports | [Two cases of unresectable pancreatic cancer responding to combined chemotherapy with cisplatin, PSK and UFT]. | Gan To Kagaku Ryoho [jpn]
+- new | 1987 | 3113192 | Case Reports | [Primary transitional cell carcinoma of the male urethra: report of a case]. | Hinyokika Kiyo [jpn]
+- new | 1986 | 3090941 |  | [Effects of krestin (PSK) on drug-metabolizing enzymes with special reference to the activation of FT-207]. | Gan To Kagaku Ryoho [jpn]
+- new | 1986 | 3010885 | Case Reports/Comparative Study | [A long-term survivor of primary hepatoma--a case suggesting the superiority of a multi-drug (OK-432, SPG, PSK) over mono-drug immunotherapy]. | Gan To Kagaku Ryoho [jpn]
+- new | 1986 | 3717965 | Case Reports | [A case of remarkable regression of lung adenocarcinoma with PSK immunotherapy]. | Gan To Kagaku Ryoho [jpn]
+- new | 1986 | 3101446 | Case Reports | [Spontaneous rupture of renal leiomyosarcoma: report of a case]. | Hinyokika Kiyo [jpn]
+- new | 1984 | 6513025 | Case Reports | [Effects of PS-K as adjuvant therapy for primary lung cancer--an autopsy case]. | Gan No Rinsho [jpn]
+- new | 1983 | 6584394 | Research Support, Non-U.S. Gov't | [Evaluation of radiation immunochemotherapy in the treatment of malignant glioma. Combined use of ACNU, VCR and PS-K]. | Hokkaido Igaku Zasshi [jpn]
+- new | 1983 | 6577813 | Case Reports | [Study on postoperative local chemotherapy of malignant brain tumors using ACNU and PSK]. | Gan To Kagaku Ryoho [jpn]
+- new | 1982 | 6964044 | Case Reports | [Postoperative treatment of malignant brain tumors with ACNU and PSK-particularly immunological follow-up research]. | Gan To Kagaku Ryoho [jpn]
+- new | 1979 | 315442 | Case Reports | [Clinical and basic research on protein polysaccharide, PS-K (author's transl)]. | Nihon Gan Chiryo Gakkai Shi [jpn]
+
+### PubMed OBS - 18 hits, 4 not already listed above, 4 new
+- new | 2025 | 40710254 |  | Binder Jetting 3D Printing of Biomass-Fungi Composite Materials: A Preliminary Experimental Study. | Biomimetics (Basel)
+- new | 2023 | 37212684 | Multicenter Study/Research Support, Non-U.S. Gov't | Genomic Epidemiology and Characterization of Carbapenem-Resistant Klebsiella pneumoniae in ICU Inpatients in Henan Province, China: a Multicenter Cross-Sectional Study. | Microbiol Spectr
+- new | 2017 | 27230757 | Observational Study/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Breast Cancer Integrative Oncology Care and Its Costs. | Integr Cancer Ther
+- new | 2011 | 21232938 |  | The effects of fungi pre-treatment of poplar chips on the kraft fiber properties. | Bioresour Technol
+
+### PubMed REV - 100 hits, 16 not already listed above, 14 new
+- new | 2024 | 39203946 | Review | Macrofungal Extracts as a Source of Bioactive Compounds for Cosmetical Anti-Aging Therapy: A Comprehensive Review. | Nutrients
+- HELD REF-1590 | 2023 | 37513265 | Review | Medicinal Mushrooms: Their Bioactive Components, Nutritional Value and Application in Functional Food Production-A Review. | Molecules
+- new | 2023 | 37375379 | Review | Fungal Biotransformation of Hazardous Organic Compounds in Wood Waste. | Molecules
+- new | 2023 | 38352061 | Review | Harnessing fungal bio-electricity: a promising path to a cleaner environment. | Front Microbiol
+- new | 2023 | 36902290 | Review | COVID-19 and Cancer Diseases-The Potential of Coriolus versicolor Mushroom to Combat Global Health Challenges. | Int J Mol Sci
+- new | 2022 | 35215289 | Review | Anticancer Activities of Mushrooms: A Neglected Source for Drug Discovery. | Pharmaceuticals (Basel)
+- new | 2022 | 35885369 | Review | Research Progress on the Extraction, Structure, and Bioactivities of Polysaccharides from Coriolus versicolor. | Foods
+- new | 2022 | 36359361 | Review | Polysaccharide-Peptide from Trametes versicolor: The Potential Medicine for Colorectal Cancer Treatment. | Biomedicines
+- new | 2021 | 33918834 | Review | Medicinal Plants and Mushrooms with Immunomodulatory and Anticancer Properties-A Review on Hong Kong's Experience. | Molecules
+- new | 2021 | 34947237 | Review | Bioactives from Mushroom: Health Attributes and Food Industry Applications. | Materials (Basel)
+- HELD REF-1583 | 2020 | 32466253 | Review | Trametes versicolor (Synn. Coriolus versicolor) Polysaccharides in Cancer Therapy: Targets and Efficacy. | Biomedicines
+- new | 2017 | 28932226 | Review | Immunomodulatory Properties of Coriolus versicolor: The Role of Polysaccharopeptide. | Front Immunol
+- new | 2015 | 25724579 | Review | The use of natural products in colorectal cancer drug discovery. | Expert Opin Drug Discov
+- new | 2014 | 26770080 | Review | Immune Modulation From Five Major Mushrooms: Application to Integrative Oncology. | Integr Med (Encinitas)
+- new | 2002 | 28267306 | Review | Medicinal Mushrooms (PDQ®): Patient Version. | 
+- new | 2002 | 27929633 | Review | Medicinal Mushrooms (PDQ®): Health Professional Version. | 
+
+### ClinicalTrials.gov - 113 registered studies
+- NCT04210336 | COMPLETED | results=False | NA | Clinical Trial to Evaluate Papilocare® Gel Efficacy Into Repairment of Cervical Lesions Caused by HPV | conds: HPV Infection, Lesion Cervix | intr: PAPILOCARE, LACTIC ACID GEL
+- NCT04667247 | COMPLETED | results=True | PHASE1,PHASE2 | RCT of Fomitopsis Officinalis and Trametes Versicolor to Treat COVID-19 | conds: COVID-19 | intr: FoTv
+- NCT04329481 | UNKNOWN | results=False | NA | The Effect of Mycobiome Supplementation on Gastrointestinal Symptoms in IBD Patients | conds: Ulcerative Colitis, Crohn Disease, Inflammatory Bowel Diseases | intr: Mycodigest supplement
+- NCT01097083 | TERMINATED | results=False | PHASE2 | Coriolus Versicolor as Palliative Therapy Compared to Placebo in Patients With Child-Pugh C Unresectable Hepatocellular Carcinoma | conds: Carcinoma, Therapy | intr: Coriolus Versicolor
+- NCT04951336 | COMPLETED | results=True | NA | RCT of Mushroom Based Natural Product to Enhance Immune Response to COVID-19 Vaccination | conds: COVID-19 Vaccination | intr: FoTv | pubs: ['41620671:DERIVED (new)']
+- NCT07429071 | RECRUITING | results=False | NA | Effectiveness of a Vaginal Gel on CIN1/2 Regression and HPV Clearance. | conds: Womens Health, Cervical Dysplasia, Cervical Intraepithelial Neoplasia (CIN), Non-invasive Treatment | intr: Papilocare Vaginal Gel
+- NCT06450873 | RECRUITING | results=False | PHASE2 | Turkey Tail Mushroom for Treating Post-Menopausal Women With HER2-Negative ER-Positive Breast Cancer Undergoing Surgery | conds: Estrogen Receptor-Positive Breast Carcinoma, HER2-Negative Breast Carcinoma | intr: Coriolus Versicolor Extract, Questionnaire Administration
+- NCT04871412 | RECRUITING | results=False | PHASE3 | The Thoracic Peri-Operative Integrative Surgical Care Evaluation Trial - Stage III | conds: Lung Cancer, Gastric Cancer, Esophageal Cancer | intr: Vitamin D3 Drops, Coriolus Versicolor, Trident SAP 66:33 Lemon, Probiotic Pro12
+- NCT01414010 | COMPLETED | results=True | NA | Effects of Pre-, Pro- & Anti-biotics on Gut Microbiota | conds: Human Gut Microbiota | intr: Trametes versicolor extract, Saccharomyces boulardii, Amoxicillin
+- NCT04624568 | COMPLETED | results=False | NA | Papilocare®: Effects on Regression of Histologically Confirmed Cervical Intraepithelial Lesions 1 and Tolerance | conds: Squamous Intraepithelial Lesions of the Cervix, Human Papilloma Virus Infection, Cervix Lesion | intr: PAPILOCARE | pubs: ['18630456:RESULT (new)']
+- NCT01685489 | WITHDRAWN | results=False | PHASE1 | A Phase 1b Dose Escalation Trial of PSK®/Placebo With Docetaxel to Treat Metastatic Castration-resistant Prostate Cancer | conds: Prostatic Neoplasms | intr: Docetaxel, PSK®, Docetaxel, Placebo
+- NCT07195552 | RECRUITING | results=False | NA | Clinical Trial: Rapid Immune Modulating Effects | conds: Immune Surveillance | intr: Agaricus blazei, Reishi, Turkey Tail, Placebo
+- NCT00680667 | COMPLETED | results=False | PHASE1 | Clinical Trial of Trametes Versicolor in Women With Breast Cancer | conds: Breast Cancer | intr: Coriolus versicolor extract
+- NCT06792370 | RECRUITING | results=False | NA | Effectiveness of an Alternative Protocol in the Management of Acute Malnutrition | conds: Acute Malnutrition With no Complications | intr: ready-to-use therapeutic food (for children with MAM), Ready-to-use supplementary food, Ready to Use
+- NCT01823029 | COMPLETED | results=False | NA | Oxidative Stress and Inflammation Caused by Intravenous Iron in Crohn's Disease Patients With Iron Deficiency Anemia | conds: Crohn's Disease | intr: erythropoietin, enteral nutrition., injection of iron
+- NCT03294577 | UNKNOWN | results=False | PHASE3 | Plinabulin vs. Pegfilgrastim in Prevention of TAC Induced Neutropenia | conds: Chemotherapy-induced Neutropenia | intr: Pegfilgrastim, Plinabulin, D5W Placebo, Docetaxel, doxorubicin, and cyclophosphamide (TAC)
+- NCT00396266 | COMPLETED | results=True | PHASE2 | AMD3100 (Plerixafor) Given to NHL and MM Patients to Increase the Number of PBSCs When Given a Mobilizing Regimen of G-CSF | conds: Multiple Myeloma, Lymphoma, Non-Hodgkin | intr: G-CSF Plus Plerixafor | pubs: ['19135941:RESULT (new)']
+- NCT00551122 | UNKNOWN | results=False | PHASE1,PHASE2 | Gemcitabine, Paclitaxel, Ifosfamide, and Cisplatin in Treating Patients With Progressive or Relapsed Metastatic Germ Cell Tumors | conds: Brain and Central Nervous System Tumors, Extragonadal Germ Cell Tumor, Ovarian Cancer, Testicular Germ Cell Tumor | intr: filgrastim, lenograstim, pegfilgrastim, cisplatin
+- NCT00002995 | COMPLETED | results=False | PHASE3 | Combination Chemotherapy With or Without Radiation Therapy in Treating Patients With Newly Diagnosed Rhabdomyosarcoma | conds: Sarcoma | intr: dactinomycin, filgrastim, sargramostim, cyclophosphamide | pubs: ['22104356:RESULT (new)', '21357783:RESULT (new)']
+- NCT00117065 | COMPLETED | results=False | PHASE4 | Study of Transplant Related Anemia Treated With Aranesp® (STRATA) | conds: Anemia | intr: Aranesp® | pubs: ['21693239:RESULT (new)']
+- NCT02334865 | ACTIVE_NOT_RECRUITING | results=False | PHASE1 | SVN53-67/M57-KLH Peptide Vaccine in Treating Patients With Newly Diagnosed Multiple Myeloma Receiving Lenalidomide Maintenance Therapy | conds: Partial Response of Multiple Myeloma or Plasma Cell Leukemia, Plasma Cell Myeloma | intr: Incomplete Freund's Adjuvant, Laboratory Biomarker Analysis, Lenalidomide, Sargramostim
+- NCT01076270 | TERMINATED | results=True | NA | Plerixafor and Filgrastim For Mobilization of Donor Peripheral Blood Stem Cells Before A Donor Peripheral Blood Stem Cell Transplant in Trea | conds: Accelerated Phase Chronic Myelogenous Leukemia, Adult Acute Lymphoblastic Leukemia in Remission, Adult Acute Myeloid Leukemia in Remission, Adult Acute Myeloid Leukemia With 11q23 (MLL) Abnormalities | intr: plerixafor, filgrastim, peripheral blood stem cell transplantation, allogeneic hematopoietic stem ce
+- NCT00939653 | TERMINATED | results=True | PHASE2 | T2007-002 Clofarabine, Etoposide, Cyclophosphamide in Relapsed Acute Myelogenous Leukemia (AML) | conds: Relapsed Acute Myelogenous Leukemia | intr: Clofarabine, Etoposide, Cyclophosphamide, Filgrastim
+- NCT06983756 | NOT_YET_RECRUITING | results=False |  | " Evaluation of Erythropoietin Therapy in Patients With End-Stage Kidney Disease on Regular Hemodialysis: Hemoglobin Outcomes, and Metabolic | conds: Erythropoietin Resistant Anemia (EPO Resistant Anemia) | intr: Erythropoietin
+- NCT00004128 | UNKNOWN | results=False | PHASE3 | Combination Chemotherapy, Interleukin-2, and Peripheral Stem Cell Transplant in Treating Patients With Acute Myeloid Leukemia | conds: Leukemia | intr: aldesleukin, filgrastim, busulfan, cyclophosphamide | pubs: [':RESULT (-)', ':RESULT (-)', '30523055:DERIVED (new)', '29926156:DERIVED (new)', '24986689:DERIVED (new)', '24297940:DERIVED (new)']
+- NCT05704894 | UNKNOWN | results=False | PHASE3 | Asses the Impact of Early Starting Erythropoetin in the Reduction of Transfusions Blood in Childrens | conds: Anemia, Neoplasms, Chemotherapeutic-Induced Anemia | intr: Erythropoietin
+- NCT00058331 | COMPLETED | results=False | PHASE3 | Epoetin Alfa in Treating Anemia in Patients With Solid Tumors | conds: Anemia, Leukemia, Lymphoma, Lymphoproliferative Disorder | intr: epoetin alfa | pubs: ['16505427:RESULT (new)', ':RESULT (-)']
+- NCT01034657 | TERMINATED | results=True | PHASE2 | LBH589 Alone or in Combination With Erythropoietin Stimulating Agents (ESA) in Patients With Low or Int-1 Risk Myelodysplastic Syndromes (MD | conds: Myelodysplastic Syndrome (MDS) | intr: LBH589, Epoetin Alfa
+- NCT01180322 | COMPLETED | results=False | PHASE2 | Trial Evaluating Induction Therapy With Idarubicin and Etoposide Plus Sequential or Concurrent Azacitidine and Maintenance Therapy With Azac | conds: Acute Myeloid Leukemia (AML) | intr: Cytarabine, Idarubicin, Etoposide, Azacitidine | pubs: ['37885041:DERIVED (new)']
+- NCT00795353 | TERMINATED | results=False |  | Assess the Long-term Effectiveness and Safety of Amevive (Alefacept) in Subjects With Moderate to Severe Chronic Plaque Psoriasis | conds: Chronic Plaque Psoriasis | intr: Amevive exposure
+- NCT03007537 | TERMINATED | results=True | NA | The Prevention of Erythropoietin on Cardiac Surgery-associated Acute Kidney Injury | conds: Acute Kidney Injury, Cardiac Disease, Surgery | intr: Erythropoietin, 0.9% sodium chloride, cardiac surgery
+- NCT00417053 | UNKNOWN | results=False | PHASE3 | Combination Chemotherapy in Treating Infants With Newly Diagnosed Neuroblastoma Who Are Undergoing Surgery With or Without Autologous Bone M | conds: Neuroblastoma | intr: filgrastim, busulfan, carboplatin, cyclophosphamide
+- NCT00021333 | COMPLETED | results=False | PHASE2 | Paclitaxel and Cisplatin Plus Radiation Therapy Followed by Filgrastim in Treating Patients With Recurrent Head and Neck Cancer or Lung Canc | conds: Head and Neck Cancer, Lung Cancer | intr: filgrastim, cisplatin, paclitaxel, radiation therapy
+- NCT02451033 | COMPLETED | results=False | PHASE2,PHASE3 | Granulocyte Colony Stimulating Factor And Growth Hormone In Cirrhosis Of Liver: An Open Label Study | conds: Cirrhosis | intr: standard medical therapy, G-CSF, Growth Hormone | pubs: ['37035316:DERIVED (new)', '29278428:DERIVED (new)']
+- NCT00638898 | COMPLETED | results=False | PHASE1 | Busulfan, Melphalan, Topotecan Hydrochloride, and a Stem Cell Transplant in Treating Patients With Newly Diagnosed or Relapsed Solid Tumor | conds: Solid Tumor, Adult Central Nervous System Germ Cell Tumor, Adult Rhabdomyosarcoma, Childhood Central Nervous System Germ Cell Tumor | intr: busulfan, melphalan, topotecan hydrochloride, laboratory biomarker analysis
+- NCT02335593 | COMPLETED | results=False | PHASE2 | Efficacy Study of Zinc Supplementation on Anemia, Oxidative Stress and Inflammation in Hemodialysis Patients | conds: End Stage Renal Disease | intr: Zinc Sulphate, Corn Starch filled Hard Gel Capsules, Epoetin alfa 2000-4000 IU solution for injectio
+- NCT02327416 | UNKNOWN | results=False | PHASE3 | A Prospective Clinical Trial in Chronic Hepatitis B Patients NAs (Nucleotides or Nucleosides) Experienced (Anchor Study) | conds: Hepatitis B, Chronic | intr: Y peginterferon alfa-2b, Granulocyte-macrophage colony stimulating factor, Entecavir and or adefovir | pubs: ['41366186:DERIVED (new)', '40665748:DERIVED (new)', '35149125:DERIVED (new)']
+- NCT00006578 | WITHDRAWN | results=False | NA | Evaluation of Specific Infection-Fighting Cells For Prediction of Immune Response to Anti-HIV and Immune-Boosting Medication | conds: HIV Infections | intr: Ritonavir, Abacavir sulfate, Amprenavir, Lamivudine
+- NCT01394835 | UNKNOWN | results=False | PHASE2 | Safety and Efficacy of Inhaled Alpha-1 Antitrypsin in Preventing Bronchiolitis Obliterable Syndrome in Lung Transplant Recipients | conds: Lung Transplantation, Bronchiolitis Obliterable Syndrome | intr: Alpha -1 Antitrypsin, Alpha-1 Antitrypsin, AAT
+- NCT00482716 | UNKNOWN | results=False | PHASE3 | Epoetin Alfa or Epoetin Beta With or Without Iron Infusion in Treating Anemia in Patients With Cancer | conds: Anemia, Leukemia, Lymphoma, Multiple Myeloma and Plasma Cell Neoplasm | intr: epoetin alfa, epoetin beta, iron dextran complex, iron sucrose injection
+- NCT06590155 | NOT_YET_RECRUITING | results=False | EARLY_PHASE1 | Erythropoietin in HIE Neonate | conds: Neonatal Hypoxic Ischemic Encephalopathy | intr: Erythropoietin
+- NCT03538314 | COMPLETED | results=False | PHASE1 | UV1 Vaccine With Pembrolizumab for Patients With Unresectable or Metastatic Melanoma | conds: Malignant Melanoma | intr: UV1, GM-CSF
+- NCT00327535 | COMPLETED | results=False | PHASE2 | A Study of Mircera in Anemic Patients With Non-Small Cell Lung Cancer Receiving First Line Chemotherapy. | conds: Anemia | intr: Darbepoetin alfa, methoxy polyethylene glycol-epoetin beta [Mircera], methoxy polyethylene glycol-ep
+- NCT00666835 | COMPLETED | results=True | PHASE3 | Study to Evaluate the Efficacy and Safety of HX575 Hexal AG vs ERYPO® for the Treatment of Anemia in Hemodialysis Patients | conds: Anemia | intr: HX575 epoetin alfa Hexal AG, ERYPO®, Janssen-Cilag
+- NCT00792948 | ACTIVE_NOT_RECRUITING | results=True | PHASE2 | Combination Chemotherapy With or Without Donor Stem Cell Transplant in Treating Patients With Acute Lymphoblastic Leukemia | conds: Acute Lymphoblastic Leukemia, Adult B Acute Lymphoblastic Leukemia, Adult B Acute Lymphoblastic Leukemia With t(9;22)(q34.1;q11.2); BCR-ABL1, Adult L1 Acute Lymphoblastic Leukemia | intr: Allogeneic Hematopoietic Stem Cell Transplantation, Cyclophosphamide, Cytarabine, Dasatinib | pubs: ['29618479:DERIVED (new)']
+- NCT00144755 | COMPLETED | results=False | PHASE3 | R-CHOP-14 Versus R-CHOP-21 and Darbepoetin Alpha in Patients Aged 60-80 Years With Diffuse Large B-cell Lymphoma | conds: Diffuse Large Cell Lymphoma | intr: Darbepoetin alfa | pubs: ['35737565:DERIVED (new)', '28327893:DERIVED (new)', '27282998:DERIVED (new)', '26373676:DERIVED (new)', '23578722:DERIVED (new)']
+- NCT00049439 | COMPLETED | results=False | PHASE2 | Combination Chemotherapy in Treating Patients With AIDS-Related Non-Hodgkin's Lymphoma | conds: Lymphoma | intr: filgrastim, cyclophosphamide, etoposide, lomustine
+- NCT00039195 | COMPLETED | results=True | PHASE2 | Chemotherapy and Rituximab With or Without Total-Body Irradiation and Peripheral Stem Cell Transplant in Treating Patients With Lymphoma | conds: Lymphoma | intr: filgrastim, rituximab, carboplatin, cyclophosphamide | pubs: ['38271621:DERIVED (new)']
+- NCT01812239 | WITHDRAWN | results=False | PHASE2,PHASE3 | Vaginal Progesterone in Twins With Short Cervix | conds: Premature Birth | intr: Vaginal Progesterone gel., fetal fibronectin swab., Placebo gel
+- NCT00387959 | COMPLETED | results=True | PHASE2 | Chemotherapy, Radiation Therapy, Rituximab, and Umbilical Cord Blood Transplant in Treating Patients With B-Cell Non-Hodgkin's Lymphoma | conds: Leukemia, Lymphoma | intr: filgrastim, rituximab, cyclophosphamide, cyclosporine
+- NCT00454246 | TERMINATED | results=True | PHASE3 | A Study of Mircera in Hemoglobin Control of Patients Transitioning to Dialysis. | conds: Anemia | intr: methoxy polyethylene glycol-epoetin beta, epoetin alfa, darbepoetin alfa
+- NCT00407342 | COMPLETED | results=False | NA | Alefacept (Amevive) With or Without Narrowband UVB Treatment in Patients With Psoriasis. | conds: Psoriasis | intr: Alefacept (drug), Narrowband UVB phototherapy | pubs: ['17709660:DERIVED (new)']
+- NCT02915796 | UNKNOWN | results=False | PHASE1 | Autologous CD133(+) Cells as an Adjuvant to Below the Knee Percutaneous Transluminal Angioplasty | conds: Peripheral Arterial Disease | intr: G-CSF + CD133(+) cells, G-CSF, percutaneous transluminal angioplasty (PTA), Placebo infusion
+- NCT02191839 | UNKNOWN | results=False | PHASE1,PHASE2 | Single Dose Administration of Alpha-1 Anti-Trypsin for the Amelioration of Organ Injury in Patients Undergoing Cardiac Surgery | conds: Post Cardiac Surgery Systemic Inflammatory Response | intr: Alpha 1-Antitrypsin
+- NCT00209222 | UNKNOWN | results=False | PHASE3 | Efficacy of R-CHOP vs R-CHOP/R-DHAP in Untreated MCL | conds: Lymphoma, Mantle-Cell | intr: Rituximab, Cyclophosphamide, Doxorubicin, Vincristine | pubs: ['36469833:DERIVED (new)', '27313086:DERIVED (new)', '26022239:DERIVED (new)', '24687837:DERIVED (new)', '20032498:DERIVED (new)']
+- NCT01572662 | COMPLETED | results=True | PHASE2 | Allogeneic Transplantation Using Timed Sequential Busulfan and Fludarabine Conditioning | conds: Leukemia, Acute Myeloid Leukemia, Acute Lymphocytic Leukemia, Chronic Myeloid Leukemia | intr: Fludarabine monophosphate, Busulfan, Stem Cell Infusion, Tacrolimus | pubs: ['30389035:DERIVED (new)']
+- NCT00199056 | COMPLETED | results=False | PHASE4 | German Multicenter Trial for Treatment of Newly Diagnosed Acute Lymphoblastic Leukemia in Adults (06/99) | conds: Adult Acute Lymphocytic Leukemia | intr: Dexamethasone / Prednisolone, Cyclophosphamide, Methotrexate, Vincristine / Vindesine | pubs: ['28751559:DERIVED (new)', '27561722:DERIVED (new)', '22493293:DERIVED (new)', '22442346:DERIVED (new)', '19144982:DERIVED (new)']
+- NCT03014102 | UNKNOWN | results=False | PHASE1,PHASE2 | Recombinant Human Thrombopoietin for Mobilization of Peripheral Blood Progenitor Cells for Autologous Transplantation | conds: Thrombocytopoietin, Hematopoietic Stem Cell Mobilization, Hematopoietic Stem Cell Transplantation | intr: Recombinant Human Thrombopoietin | pubs: ['34505019:DERIVED (new)']
+- NCT00233662 | COMPLETED | results=False | PHASE3 | Safety and Tolerability of Repeat Courses of IM Alefacept | conds: Chronic Plaque Psoriasis | intr: Alefacept
+- NCT00566696 | COMPLETED | results=True | PHASE2 | Mismatched Family Member Donor Transplantation for Children and Young Adults With High Risk Hematological Malignancies | conds: Leukemia, Acute Lymphocytic (ALL), Leukemia, Myeloid, Acute(AML), Leukemia, Myeloid, Chronic(CML), Juvenile Myelomonocytic Leukemia (JMML) | intr: CliniMACS, Stem cell transplantation, Fludarabine, Thioplex®
+- NCT05856331 | COMPLETED | results=False | PHASE2 | Study of SAR447537 (INBRX-101) Compared to Plasma-derived A1PI Therapy in Adults With AATD Emphysema | conds: Alpha 1-Antitrypsin Deficiency, Emphysema | intr: SAR447537, Zemaira
+- NCT00433537 | COMPLETED | results=True | PHASE2 | Combination Chemotherapy and Rituximab in Treating Patients With Untreated Mantle Cell Lymphoma | conds: Contiguous Stage II Mantle Cell Lymphoma, Noncontiguous Stage II Mantle Cell Lymphoma, Stage I Mantle Cell Lymphoma, Stage III Mantle Cell Lymphoma | intr: bortezomib, rituximab, cyclophosphamide, doxorubicin hydrochloride | pubs: ['24458437:DERIVED (new)']
+- NCT02021409 | COMPLETED | results=False | PHASE2 | Maintenance Treatment of Anemia in Pre-dialysis Subjects With Chronic Kidney Disease on Darbepoetin Treatment Versus BAY85-3934 | conds: Anemia, Renal Insufficiency, Chronic | intr: BAY85-3934, Darbepoetin alfa | pubs: ['36005278:DERIVED (new)']
+- NCT00005984 | TERMINATED | results=False | PHASE2 | Cyclophosphamide and Filgrastim Followed By SCT in Patients With Chronic or Accelerated Phase Myelogenous Leukemia | conds: Leukemia | intr: cyclophosphamide, filgrastim, recombinant interferon alfa, peripheral blood stem cell transplantatio
+- NCT01134614 | ACTIVE_NOT_RECRUITING | results=True | PHASE2 | Ipilimumab With or Without Sargramostim in Treating Patients With Stage III or Stage IV Melanoma That Cannot Be Removed by Surgery | conds: Advanced Melanoma, Metastatic Melanoma, Recurrent Melanoma, Stage III Cutaneous Melanoma AJCC v7 | intr: Ipilimumab, Sargramostim | pubs: ['25369488:DERIVED (new)']
+- NCT00002616 | UNKNOWN | results=False | PHASE1 | Biological Therapy Plus Peripheral Stem Cell Transplantation in Treating Patients With Advanced Breast Cancer | conds: Breast Cancer | intr: aldesleukin, filgrastim, carboplatin, cyclophosphamide
+- NCT00091104 | COMPLETED | results=False | PHASE1 | Cyclophosphamide and Fludarabine Followed by Vaccine Therapy, Gene-Modified White Blood Cell Infusions, and Aldesleukin in Treating Patients | conds: Melanoma (Skin) | intr: MART-1:27-35 peptide vaccine, aldesleukin, filgrastim, incomplete Freund's adjuvant
+- NCT02173093 | UNKNOWN | results=False | PHASE1,PHASE2 | Activated T Cells Armed With GD2 Bispecific Antibody in Children and Young Adults With Neuroblastoma and Osteosarcoma | conds: Disseminated Neuroblastoma, Recurrent Neuroblastoma | intr: IL-2, GD2Bi-aATC, GM-CSF, laboratory evaluations of immune responses | pubs: ['33986124:DERIVED (new)']
+- NCT00270049 | COMPLETED | results=False | PHASE2 | Epoetin Alfa for the Treatment of Anemia Resulting From Chronic Lymphocytic Leukemia | conds: Anemia, Leukemia, Lymphocytic, Chronic, Leukemia, Lymphocytic, Cancer | intr: epoetin alfa
+- NCT01363206 | COMPLETED | results=False | PHASE2 | Granulocyte Macrophage-Colony Stimulating Factor and Ipilimumab as Therapy in Melanoma | conds: Malignant Melanoma, Metastatic | intr: Granulocyte-Macrophage Colony Stimulating Factor (GM-CSF), Ipilimumab | pubs: ['32376721:DERIVED (new)']
+- NCT00998049 | COMPLETED | results=True | PHASE2 | Plerixafor in Treating Patients With Multiple Myeloma Previously Treated With Lenalidomide and Planning to Undergo Autologous Stem Cell Tran | conds: Multiple Myeloma, Refractory Multiple Myeloma, Stage I Multiple Myeloma, Stage II Multiple Myeloma | intr: plerixafor, filgrastim
+- NCT00483067 | COMPLETED | results=False | PHASE2 | 2-Chlorodeoxyadenosine and Cytarabine in Patients With Idiopathic Hypereosinophilic Syndrome (HES) | conds: Leukemia | intr: 2-CdA, Ara-C, G-CSF (Granulocyte colony-stimulating factor)
+- NCT00216034 | COMPLETED | results=False | PHASE3 | Randomized Controlled Study of Postoperative Adjuvant Therapy for Gastric Cancer Using TS-1 or TS-1+PSK | conds: Gastric Cancer | intr: Tegafur-gimeracil-oteracil potassium (TS-1), Krestin (PSK) | pubs: ['16803844:DERIVED (new)']
+- NCT02605421 | RECRUITING | results=False | PHASE2 | Myeloablative Consolidation Therapy and Tandem Autologous Stem Cell Rescue in Patients With High-Risk Neuroblastoma | conds: Neuroblastoma | intr: Thiotepa, Cyclophosphamide, Melphalan, Etoposide
+- NCT01542684 | TERMINATED | results=True | PHASE2 | Study of Azacytidine Followed by GM-CSF in Patients With Myelodysplastic Syndrome (MDS) | conds: Leukemia | intr: Azacytidine, GM-CSF
+- NCT00521014 | COMPLETED | results=True | PHASE2 | GM-CSF and Rituximab After Autologous Stem Cell Transplant in Treating Patients With Relapsed or Refractory Follicular Non-Hodgkin Lymphoma | conds: Lymphoma | intr: filgrastim, rituximab, sargramostim, carmustine
+- NCT03061565 | COMPLETED | results=False |  | Long Term Effects of Erythropoietin in Patients With Moderate to Severe Traumatic Brain Injury | conds: Traumatic Brain Injury | intr: erythropoietin, Placebos
+- NCT00002948 | TERMINATED | results=False | PHASE1 | High-Dose Topotecan and Peripheral Stem Cell Transplantation in Treating Patients With Refractory Cancer | conds: Unspecified Adult Solid Tumor, Protocol Specific | intr: filgrastim, topotecan hydrochloride, bone marrow ablation with stem cell support, peripheral blood s
+- NCT00016406 | COMPLETED | results=False | PHASE3 | S0012 Doxorubicin, Cyclophosphamide, and Paclitaxel With or Without Filgrastim in Treating Women With Inflammatory or Locally Advanced Breas | conds: Breast Cancer | intr: filgrastim, cyclophosphamide, doxorubicin, paclitaxel | pubs: [':RESULT (-)', '21220618:RESULT (new)', '19851858:DERIVED (new)']
+- NCT02663440 | UNKNOWN | results=False | PHASE2 | Trial of Hypofractionated Intensity Modulated Radiation Therapy With Temozolomide and Granulocyte-macrophage Colony-stimulating Factor for P | conds: Glioblastoma Multiforme | intr: Hypofractionated IMRT, Granulocyte-macrophage Colony-stimulating Factor, Temozolomide | pubs: ['40090128:DERIVED (new)']
+- NCT05714176 | UNKNOWN | results=False | PHASE4 | Comparative Study Between Oral Liposomal Iron,Iron Supported Lactoferrin and IV Iron Dextran in CKD Children | conds: CKD - Chronic Kidney Disease | intr: Ferric Pyrophosphate Liposomal, Lactoferrin, Iron Dextran Injection | pubs: ['39910177:DERIVED (new)']
+- NCT05139017 | RECRUITING | results=False | PHASE2,PHASE3 | A Study of Zilovertamab Vedotin (MK-2140) in Combination With Standard of Care in Participants With Relapsed or Refractory Diffuse Large B-C | conds: DLBCL, Diffuse Large B-Cell Lymphoma | intr: Zilovertamab vedotin, Rituximab, Gemcitabine, Oxaliplatin
+- NCT06673498 | RECRUITING | results=False | PHASE2 | Lusutrombopag Combined With Recombinant Human Thrombopoietin for the Treatment of Thrombocytopenia in Patients With Chronic Liver Disease De | conds: Thrombocytopenia | intr: Lusutrombopag combined with recombinant human thrombopoietin
+- NCT00225147 | COMPLETED | results=True | PHASE2,PHASE3 | Recombinant Human C1 Inhibitor for the Treatment of Acute Attacks in Patients With Hereditary Angioedema | conds: Hereditary Angioedema, Angioneurotic Edema | intr: Recombinant Human C1 Inhibitor, placebo | pubs: ['20920772:RESULT (new)', '42159953:DERIVED (new)', '28284978:DERIVED (new)', '23535096:DERIVED (new)']
+- NCT05583838 | COMPLETED | results=False | PHASE4 | A Randomized Trial Comparing Optimized rhTPO Treatment With Eltrombopag Treatment in Pre-treated ITP Pts | conds: Previously Treated Primary Immune Thrombocytopenia | intr: rhTPO, Eltrombopag | pubs: ['40896456:DERIVED (new)']
+- NCT00255749 | COMPLETED | results=False | PHASE2 | Epoetin Alfa in Treating Patients With Anemia Who Are Undergoing Chemotherapy for Cancer | conds: Anemia, Leukemia, Lymphoma, Lymphoproliferative Disorder | intr: epoetin alfa | pubs: ['19170225:DERIVED (new)']
+- NCT06514898 | RECRUITING | results=False | PHASE1 | Adoptive T Cell Therapy, DC Vaccines, and Hematopoietic Stem Cells Combined With Immune checkPOINT Blockade in Patients With Medulloblastoma | conds: Recurrent Group 3 Medulloblastoma, Recurrent Group 4 (Non-SHH/Non-WNT) Medulloblastoma | intr: TTRNA-DC vaccines with GM-CSF, TTRNA-xALT, Td vaccine, autologous HSCs
+- NCT00027807 | COMPLETED | results=False | PHASE1 | Biological Therapy in Treating Women With Stage IV Breast Cancer | conds: Breast Cancer | intr: Aldesleukin, Sargramostim, therapeutic autologous lymphocytes | pubs: [':RESULT (-)', '11359672:RESULT (new)', '25688159:RESULT (new)', '33986124:DERIVED (new)']
+- NCT00124098 | COMPLETED | results=False | PHASE3 | An Evaluation of Aranesp® in Subjects With Anaemic Chronic Kidney Disease (CKD) | conds: Kidney Disease | intr: Aranesp® (darbepoetin alfa) | pubs: ['17295668:RESULT (new)']
+- NCT02143830 | RECRUITING | results=False | PHASE2 | HSCT for Patients With Fanconi Anemia Using Risk-Adjusted Chemotherapy | conds: Fanconi Anemia, Severe Marrow Failure, Myelodysplastic Syndrome (MDS), Acute Myelogenous Leukemia (AML) | intr: Busulfan, Cyclophosphamide, Fludarabine, rabbit ATG
+- NCT00338000 | COMPLETED | results=False | PHASE4 | EPO-BUL-01 - Study of the Optimization of Anemia Management of EPREX (Epoetin Alfa) in Predialysis Patients With Chronic Renal Failure | conds: Chronic Renal Failure | intr: Epoetin alfa
+- NCT00239239 | COMPLETED | results=False | PHASE2 | Fractionated Dosing Study: Study to Evaluate Darbepoetin Alfa for the Treatment of Anemia in Subjects With Non-Myeloid Malignancies | conds: Non-Myeloid Malignancies, Anemia, Cancer | intr: Darbepoetin alfa
+- NCT05300477 | ACTIVE_NOT_RECRUITING | results=False | PHASE4 | Pharmacological Countermeasures for High Altitude | conds: Hypobaric Hypoxia | intr: Acetazolamide, Erythropoietin
+- NCT03549728 | UNKNOWN | results=False | PHASE2 | Effect of Granulocyte Colony-stimulating Factor on Clinical Pregnancy Rate in Patients With Endometriosis | conds: Recurrent Implantation Failure, Endometriosis | intr: Granulocyte Colony-Stimulating Factor, Intrauterine infusion of normal saline
+- NCT00095264 | COMPLETED | results=False | PHASE2 | A Study of Darbepoetin Alfa in Anemic Subjects With Low Risk Myelodysplastic Syndrome | conds: Myelodysplastic Syndromes | intr: Darbepoetin Alfa | pubs: ['18540943:RESULT (new)']
+- NCT01319981 | COMPLETED | results=True | PHASE2 | Hyper-CVAD With Liposomal Vincristine in Acute Lymphoblastic Leukemia | conds: Leukemia | intr: Rituximab, Imatinib, Cyclophosphamide, Doxorubicin
+- NCT00261833 | COMPLETED | results=True | PHASE4 | Zemaira in Subjects With Emphysema Due to Alpha1-Proteinase Inhibitor Deficiency | conds: Alpha1-proteinase Inhibitor Deficiency, Emphysema | intr: Alpha1-proteinase inhibitor, Placebo | pubs: ['30237305:DERIVED (new)', '26026936:DERIVED (new)']
+- NCT00470015 | COMPLETED | results=False | PHASE1 | Vaccine Therapy and GM-CSF With or Without Low-Dose Aldesleukin in Treating Patients With Stage II, Stage III, or Stage IV Melanoma | conds: Melanoma (Skin) | intr: MART-1 antigen, IL-2, gp100 antigen, GM-CSF
+- NCT00153868 | COMPLETED | results=False | PHASE4 | A Web-based Study of Quality of Life Benefits Associated Aranesp in Anemic Patients With Cancer | conds: Anemia, Cancer | intr: darbepoetin alfa
+- NCT00487448 | COMPLETED | results=False | PHASE4 | SMD_FLAG-IDA_98: FLAG-IDA in Induction Treatment of High Risk Myelodysplastic Syndromes or Secondary Acute Myeloblastic Leukemia | conds: Myelodysplastic Syndrome, Acute Myeloblastic Leukemia | intr: Fludarabine, Cytarabine, G-CSF, Idarubicin
+- NCT00083135 | COMPLETED | results=False | PHASE1 | N2000-01: Double Infusion of Iodine I 131 Metaiodobenzylguanidine Followed by Autologous Stem Cell Transplantation | conds: Neuroblastoma | intr: filgrastim, autologous bone marrow transplantation, peripheral blood stem cell transplantation, iobe | pubs: ['19171714:RESULT (new)', '19805691:RESULT (new)']
+- NCT02940990 | UNKNOWN | results=False | PHASE2 | SBRT in Multi-metastatic NSCLC Patients Which Are Pan-negative for Driver Mutations | conds: NSCLC, SBRT, GM-CSF | intr: SBRT concurrent with GM-CSF, two-drug chemotherapy containing platinum, including carboplatin/Cispla | pubs: ['26095785:RESULT (new)', '26951040:RESULT (new)', '22560555:RESULT (new)', '26484629:RESULT (new)', '26582738:RESULT (new)']
+- NCT04435574 | COMPLETED | results=False | PHASE4 | Lactoferrin for Treatment of Iron Deficiency Anemia. | conds: Anemia, Iron Deficiency | intr: Lactoferrin, Ferrous Sulfate
+- NCT00005946 | COMPLETED | results=False | PHASE1 | Chemotherapy Plus Donor White Blood Cell Infusion in Treating Patients With Relapsed Hematologic Cancer Following Donor Peripheral Stem Cell | conds: Leukemia, Lymphoma, Multiple Myeloma and Plasma Cell Neoplasm, Myelodysplastic Syndromes | intr: filgrastim, therapeutic allogeneic lymphocytes, cyclophosphamide, etoposide
+- NCT00003631 | COMPLETED | results=True | PHASE2 | Chemotherapy Plus Radiation Therapy in Treating Patients With Refractory or Relapsed Hodgkin's Lymphoma | conds: Lymphoma | intr: filgrastim, carboplatin, carmustine, cyclophosphamide
+- NCT02241031 | UNKNOWN | results=False | PHASE2,PHASE3 | Megakaryocytic Progenitor Cells for Prophylaxis and Treatment of Thrombocytopenia | conds: Hematological Diseases, Thrombocytopenia | intr: MPs, thrombopoietin (TPO) and interleukin-11
+- NCT00673556 | COMPLETED | results=False | PHASE3 | A Study to Assess the Efficacy and Safety of Alefacept in Psoriasis Patients for Whom Conventional Treatment is Ineffective or Inappropriate | conds: Chronic Plaque Psoriasis | intr: alefacept, placebo
+- NCT02731469 | COMPLETED | results=True | PHASE1 | Study of Pharmacokinetics, Pharmacodynamics, Safety of BCD-131 Compared to Mircera and Aranesp in Healthy Volunteers | conds: Reticulocyte Count | intr: BCD-131, Mircera®, Aranesp®
+- NCT00003270 | COMPLETED | results=True | PHASE2 | Chemotherapy, Radiation Therapy, and Umbilical Cord Blood Transplantation in Treating Patients With Hematologic Cancer | conds: Graft Versus Host Disease, Leukemia, Lymphoma, Multiple Myeloma and Plasma Cell Neoplasm | intr: anti-thymocyte globulin, filgrastim, busulfan, cyclophosphamide
+- NCT01187654 | COMPLETED | results=False | PHASE2,PHASE3 | Bone Marrow Derived AC 133+ and Mono-Nuclear Cells (MNC) Implantation in Myocardial Infarction (MI) Patient | conds: Myocardial Infarction | intr: AC133, MNC, CONTROL
+- NCT00003573 | COMPLETED | results=False | PHASE2 | Etoposide Plus Radiation Therapy Followed by Combination Chemotherapy in Treating Children With Newly Diagnosed Advanced Medulloblastoma | conds: Brain Tumors, Central Nervous System Tumors | intr: filgrastim, cisplatin, cyclophosphamide, etoposide | pubs: ['23857975:DERIVED (new)']
+- NCT05011188 | ACTIVE_NOT_RECRUITING | results=False | PHASE1,PHASE2 | FOR46 in Combination With Enzalutamide in Patients With Metastatic Castration Resistant Prostate Cancer | conds: Metastatic Castration-resistant Prostate Cancer, Prostate Cancer | intr: FOR46, Enzalutamide, Pegfilgrastim, Blood Samples
+- NCT03940430 | COMPLETED | results=False | PHASE2,PHASE3 | Lactoferrin Versus Ferrous Sulfate in Management of Iron Deficiency Anemia Among Female Medical Ain Shams Students | conds: Iron Deficiency Anemia | intr: Lactoferrin, Ferrous sulfate
+
+### OpenAlex no-PMID trial-worded - ? hits, 0 without PMID, 0 new

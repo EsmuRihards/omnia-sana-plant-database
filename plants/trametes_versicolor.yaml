@@ -192,6 +192,7 @@ contraindications:
   - REF-0052
   - REF-0282
   - REF-0300
+  - REF-5688
   status: verified
 - note: Duke (2002) does not include a dedicated entry for Turkey tail mushroom (Trametes versicolor)
     in the Handbook of Medicinal Herbs, Second Edition.
@@ -201,6 +202,28 @@ contraindications:
   - REF-0282
   - REF-0300
   - REF-0063
+  status: verified
+- note: 'Drug metabolism: in 12 healthy volunteers, 14 days of a Coriolus versicolor product (1,200 mg
+    three times daily) did not change CYP3A4 activity, and in 10 people with gastric cancer, PSK 3 g daily
+    for 8-14 months did not change how the chemotherapy drug tegafur was converted to 5-fluorouracil;
+    in lab tests the PSP fraction inhibited CYP1A2, CYP3A4 and CYP2C9 only at high concentrations, which
+    the authors judged a low interaction risk (human and lab studies).'
+  severity: info
+  reference_ids:
+  - REF-5683
+  - REF-5684
+  - REF-5685
+  - REF-5686
+  status: verified
+- note: 'Toxicity tests: a standardized water extract caused no toxicity in rats at up to 5,000 mg/kg
+    a day for 28 days, and a commercial mycelium powder showed no toxicity at up to 2,000 mg/kg a day
+    and no genotoxicity in lab or animal tests; one lab study of turkey tail samples from Mexico found
+    more micronuclei (a sign of DNA damage) in human lymphocyte cultures (preclinical).'
+  severity: info
+  reference_ids:
+  - REF-5690
+  - REF-5689
+  - REF-5691
   status: verified
 references:
 - REF-1582
@@ -271,4 +294,34 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (2002 review REF-0052) never names colds. Breast-cancer review REF-0282 and a general
   medicinal-mushroom review REF-0300 removed from four actions they never address. Yun Zhi
   survival MA REF-3804 added to cancer. REF-0052/REF-0282 retagged narrative-review. Gap: HPV RCTs
-  used mushroom combinations.'
+  used mushroom combinations.
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Searched PubMed (Trametes /
+  Coriolus versicolor / turkey tail / polysaccharide-K / Krestin / polysaccharopeptide / yun zhi
+  tiab, "PSK" in titles: 145 HT, 26 SR, 226 SAFE hits, many of them wood-decay and bioremediation
+  studies), Europe PMC, ClinicalTrials.gov (113) and OpenAlex (827 hits, 66 without a PMID; re-run
+  by hand after a network failure). Cancer (9) was not padded (e.g. the 1990 PSK vs placebo
+  colorectal RCT was not added). Added: human pharmacokinetic studies (CYP3A4 breath test, PSK +
+  tegafur), in vitro CYP inhibition, rat cyclophosphamide pharmacokinetics and the 2020 systematic
+  review of Yunzhi/Lingzhi interactions with cytotoxic drugs, as an info note and a DRAFT
+  chemotherapy-agents interaction (insufficient; owner sign-off needed); rat toxicity and
+  genotoxicity studies as an info note. Not added: Coriolus-based multi-ingredient vaginal gel
+  (Papilocare) HPV trials and reviews, polypore mixtures for COVID-19 vaccination, Trametes +
+  Ganoderma oral HPV and yun zhi + danshen studies (combinations), the 2018 JFMC38 trial (UFT +
+  PSK vs surgery alone; PSK not separable), a 2014 PSP + amoxicillin microbiome RCT and cytokine
+  studies (surrogates), a 2019 Meniere''s disease paper (rationale, no trial data), a 2025
+  single-case report of cholesterol lowering, Japanese oncology case reports.'
+drug_class_interactions:
+- drug_class: chemotherapy-agents
+  severity: insufficient
+  mechanism: Turkey tail extracts (PSK, PSP) are widely used alongside chemotherapy in Asia. A 2020 systematic
+    review found only two clinical pharmacokinetic studies, both of PSK with tegafur, showing no significant
+    interaction, and no adverse effects reported from combined use. In rats, injected PSP raised cyclophosphamide
+    blood levels (AUC up 44-50%), and in lab tests PSP inhibited CYP1A2, CYP3A4 and CYP2C9 only at high
+    concentrations. Data for other chemotherapy drugs are lacking.
+  reference_ids:
+  - REF-5688
+  - REF-5684
+  - REF-5687
+  - REF-5685
+  - REF-5686
+  status: draft

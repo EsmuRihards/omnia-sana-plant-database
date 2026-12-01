@@ -1,0 +1,16 @@
+plant	condition	ref	op
+trachyspermum_ammi	indigestion	REF-5681	add
+trachyspermum_ammi	indigestion	-	note
+trachyspermum_ammi	indigestion	-	status=verified
+thymus_vulgaris	cinew	Newborns: a 14-day-old baby given 50 mL 	REF-5679
+tilia_cordata	cinew	Iron: in adults given a bread meal, lime	REF-5680
+matricaria_chamomilla	cinew	Iron: in adults given a bread meal, cham	REF-5680
+mentha_piperita	cinew	Iron: in adults given a bread meal, pepp	REF-5680
+verbena_officinalis	cinew	Iron: in adults given a bread meal, verv	REF-5680
+theobroma_cacao	cinew	Iron: in adults given a bread meal, a co	REF-5680
+camellia_sinensis	ciadd	May reduce iron absorption if consumed with meals	REF-5680
+trachyspermum_ammi	cinew	Animal toxicity: a standardized ajwain f	REF-5682
+trametes_versicolor	cinew	Drug metabolism: in 12 healthy volunteer	REF-5683,REF-5684,REF-5685,REF-5686
+trametes_versicolor	cinew	Toxicity tests: a standardized water ext	REF-5690,REF-5689,REF-5691
+trametes_versicolor	ciadd	The PSK pharmaceutical form is used safely alongside standard cancer treatments	REF-5688
+trametes_versicolor	dcinew	chemotherapy-agents	REF-5688,REF-5684,REF-5687,REF-5685,REF-5686

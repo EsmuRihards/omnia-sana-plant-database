@@ -1001,6 +1001,18 @@
      ]
     },
     {
+     "condition": "indigestion",
+     "label": "Indigestion",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-0017",
+      "REF-1914",
+      "REF-5681"
+     ]
+    },
+    {
      "condition": "respiratory-support",
      "label": "Respiratory support",
      "evidence": 3,
@@ -1021,17 +1033,6 @@
      "references": [
       "REF-0017",
       "REF-0031"
-     ]
-    },
-    {
-     "condition": "indigestion",
-     "label": "Indigestion",
-     "evidence": 2,
-     "status": "needs-review",
-     "inferred": true,
-     "references": [
-      "REF-0017",
-      "REF-1914"
      ]
     },
     {

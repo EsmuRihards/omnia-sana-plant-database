@@ -504,6 +504,13 @@ contraindications:
   - REF-5489
   - REF-5490
   status: verified
+- note: 'Iron: in adults given a bread meal, chamomile tea drunk with the meal reduced the iron absorbed
+    from it by about 47%; in the same study black tea (79-94%), cocoa and the other herb teas tested also
+    reduced it (radio-iron study).'
+  severity: info
+  reference_ids:
+  - REF-5680
+  status: verified
 references:
 - REF-1153
 - REF-1154
@@ -636,4 +643,13 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   combinations, vs-clotrimazole and vs-cabergoline trials (active comparators), 2020 oral
   provocation study (no systemic dermatitis from chamomile tea; flare-ups equal on placebo),
   ductus arteriosus letter and retracted dermatitis paper (no abstract / retracted), Roman
-  chamomile and globe chamomile reports (other species). Integrity hold: no flagged-group authors.'
+  chamomile and globe chamomile reports (other species). Integrity hold: no flagged-group authors.
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Cross-plant addition from batch
+  34 (linden): the 1999 radio-iron study (Hurrell et al.) tested chamomile alongside lime flower
+  and other drinks; added as an iron-absorption note.
+  | 2026-12-01: added botanical synonyms Matricaria recutita and Chamomilla recutita (the EU
+  herbal monograph and most trials use M. recutita); this also stops the species audit flagging
+  those papers as congeners.'
+synonyms:
+- Matricaria recutita
+- Chamomilla recutita

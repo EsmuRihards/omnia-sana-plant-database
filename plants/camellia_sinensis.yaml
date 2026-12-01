@@ -262,6 +262,7 @@ contraindications:
   severity: caution
   reference_ids:
   - REF-0045
+  - REF-5680
   status: verified
 - note: Duke (2002) rates tea (Camellia sinensis) as ++ and notes anti-aggregant, antioxidant, anticariogenic,
     and antibacterial activities at the experimental level (score 1). The catechins (EGCG, ECG) and polyphenols
@@ -428,4 +429,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   stroke and depression MAs (associations, not treatment), black-tea cholesterol MAs (already
   covered at 8).
   | 2026-11-24: owner approved the research-deepening draft herb-drug interaction(s):
-  chemotherapy-agents, statins, anticoagulants-antiplatelets, cyp3a4-substrates.'
+  chemotherapy-agents, statins, anticoagulants-antiplatelets, cyp3a4-substrates.
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Cross-plant addition from batch
+  34 (linden): the 1999 radio-iron study (Hurrell et al.) tested black tea alongside lime flower
+  and other drinks; added as an iron-absorption note.'

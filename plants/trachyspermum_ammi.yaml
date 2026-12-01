@@ -118,11 +118,15 @@ indications:
   mechanistic_exclude_ids:
   - REF-1914
 - condition: indigestion
-  note: Traditional digestive (review); ajwain essential oil healed stomach ulcers in rats (preclinical)
+  note: Traditional digestive (review); ajwain essential oil healed stomach ulcers in rats (preclinical);
+    in a 2021 triple-blind, placebo-controlled RCT in 90 adults with fatty liver disease (68 analysed),
+    an aqueous ajwain-seed extract (500 mg capsules, 8 weeks) lowered dyspepsia scores more than placebo
+    (Leeds questionnaire; a modest difference, P = 0.048)
   reference_ids:
   - REF-0017
   - REF-1914
-  status: needs-review
+  - REF-5681
+  status: verified
   mechanistic_exclude_ids:
   - REF-0031
 - condition: oral-health
@@ -174,6 +178,12 @@ contraindications:
   - REF-0251
   - REF-0063
   status: verified
+- note: 'Animal toxicity: a standardized ajwain fruit extract showed no toxicity in acute and sub-acute
+    tests in rats (animal study).'
+  severity: info
+  reference_ids:
+  - REF-5682
+  status: verified
 references:
 - REF-0017
 - REF-1914
@@ -215,4 +225,21 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   ajwain combination.
   | 2026-11-20 locatorless-ref audit (scripts/audit_locatorless_refs.py): REF-0275 (Shova 2020, ajwain
   GC-MS/antibacterial/brine shrimp study) gets its DOI and correct authors; it states no cautions, so
-  it is removed from both and kept in the references.'
+  it is removed from both and kept in the references.
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Searched PubMed (Trachyspermum
+  ammi / T. copticum / Carum copticum / Ammi copticum / ajwain / ajowan tiab: 29 HT, 6 SR, 45 SAFE
+  hits), Europe PMC, ClinicalTrials.gov (0) and OpenAlex (72 records without a PMID). Pain (6) and
+  respiratory support (3) were not changed. Added: 2021 Hepatitis Monthly triple-blind placebo RCT
+  in fatty liver disease (IRCT-registered; randomized triple-blind design stated in the full-text
+  methods; Leeds dyspepsia score P = 0.048, ALT and triglycerides also lower) to indigestion, now
+  verified; 2021 rat toxicity study as an info note. Liver-support was not created from that trial
+  (ALT and ultrasound grade are surrogate measures, single trial). Not added: a 2026 Indian RCT of
+  ajwain 3 g twice daily added to blood-pressure medicines (no between-group difference in blood
+  pressure or heart-rate variability; recorded here as a null, no pair exists), the 2026
+  systematic review of topical herbs for chemotherapy neuropathy (its ajwain result rests on the
+  pilot RCT already recorded as no-effect), Zataria + Trachyspermum IBS capsule and Persian
+  multi-herb formulas (combinations), a 2018 complete-heart-block case in a man taking ajwain and
+  ginger products (two herbs, cause not separable), a 2014 bloating RCT in the International
+  Journal of Biosciences (no abstract), a heavy-metals review (ajwain data were nutrients only),
+  mouthwash and root-canal studies (polyherbal or active comparators), insecticidal and lab
+  studies.'

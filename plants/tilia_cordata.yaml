@@ -199,6 +199,13 @@ contraindications:
   reference_ids:
   - REF-3815
   status: verified
+- note: 'Iron: in adults given a bread meal, lime-flower tea drunk with the meal reduced the iron absorbed
+    from it by about 52%; in the same study black tea (79-94%), cocoa and the other herb teas tested also
+    reduced it (radio-iron study).'
+  severity: info
+  reference_ids:
+  - REF-5680
+  status: verified
 references:
 - REF-1313
 - REF-1314
@@ -235,4 +242,14 @@ internal_notes: 'Enriched 2026-06-12 from regulatory literature (EMA HMPC monogr
   covers common-cold symptoms and mild mental stress: moved to mechanistic for anxiety; the stress
   note no longer cites T. americana animal data. Grieve REF-3815 added to nervous-tension, and its
   warning about stale flowers added as a safety note. Gap: the only linden RCT is a
-  four-ingredient sleep combination.'
+  four-ingredient sleep combination.
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Searched PubMed (Tilia cordata
+  / small-leaved lime or linden / linden or lime flower(s) / Tiliae flos tiab, "linden" in titles:
+  6 HT, 1 SR, 23 SAFE hits), Europe PMC, ClinicalTrials.gov (5) and OpenAlex. No efficacy trial of
+  linden alone was found. Added: 1999 radio-iron study (lime-flower tea cut iron absorption from a
+  meal by 52%) as an info note; the same reference was added to chamomile, peppermint, vervain,
+  cacao and black tea, which were tested in the same study. Not added: linden + hawthorn + vitamin
+  B1 + melatonin sleep product and a 2026 linden + elderberry + willow + mullein syrup
+  observational study (combinations), Tilia tomentosa insomnia registration (other species),
+  contact-dermatitis case letters (no abstract), a fruit-fly genotoxicity test, self-medication
+  surveys, linden pollen allergen reviews.'

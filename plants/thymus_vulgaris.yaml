@@ -251,6 +251,14 @@ contraindications:
   reference_ids:
   - REF-0519
   status: verified
+- note: 'Newborns: a 14-day-old baby given 50 mL of thyme juice sweetened with table sugar for colic developed
+    low blood sugar and lactic acidosis, which revealed an inherited fructose-metabolism disorder (fructose-1,6-bisphosphatase
+    deficiency); the authors thought the added sugar was the likely trigger but could not rule out a role
+    for thyme phenolics (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5679
+  status: verified
 references:
 - REF-1303
 - REF-1304
@@ -294,4 +302,24 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (
   ibuprofen vs placebo dysmenorrhoea RCT REF-3798 added. Muscle-spasm dropped (off-target). New
   pairs (owner rule): anxiety, depression, insomnia, memory (student RCT REF-3799), oral-health
   (halitosis/gingivitis RCT REF-3800). Gap: thyme-honey RCTs (combination), Shirazi thyme
-  (different species).'
+  (different species).
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Searched PubMed (Thymus
+  vulgaris / common or garden thyme / thyme extract, oil or essential oil / Thymi herba tiab,
+  "thyme" in titles: 91 HT, 20 SR, 210 SAFE, 19 OBS, 87 REV hits), Europe PMC, ClinicalTrials.gov
+  (63) and OpenAlex. Existing pairs (cough, anxiety, insomnia, depression, memory, menstrual
+  cramps, oral health 5) were not changed. Added: 2014 newborn case (thyme juice with added sugar
+  for colic, metabolic acidosis) as a caution. Not added: two open-label thyme-oil inhalation RCTs
+  from one Turkish nursing group (COVID-19 inpatients, Explore 2024, NCT05197569; COPD inpatients,
+  Holist Nurs Pract 2026, NCT06156449 - its PubMed title says COVID-19 but the abstract describes
+  COPD), whose controls received nothing, whose registry entries are near-identical templates that
+  describe an oregano oil, and which report implausibly broad effects including blood pH and CO2
+  changes from aromatherapy; a 2023 Iraqi thyme and blood-pressure study (questionnaire-based, not
+  randomized, not significant vs control); a 2026 qualitative evidence synthesis on dysmenorrhea
+  (narrative, 6 Iranian studies, comparisons with NSAIDs); Shirazi thyme (Zataria multiflora, a
+  different plant) trials; thyme honey, Bronchipret, thyme + ivy, thyme + primula and other
+  combinations; thyme vs chlorhexidine mouthwash (active comparator); a 2013 case of a knee
+  injected with a mix of turpentine, eucalyptus, mint and thyme oils (combination, injection);
+  rosemary/thyme contact-dermatitis and sanitary-pad dermatitis letters (no abstract); a Thymus
+  saturoides CYP study (other species); a retracted doxorubicin paper. Registered, not yet
+  published: NCT06664671 (thyme-oil inhaler in asthma, placebo-controlled, completed 2025),
+  NCT06609746 (thyme extract in IBS).'

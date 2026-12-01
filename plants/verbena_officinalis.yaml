@@ -223,6 +223,13 @@ contraindications:
   reference_ids:
   - REF-0523
   status: needs-review
+- note: 'Iron: in adults given a bread meal, vervain tea drunk with the meal reduced the iron absorbed
+    from it by about 59%; in the same study black tea (79-94%), cocoa and the other herb teas tested also
+    reduced it (radio-iron study).'
+  severity: info
+  reference_ids:
+  - REF-5680
+  status: verified
 references:
 - REF-1358
 - REF-1359
@@ -305,4 +312,7 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (
   | 2026-11-13: symptom-source audit deep audit batch 18 - Deep audit. Planta Med review REF-0523
   was cited on 11 pairs it never names: moved to mechanistic there. Grieve REF-3847 added
   (poultice for headache and rheumatism). Remaining direct evidence is animal studies (anxiety,
-  sleep, depression) - notes now say so.'
+  sleep, depression) - notes now say so.
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Cross-plant addition from batch
+  34 (linden): the 1999 radio-iron study (Hurrell et al.) tested vervain alongside lime flower and
+  other drinks; added as an iron-absorption note.'

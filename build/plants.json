@@ -11828,7 +11828,8 @@
      "note": "Generally safe in moderate consumption. High caffeine intake may cause insomnia, anxiety, palpitations, or dependence. May reduce iron absorption if consumed with meals. Avoid very high supplement doses during pregnancy.",
      "severity": "caution",
      "reference_ids": [
-      "REF-0045"
+      "REF-0045",
+      "REF-5680"
      ],
      "status": "verified"
     },
@@ -38226,6 +38227,14 @@
       "REF-5490"
      ],
      "status": "verified"
+    },
+    {
+     "note": "Iron: in adults given a bread meal, chamomile tea drunk with the meal reduced the iron absorbed from it by about 47%; in the same study black tea (79-94%), cocoa and the other herb teas tested also reduced it (radio-iron study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5680"
+     ],
+     "status": "verified"
     }
    ],
    "references": [
@@ -38325,6 +38334,10 @@
    "provenance": "book+pubmed",
    "status": "verified",
    "last_updated": "2026-08-15",
+   "synonyms": [
+    "Matricaria recutita",
+    "Chamomilla recutita"
+   ],
    "common_slug": "chamomile"
   },
   {
@@ -39386,6 +39399,14 @@
      "severity": "info",
      "reference_ids": [
       "REF-5505"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Iron: in adults given a bread meal, peppermint tea drunk with the meal reduced the iron absorbed from it by about 84%; in the same study black tea (79-94%), cocoa and the other herb teas tested also reduced it (radio-iron study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5680"
      ],
      "status": "verified"
     }
@@ -61652,6 +61673,14 @@
       "REF-5675"
      ],
      "status": "verified"
+    },
+    {
+     "note": "Iron: in adults given a bread meal, a cocoa drink taken with the meal reduced the iron absorbed from it by about 71%; in the same study black tea (79-94%) and herb teas also reduced it (radio-iron study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5680"
+     ],
+     "status": "verified"
     }
    ],
    "references": [
@@ -62303,6 +62332,14 @@
       "REF-0519"
      ],
      "status": "verified"
+    },
+    {
+     "note": "Newborns: a 14-day-old baby given 50 mL of thyme juice sweetened with table sugar for colic developed low blood sugar and lactic acidosis, which revealed an inherited fructose-metabolism disorder (fructose-1,6-bisphosphatase deficiency); the authors thought the added sugar was the likely trigger but could not rule out a role for thyme phenolics (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5679"
+     ],
+     "status": "verified"
     }
    ],
    "references": [
@@ -62609,6 +62646,14 @@
       "REF-3815"
      ],
      "status": "verified"
+    },
+    {
+     "note": "Iron: in adults given a bread meal, lime-flower tea drunk with the meal reduced the iron absorbed from it by about 52%; in the same study black tea (79-94%), cocoa and the other herb teas tested also reduced it (radio-iron study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5680"
+     ],
+     "status": "verified"
     }
    ],
    "references": [
@@ -62777,16 +62822,17 @@
     },
     {
      "condition": "indigestion",
-     "note": "Traditional digestive (review); ajwain essential oil healed stomach ulcers in rats (preclinical)",
+     "note": "Traditional digestive (review); ajwain essential oil healed stomach ulcers in rats (preclinical); in a 2021 triple-blind, placebo-controlled RCT in 90 adults with fatty liver disease (68 analysed), an aqueous ajwain-seed extract (500 mg capsules, 8 weeks) lowered dyspepsia scores more than placebo (Leeds questionnaire; a modest difference, P = 0.048)",
      "reference_ids": [
       "REF-0017",
-      "REF-1914"
+      "REF-1914",
+      "REF-5681"
      ],
-     "status": "needs-review",
+     "status": "verified",
      "mechanistic_exclude_ids": [
       "REF-0031"
      ],
-     "evidence": 2,
+     "evidence": 5,
      "label": "Indigestion"
     },
     {
@@ -62845,6 +62891,14 @@
       "REF-0031",
       "REF-0251",
       "REF-0063"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Animal toxicity: a standardized ajwain fruit extract showed no toxicity in acute and sub-acute tests in rats (animal study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5682"
      ],
      "status": "verified"
     }
@@ -63123,7 +63177,8 @@
      "reference_ids": [
       "REF-0052",
       "REF-0282",
-      "REF-0300"
+      "REF-0300",
+      "REF-5688"
      ],
      "status": "verified"
     },
@@ -63135,6 +63190,27 @@
       "REF-0282",
       "REF-0300",
       "REF-0063"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Drug metabolism: in 12 healthy volunteers, 14 days of a Coriolus versicolor product (1,200 mg three times daily) did not change CYP3A4 activity, and in 10 people with gastric cancer, PSK 3 g daily for 8-14 months did not change how the chemotherapy drug tegafur was converted to 5-fluorouracil; in lab tests the PSP fraction inhibited CYP1A2, CYP3A4 and CYP2C9 only at high concentrations, which the authors judged a low interaction risk (human and lab studies).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5683",
+      "REF-5684",
+      "REF-5685",
+      "REF-5686"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Toxicity tests: a standardized water extract caused no toxicity in rats at up to 5,000 mg/kg a day for 28 days, and a commercial mycelium powder showed no toxicity at up to 2,000 mg/kg a day and no genotoxicity in lab or animal tests; one lab study of turkey tail samples from Mexico found more micronuclei (a sign of DNA damage) in human lymphocyte cultures (preclinical).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5690",
+      "REF-5689",
+      "REF-5691"
      ],
      "status": "verified"
     }
@@ -63181,6 +63257,7 @@
    "provenance": "book+pubmed",
    "status": "verified",
    "last_updated": "2026-08-15",
+   "drug_class_interactions": [],
    "common_slug": "turkey-tail"
   },
   {
@@ -67192,6 +67269,14 @@
       "REF-0523"
      ],
      "status": "needs-review"
+    },
+    {
+     "note": "Iron: in adults given a bread meal, vervain tea drunk with the meal reduced the iron absorbed from it by about 59%; in the same study black tea (79-94%), cocoa and the other herb teas tested also reduced it (radio-iron study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5680"
+     ],
+     "status": "verified"
     }
    ],
    "references": [

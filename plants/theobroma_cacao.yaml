@@ -268,6 +268,13 @@ contraindications:
   - REF-5674
   - REF-5675
   status: verified
+- note: 'Iron: in adults given a bread meal, a cocoa drink taken with the meal reduced the iron absorbed
+    from it by about 71%; in the same study black tea (79-94%) and herb teas also reduced it (radio-iron
+    study).'
+  severity: info
+  reference_ids:
+  - REF-5680
+  status: verified
 references:
 - REF-1084
 - REF-1085
@@ -319,4 +326,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   flag), so no pair. Not added: observational chocolate-and-disease cohort meta-analyses,
   oxidative-stress, CRP, flow-mediated dilation and arterial-stiffness meta-analyses (surrogates),
   sport performance, chocolate milk recovery, Mexican-ancestral-foods meta-analysis
-  (combinations), COCOA birth-cohort studies (acronym, not cocoa).'
+  (combinations), COCOA birth-cohort studies (acronym, not cocoa).
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Cross-plant addition from batch
+  34 (linden): the 1999 radio-iron study (Hurrell et al.) tested cocoa alongside lime flower and
+  other drinks; added as an iron-absorption note.'

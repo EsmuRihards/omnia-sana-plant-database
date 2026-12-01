@@ -248,4 +248,15 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   Activity of Thymus serpyllum against oral pathogens'', vol 9(1):23-8) is not in PubMed, Crossref or
   OpenAlex: removed and deleted. The infusion and the infection pair now cite Grieve''s Wild Thyme
   REF-3814 (antiseptic; infusion for chest maladies, whooping cough, catarrh, sore throat, weak
-  digestion); the pair no longer claims a lab result. Same tier (traditional), so no score change.'
+  digestion); the pair no longer claims a lab result. Same tier (traditional), so no score change.
+  | 2026-12-01: symptom-source audit research-deepening batch 34 - Searched PubMed (Thymus
+  serpyllum / wild or creeping thyme / Serpylli herba tiab: 3 HT, 1 SR, 12 SAFE hits), Europe PMC,
+  ClinicalTrials.gov (3) and OpenAlex (70 records without a PMID). Indigestion (5) was not
+  changed. Not added: the 2022 pilot RCT of the same wild-thyme extract in 40 healthy overweight
+  adults (Food and Nutrition Sciences; full text read: symptom scores improved more than placebo
+  only as non-significant trends, e.g. GSRS total p = 0.07, and stool-frequency differences
+  appeared only in subgroups, overall p = 0.59), a 2026 uncontrolled 15-patient syncope study of
+  wild-thyme oil capsules (autonomic and blood markers only), a 2014 case of a psychotic patient
+  smoking thyme (no abstract; species not given), feed-additive opinions, root-canal irrigant lab
+  tests and in silico studies. Registered and not yet published: NCT07939425 (wild thyme extract
+  for overweight). Settled for now.'

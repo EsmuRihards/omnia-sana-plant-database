@@ -1,0 +1,45 @@
+   thymus-serpyllum HT 3
+   thymus-serpyllum SR 1
+   thymus-serpyllum SAFE 12
+   thymus-serpyllum OBS 0
+   thymus-serpyllum REV 7
+thymus-serpyllum done
+   thymus-vulgaris HT 91
+   thymus-vulgaris SR 20
+   thymus-vulgaris SAFE 210
+   thymus-vulgaris OBS 19
+   thymus-vulgaris REV 87
+thymus-vulgaris done
+   tilia-cordata HT 6
+   tilia-cordata SR 1
+   tilia-cordata SAFE 23
+   tilia-cordata OBS 4
+   tilia-cordata REV 9
+tilia-cordata done
+   trachyspermum-ammi HT 29
+   trachyspermum-ammi SR 6
+   trachyspermum-ammi SAFE 45
+   trachyspermum-ammi OBS 1
+   trachyspermum-ammi REV 21
+trachyspermum-ammi done
+   trametes-versicolor HT 145
+   trametes-versicolor SR 26
+   trametes-versicolor SAFE 226
+   trametes-versicolor OBS 18
+   trametes-versicolor REV 100
+  !! request failed: https://api.openalex.org/works?search=%22Trametes+versicolor%22&per-page=100&filter=title_and_abstract.search%3Arandomiz <urlopen error [Errno 11001] getaddrinfo failed>
+trametes-versicolor done
+
+PUBMED-DONE
+  !! request failed: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22Thymus+serpyllum%22+OR+TITLE%3A%22Breckl <urlopen error [Errno 11001] getaddrinfo failed>
+  !! request failed: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22Thymus+serpyllum%22+OR+TITLE%3A%22Breckl <urlopen error [Errno 11001] getaddrinfo failed>
+  !! request failed: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22Thymus+serpyllum%22+OR+TITLE%3A%22Breckl <urlopen error [Errno 11001] getaddrinfo failed>
+  !! request failed: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22Thymus+serpyllum%22+OR+TITLE%3A%22Breckl <urlopen error [Errno 11001] getaddrinfo failed>
+thymus-serpyllum done
+  !! request failed: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22Thymus+vulgaris%22+OR+TITLE%3A%22Thyme%2 <urlopen error [Errno 11001] getaddrinfo failed>
+thymus-vulgaris done
+tilia-cordata done
+trachyspermum-ammi done
+trametes-versicolor done
+# Research-deepening batch 34 - Europe PMC
+SEARCH-DONE

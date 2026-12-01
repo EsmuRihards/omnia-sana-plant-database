@@ -7419,6 +7419,16 @@
      ]
     },
     {
+     "condition": "menstrual-cramps",
+     "label": "Menstrual cramps",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5696"
+     ]
+    },
+    {
      "condition": "hot-flashes",
      "label": "Hot flashes",
      "evidence": 5,
@@ -13892,11 +13902,12 @@
     {
      "condition": "arthritis",
      "label": "Arthritis / joint pain",
-     "evidence": 2,
-     "status": "needs-review",
-     "inferred": true,
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
      "references": [
-      "REF-2929"
+      "REF-2929",
+      "REF-5692"
      ]
     },
     {
@@ -15749,6 +15760,16 @@
      ]
     },
     {
+     "condition": "high-blood-pressure",
+     "label": "High blood pressure",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-3822"
+     ]
+    },
+    {
      "condition": "prostate-support",
      "label": "Prostate support",
      "evidence": 7,
@@ -15780,6 +15801,26 @@
      "inferred": false,
      "references": [
       "REF-3826"
+     ]
+    },
+    {
+     "condition": "low-libido",
+     "label": "Low libido",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5709"
+     ]
+    },
+    {
+     "condition": "menopause",
+     "label": "Menopause",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5706"
      ]
     },
     {

@@ -61295,6 +61295,14 @@
       "REF-0328"
      ],
      "status": "verified"
+    },
+    {
+     "note": "Skin: a gardener with 13 years of recurrent erythema multiforme after weeding had eczema-like patch-test reactions to fresh dandelion leaves, made worse by light (and to chickweed, sow thistle and white clover) (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5667"
+     ],
+     "status": "verified"
     }
    ],
    "references": [
@@ -63512,11 +63520,12 @@
    "indications": [
     {
      "condition": "arthritis",
-     "note": "Biochanin A, a red clover isoflavone, eased arthritis in mice (preclinical)",
+     "note": "Biochanin A, a red clover isoflavone, eased arthritis in mice (preclinical); in a 2020 triple-blind RCT in 80 people with knee osteoarthritis, red clover oil rubbed on the knee for 4 weeks eased pain and improved function and total WOMAC scores more than plain olive oil (both groups also took meloxicam)",
      "reference_ids": [
-      "REF-2929"
+      "REF-2929",
+      "REF-5692"
      ],
-     "status": "needs-review",
+     "status": "verified",
      "mechanistic_exclude_ids": [
       "REF-1107",
       "REF-2895",
@@ -63524,7 +63533,7 @@
       "REF-0036",
       "REF-0112"
      ],
-     "evidence": 2,
+     "evidence": 5,
      "label": "Arthritis / joint pain"
     },
     {
@@ -63688,7 +63697,7 @@
     },
     {
      "condition": "cognitive-function",
-     "note": "Red clover isoflavones protected nerve cells in lab and animal studies (preclinical); a randomized trial in postmenopausal women found no major effect on cognition",
+     "note": "Red clover isoflavones protected nerve cells in lab and animal studies (preclinical); two randomized trials in postmenopausal women (2004, and a 12-month trial in 2009) found no effect on memory or other cognitive measures",
      "reference_ids": [
       "REF-2927",
       "REF-2926",
@@ -63697,7 +63706,8 @@
      ],
      "status": "needs-review",
      "null_result_ids": [
-      "REF-3810"
+      "REF-3810",
+      "REF-5693"
      ],
      "evidence": 2,
      "label": "Cognitive function"
@@ -63722,6 +63732,22 @@
       "REF-0036",
       "REF-0112",
       "REF-0063"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Drug metabolism: in 15 peri- and postmenopausal women, two weeks of a standardized red clover supplement (120 mg isoflavones a day) did not change blood levels of caffeine, tolbutamide, dextromethorphan or alprazolam, test drugs for the liver enzymes CYP1A2, CYP2C9, CYP2D6 and CYP3A4 (human study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5694"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Breast and womb safety: in a 3-year RCT in 401 healthy women with a family history of breast cancer, red clover isoflavones (40 mg a day) did not change breast density, bone density or cholesterol, or endometrial thickness after menopause, compared with placebo (RCT). This does not remove the caution for people with hormone-sensitive breast cancer.",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5695"
      ],
      "status": "verified"
     }
@@ -64057,7 +64083,6 @@
      "condition": "immune-support",
      "reference_ids": [],
      "status": "needs-review",
-     "mechanistic_exclude_ids": [],
      "evidence": 1,
      "label": "Immune support"
     },
@@ -64173,6 +64198,14 @@
      "severity": "info",
      "reference_ids": [
       "REF-0063"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Skin: a gardener with 13 years of recurrent erythema multiforme after weeding had eczema-like patch-test reactions to fresh white clover leaves (and to chickweed, dandelion and sow thistle) (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5667"
      ],
      "status": "verified"
     }
@@ -64459,7 +64492,6 @@
       "REF-1122"
      ],
      "status": "needs-review",
-     "mechanistic_exclude_ids": [],
      "evidence": 2,
      "label": "Inflammation (general)"
     },
@@ -64527,6 +64559,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Menopause"
+    },
+    {
+     "condition": "menstrual-cramps",
+     "note": "In a 2024 meta-analysis of 4 trials, fenugreek seed eased period pain from primary dysmenorrhea more than placebo and about as much as mefenamic acid, but the evidence was low quality and the true size of the effect is highly uncertain",
+     "reference_ids": [
+      "REF-5696"
+     ],
+     "status": "verified",
+     "evidence": 7,
+     "label": "Menstrual cramps"
     }
    ],
    "contraindications": [
@@ -64534,7 +64576,8 @@
      "note": "The WHO monograph contraindicates fenugreek seed in allergy to the plant and, because it stimulates the uterus, in pregnancy. Allergic reactions after eating or inhaling the seed have been reported, ranging from a runny nose and wheezing to fainting and facial swelling.",
      "severity": "caution",
      "reference_ids": [
-      "REF-3984"
+      "REF-3984",
+      "REF-5700"
      ],
      "status": "verified"
     },
@@ -64552,6 +64595,30 @@
      "severity": "caution",
      "reference_ids": [
       "REF-0063"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Bleeding: a person with compensated cirrhosis developed severe clotting failure (raised INR) from eating large amounts of fenugreek milk porridge; it reversed after stopping fenugreek and taking vitamin K (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5697"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Side effects: a 2026 scoping review of 60 human studies found mostly mild digestive upset; other reports included low blood sugar, possible low potassium, allergic reactions, a maple-syrup smell of the urine, sweat or skin in mothers and babies, and drug interactions, with no deaths attributed to fenugreek (review).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5701"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Liver tests: in a 2026 meta-analysis of 16 trials (1,171 people), fenugreek did not change ALT or AST (meta-analysis).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5702"
      ],
      "status": "verified"
     }
@@ -64901,6 +64968,23 @@
       "REF-0914",
       "REF-0252",
       "REF-0063"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Cancer risk in animals: rats fed young coltsfoot flowers for up to 600 days developed liver tumours (haemangioendothelial sarcoma in 8 of 12 at the highest dose and 1 of 10 at a lower dose), attributed to the pyrrolizidine alkaloid senkirkine; coltsfoot root extract supplements formed alkaloid-derived DNA adducts in rat liver (animal studies).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5703",
+      "REF-5704"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Product quality: in 20 batches of Chinese coltsfoot flower (Farfarae Flos) pieces, 17-41% was stalk and rhizome material with higher pyrrolizidine alkaloid levels, and at least 80% of samples were judged a safety risk (product analysis).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5705"
      ],
      "status": "verified"
     }
@@ -65294,6 +65378,36 @@
      "status": "verified",
      "evidence": 5,
      "label": "Hot flashes"
+    },
+    {
+     "condition": "high-blood-pressure",
+     "note": "In a 2022 meta-analysis of trials in type 2 diabetes, nettle lowered systolic blood pressure by about 5 mmHg compared with control; diastolic pressure did not change significantly",
+     "reference_ids": [
+      "REF-3822"
+     ],
+     "status": "verified",
+     "evidence": 7,
+     "label": "High blood pressure"
+    },
+    {
+     "condition": "menopause",
+     "note": "In a 2023 triple-blind RCT in 84 postmenopausal women with vaginal atrophy, a 5% nettle vaginal cream used for 8 weeks eased vaginal dryness, burning and itching more than placebo",
+     "reference_ids": [
+      "REF-5706"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Menopause"
+    },
+    {
+     "condition": "low-libido",
+     "note": "In a 2026 triple-blind RCT in 60 menopausal women with low sexual desire, nettle capsules (500 mg a day for 4 weeks) raised sexual desire and satisfaction scores more than placebo; 4 weeks after stopping, only the satisfaction difference remained",
+     "reference_ids": [
+      "REF-5709"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Low libido"
     }
    ],
    "contraindications": [
@@ -65312,6 +65426,22 @@
      "severity": "info",
      "reference_ids": [
       "REF-0063"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Hormonal effects: a 30-year-old woman developed breast milk discharge (galactorrhoea) after a month of nettle 500 mg for allergies; prolactin was normal and it resolved within a week of stopping nettle (she also used echinacea now and then and a contraceptive implant) (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5707"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Breastfeeding: a 17-day-old baby developed widespread hives after the mother applied water boiled with stinging nettle to her cracked nipples; the baby had nettle-specific IgE and a positive skin test (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5708"
      ],
      "status": "verified"
     }

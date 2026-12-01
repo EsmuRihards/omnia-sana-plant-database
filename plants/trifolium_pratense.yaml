@@ -193,10 +193,13 @@ actions:
   status: needs-review
 indications:
 - condition: arthritis
-  note: Biochanin A, a red clover isoflavone, eased arthritis in mice (preclinical)
+  note: Biochanin A, a red clover isoflavone, eased arthritis in mice (preclinical); in a 2020 triple-blind
+    RCT in 80 people with knee osteoarthritis, red clover oil rubbed on the knee for 4 weeks eased pain
+    and improved function and total WOMAC scores more than plain olive oil (both groups also took meloxicam)
   reference_ids:
   - REF-2929
-  status: needs-review
+  - REF-5692
+  status: verified
   mechanistic_exclude_ids:
   - REF-1107
   - REF-2895
@@ -311,8 +314,9 @@ indications:
   status: needs-review
   note: Red clover polysaccharides and extracts lowered blood sugar in lab and animal studies (preclinical)
 - condition: cognitive-function
-  note: Red clover isoflavones protected nerve cells in lab and animal studies (preclinical); a randomized
-    trial in postmenopausal women found no major effect on cognition
+  note: Red clover isoflavones protected nerve cells in lab and animal studies (preclinical); two randomized
+    trials in postmenopausal women (2004, and a 12-month trial in 2009) found no effect on memory or other
+    cognitive measures
   reference_ids:
   - REF-2927
   - REF-2926
@@ -321,6 +325,7 @@ indications:
   status: needs-review
   null_result_ids:
   - REF-3810
+  - REF-5693
 contraindications:
 - note: Generally safe in normal dietary amounts. Isoflavones are phytoestrogens - exercise caution in
     oestrogen-receptor-positive breast cancer patients or those taking hormone therapies. May interact
@@ -332,8 +337,8 @@ contraindications:
   - REF-0036
   - REF-0112
   status: verified
-- note: 'Duke (2002) rates red clover as +++ and provides clinical evidence (score 2) for estrogenic activity -
-    the plant is one of the richest plant sources of isoflavones (formononetin, biochanin A, daidzein,
+- note: 'Duke (2002) rates red clover as +++ and provides clinical evidence (score 2) for estrogenic activity
+    - the plant is one of the richest plant sources of isoflavones (formononetin, biochanin A, daidzein,
     genistein). Clinical applications include menopausal symptom relief, osteoporosis prevention, and
     cardiovascular protection in peri-menopausal women. Dose: standardized extract providing 40–160 mg
     isoflavones daily. Duke cautions that due to strong estrogenic activity, red clover is not recommended
@@ -345,6 +350,21 @@ contraindications:
   - REF-0036
   - REF-0112
   - REF-0063
+  status: verified
+- note: 'Drug metabolism: in 15 peri- and postmenopausal women, two weeks of a standardized red clover
+    supplement (120 mg isoflavones a day) did not change blood levels of caffeine, tolbutamide, dextromethorphan
+    or alprazolam, test drugs for the liver enzymes CYP1A2, CYP2C9, CYP2D6 and CYP3A4 (human study).'
+  severity: info
+  reference_ids:
+  - REF-5694
+  status: verified
+- note: 'Breast and womb safety: in a 3-year RCT in 401 healthy women with a family history of breast
+    cancer, red clover isoflavones (40 mg a day) did not change breast density, bone density or cholesterol,
+    or endometrial thickness after menopause, compared with placebo (RCT). This does not remove the caution
+    for people with hormone-sensitive breast cancer.'
+  severity: info
+  reference_ids:
+  - REF-5695
   status: verified
 references:
 - REF-1104
@@ -427,4 +447,24 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   basil combination studies removed; wounds dropped. Lipid MA REF-3809 added; Howes 2004 cognition
   RCT REF-3810 no-effect. Blood-sugar is preclinical only (verified -> needs-review). Gap: glucose
   RCT 33761143 (primary outcome not different).
-  | 2026-11-19 (monograph-source audit): constituents[0], preparations[1] and dosage[0] cited only REF-0013 (1-year RCT of an isoflavone supplement on bone). RE-SOURCED: WHO Flos Trifolii vol. 4 (REF-3983, new; isoflavonoids, dosage forms, 240-480 mg extract = 40-80 mg isoflavones/day, and its judgement that trial data are insufficient for any indication); REF-0013 kept for its own dose and lumbar-spine result. Dropped as unsupported: one of the richest known plant sources, cardiovascular research interest, the form used in most menopause research.'
+  | 2026-11-19 (monograph-source audit): constituents[0], preparations[1] and dosage[0] cited only REF-0013 (1-year RCT of an isoflavone supplement on bone). RE-SOURCED: WHO Flos Trifolii vol. 4 (REF-3983, new; isoflavonoids, dosage forms, 240-480 mg extract = 40-80 mg isoflavones/day, and its judgement that trial data are insufficient for any indication); REF-0013 kept for its own dose and lumbar-spine result. Dropped as unsupported: one of the richest known plant sources, cardiovascular research interest, the form used in most menopause research.
+  | 2026-12-01: symptom-source audit research-deepening batch 35 - Searched PubMed (Trifolium
+  pratense / red clover / Promensil / Rimostil tiab: 156 HT, 48 SR, 171 SAFE hits, many
+  agricultural), Europe PMC, ClinicalTrials.gov (14) and OpenAlex. Menopause, hot flashes,
+  cholesterol (9) and cardiovascular support (8) were not padded (e.g. 2014-2016 hot-flush
+  meta-analyses, a 2022 lipid meta-analysis). Added: 2020 topical red clover oil knee-OA RCT
+  (arthritis, now verified); 2009 Maki 12-month RCT as a NULL on cognitive function; 2020 CYP
+  probe-drug study and the 2008 Powles 3-year safety RCT as info notes. GAPS (owner flags):
+  depression/anxiety - the 2010 Lipovac/Chedraui crossover RCT (MF11RCE) reported 76-80% falls in
+  HADS/SDS scores vs about 22% on placebo, but a 2017 systematic review found red clover effects
+  on mood varied from significant to non-significant, so no pair; low-libido - a 2018
+  meta-analysis of 2 oral red clover trials and the 2010 del Giorno 12-month RCT found no effect
+  on sexual function, while a 2019 Ahvaz vaginal-cream RCT (no PMID) reported large FSFI gains, so
+  no pair; high-blood-pressure - a 2003 crossover in 16 diabetic women lowered daytime BP, but a
+  2003 RCT in 80 adults (biochanin/formononetin isoflavones) found no BP effect, so no pair. Not
+  added: 2023 fermented red clover overactive-bladder RCT (null; no urinary pair), 2015 bone RCT
+  and other bone/IGF/homocysteine/arterial-stiffness studies (no vocabulary condition or
+  surrogate), the MF11RCE skin/endometrium papers (same 109-woman trial), soy + red clover
+  breast-density meta-analysis (not red-clover specific), combinations with probiotics, black
+  cohosh, pomegranate or other botanicals, phytoestrogen safety reviews without red-clover data,
+  2015 psychological-symptoms conference abstract.'

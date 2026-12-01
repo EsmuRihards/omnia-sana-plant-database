@@ -3,21 +3,21 @@
  "artifacts": {
   "citations.json": {
    "schema": "omnia-sana/knowledge-finder@2",
-   "count": 4466,
-   "bytes": 11039346,
-   "sha256": "639da4aed9c44260340611192d96cf384e46290844442d767fb8da0c788543e8"
+   "count": 4484,
+   "bytes": 11087595,
+   "sha256": "312c3e6a2cf5c0875239fdb075e7b46268496bcbfd615743b76016c03b83e5ea"
   },
   "symptoms.json": {
    "schema": "omnia-sana/symptom-lookup@1",
    "count": 183,
-   "bytes": 368468,
-   "sha256": "2c3a4aa510132ab8e0b222912ddcd7c736d61404fd6f732353149ed1ba92624b"
+   "bytes": 369267,
+   "sha256": "c52a9777942f63823eaead9a13558c4bbc1d22b717ef49a3c293ee5ba86bec5d"
   },
   "plants.json": {
    "schema": "omnia-sana/plants@1",
    "count": 189,
-   "bytes": 2444493,
-   "sha256": "c9a7a62764909f5c96720b1525a2168b39159bb500ffe132e10a18ff43f3973f"
+   "bytes": 2450644,
+   "sha256": "5b923725e6b092ee3407d68f37666bf82a89a2077085d9f88c70f6d7378551b1"
   },
   "vocab.json": {
    "schema": "omnia-sana/vocab@1",

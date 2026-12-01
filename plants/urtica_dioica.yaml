@@ -256,6 +256,25 @@ indications:
   reference_ids:
   - REF-3826
   status: verified
+- condition: high-blood-pressure
+  note: In a 2022 meta-analysis of trials in type 2 diabetes, nettle lowered systolic blood pressure by
+    about 5 mmHg compared with control; diastolic pressure did not change significantly
+  reference_ids:
+  - REF-3822
+  status: verified
+- condition: menopause
+  note: In a 2023 triple-blind RCT in 84 postmenopausal women with vaginal atrophy, a 5% nettle vaginal
+    cream used for 8 weeks eased vaginal dryness, burning and itching more than placebo
+  reference_ids:
+  - REF-5706
+  status: verified
+- condition: low-libido
+  note: In a 2026 triple-blind RCT in 60 menopausal women with low sexual desire, nettle capsules (500
+    mg a day for 4 weeks) raised sexual desire and satisfaction scores more than placebo; 4 weeks after
+    stopping, only the satisfaction difference remained
+  reference_ids:
+  - REF-5709
+  status: verified
 contraindications:
 - note: The fresh plant stings; heat, wilting or drying removes the sting, and a strong decoction drunk
     too freely has caused burning over the whole body (Grieve). The EU herbal monograph on the leaf advises
@@ -278,6 +297,20 @@ contraindications:
   severity: info
   reference_ids:
   - REF-0063
+  status: verified
+- note: 'Hormonal effects: a 30-year-old woman developed breast milk discharge (galactorrhoea) after a
+    month of nettle 500 mg for allergies; prolactin was normal and it resolved within a week of stopping
+    nettle (she also used echinacea now and then and a contraceptive implant) (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5707
+  status: verified
+- note: 'Breastfeeding: a 17-day-old baby developed widespread hives after the mother applied water boiled
+    with stinging nettle to her cracked nipples; the baby had nettle-specific IgE and a positive skin
+    test (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5708
   status: verified
 references:
 - REF-1328
@@ -340,4 +373,21 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   REF-4030 for leaf arrangement, height, native range and the sting''s
   histamine/serotonin/acetylcholine; unsupported details dropped (square stem, freeze-drying, seed as
   kidney tonic, root dug in autumn, root tincture interacting with
-  diuretics/antihypertensives/antidiabetics: the EU monographs report no interactions).'
+  diuretics/antihypertensives/antidiabetics: the EU monographs report no interactions).
+  | 2026-12-01: symptom-source audit research-deepening batch 35 - Searched PubMed (Urtica dioica
+  / stinging or common nettle / nettle root, leaf or leaves / Urticae radix, folium or herba /
+  Bazoton tiab, "nettle" in titles - many "grasp the nettle" and "nettle rash" false hits: 105 HT,
+  16 SR, 185 SAFE hits), Europe PMC, ClinicalTrials.gov (17) and OpenAlex. Blood sugar (8) and
+  prostate support (7) were not changed. Added: NEW high-blood-pressure pair from the already-held
+  2022 T2D meta-analysis REF-3822 (systolic -5 mmHg); NEW menopause pair (2023 vaginal-cream RCT);
+  NEW low-libido pair (2026 Sabzevar oral-capsule RCT, no PMID); galactorrhoea and neonatal
+  urticaria cases as cautions. The 2026 sexual-quality-of-life paper from the same vaginal-cream
+  trial was not cited separately. Not added: allergic rhinitis - the 2017 Mashhad RCT found
+  SNOT-22 improved equally with placebo and the 1990 freeze-dried nettle study reported only a
+  global preference with no statistics, so no allergy pair; high-cholesterol - the 2022
+  meta-analysis found no change in total or LDL cholesterol; a 2019 Lebanese 29-person, four-arm
+  BP trial (full text unavailable, between-group comparison unclear); 2013 BPH RCT, 2009
+  nettle-cream OA trial, 2020 haemodialysis sleep RCT and 2022 nettle-root BPH RCT (no abstract);
+  Prostagutt/sabal + urtica, pygeum + urtica, urtica + evening primrose and other combinations;
+  galactagogue teas; cumin vs nettle drops (active comparator); a 2026 retrospective OA cohort;
+  the NUTS trial (treatments for nettle stings); Urtica urens and Dendrocnide (other species).'

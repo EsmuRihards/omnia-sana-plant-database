@@ -76,3 +76,4 @@ rebased onto `osdb/main` before each push, because another session edits the mai
 | 32 | Canadian goldenrod, European goldenrod, wood betony, chickweed, comfrey | REF-5667..5669 (3) | 1,523 -> 1,523 | `batches/r32_report.md` |
 | 33 | clove, feverfew, tansy, dandelion, cacao | REF-5670..5678 (9) | 1,523 -> 1,524 | `batches/r33_report.md` |
 | 34 | wild thyme, thyme, linden, ajwain, turkey tail | REF-5679..5691 (13) | 1,524 -> 1,524 | `batches/r34_report.md` |
+| 35 | red clover, white clover, fenugreek, coltsfoot, stinging nettle | REF-5692..5709 (18) | 1,524 -> 1,528 | `batches/r35_report.md` |

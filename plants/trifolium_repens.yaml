@@ -204,7 +204,6 @@ indications:
 - condition: immune-support
   reference_ids: []
   status: needs-review
-  mechanistic_exclude_ids: []
 - condition: inflammation
   note: White clover compounds had anti-inflammatory activity in the lab (preclinical)
   reference_ids:
@@ -272,6 +271,13 @@ contraindications:
   severity: info
   reference_ids:
   - REF-0063
+  status: verified
+- note: 'Skin: a gardener with 13 years of recurrent erythema multiforme after weeding had eczema-like
+    patch-test reactions to fresh white clover leaves (and to chickweed, dandelion and sow thistle) (case
+    report).'
+  severity: caution
+  reference_ids:
+  - REF-5667
   status: verified
 references:
 - REF-1323
@@ -375,4 +381,9 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   The antispasmodic action had no other source and is removed. Inflammation and wounds keep their lab
   sources (same tier). Dropped as unsourced: 3-4-seeded pods, flowering May-October, ''lighter than
   red clover'', isoflavones lower than red clover, ''not significant in normal food or tea use'',
-  red-clover hormone precautions.'
+  red-clover hormone precautions.
+  | 2026-12-01: symptom-source audit research-deepening batch 35 - Searched PubMed (Trifolium
+  repens / white or Dutch clover tiab: 20 HT, 6 SR, 74 SAFE hits, all agricultural, ecotoxicology
+  or plant physiology), Europe PMC, ClinicalTrials.gov (0) and OpenAlex (89 records without a
+  PMID, none human). No human study was found. Added: the 2003 erythema multiforme patch-test case
+  (REF-5667, already cited for chickweed), which names white clover, as a skin caution. Settled.'

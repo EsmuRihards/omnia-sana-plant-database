@@ -452,6 +452,13 @@ contraindications:
   reference_ids:
   - REF-0328
   status: verified
+- note: 'Skin: a gardener with 13 years of recurrent erythema multiforme after weeding had eczema-like
+    patch-test reactions to fresh dandelion leaves, made worse by light (and to chickweed, sow thistle
+    and white clover) (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5667
+  status: verified
 references:
 - REF-0248
 - REF-0320
@@ -544,4 +551,7 @@ internal_notes: 'Worked example. Curated from the omniasana.bio Materia Medica p
   other multi-ingredient supplements, BNO 1030, ayurvedic and plant-based liver nutraceuticals
   (combinations), breast-milk microbiome mastitis study (surrogate), 2017 dandelion allergen paper
   (no abstract), allergen-sensitization surveys (pollen), Taraxacum kok-saghyz rubber studies
-  (other species), lab and animal studies.'
+  (other species), lab and animal studies.
+  | 2026-12-01: symptom-source audit research-deepening batch 35 - Cross-plant addition from batch
+  35: the 2003 erythema multiforme patch-test case (REF-5667, cited for chickweed) names
+  dandelion, with photoaggravation; added as a skin caution.'

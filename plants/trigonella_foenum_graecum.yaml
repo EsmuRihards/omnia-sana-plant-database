@@ -182,7 +182,6 @@ indications:
   - REF-1121
   - REF-1122
   status: needs-review
-  mechanistic_exclude_ids: []
 - condition: metabolic-support
   reference_ids:
   - REF-2515
@@ -222,6 +221,13 @@ indications:
   reference_ids:
   - REF-3821
   status: verified
+- condition: menstrual-cramps
+  note: In a 2024 meta-analysis of 4 trials, fenugreek seed eased period pain from primary dysmenorrhea
+    more than placebo and about as much as mefenamic acid, but the evidence was low quality and the true
+    size of the effect is highly uncertain
+  reference_ids:
+  - REF-5696
+  status: verified
 contraindications:
 - note: The WHO monograph contraindicates fenugreek seed in allergy to the plant and, because it stimulates
     the uterus, in pregnancy. Allergic reactions after eating or inhaling the seed have been reported,
@@ -229,6 +235,7 @@ contraindications:
   severity: caution
   reference_ids:
   - REF-3984
+  - REF-5700
   status: verified
 - note: Because it lowers blood sugar in people with diabetes, WHO advises using fenugreek seed with diabetes
     tablets or insulin only under the supervision of a health professional. A review of its toxicology
@@ -249,6 +256,27 @@ contraindications:
   severity: caution
   reference_ids:
   - REF-0063
+  status: verified
+- note: 'Bleeding: a person with compensated cirrhosis developed severe clotting failure (raised INR)
+    from eating large amounts of fenugreek milk porridge; it reversed after stopping fenugreek and taking
+    vitamin K (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5697
+  status: verified
+- note: 'Side effects: a 2026 scoping review of 60 human studies found mostly mild digestive upset; other
+    reports included low blood sugar, possible low potassium, allergic reactions, a maple-syrup smell
+    of the urine, sweat or skin in mothers and babies, and drug interactions, with no deaths attributed
+    to fenugreek (review).'
+  severity: info
+  reference_ids:
+  - REF-5701
+  status: verified
+- note: 'Liver tests: in a 2026 meta-analysis of 16 trials (1,171 people), fenugreek did not change ALT
+    or AST (meta-analysis).'
+  severity: info
+  reference_ids:
+  - REF-5702
   status: verified
 references:
 - REF-1114
@@ -272,6 +300,24 @@ drug_class_interactions:
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-03'
+- drug_class: anticoagulants-antiplatelets
+  severity: caution
+  mechanism: A woman on warfarin had a raised INR while taking boldo and fenugreek products; it returned
+    to normal within a week of stopping them and rose again when both were restarted (Naranjo probable;
+    the two herbs cannot be separated). Separately, large amounts of fenugreek porridge caused severe
+    clotting failure in a person with cirrhosis, reversed with vitamin K (case reports).
+  reference_ids:
+  - REF-5698
+  - REF-5697
+  status: draft
+- drug_class: chemotherapy-agents
+  severity: insufficient
+  mechanism: A woman with metastatic breast cancer developed grade 3 liver injury on the CDK4/6 inhibitor
+    ribociclib that did not settle until a fenugreek supplement was also stopped; the Drug Interaction
+    Probability Scale rated a herb-drug interaction probable (case report).
+  reference_ids:
+  - REF-5699
+  status: draft
 pairings:
 - partner_id: momordica-charantia
   type: caution
@@ -337,4 +383,22 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   saponin and 4-hydroxyisoleucine constituents and both cautions are rewritten from WHO vol. 3
   (REF-3984), Grieve (REF-3849), the 4-hydroxyisoleucine review REF-1117 and the toxicology review
   REF-1115; the two caution notes were scraped web text with pasted URLs. Dropped as unsupported: 6-50
-  g a day, 1-4 g in tea, Commission E approval, lactation aid.'
+  g a day, 1-4 g in tea, Commission E approval, lactation aid.
+  | 2026-12-01: symptom-source audit research-deepening batch 35 - Searched PubMed (Trigonella
+  foenum-graecum / fenugreek / Foenugraeci semen / Testofen / Furosap / Fenfuro tiab: 225 HT
+  (listing capped at 200), 69 SR, 413 SAFE hits) plus direct searches for lactation, dysmenorrhea,
+  testosterone, PCOS and bleeding/liver/allergy reports, Europe PMC, ClinicalTrials.gov (56) and
+  OpenAlex. Blood sugar and cholesterol (9) and metabolic support (8) were not padded (e.g. 2024
+  T2D meta-analysis). Added: NEW menstrual-cramps pair (2024 meta-analysis, low-certainty - owner
+  flag); cirrhosis coagulopathy case as a bleeding caution; DRAFT interactions
+  anticoagulants-antiplatelets (caution; boldo-fenugreek warfarin rechallenge case + coagulopathy
+  case) and chemotherapy-agents (insufficient; ribociclib liver case); paediatric anaphylaxis case
+  to the WHO allergy note; 2026 adverse-effects scoping review and 2026 liver-enzyme meta-analysis
+  as info notes. GAP (owner flag): lactation-support - a 2018 network meta-analysis (4 studies)
+  found more breast milk than placebo, but the 2020 Cochrane review of galactagogues rated the
+  evidence very uncertain, a 2021 letter disputed the meta-analysis and a 2025 Tabriz RCT in
+  mothers of preterm babies was positive on day 7 only, so no pair. Not added: testosterone
+  meta-analyses (2020, 2026; surrogate, and the 2026 review says the evidence does not support
+  testosterone claims), PCOS trials of Furocyst (no vocabulary condition), honey + fenugreek and
+  multi-herb galactagogue teas (combinations), a 2001 review listing fenugreek among herbs that
+  may affect warfarin, galactagogue surveys, rodent studies.'

@@ -1,0 +1,1612 @@
+# Research-deepening batch 35 - search
+
+## trifolium-pratense (Trifolium pratense) - name clause: "Trifolium pratense"[tiab] OR "red clover"[tiab] OR "Trifolii pratensis flos"[tiab] OR "Promensil"[tiab] OR "Rimostil"[tiab]
+
+### PubMed HT - 156 hits, 156 not already listed above, 139 new
+- HELD REF-3807 | 2026 | 42269521 | Systematic Review/Meta-Analysis | The effectiveness of red clover on hot-flash in menopausal women: a GRADE-assessed systematic review and meta-analysis. | Eur J Obstet Gynecol Reprod Biol
+- new | 2026 | 42652447 |  | Bee Visitation to Three Clover Species (Trifolium spp.) and Common Selfheal (Prunella vulgaris) and Establishment of These Floral Resources in Turf. | Insects
+- new | 2026 | 42592540 |  | In situ ruminal degradation kinetics of grass-legume mix baleage isoflavones in dairy cows fed diets with different forage:concentrate ratios. | JDS Commun
+- new | 2026 | 41760279 | Randomized Controlled Trial/Clinical Trial, Phase II | Overall Survival of Glioblastoma Patients Treated With a Combination of 7 Micronutrients: A Nutraceutical Trial. | Anticancer Res
+- new | 2026 | 41642121 | Randomized Controlled Trial | Precision health targeting TMAO in postmenopausal women: polyphenol effects modulated by urolithin A and equol metabotypes in a randomised, placebo-controlled crossover trial. | Food Funct
+- new | 2025 | 40624665 | Review | Health disorders in menopausal women: microbiome alterations, associated problems, and possible treatments. | Biomed Eng Online
+- new | 2025 | 40219889 | Review | Phytoestrogens in osteoporosis. | Wiad Lek
+- new | 2025 | 41254570 |  | AllergenAI: a deep learning model predicting allergenicity based on protein sequence. | BMC Bioinformatics
+- new | 2025 | 41377590 | Review | Natural strategies to optimize estrogen levels in aging women: mini review. | Front Aging
+- new | 2025 | 40831047 | Randomized Controlled Trial | Connecting plant, animal, and human health using untargeted metabolomics. | J Anim Sci
+- new | 2025 | 41227665 |  | Iodine Fortification of Edible Legume Sprouts: A Pilot Biofortification Study. | Foods
+- new | 2025 | 39940314 | Review | Current Evidence on the Impact of Diet, Food, and Supplement Intake on Breast Cancer Health Outcomes in Patients Undergoing Endocrine Therapy. | Nutrients
+- new | 2025 | 40896491 |  | Effects of red clover isoflavone on lactation performance, milk quality and nitrogen metabolism in dairy cows. | Anim Nutr
+- new | 2025 | 40530275 |  | Leveraging cover crop functional traits and nitrogen synchronization for yield-optimized waxy corn production systems. | Front Plant Sci
+- new | 2025 | 40867658 |  | Milk Production and Enteric Methane Emissions in Dairy Cows Grazing Annual Ryegrass Alone or Intercropped with Forage Legumes. | Animals (Basel)
+- new | 2025 | 41305622 | Randomized Controlled Trial | Polyphenol-Related Gut Metabotype Signatures Linked to Quality of Life in Postmenopausal Women: A Randomized, Placebo-Controlled Crossover Trial. | Nutrients
+- new | 2024 | 38189863 | Meta-Analysis/Systematic Review | Efficacy of plant-derived dietary supplements in improving overall menopausal symptoms in women: An updated systematic review and meta-analysis. | Phytother Res
+- HELD REF-2344 | 2024 | 39254422 | Randomized Controlled Trial | Isoflavones obtained from red clover improve both dyslipidemia and menopausal symptoms in menopausal women: a prospective randomized placebo-controlled trial. | Climacteric
+- new | 2024 | 38371476 |  | Effect of red clover isoflavones on hormone, immune, inflammatory, and plasma biochemistry in lactating dairy cows. | Anim Nutr
+- new | 2024 | 39309972 |  | Effects of biochanin A on lactational performance, nitrogen metabolism, and blood metabolites in dairy cows. | Anim Nutr
+- new | 2023 | 38312763 | Review | Role of Alternate Therapies to Improve the Quality of Life in Menopausal Women: A Systematic Review. | J Midlife Health
+- new | 2023 | 37836449 | Randomized Controlled Trial | Use of Fermented Red Clover Isoflavones in the Treatment of Overactive Bladder in Postmenopausal Women: A Randomized, Double-Blinded, Placebo-Controlled Trial. | Nutrients
+- new | 2023 | 37426971 |  | Responses to water stress extremes in diverse red clover germplasm accessions. | Front Plant Sci
+- new | 2022 | 35224058 |  | Short-Term Supplementation With Fermented Red Clover Extract Reduces Vascular Inflammation in Early Post-menopausal Women. | Front Cardiovasc Med
+- new | 2022 | 35745197 | Meta-Analysis/Systematic Review | Role of Phytoestrogen-Rich Bioactive Substances (Linum usitatissimum L., Glycine max L., Trifolium pratense L.) in Cardiovascular Disease Prevention in Postmenopausal Women: A Syst | Nutrients
+- HELD REF-1104 | 2021 | 33920485 | Meta-Analysis/Systematic Review | Evaluation of Clinical Meaningfulness of Red Clover (Trifolium pratense L.) Extract to Relieve Hot Flushes and Menopausal Symptoms in Peri- and Post-Menopausal Women: A Systematic  | Nutrients
+- new | 2021 | 34093183 | Review | Estrogenic Plants: to Prevent Neurodegeneration and Memory Loss and Other Symptoms in Women After Menopause. | Front Pharmacol
+- SEEN | 2021 | 33761143 | Randomized Controlled Trial | Effects of isoflavone-rich red clover extract on blood glucose level: A randomized, double-blind, placebo-controlled trial. | J Food Sci
+- new | 2021 | 33757925 | Practice Guideline/Review | [Non-hormonal alternatives for the management of menopausal hot flushes. Postmenopausal women management: CNGOF and GEMVi clinical practice guidelines]. | Gynecol Obstet Fertil Senol [fre]
+- new | 2021 | 33962824 | Systematic Review | Impact of phytoestrogens on treatment of urogenital menopause symptoms: A systematic review of randomized clinical trials. | Eur J Obstet Gynecol Reprod Biol
+- new | 2021 | 33801732 |  | Feeding Forage Mixtures of Ryegrass (Lolium spp.) with Clover (Trifolium spp.) Supplemented with Local Feed Diets to Reduce Enteric Methane Emission Efficiency in Small-Scale Dairy | Animals (Basel)
+- new | 2021 | 34941919 | Retracted Publication | Eco-friendly soil amendments improve growth, antioxidant activities, and root colonization in lingrain (Linum Usitatissimum L.) under drought conditions. | PLoS One
+- new | 2021 | 33470755 | Randomized Controlled Trial/Research Support, N.I.H., Intramural | The short-term effects of estradiol, raloxifene, and a phytoestrogen in women with perimenopausal depression. | Menopause
+- new | 2021 | 33939887 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Disposition of Dietary Polyphenols in Breast Cancer Patients' Tumors, and Their Associated Anticancer Activity: The Particular Case of Curcumin. | Mol Nutr Food Res
+- new | 2020 | 33348600 | Review | Scientific Evidence Supporting the Beneficial Effects of Isoflavones on Human Health. | Nutrients
+- HELD REF-1105 | 2020 | 31883666 | Meta-Analysis/Systematic Review | Effects of red clover (Trifolium pratense) isoflavones on the lipid profile of perimenopausal and postmenopausal women-A systematic review and meta-analysis. | Maturitas
+- new | 2020 | 33287456 |  | Selection by Lambs Grazing Plantain (Plantago lanceolata L.), Chicory (Cichorium intybus L.), White Clover (Trifolium repens L.), Red Clover (Trifolium pratense L.) and Perennial R | Animals (Basel)
+- new | 2020 | 33238442 |  | Influence of Fermented Red Clover Extract on Skeletal Muscle in Early Postmenopausal Women: A Double-Blinded Cross-Over Study. | Nutrients
+- new | 2020 | 32162741 |  | The efficacy of topical red clover oil on knee osteoarthritis: A pilot prospective randomized triple-blind placebo-controlled clinical trial. | Phytother Res
+- new | 2020 | 33197178 |  | No Clinically Relevant Pharmacokinetic Interactions of a Red Clover Dietary Supplement with Cytochrome P450 Enzymes in Women. | J Agric Food Chem
+- new | 2020 | 31680216 | Review | Herbal preparations for the treatment of hair loss. | Arch Dermatol Res
+- new | 2020 | 32705043 |  | Effects of corn supplementation and age on performance and reproduction of beef females grazing lush spring pasture. | Transl Anim Sci
+- new | 2020 | 31975316 |  | Red clover and lifestyle changes to contrast menopausal symptoms in premenopausal patients with hormone-sensitive breast cancer receiving tamoxifen. | Breast Cancer Res Treat
+- new | 2019 | 30786797 | Review | An overview of the phytoestrogen effect on vaginal health and dyspareunia in peri- and post-menopausal women. | Post Reprod Health
+- new | 2019 | 32704802 |  | Effects of endophyte-infected tall fescue seed and red clover isoflavones on rumen microbial populations and physiological parameters of beef cattle. | Transl Anim Sci
+- new | 2019 | 31508230 |  | Effects of live yeast on differential genetic and functional attributes of rumen microbiota in beef cattle. | J Anim Sci Biotechnol
+- new | 2019 | 32704843 |  | Intake behaviors of yearling steers grazing irrigated pasture and receiving either a free-choice salt-based mineral or a low-moisture molasses-based tub mineral. | Transl Anim Sci
+- HELD REF-3809 | 2018 | 30269660 | Meta-Analysis/Systematic Review | Effects of red clover on perimenopausal and postmenopausal women's blood lipid profile: A meta-analysis. | Climacteric
+- new | 2018 | 30156931 | Meta-Analysis/Systematic Review | Effect of phytoestrogens on sexual function in menopausal women: a systematic review and meta-analysis. | Climacteric
+- new | 2018 | 30202758 |  | A Systematic Review and Meta-analysis on the Effect of Herbal Medicine to Manage Sleep Dysfunction in Peri- and Postmenopause. | J Menopausal Med
+- new | 2017 | 28945939 | Systematic Review | Does phytoestrogen supplementation improve cognition in humans? A systematic review. | Ann N Y Acad Sci
+- new | 2017 | 28591133 | Randomized Controlled Trial | Combined Red Clover isoflavones and probiotics potently reduce menopausal vasomotor symptoms. | PLoS One
+- HELD REF-3808 | 2017 | 28160855 | Meta-Analysis/Systematic Review | Effects of a standardised extract of Trifolium pratense (Promensil) at a dosage of 80mg in the treatment of menopausal hot flushes: A systematic review and meta-analysis. | Phytomedicine
+- new | 2017 | 29354615 |  | Effect of Phytoestrogen on Depression and Anxiety in Menopausal Women: A Systematic Review. | J Menopausal Med
+- new | 2017 | 28768651 | Randomized Controlled Trial | Combined bioavailable isoflavones and probiotics improve bone status and estrogen metabolism in postmenopausal osteopenic women: a randomized controlled trial. | Am J Clin Nutr
+- HELD REF-0841 | 2016 | 27677719 | Review | Botanicals and Their Bioactive Phytochemicals for Women's Health. | Pharmacol Rev
+- new | 2016 | 27294213 | Review | The efficacy of Iranian herbal medicines in alleviating hot flashes: A systematic review. | Int J Reprod Biomed
+- new | 2016 | 27710141 | Systematic Review | Effects of phytoestrogens on bone mineral density during the menopause transition: a systematic review of randomized, controlled trials. | Climacteric
+- new | 2015 | 25263312 | Meta-Analysis/Systematic Review | Efficacy of phytoestrogens for menopausal symptoms: a meta-analysis and systematic review. | Climacteric
+- new | 2015 | 26693407 | Review | Effects of red clover on hot flash and circulating hormone concentrations in menopausal women: a systematic review and meta-analysis. | Avicenna J Phytomed
+- new | 2015 | 25369831 | Randomized Controlled Trial | Red clover isoflavones enriched with formononetin lower serum LDL cholesterol-a randomized, double-blind, placebo-controlled study. | Eur J Clin Nutr
+- new | 2015 | 26265926 |  | Intake of Novel Red Clover Supplementation for 12 Weeks Improves Bone Status in Healthy Menopausal Women. | Evid Based Complement Alternat Med
+- new | 2015 | 25581426 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effectiveness of red clover in alleviating menopausal symptoms: a 12-week randomized, controlled trial. | Climacteric
+- new | 2014 | 25074017 | Meta-Analysis/Research Support, Non-U.S. Gov't/Review | Red clover extract for alleviating hot flushes in postmenopausal women: a meta-analysis. | Maturitas
+- new | 2014 | 24951101 | Research Support, N.I.H., Extramural/Systematic Review | Effects of isoflavones and amino acid therapies for hot flashes and co-occurring symptoms during the menopausal transition and early postmenopause: a systematic review. | Maturitas
+- HELD REF-2495 | 2013 | 24312387 | Research Support, Non-U.S. Gov't/Systematic Review | Soy, red clover, and isoflavones and breast cancer: a systematic review. | PLoS One
+- HELD REF-3806 | 2013 | 24323914 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Phytoestrogens for menopausal vasomotor symptoms. | Cochrane Database Syst Rev
+- new | 2013 | 23449130 | Randomized Controlled Trial | A new strategy to modulate alopecia using a combination of two specific and unique ingredients. | J Cosmet Sci
+- new | 2013 | 24283160 | Randomized Controlled Trial | Nonhormonal management of postmenopausal women: effects of a red clover based isoflavones supplementation on climacteric syndrome and cardiovascular risk serum profile. | Clin Exp Obstet Gynecol
+- new | 2013 | 25436745 |  | Plant derived alternatives for hormone replacement therapy (HRT). | Horm Mol Biol Clin Investig
+- new | 2012 | 22148909 | Review | Non-estrogen conventional and phytochemical treatments for vasomotor symptoms: what needs to be known for practice. | Climacteric
+- new | 2012 | 23493172 |  | The effects of red clover on quality of life in post-menopausal women. | Iran J Nurs Midwifery Res
+- new | 2012 | 21870906 | Randomized Controlled Trial | The effect of red clover isoflavone supplementation over vasomotor and menopausal symptoms in postmenopausal women. | Gynecol Endocrinol
+- new | 2012 | 24223609 |  | Modulation of Estrogen Chemical Carcinogenesis by Botanical Supplements used for Postmenopausal Women's Health. | Drug Discov Today Dis Mech
+- new | 2012 | 22393177 | Research Support, Non-U.S. Gov't/Review | Alternative and complementary therapies for the menopause. | Menopause Int
+- new | 2012 | 25284841 |  | Impact of Phytoestrogens on Serum Lipids in Postmenopausal Women. | Geburtshilfe Frauenheilkd
+- new | 2012 | 22484153 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Biological characterization of non-steroidal progestins from botanicals used for women's health. | Steroids
+- HELD REF-3403 | 2012 | 22972105 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Black cohosh (Cimicifuga spp.) for menopausal symptoms. | Cochrane Database Syst Rev
+- new | 2012 | 22077482 | Comparative Study/Randomized Controlled Trial/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S. | Effect of oral phytoestrogen on androgenicity and insulin sensitivity in postmenopausal women. | Diabetes Obes Metab
+- new | 2012 | 22166933 |  | Complementary and alternative medicines use by Scottish women with breast cancer. What, why and the potential for drug interactions? | Eur J Clin Pharmacol
+- new | 2012 | 22642930 | Research Support, Non-U.S. Gov't | Intake of phytoestrogen foods and supplements among women recently diagnosed with breast cancer in Ontario, Canada. | Nutr Cancer
+- new | 2011 | 21034798 | Review | Discussion of a well-designed clinical trial which did not demonstrate effectiveness: UIC center for botanical dietary supplements research study of black cohosh and red clover. | Fitoterapia
+- new | 2011 | 22135679 |  | Effect of Red Clover Isoflavones over Skin, Appendages, and Mucosal Status in Postmenopausal Women. | Obstet Gynecol Int
+- new | 2011 | 20920542 |  | Computational analysis for hepatic safety signals of constituents present in botanical extracts widely used by women in the United States for treatment of menopausal symptoms. | Regul Toxicol Pharmacol
+- new | 2011 | 22074008 |  | Taking an integrated approach: managing women with phytoestrogens. | Climacteric
+- new | 2010 | 20067656 |  | Absorption of red clover isoflavones in human subjects: results from a pilot study. | Br J Nutr
+- new | 2010 | 20511398 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Effects of isoflavones on breast density in pre- and post-menopausal women: a systematic review and meta-analysis of randomized controlled trials. | Hum Reprod Update
+- new | 2010 | 21152828 | Randomized Controlled Trial | Effects of Trifolium pratense on the climacteric and sexual symptoms in postmenopause women. | Rev Assoc Med Bras (1992) [eng,por]
+- new | 2010 | 20833608 | Review | Evaluating the evidence for over-the-counter alternatives for relief of hot flashes in menopausal women. | J Am Pharm Assoc (2003)
+- new | 2010 | 19524224 | Meta-Analysis/Research Support, Non-U.S. Gov't/Review | Clinical studies show no effects of soy protein or isoflavones on reproductive hormones in men: results of a meta-analysis. | Fertil Steril
+- new | 2010 | 19948385 | Randomized Controlled Trial | Improvement of postmenopausal depressive and anxiety symptoms after treatment with isoflavones derived from red clover extracts. | Maturitas
+- new | 2010 | 21562704 | Research Support, Non-U.S. Gov't | Enhancement of clover growth by inoculation of P-solubilizing fungi and arbuscular mycorrhizal fungi. | An Acad Bras Cienc
+- new | 2010 | 20722793 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Medicinal plants as alternative treatments for female sexual dysfunction: utopian vision or possible treatment in climacteric women? | J Sex Med
+- new | 2009 | 19653225 | Systematic Review | Efficacy of isoflavones in relieving vasomotor menopausal symptoms - A systematic review. | Mol Nutr Food Res
+- new | 2009 | 19951216 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Red clover (Trifolium pratense) isoflavones and serum homocysteine in premenopausal women: a pilot study. | J Womens Health (Larchmt)
+- HELD REF-3406 | 2009 | 19609225 | Randomized Controlled Trial/Research Support, N.I.H., Extramural | Safety and efficacy of black cohosh and red clover for the management of vasomotor symptoms: a randomized controlled trial. | Menopause
+- new | 2009 | 20144173 | Randomized Controlled Trial | Influence of red clover-derived isoflavones on serum lipid profile in postmenopausal women. | J Obstet Gynaecol Res
+- new | 2009 | 19590458 | Randomized Controlled Trial/Research Support, N.I.H., Extramural | Effects of botanicals and combined hormone therapy on cognition in postmenopausal women. | Menopause
+- new | 2009 | 19584189 | Comparative Study/Randomized Controlled Trial/Research Support, N.I.H., Extramural | Antiresorptive effects of phytoestrogen supplements compared with estradiol or risedronate in postmenopausal women using (41)Ca methodology. | J Clin Endocrinol Metab
+- new | 2008 | 19031218 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of Trifolium pratense-derived isoflavones on the lipid profile of postmenopausal women with increased body mass index. | Gynecol Endocrinol
+- new | 2008 | 18842999 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | No effect of red clover-derived isoflavone intervention on the insulin-like growth factor system in women at increased risk of colorectal cancer. | Cancer Epidemiol Biomarkers Prev
+- new | 2008 | 18380954 | Multicenter Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Red clover isoflavones are safe and well tolerated in women with a family history of breast cancer. | Menopause Int
+- SEEN | 2007 | 17943751 | Meta-Analysis/Systematic Review | Phytoestrogens for vasomotor menopausal symptoms. | Cochrane Database Syst Rev
+- new | 2007 | 17490659 | Systematic Review | Phytoestrogens in clinical practice: a review of the literature. | Fertil Steril
+- new | 2007 | 17593379 | Review | Non-hormonal therapy of post-menopausal vasomotor symptoms: a structured evidence-based review. | Arch Gynecol Obstet
+- new | 2007 | 17239573 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Trifolium pratense isoflavones in the treatment of menopausal hot flushes: a systematic review and meta-analysis. | Phytomedicine
+- new | 2007 | 17454163 | Randomized Controlled Trial | Phyto-Female Complex for the relief of hot flushes, night sweats and quality of sleep: randomized, controlled, double-blind pilot study. | Gynecol Endocrinol
+- new | 2007 | 18001212 | Research Support, Non-U.S. Gov't | Dietary phytoestrogens, including isoflavones, lignans, and coumestrol, in nonvitamin, nonmineral supplements commonly consumed by women in Canada. | Nutr Cancer
+- new | 2006 | 16542050 | Review | A review of non-hormonal options for the relief of menopausal symptoms. | Treat Endocrinol
+- new | 2006 | 17007858 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Red clover extract (MF11RCE) supplementation and postmenopausal vaginal and sexual health. | Int J Gynaecol Obstet
+- new | 2006 | 16441947 | Meta-Analysis/Research Support, Non-U.S. Gov't/Review | Critical review of health effects of soyabean phyto-oestrogens in post-menopausal women. | Proc Nutr Soc
+- new | 2006 | 16670414 | Meta-Analysis/Research Support, U.S. Gov't, Non-P.H.S./Research Support, U.S. Gov't, P.H.S./Systematic Review | Nonhormonal therapies for menopausal hot flashes: systematic review and meta-analysis. | JAMA
+- HELD REF-2346 | 2006 | 16857655 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Review | Soy and red clover for mid-life and aging. | Climacteric
+- new | 2006 | 16513301 | Randomized Controlled Trial | Effects of a red clover extract (MF11RCE) on endometrium and sex hormones in postmenopausal women. | Maturitas
+- new | 2006 | 17242779 |  | [Endometrial evaluation in menopausal women after six months of isoflavones]. | Rev Assoc Med Bras (1992) [por]
+- new | 2006 | 16477892 | Review | Nonhormonal therapies for hot flashes in menopause. | Am Fam Physician
+- new | 2005 | 16167914 | Review | Hot flashes revisited: pharmacological and herbal options for hot flashes management. What does the evidence tell us? | Acta Obstet Gynecol Scand
+- new | 2005 | 16181020 | Research Support, N.I.H., Extramural/Research Support, U.S. Gov't, P.H.S./Review | Botanical and dietary supplements for menopausal symptoms: what works, what does not. | J Womens Health (Larchmt)
+- new | 2005 | 16373244 | Randomized Controlled Trial | The effect of red clover isoflavones on menopausal symptoms, lipids and vaginal cytology in menopausal women: a randomized, double-blind, placebo-controlled study. | Gynecol Endocrinol
+- new | 2005 | 16414334 | Review | Menopause: a review of botanical dietary supplements. | Am J Med
+- new | 2005 | 16189949 | Clinical Trial/Research Support, Non-U.S. Gov't | Clinical effects of a proprietary combination isoflavone nutritional supplement in menopausal women: a pilot trial. | Altern Ther Health Med
+- new | 2005 | 15523488 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Urinary isoflavonoid excretion is inversely associated with the ratio of protein to dietary fibre intake in young women. | Eur J Clin Nutr
+- new | 2004 | 15458907 | Systematic Review | Phytoestrogens for treatment of menopausal symptoms: a systematic review. | Obstet Gynecol
+- new | 2004 | 15292498 | Systematic Review | Nonestrogen treatment modalities for vasomotor symptoms associated with menopause. | Ann Pharmacother
+- new | 2004 | 15084240 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Red-clover-derived isoflavones and mammographic breast density: a double-blind, randomized, placebo-controlled trial [ISRCTN42940165]. | Breast Cancer Res
+- HELD REF-0013 | 2004 | 14749241 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effects of phytoestrogen isoflavones on bone density in women: a double-blind, randomized, placebo-controlled trial. | Am J Clin Nutr
+- new | 2004 | 15122867 | Comment | Dietary supplements containing red clover extracts were no better than placebo for hot flashes in menopause. | ACP J Club
+- new | 2004 | 15084236 | Comment | Isoflavones and women's health. | Breast Cancer Res
+- new | 2004 | 14679383 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of red clover-derived isoflavone supplementation on insulin-like growth factor, lipid and antioxidant status in healthy female volunteers: a pilot study. | Eur J Clin Nutr
+- new | 2004 | 14985677 | Clinical Trial/Randomized Controlled Trial | A biochanin-enriched isoflavone from red clover lowers LDL cholesterol in men. | Eur J Clin Nutr
+- HELD REF-3810 | 2004 | 15259285 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effects of dietary supplementation with isoflavones from red clover on cognitive function in postmenopausal women. | Climacteric
+- new | 2004 | 15226466 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Modest protective effects of isoflavones from a red clover-derived dietary supplement on cardiovascular disease risk factors in perimenopausal women, and evidence of an interaction | J Nutr
+- new | 2004 | 15207886 | Clinical Trial/Comparative Study/Randomized Controlled Trial | Effect of isoflavones on lipids and bone turnover markers in menopausal women. | Maturitas
+- new | 2004 | 15107199 | Research Support, Non-U.S. Gov't/Review | Red clover isoflavones and menopausal health. | J Br Menopause Soc
+- new | 2003 | 14501609 | Research Support, Non-U.S. Gov't/Systematic Review | A systematic review of herbal medicinal products for the treatment of menopausal symptoms. | Menopause
+- new | 2003 | 12848640 | Clinical Trial/Research Support, Non-U.S. Gov't | Phytoestrogens increase the capacity of serum to stimulate prostacyclin release in human endothelial cells. | Acta Obstet Gynecol Scand
+- new | 2003 | 12714433 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Isoflavones reduce arterial stiffness: a placebo-controlled study in men and postmenopausal women. | Arterioscler Thromb Vasc Biol
+- new | 2003 | 12654164 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effects of supplementation with purified red clover (Trifolium pratense) isoflavones on plasma lipids and insulin resistance in healthy premenopausal women. | Br J Nutr
+- new | 2003 | 12940870 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effects of dietary supplementation with isoflavones from red clover on ambulatory blood pressure and endothelial function in postmenopausal type 2 diabetes. | Diabetes Obes Metab
+- HELD REF-3805 | 2003 | 12851275 | Clinical Trial/Comparative Study/Multicenter Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Phytoestrogen supplements for the treatment of hot flashes: the Isoflavone Clover Extract (ICE) Study: a randomized controlled trial. | JAMA
+- new | 2003 | 12544679 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | Botanical dietary supplement use in peri- and postmenopausal women. | Menopause
+- new | 2003 | 14599376 | Comment | Red clover extracts not effective for hot flushes. | J Fam Pract
+- new | 2002 | 12161042 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Isoflavones from red clover (Promensil) significantly reduce menopausal hot flush symptoms compared with placebo. | Maturitas
+- new | 2002 | 12435217 | Research Support, U.S. Gov't, P.H.S./Review | Complementary and alternative medicine for menopausal symptoms: a review of randomized, controlled trials. | Ann Intern Med
+- new | 2002 | 11937433 | Review | Complementary/alternative therapies for reducing hot flashes in prostate cancer patients: reevaluating the existing indirect data from studies of breast cancer and postmenopausal w | Urology
+- new | 2002 | 12163662 | Clinical Trial/Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Absorption in humans of isoflavones from soy and red clover is similar. | J Nutr
+- new | 2002 | 12496063 | Clinical Trial/Comparative Study/Controlled Clinical Trial/Research Support, Non-U.S. Gov't | Induction of apoptosis in low to moderate-grade human prostate carcinoma by red clover-derived dietary isoflavones. | Cancer Epidemiol Biomarkers Prev
+- new | 2002 | 12587700 | Research Support, U.S. Gov't, P.H.S. | A preliminary RAPD-PCR analysis of Cimicifuga species and other botanicals used for women's health. | Phytomedicine
+- new | 2001 | 11528359 | Review | Red clover (Trifolium pratense) for menopausal women: current state of knowledge. | Menopause
+- new | 2001 | 11449083 | Clinical Trial/Randomized Controlled Trial | The effect of isoflavones extracted from red clover (Rimostil) on lipid and bone metabolism. | Menopause
+- new | 2001 | 11528360 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | A double-blind randomized study on the effects of red clover isoflavones on the endometrium. | Menopause
+- new | 2001 | 11237299 | Research Support, Non-U.S. Gov't | Changes in soil solution Zn and pH and uptake of Zn by arbuscular mycorrhizal red clover in Zn-contaminated soil. | Chemosphere
+- new | 2000 | 10996349 | Clinical Trial/Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effects of dietary supplementation with isoflavones from red clover on the lipoprotein profiles of post menopausal women with mild to moderate hypercholesterolaemia. | Atherosclerosis
+- new | 1999 | 10084567 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Isoflavones from red clover improve systemic arterial compliance but not plasma lipids in menopausal women. | J Clin Endocrinol Metab
+- new | 1999 | 11315023 | Research Support, Non-U.S. Gov't | Standard errors of heritabilities for forage breeding nurseries. | Biometrics
+- new | 1999 | 11910671 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effect of Promensil, an isoflavone extract, on menopausal symptoms. | Climacteric
+
+### PubMed SR - 48 hits, 12 not already listed above, 11 new
+- new | 2026 | 41735208 | Systematic Review | The Anti-Aging Benefits of Phytoestrogens: Insights and Evidence. | Curr Med Chem
+- new | 2025 | 41235804 | Systematic Review | Phenolic Compounds and Derivatives in Ruminant Meat and Milk: A Systematic Review. | J Agric Food Chem
+- new | 2025 | 39970863 | Systematic Review/Meta-Analysis | Performance, metabolism and nitrogen use efficiency in dairy cows fed low protein, legume silage-based diets: a systematic review and meta-analysis. | Animal
+- new | 2024 | 37395331 | Meta-Analysis | Impacts of red clover and sainfoin silages on the performance, nutrient utilization and milk fatty acids profile of ruminants: A meta-analysis. | J Anim Physiol Anim Nutr (Berl)
+- new | 2023 | 37631050 |  | Analysis of Safety Concerns on Herbal Products with Assumed Phytoestrogenic Activity. | Pharmaceuticals (Basel)
+- new | 2023 | 37153928 | Review | Role of Medicinal Herbs in Periodontal Therapy: A Systematic Review. | J Int Soc Prev Community Dent
+- new | 2021 | 33383165 | Meta-Analysis/Review | Neither soy nor isoflavone intake affects male reproductive hormones: An expanded and updated meta-analysis of clinical studies. | Reprod Toxicol
+- HELD REF-2889 | 2021 | 34392659 | Research Support, Non-U.S. Gov't/Systematic Review | Pharmacological and therapeutic properties of the Red Clover (Trifolium pratense L.): an overview of the new finding. | J Tradit Chin Med
+- new | 2021 | 33665252 |  | Cover crops and drought: Maize ecophysiology and yield dataset. | Data Brief
+- new | 2018 | 28560944 | Meta-Analysis | Feed intake and milk production in dairy cows fed different grass and legume species: a meta-analysis. | Animal
+- new | 2016 | 26471215 | Meta-Analysis/Systematic Review | Red clover for treatment of hot flashes and menopausal symptoms: A systematic review and meta-analysis. | J Obstet Gynaecol
+- new | 2016 | 26964738 | Research Support, Non-U.S. Gov't | Genome-wide analysis identifies gain and loss/change of function within the small multigenic insecticidal Albumin 1 family of Medicago truncatula. | BMC Plant Biol
+
+### PubMed SAFE - 171 hits, 130 not already listed above, 125 new
+- new | 2026 | 40873362 | Review | Efficacy of Herbal Remedies in Menopause: Bridging Traditional Medicine and Modern Therapeutics. | Curr Drug Res Rev
+- new | 2026 | 42391646 |  | Discovery of pseudobaptigenin synthase in fungal-infected Trifolium pratense roots. | Plant J
+- new | 2026 | 41619123 | Comparative Study | Comparative evaluation of tamoxifen and red clover extract on reproductive and hepatic function in female Trichogaster trichopterus: a translational endocrine toxicology study. | J Mol Histol
+- new | 2026 | 42133114 | Review | Biological activities and therapeutic potential of soy isoflavones: a focus on anticancer activity. | Mol Biol Rep
+- new | 2026 | 43102129 |  | Coriander seeds, pumpkin seeds and red clover as anti-parasitic feed intervention for Ascaridia galli infection in chickens. | Br Poult Sci
+- new | 2026 | 40247615 | Research Support, Non-U.S. Gov't | Deciphering the in silico molecular mechanism of coumestrol activity for uterine fibroids remedy: a promising estrogenic target drug candidate. | J Biomol Struct Dyn
+- new | 2025 | 40725220 | Review | Daidzein and Genistein: Natural Phytoestrogens with Potential Applications in Hormone Replacement Therapy. | Int J Mol Sci
+- new | 2025 | 40469982 | Review | Medicinal plants for the treatment and prevention of post-menopausal obesity: a review. | Front Pharmacol
+- new | 2025 | 40488850 | Review | Formononetin: pharmacological properties and therapeutic potential. | Naunyn Schmiedebergs Arch Pharmacol
+- new | 2025 | 39499389 |  | Biochanin A Attenuates Psoriasiform Inflammation by Regulating Nrf2/HO-1 Pathway Activation and Attenuating Inflammatory Signalling. | Cell Biochem Biophys
+- new | 2025 | 40166725 |  | Local adaptation, genetic diversity and key environmental interactions in a collection of novel red clover germplasm. | Front Plant Sci
+- new | 2025 | 39861595 |  | Artemisia herba-alba Essential Oil: Chemical Composition, Phytotoxic Activity and Environmental Safety. | Plants (Basel)
+- new | 2025 | 40530523 |  | Red Clover Supplementation Alleviates Neurological Deficits in Estrogen Deficient Rats Exposed to Chronic Unpredictable Mild Stress. | Eur J Neurosci
+- new | 2024 | 38979176 | Preprint | AllergenAI: a deep learning model predicting allergenicity based on protein sequence. | bioRxiv
+- new | 2024 | 38722059 | Case Reports | Epidural Hematoma Associated with Red Clover Use After Epidural Injection: A Case Report. | A A Pract
+- new | 2024 | 38592867 |  | Potential of Plant-Based Extracts to Alleviate Sorbitol-Induced Osmotic Stress in Cabbage Seedlings. | Plants (Basel)
+- new | 2024 | 38828832 | Review | Harnessing Therapeutic Potentials of Biochanin A in Neurological Disorders: Pharmacokinetic and Pharmacodynamic Overview. | Chem Biodivers
+- new | 2024 | 37855935 | Review | Mechanistic interplay of different mediators involved in mediating the anti-depressant effect of isoflavones. | Metab Brain Dis
+- HELD REF-2899 | 2023 | 37482264 |  | DESIGNER fraction concept unmasks minor bioactive constituents in red clover (Trifolium pratense L.). | Phytochemistry
+- new | 2023 | 37056492 |  | Effects of different concentrations of biochar amendments and Pb toxicity on rhizosphere soil characteristics and bacterial community of red clover (Trifolium pretense L.). | Front Plant Sci
+- HELD REF-2891 | 2023 | 36857517 |  | Investigation of apoptotic and antiproliferative effects of Turkish natural tetraploids Trifolium pratense L. extract on C6 glioblastoma cells via light and electron microscopy. | Ultrastruct Pathol
+- new | 2023 | 38099977 |  | Real-time expression and in silico characterization of pea genes involved in salt and water-deficit stress. | Mol Biol Rep
+- new | 2022 | 36506934 |  | Formononetin Inhibits Hepatic I/R-Induced Injury through Regulating PHB2/PINK1/Parkin Pathway. | Oxid Med Cell Longev
+- new | 2022 | 35222492 | Review | Structure Elucidation and Biosynthesis of Orobanchol. | Front Plant Sci
+- new | 2022 | 35594664 | Research Support, Non-U.S. Gov't | Integrated physiological, transcriptomic and metabolomic analysis of the response of Trifolium pratense L. to Pb toxicity. | J Hazard Mater
+- HELD REF-0840 | 2021 | 34946512 | Review | Herbal Products Used in Menopause and for Gynecological Disorders. | Molecules
+- new | 2021 | 32359341 |  | Biochanin A Ameliorates Ovalbumin-induced Airway Inflammation through Peroxisome Proliferator-Activated Receptor-Gamma in a Mouse Model. | Endocr Metab Immune Disord Drug Targets
+- new | 2020 | 38716131 |  | Identification of isoflavones in the extract of supplements for menopause symptoms by direct infusion electrospray ionization tandem mass spectrometry. | Anal Sci Adv
+- new | 2020 | 32005393 |  | Biochemical and molecular responses during overwintering of red clover populations recurrently selected for improved freezing tolerance. | Plant Sci
+- new | 2020 | 32208213 |  | Toxicity of Ag(+) on microstructure, biochemical activities and genic material of Trifolium pratense L. seedlings with special reference to phytoremediation. | Ecotoxicol Environ Saf
+- new | 2020 | 31742667 |  | Prevalence of positive reactions in intradermal and IgE serological allergy tests in dogs from South Australia, and the subsequent outcome of allergen-specific immunotherapy. | Aust Vet J
+- new | 2020 | 32000022 |  | The influence of salinization on seed germination and plant growth under mono and polyculture. | Environ Pollut
+- new | 2020 | 32542699 | Research Support, Non-U.S. Gov't | Effect of a new herbal composition comprised of red clover and hop extract on human endothelial cell damage and vasorelaxant activity. | J Food Biochem
+- new | 2019 | 31354500 | Review | Perspectives Regarding the Role of Biochanin A in Humans. | Front Pharmacol
+- new | 2019 | 30579256 |  | The effect of formononetin on the proliferation and migration of human umbilical vein endothelial cells and its mechanism. | Biomed Pharmacother
+- new | 2019 | 30620132 |  | Screening and isolation of cyclooxygenase-2 inhibitors from Trifolium pratense L. via ultrafiltration, enzyme-immobilized magnetic beads, semi-preparative high-performance liquid c | J Sep Sci
+- new | 2019 | 31004270 |  | Effect of diet and type of pregnancy on plasma metabolic response in sheep and its further effect on lamb performance. | Trop Anim Health Prod
+- new | 2019 | 31438555 |  | Effect of Diet and Type of Pregnancy on Transcriptional Expression of Selected Genes in Sheep Mammary Gland. | Animals (Basel)
+- new | 2019 | 30406584 |  | Performances of Pichia kudriavzevii in decolorization, biodegradation, and detoxification of C.I. Basic Blue 41 under optimized cultural conditions. | Environ Sci Pollut Res Int
+- new | 2018 | 29869243 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S. | Plant Virus-Based Nanoparticles for the Delivery of Agronomic Compounds as a Suspension Concentrate. | Methods Mol Biol
+- new | 2018 | 31172083 | Case Reports | Coagulation Disorder following Red Clover (Trifolium Pratense) Misuse: a Case Report. | Adv J Emerg Med
+- new | 2018 | 30326221 |  | Formononetin and biochanin A protects against ritonavir induced hepatotoxicity via modulation of NfκB/pAkt signaling molecules. | Life Sci
+- new | 2018 | 29305928 |  | Anti-proliferative activity of biochanin A in human osteosarcoma cells via mitochondrial-involved apoptosis. | Food Chem Toxicol
+- new | 2018 | 30132047 | Review | Effects of isoflavones on breast tissue and the thyroid hormone system in humans: a comprehensive safety evaluation. | Arch Toxicol
+- new | 2018 | 29541484 | Case Reports | Acute-on-chronic subdural hematoma in a patient taking Red Clover herbal supplement: A case report. | Surg Neurol Int
+- new | 2018 | 29857127 | Research Support, Non-U.S. Gov't | Formononetin-induced oxidative stress abrogates the activation of STAT3/5 signaling axis and suppresses the tumor growth in multiple myeloma preclinical model. | Cancer Lett
+- new | 2017 | 29403626 | Review | A review of effective herbal medicines in controlling menopausal symptoms. | Electron Physician
+- new | 2017 | 28054115 | Review | [Risk and benefit of nutritional supplements for the treatment of postmenopausal complaints]. | Bundesgesundheitsblatt Gesundheitsforsch [ger]
+- new | 2017 | 28546801 | Review | The safety and tolerance of phytotherapies in menopausal medicine - a review of the literature. | Prz Menopauzalny
+- new | 2017 | 28440581 |  | The toxicity of silver to soil organisms exposed to silver nanoparticles and silver nitrate in biosolids-amended field soil. | Environ Toxicol Chem
+- new | 2017 | 28985473 | Research Support, N.I.H., Extramural | Red Clover Aryl Hydrocarbon Receptor (AhR) and Estrogen Receptor (ER) Agonists Enhance Genotoxic Estrogen Metabolism. | Chem Res Toxicol
+- new | 2017 | 27865509 |  | Effect of incremental amounts of camelina oil on milk fatty acid composition in lactating cows fed diets based on a mixture of grass and red clover silage and concentrates containi | J Dairy Sci
+- new | 2017 | 29473381 |  | Effectiveness on mild stress and mixed urinary incontinence and impact on Quality of Life of a phytotherapic product containing astragalus, thyme, lavender, hop, equisetum, red clo | Arch Ital Urol Androl
+- new | 2017 | 28112904 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S. | Reducing Freshwater Toxicity while Maintaining Weed Control, Profits, And Productivity: Effects of Increased Crop Rotation Diversity and Reduced Herbicide Usage. | Environ Sci Technol
+- HELD REF-2927 | 2016 | 27120593 |  | Neuroprotective Effects of Biochanin A against β-Amyloid-Induced Neurotoxicity in PC12 Cells via a Mitochondrial-Dependent Apoptosis Pathway. | Molecules
+- new | 2016 | 27344638 |  | Biochanin A protects lipopolysaccharide/D-galactosamine-induced acute liver injury in mice by activating the Nrf2 pathway and inhibiting NLRP3 inflammasome activation. | Int Immunopharmacol
+- new | 2015 | 25703823 |  | Mutagenic potential of the isoflavone irilone in cultured V79 cells. | Toxicol Lett
+- new | 2015 | 24898405 |  | Simultaneous determination and pharmacokinetic study of three isoflavones from Trifolium pratense extract in rat plasma by LC-MS/MS. | Biomed Chromatogr
+- new | 2015 | 25878948 |  | A molecular docking study of phytochemical estrogen mimics from dietary herbal supplements. | In Silico Pharmacol
+- new | 2015 | 25903969 | Review | Biochanin a: understanding the complexities in the paradoxical drug-drug interaction potential. | Eur J Drug Metab Pharmacokinet
+- new | 2015 | 26298755 | Research Support, Non-U.S. Gov't | Linseed oil supplementation to dairy cows fed diets based on red clover silage or corn silage: Effects on methane production, rumen fermentation, nutrient digestibility, N balance, | J Dairy Sci
+- new | 2015 | 26254532 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S. | Short communication: Feeding red clover cut in the afternoon or morning to late-lactation dairy cows. | J Dairy Sci
+- new | 2015 | 26530625 | Research Support, Non-U.S. Gov't | No effect on pharmacokinetics of tamoxifen and 4-hydroxytamoxifen by multiple doses of red clover capsule in rats. | Sci Rep
+- new | 2015 | 26278343 | Research Support, Non-U.S. Gov't | In vivo prediction of CYP-mediated metabolic interaction potential of formononetin and biochanin A using in vitro human and rat CYP450 inhibition data. | Toxicol Lett
+- new | 2015 | 26626238 | Comparative Study/Research Support, Non-U.S. Gov't | Development of a highly reproducible system to evaluate inhibition of cytochrome P450 3A4 activity by natural medicines. | J Pharm Pharm Sci
+- new | 2014 | 25035541 |  | Effect of Red Clover on CYP Expression: An Investigation of Herb-Drug Interaction at Molecular Level. | Indian J Pharm Sci
+- new | 2014 | 24790635 | Review | Updates on the clinical evidenced herb-warfarin interactions. | Evid Based Complement Alternat Med
+- new | 2013 | 23472485 | Research Support, Non-U.S. Gov't/Review | Adverse effects of herbal medicines: an overview of systematic reviews. | Clin Med (Lond)
+- new | 2013 | 23649249 |  | Biochanin A protects against acute carbon tetrachloride-induced hepatotoxicity in rats. | Biosci Biotechnol Biochem
+- new | 2013 | 24133981 | Research Support, Non-U.S. Gov't | [Effects of six kinds of Chinese herb extracts on the activities of rat liver microsomes in vitro]. | Yao Xue Xue Bao [chi]
+- new | 2013 | 24072635 | Case Reports | Red clover causing symptoms suggestive of methotrexate toxicity in a patient on high-dose methotrexate. | Menopause Int
+- new | 2013 | 23874933 |  | Multimechanistic antifibrotic effect of biochanin a in rats: implications of proinflammatory and profibrogenic mediators. | PLoS One
+- new | 2013 | 23745529 |  | Cross-reaction and co-sensitization among related and unrelated allergens in canine intradermal tests. | Vet Dermatol
+- new | 2012 | 22098145 | Research Support, Non-U.S. Gov't | Methylated arsenic species in plants originate from soil microorganisms. | New Phytol
+- new | 2012 | 22908635 | Research Support, Non-U.S. Gov't | Toxicity of high salinity tannery wastewater and effects on constructed wetland plants. | Int J Phytoremediation
+- new | 2012 | 22197313 | Research Support, Non-U.S. Gov't | Ecotoxicity of siloxane D5 in soil. | Chemosphere
+- new | 2011 | 21801124 |  | Red clover and soy isoflavones--an in vitro safety assessment. | Gynecol Endocrinol
+- new | 2011 | 20623592 | Research Support, Non-U.S. Gov't | Red clover Trifolium pratense (Linn.) isoflavones extract on the pain threshold of normal and ovariectomized rats--a long-term study. | Phytother Res
+- new | 2011 | 21266188 | Research Support, Non-U.S. Gov't | PAMPA permeability, plasma protein binding, blood partition, pharmacokinetics and metabolism of formononetin, a methoxylated isoflavone. | Food Chem Toxicol
+- new | 2011 | 21854915 | Research Support, Non-U.S. Gov't | Effect of plant oils and camelina expeller on milk fatty acid composition in lactating cows fed diets based on red clover silage. | J Dairy Sci
+- new | 2011 | 21932171 | Research Support, Non-U.S. Gov't | Formononetin induces cell cycle arrest of human breast cancer cells via IGF1/PI3K/Akt pathways in vitro and in vivo. | Horm Metab Res
+- new | 2011 | 42015987 |  | Scientific Opinion on the safety and efficacy of Lactococcus lactis (NCIMB 30117) as a silage additive for all animal species. | EFSA J
+- new | 2010 | 19921248 | Research Support, U.S. Gov't, Non-P.H.S. | Red clover coumarate 3'-hydroxylase (CYP98A44) is capable of hydroxylating p-coumaroyl-shikimate but not p-coumaroyl-malate: implications for the biosynthesis of phaselic acid. | Planta
+- new | 2010 | 20656390 | Research Support, Non-U.S. Gov't | Predicting molybdenum toxicity to higher plants: estimation of toxicity threshold values. | Environ Pollut
+- new | 2010 | 19161235 | Research Support, Non-U.S. Gov't | Testing of different plants to determine influence of physico-chemical properties and contaminants content on municipal sewage sludges phytotoxicity. | Environ Toxicol
+- new | 2009 | 19586574 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | In vivo metabolic tracking of 14C-radiolabelled isoflavones in kudzu (Pueraria lobata) and red clover (Trifolium pratense) extracts. | Br J Nutr
+- new | 2009 | 20075627 | Research Support, Non-U.S. Gov't | Production of genistein from naringenin using Escherichia coli containing isoflavone synthase-cytochrome P450 reductase fusion protein. | J Microbiol Biotechnol
+- new | 2008 | 18539019 |  | The phytoestrogenic isoflavones from Trifolium pratense L. (Red clover) protects human cortical neurons from glutamate toxicity. | Phytomedicine
+- new | 2008 | 17761019 |  | The red clover (Trifolium pratense) isoflavone biochanin A inhibits aromatase activity and expression. | Br J Nutr
+- new | 2008 | 18308079 |  | Effects of one-year treatment with isoflavone extract from red clover on prostate, liver function, sexual function, and quality of life in men with elevated PSA levels and negative | Urology
+- new | 2008 | 18765609 | Comparative Study/Research Support, Non-U.S. Gov't | Comparison of red clover and ryegrass silage for dry cows and influence on subsequent lactation performance. | J Dairy Sci
+- new | 2008 | 18537886 | Research Support, Non-U.S. Gov't | High diversity of arbuscular mycorrhizal fungi in a boreal herb-rich coniferous forest. | New Phytol
+- new | 2007 | 17604235 | Research Support, Non-U.S. Gov't/Review | Isoflavones--safe food additives or dangerous drugs? | Ageing Res Rev
+- new | 2007 | 17634840 | Case Reports | Multifocal and recurrent subarachnoid hemorrhage due to an herbal supplement containing natural coumarins. | Neurocrit Care
+- new | 2007 | 16530836 | Research Support, Non-U.S. Gov't | Benzo(a)pyrene shows low toxicity to three species of terrestrial plants, two soil invertebrates, and soil-nitrifying bacteria. | Ecotoxicol Environ Saf
+- new | 2006 | 16406053 | Comparative Study/Research Support, Non-U.S. Gov't | Toxicity of three halogenated flame retardants to nitrifying bacteria, red clover (Trifolium pratense), and a soil invertebrate (Enchytraeus crypticus). | Chemosphere
+- new | 2006 | 17025260 | Research Support, Non-U.S. Gov't | Pharmacokinetics and bioavailability of the isoflavone biochanin A in rats. | AAPS J
+- new | 2006 | 16903077 | Research Support, Non-U.S. Gov't | Effect of biochanin A on the aryl hydrocarbon receptor and cytochrome P450 1A1 in MCF-7 human breast carcinoma cells. | Arch Pharm Res
+- new | 2006 | 16617421 | Research Support, Non-U.S. Gov't | Plant bioassays for an in situ monitoring of air near an industrial area and a municipal solid waste: Zilina (Slovakia). | Environ Monit Assess
+- new | 2005 | 16215827 | Research Support, Non-U.S. Gov't | Enhancement of isoflavone synthase activity by co-expression of P450 reductase from rice. | Biotechnol Lett
+- new | 2005 | 16076124 | Research Support, Non-U.S. Gov't | Effects of the environment, cultivar, maturity, and preservation method on red clover isoflavone concentration. | J Agric Food Chem
+- new | 2004 | 14716179 | Guideline/Practice Guideline | Treatment of menopause-associated vasomotor symptoms: position statement of The North American Menopause Society. | Menopause
+- new | 2004 | 15384148 | Comparative Study/Evaluation Study/Research Support, Non-U.S. Gov't/Validation Study | Simultaneous determination of the inhibitory potency of herbal extracts on the activity of six major cytochrome P450 enzymes using liquid chromatography/mass spectrometry and autom | Rapid Commun Mass Spectrom
+- new | 2004 | 14960103 | Case Reports | Trifolium pratense for breast disease: a case series. | Homeopathy
+- new | 2003 | 12844379 | Research Support, Non-U.S. Gov't | The red clover (Trifolium pratense) isoflavone biochanin A modulates the biotransformation pathways of 7,12-dimethylbenz[a]anthracene. | Br J Nutr
+- new | 2003 | 14505722 | Comparative Study/Research Support, Non-U.S. Gov't | Toxicity of eight polycyclic aromatic compounds to red clover (Trifolium pratense), ryegrass (Lolium perenne), and mustard (Sinapsis alba). | Chemosphere
+- new | 2003 | 14663492 | Research Support, Non-U.S. Gov't | Influence of bacterial strains isolated from lead-polluted soil and their interactions with arbuscular mycorrhizae on the growth of Trifolium pratense L. under lead toxicity. | Can J Microbiol
+- new | 2003 | 12711012 |  | Comparison of hormonal activity (estrogen, androgen and progestin) of standardized plant extracts for large scale use in hormone replacement therapy. | J Steroid Biochem Mol Biol
+- new | 2002 | 15277090 |  | Red clover (Trifolium pratense) monograph: a clinical decision support tool. | J Herb Pharmacother
+- new | 2002 | 12650710 | Research Support, Non-U.S. Gov't/Review | Phytoestrogens for hormone replacement therapy? | J Steroid Biochem Mol Biol
+- new | 2002 | 12472978 | Review | Herbal medication: potential for adverse interactions with analgesic drugs. | J Clin Pharm Ther
+- new | 2002 | 12006121 | Research Support, Non-U.S. Gov't | Long-term pharmacokinetics of an extract of isoflavones from red clover (Trifolium pratense). | J Altern Complement Med
+- new | 2001 | 11780286 | Review | Mycotoxins. | Vet Clin North Am Equine Pract
+- new | 2001 | 11239970 | Research Support, Non-U.S. Gov't | Evaluation of the genotoxicity of the phytoestrogen, coumestrol, in AHH-1 TK(+/-) human lymphoblastoid cells. | Mutat Res
+- new | 2001 | 11712913 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | Screening botanical extracts for quinoid metabolites. | Chem Res Toxicol
+- new | 2001 | 12184351 |  | Complementary and alternative medicine use in the Amish. | Complement Ther Med
+- new | 2000 | 10657130 |  | Identification and expression of isoflavone synthase, the key enzyme for biosynthesis of isoflavones in legumes. | Nat Biotechnol
+- new | 2000 | 11023694 | Research Support, Non-U.S. Gov't | A battery of toxicity tests as indicators of decontamination in composting oily waste. | Ecotoxicol Environ Saf
+- new | 2000 | 10969720 | Research Support, Non-U.S. Gov't | An in vitro evaluation of human cytochrome P450 3A4 inhibition by selected commercial herbal extracts and tinctures. | Phytomedicine
+- new | 2000 | 11135108 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S. | Proteolytic processing of CmPP36, a protein from the cytochrome b(5) reductase family, is required for entry into the phloem translocation pathway. | Plant J
+- new | 2000 | 11132861 | Clinical Trial/Randomized Controlled Trial | Effects of increasing levels of grain supplementation on rumen environment and lactation performance of dairy cows grazing grass-legume pasture. | J Dairy Sci
+- HELD REF-5394 | 2000 | 10920504 | Review | [Oral anticoagulants and medicinal plants. An emerging interaction]. | Ann Ital Med Int [ita]
+- new | 1998 | 9498345 | Research Support, Non-U.S. Gov't | Potential of stockpiled perennial forages in winter grazing systems for pregnant beef cows. | J Anim Sci
+- new | 1998 | 9492336 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | Radioimmunoassay determination of formononetin in murine plasma and mammary glandular tissue. | Proc Soc Exp Biol Med
+- new | 1996 | 15093504 |  | Transfer of cadmium, lead, and zinc from industrially contaminated soil to crop plants: a field study. | Environ Pollut
+- new | 1992 | 16031683 |  | Red urine from red deer grazed on pure red clover swards. | N Z Vet J
+- new | 1991 | 1913623 | Research Support, U.S. Gov't, P.H.S. | Effects of synthetic and naturally occurring flavonoids on benzo[a]pyrene metabolism by hepatic microsomes prepared from rats treated with cytochrome P-450 inducers. | Cancer Lett
+- new | 1989 | 2794291 |  | Quantitative studies of cutaneous hypersensitivity: the prevalence of epicutaneous flare reactions to allergenic pollen extracts. | J Allergy Clin Immunol
+- new | 1988 | 3180045 | Research Support, U.S. Gov't, P.H.S. | Use of a mammalian cell culture benzo(a)pyrene metabolism assay for the detection of potential anticarcinogens from natural products: inhibition of metabolism by biochanin A, an is | Cancer Res
+- new | 1984 | 6733890 |  | Allergy in the Mediterranean area. I. Pollen counts and pollinosis of Montpellier. | Clin Allergy
+
+### PubMed OBS - 10 hits, 4 not already listed above, 4 new
+- new | 2023 | 37803793 | Research Support, Non-U.S. Gov't | Unveiling metabotype clustering in resveratrol, daidzein, and ellagic acid metabolism: Prevalence, associated gut microbiomes, and their distinctive microbial networks. | Food Res Int
+- new | 2015 | 26600462 | Research Support, U.S. Gov't, Non-P.H.S. | Topography Mediates the Influence of Cover Crops on Soil Nitrate Levels in Row Crop Agricultural Systems. | PLoS One
+- new | 2013 | 23152094 | Review | Skeletal effects of nutrients and nutraceuticals, beyond calcium and vitamin D. | Osteoporos Int
+- new | 2007 | 17205521 | Research Support, N.I.H., Extramural | A retrospective case-control study of the use of hormone-related supplements and association with breast cancer. | Int J Cancer
+
+### PubMed REV - 130 hits, 10 not already listed above, 8 new
+- new | 2024 | 39477563 | Review | Complementary and Alternative Medicine for Menopause. | Nurs Clin North Am
+- HELD REF-2926 | 2024 | 37722967 | Review | Neuroprotective potential of formononetin, a naturally occurring isoflavone phytoestrogen. | Chem Biol Drug Des
+- new | 2023 | 37780202 | Review | Daidzein from Dietary Supplement to a Drug Candidate: An Evaluation of Potential. | ACS Omega
+- new | 2022 | 35712702 | Review | Focusing on Formononetin: Recent Perspectives for its Neuroprotective Potentials. | Front Pharmacol
+- new | 2022 | 35464848 | Review | Progress of Genomics-Driven Approaches for Sustaining Underutilized Legume Crops in the Post-Genomic Era. | Front Genet
+- new | 2021 | 34530697 | Review | Biochanin A from Chinese Medicine: An Isoflavone with Diverse Pharmacological Properties. | Am J Chin Med
+- new | 2019 | 31467899 | Review | Potential Anticancer Properties and Mechanisms of Action of Formononetin. | Biomed Res Int
+- new | 2017 | 27325893 | Review | Flooding tolerance of forage legumes. | J Exp Bot
+- HELD REF-1108 | 2006 | 16645539 | Research Support, N.I.H., Extramural/Review | Clinical studies of red clover (Trifolium pratense) dietary supplements in menopause: a literature review. | Menopause
+- new | 2003 | 12609555 | Review | Phytoestrogens: endocrine disrupters or replacement for hormone replacement therapy? | Maturitas
+
+### ClinicalTrials.gov - 14 registered studies
+- NCT03205787 | COMPLETED | results=False | NA | Red Clover Botanical Dietary Supplements - Metabolism and Safety in Women | conds: Food-drug Interaction | intr: Trifolium pratense | pubs: ['33241325:RESULT (new)']
+- NCT03844685 | COMPLETED | results=False | PHASE2 | Red Clover and Lifestyle Changes to Contrast Menopausal Symptoms in Premenopausal Breast Cancer Patients Given Tamoxifen | conds: Breast Cancer | intr: Promensil, Placebo Oral Tablet | pubs: ['11530286:RESULT (new)', '15180571:RESULT (new)', '18554862:RESULT (new)', '12006121:RESULT (new)', '19503771:RESULT (new)', '14749241:RESULT (new)', '19948385:RESULT (new)', '16513301:RESULT (new)', '16373244:RESULT (new)', '20144173:RESULT (new)', '19031218:RESULT (new)', '18724264:RESULT (new)', '15668603:RESULT (new)', '12714433:RESULT (new)', '19221874:RESULT (new)', '19767090:RESULT (new)', '15113973:RESULT (new)', '12902445:RESULT (new)', '11815400:RESULT (new)']
+- NCT00066144 | COMPLETED | results=False | PHASE2 | Use of Black Cohosh and Red Clover for the Relief of Menopausal Symptoms | conds: Hot Flashes, Menopause | intr: Cimicifuga racemosa, Trifolium pratense, Black cohosh, Red clover | pubs: ['19609225:DERIVED (HELD REF-3406)']
+- NCT07182370 | ACTIVE_NOT_RECRUITING | results=False | NA | Polyphenol Metabolism and Personalized Nutrition in Menopause (PolyPause). | conds: Menopause Related Conditions, Cardiovascular Risk | intr: Capsules containing plant extracts, including resveratrol, ellagic acid and isoflavones, Consumption
+- NCT01497977 | COMPLETED | results=False | PHASE4 | Phytoestrogen Supplementation in Postmenopausal Women | conds: Low Serum Lipid Levels | intr: phytoestrogens, phytoestrogens
+- NCT00010959 | COMPLETED | results=False | PHASE1 | Single-Dose Study of Black Cohosh and Red Clover | conds: Menopause | intr: Cimicifuga racemosa, Trifolium pratense
+- NCT02264223 | COMPLETED | results=False | NA | The Bioavailability of Red Clover Isoflavones | conds: Healthy | intr: Fermented red clover isoflavones in aglycone form, Unfermented glycosides (as aglycone equivalents)
+- NCT02174666 | COMPLETED | results=False | NA | Isoflavone Treatment for Postmenopausal Osteopenia. | conds: Osteopenia, Osteoporosis | intr: Red clover extract, Supplementation (placebo) | pubs: ['28768651:DERIVED (new)']
+- NCT01116310 | UNKNOWN | results=False | PHASE4 | Clinical Trial to Evaluate the Efficacy of FITOGYN Versus Placebo on the Vasomotor Symptomatology Associated With Menopause | conds: Postmenopausal Women With Moderate Vasomotor Symptoms | intr: Soy isoflavones (Glycine max L) and red clover extract (Trifolium pretense L), Placebo
+- NCT07878741 | RECRUITING | results=False | NA | The Effects of Menopausal Status, Isoflavone Supplementation and Training on Cardiometabolic Function Women | conds: Menopause, Exercise Adaptation, Mitochondrial Alteration, Vascular Function in Healthy Volunteers | intr: Red Clover Isoflavone Supplementation, Supervised exercise training, Placebo Supplementation
+- NCT02028702 | COMPLETED | results=False | NA | Alternative Treatments for Menopausal Women | conds: Menopause, Hot Flushes, Osteoporosis, Dyslipidemia | intr: Placebo, Red Clover extract | pubs: ['28591133:DERIVED (new)']
+- NCT04154306 | COMPLETED | results=False | NA | Effects of Fermented Red Clover on Muscle Strength and Muscle Mass | conds: Estrogen Deficiency | intr: Red clover, Placebo
+- NCT05013593 | COMPLETED | results=False | NA | Red Clover Isoflavones in Postmenopausal Women With Urge Urinary Incontinence and Overactive Bladder | conds: Urge Incontinence, Overactive Bladder | intr: Red Clover Extract (RCE), Placebo (PL)
+- NCT06209697 | COMPLETED | results=False | NA | Effect of Red Clover on Menopause Symptoms and Lipid Profile | conds: Menopause | intr: red clover | pubs: ['25581426:RESULT (new)', '33920485:RESULT (new)', '30269660:RESULT (HELD REF-3809)', '16373244:RESULT (new)', '14679383:RESULT (new)', '39254422:DERIVED (new)']
+
+### OpenAlex no-PMID trial-worded - 2885 hits, 55 without PMID, 54 new
+- new | 2026 | 10.6084/m9.figshare.32118340 | dataset | More species trial | Figshare
+- new | 2026 | https://openalex.org/W7201939888 | report | 2025 Forage Legume Variety Trial | ScholarWorks -A service of University of
+- new | 2026 | 10.5194/bg-23-1681-2026 | article | Effects of basalt and biochar addition on base cations and trace metals in plants and soil in an urban field trial | Biogeosciences
+- new | 2026 | 10.5281/zenodo.24118824 | article | Red clover (Trifolium pratense) and menopause: the evidence | Zenodo (CERN European Organization for N
+- new | 2025 | https://openalex.org/W7112042246 | article | Nature's Relief: Efficacy of Plant-Based Therapies vs. Placebo in Easing Vasomotor Menopausal Symptoms | UND Scholarly Commons (University of Nor
+- new | 2025 | 10.47407/kr2025.6.8.00663 | article | Nonhormonal adjustment of stress-associated menstrual cycle disorders: data of MONARCH trial on the use of Mabelle Cycle complex | Clinical review for general practice
+- new | 2024 | 10.54337/aau719544450 | dissertation | OVERACTIVE BLADDER: ROLE OF THE URINARY AND VAGINAL MICROBIOTA AND THE IMPACT OF FERMENTED RED CLOVER ISOFLAVONES: A RANDOMIZED, DOUBLE-BLINDED, PLACEBO-CONTROLLED TRIAL | VBN Forskningsportal (Aalborg Universite
+- new | 2024 | 10.7290/utiapub/w1309 | other | Southern Cover Crop Variety Trial 2024 | 
+- HELD REF-2934 | 2021 | 10.3390/pr9112096 | article | Evaluation of Wound Healing Potential of Novel Hydrogel Based on Ocimum basilicum and Trifolium pratense Extracts | Processes
+- new | 2019 | 10.22038/ijogi.2019.13917 | article | The effect of red clover vaginal cream on sexual function in postmenopausal women: A randomized, controlled clinical trial | DOAJ (DOAJ: Directory of Open Access Jou
+- new | 2019 | 10.30766/2072-9081.2019.20.6.585-593 | article | The results of study of promising red clover varieties in competitive varietal trial | Agricultural science Euro-North-East
+- new | 2018 | 10.1093/annonc/mdy270.247 | conference-abstract | Use of red clover in premenopausal breast cancer patients receiving hormonal adjuvant treatment: Biological and clinical implications from a randomized clinical trial | Annals of Oncology
+- new | 2018 | 10.1016/j.hermed.2018.01.001 | article | A double-blind, randomized, placebo-controlled trial evaluating safety and efficacy of an ayurvedic botanical formulation in reducing menopausal symptoms in otherwise healthy women | Journal of Herbal Medicine
+- new | 2018 | https://openalex.org/W3216311412 | article | Legume Variety Trial | ScholarWorks -A service of University of
+- new | 2017 | 10.25685/krm.2017.11.9765 | article | Evaluation of promising red clover tetraploid samples in competitive variety trial | Кормопроизводство
+- new | 2016 | https://openalex.org/W3026660474 | article | Perennial Forage Trial | ScholarWorks -A service of University of
+- new | 2016 | 10.18047/poljo.22.2.1 | article | Assessment of red clover (Trifolium pratense L.) productivity in environmental stress | Poljoprivreda
+- new | 2015 | 10.1016/s0924-9338(15)31410-3 | article | Effect of Red Clover On Postmenopausal Psychological Symptoms, a Triple Blind Randomized Placebo Control Clinical Trial | European Psychiatry
+- new | 2014 | 10.31274/farmprogressreports-180814-847 | report | Red Clover Variety Persistence Trial | Iowa State University Digital Repository
+- new | 2013 | 10.13080/z-a.2013.100.009 | article | Variation in yield, forage quality and morphological traits of red clover (Trifolium pratense L.) breeding populations and cultivars | Zemdirbyste-Agriculture
+- new | 2012 | 10.1186/isrctn42940165 | study-registration | Red clover-derived isoflavones and mammographic breast density: a double blind, randomised, placebo-controlled trial | 
+- new | 2012 | 10.1080/10440046.2012.672548 | article | Cover Crop Root Composition and Density in a Long-Term Vegetable Cropping System Trial | Journal of Sustainable Agriculture
+- new | 2010 | 10.1080/00288233.2010.499896 | article | Effect of clover root weevil larval feeding on growth of clover progenies from parents selected for tolerance in field trials | New Zealand Journal of Agricultural Rese
+- new | 2010 | https://openalex.org/W2346436628 | article | Red clover variety trials 2008-2009 | 
+- new | 2009 | 10.1016/s0378-5122(09)70459-1 | conference-abstract | RANDOMISED PLACEBO CONTROLLED PILOT STUDY ON COMPARING RED CLOVER (P-07) VERSUS PLACEBO FOR THE TREATMENT OF PREMENSTRUAL SYNDROME | Maturitas
+- new | 2009 | 10.2134/agronj2008.0055x | article | Organic and Conventional Production Systems in the Wisconsin Integrated Cropping Systems Trial: II. Economic and Risk Analysis 1993–2006 | Agronomy Journal
+- new | 2009 | 10.1055/s-2009-1216394 | article | Trials and Tribulations of Planning and Conducting a Phase 2 Clinical Trial with Black Cohosh and Red Clover | Planta Medica
+- new | 2009 | 10.15835/nbha3723081 | article | Agronomic Evaluation and Utilization of Red Clover (Trifolium pratense L.) Germplasm | Notulae Botanicae Horti Agrobotanici Clu
+- new | 2006 | https://openalex.org/W204348442 | article | Competitive ability of grain legume-barley intercrops towards volunteer crops and weeds | Organic Eprints (International Centre fo
+- new | 2006 | 10.1080/00103620600830179 | article | Effect of Five Phosphate Rocks on Red Clover ( Trifolium pratense L .) Yield in Pot Trial | Communications in Soil Science and Plant
+- new | 2006 | https://openalex.org/W833184210 | article | Effect of six reactive phosphate rocks on trace element concentration of red clover (Trifolium pratense L.) in pot trials. | 
+- new | 2005 | 10.1111/j.1365-2745.2005.01051.x | article | Experimental invasion by legumes reveals non‐random assembly rules in grassland communities | Journal of Ecology
+- new | 2005 | https://openalex.org/W1858811165 | article | Field scale phytoremediation trials of lead and cadmium-contaminated soil | Cardinal Scholar (Ball State University)
+- new | 2004 | 10.1016/j.ebobgyn.2004.04.008 | article | Isoflavones from red clover were not more effective than placebo in reducing postmenopausal hot flushes | Evidence-based obstetrics and gynecology
+- new | 2004 | 10.1023/b:gres.0000024655.48989.ab | article | Relating Morphologic and RAPD Marker Varlation to Collection Site Environment in wild Populations of Red Clover (Trifolium Pratense L.) | Genetic Resources and Crop Evolution
+- new | 2003 | 10.1111/j.2042-7166.2003.tb04079.x | article | The role of red clover (Trifolium pratense) isoflavones in women's reproductive health: a systematic review and meta‐analysis of randomised clinical trials | Focus on Alternative and Complementary T
+- new | 2003 | 10.1136/bmj.327.7421.0-f | article | Red clover is no better than placebo for hot flushes | BMJ
+- new | 2003 | 10.1080/00288233.2003.9513530 | article | ‘Crossway’ and ‘Grasslands Broadway’ red clovers (Trifolium pratense L.) | New Zealand Journal of Agricultural Rese
+- new | 1998 | 10.1017/s0953756297005029 | article | Characterization of Aphanomyces euteiches strains based on pathogenicity tests and random amplified polymorphic DNA analyses | Mycological Research
+- new | 1995 | https://openalex.org/W7210230798 | article | 1994 Ohio forage legume performance trials | The Knowledge Bank (The Ohio State Unive
+- new | 1995 | 10.1007/bf01681816 | article | Genetic variation within and between two cultivars of red clover (Trifolium pratense L.): Comparisons of morphological, isozyme, and RAPD markers | Euphytica
+- new | 1986 | 10.1093/oxfordjournals.aob.a087191 | article | The Topology and Geometry of Plant Root Systems: Influence of Watering Rate on Root System Topology in Trifolium pratense | Annals of Botany
+- new | 1985 | https://openalex.org/W3194333836 | article | Kentucky red clover variety trials through 1984. | Progress Report - Kentucky, Agricultural
+- new | 1984 | https://openalex.org/W2258024693 | article | Kentucky red clover variety trials through 1983 | 
+- new | 1983 | https://openalex.org/W2260639080 | article | Red Clover Variety Trials through 1982 | UKnowledge (University of Kentucky)
+- new | 1982 | 10.1080/03015521.1982.10427904 | article | Plant introduction trials: Performance of red clover ( Trifolium pratense L.) introductions at Palmerston North | New Zealand Journal of Crop and Horticul
+- new | 1982 | https://openalex.org/W2266593295 | article | Alfalfa, White Clover, and Red Clover Variety Trials | UKnowledge (University of Kentucky)
+- new | 1979 | 10.2134/agronj1979.00021962007100040036x | article | Volunteer Legume Control in Legume Seed Crops with Carbon Bands and Herbicides. II. Red Clover and Alfalfa1 | Agronomy Journal
+- new | 1979 | 10.1111/j.1744-7348.1979.tb06494.x | article | The occurrence and effects of red clover necrotic mosaic virus in red clover (Trifolium pratense) | Annals of Applied Biology
+- new | 1971 | https://openalex.org/W2281811687 | article | Trials with red clover varieties. | 
+- new | 1965 | 10.2134/agronj1965.00021962005700050023x | article | Survival of Volunteer Plants in Red Clover Seed Fields1 | Agronomy Journal
+- new | 1960 | https://openalex.org/W1454046174 | article | Trials of red clover under flooded conditions. | 
+- new | 1959 | https://openalex.org/W307180611 | article | Red clover varietal trials in eastern central Sweden. | 
+- new | 1958 | https://openalex.org/W2557267604 | article | Varietal trials with red clover 1960-4. | 
+- new | 1930 | https://openalex.org/W223213805 | article | A trial of growing red clover and lucerne in rows. | 
+
+## trifolium-repens (Trifolium repens) - name clause: "Trifolium repens"[tiab] OR "white clover"[tiab] OR "Dutch clover"[tiab]
+
+### PubMed HT - 20 hits, 20 not already listed above, 20 new
+- new | 2026 | 42652447 |  | Bee Visitation to Three Clover Species (Trifolium spp.) and Common Selfheal (Prunella vulgaris) and Establishment of These Floral Resources in Turf. | Insects
+- new | 2026 | 42592540 |  | In situ ruminal degradation kinetics of grass-legume mix baleage isoflavones in dairy cows fed diets with different forage:concentrate ratios. | JDS Commun
+- new | 2025 | 40831047 | Randomized Controlled Trial | Connecting plant, animal, and human health using untargeted metabolomics. | J Anim Sci
+- new | 2025 | 41227665 |  | Iodine Fortification of Edible Legume Sprouts: A Pilot Biofortification Study. | Foods
+- new | 2025 | 40941930 |  | Influence of Nitrogen Fertilization and Cutting Dynamics on the Yield and Nutritional Composition of White Clover (Trifolium repens L.). | Plants (Basel)
+- new | 2024 | 38422300 |  | Yield of white clover and orchard grass cultivated in mining passives adding black earth and compost as a substrate. | Braz J Biol
+- new | 2023 | 37426971 |  | Responses to water stress extremes in diverse red clover germplasm accessions. | Front Plant Sci
+- new | 2023 | 36766415 |  | Dairy Cows Grazing Plantain-Based Pastures Have Increased Urine Patches and Reduced Urine N Concentration That Potentially Decreases N Leaching from a Pastoral System. | Animals (Basel)
+- new | 2021 | 33801732 |  | Feeding Forage Mixtures of Ryegrass (Lolium spp.) with Clover (Trifolium spp.) Supplemented with Local Feed Diets to Reduce Enteric Methane Emission Efficiency in Small-Scale Dairy | Animals (Basel)
+- new | 2020 | 33287456 |  | Selection by Lambs Grazing Plantain (Plantago lanceolata L.), Chicory (Cichorium intybus L.), White Clover (Trifolium repens L.), Red Clover (Trifolium pratense L.) and Perennial R | Animals (Basel)
+- new | 2020 | 31901662 |  | Lead toxicity induced phytotoxic impacts on rapeseed and clover can be lowered by biofilm forming lead tolerant bacteria. | Chemosphere
+- new | 2020 | 32751524 |  | Supplementation of Spring Pasture with Harvested Fodder Beet Bulb Alters Rumen Fermentation and Increases Risk of Subacute Ruminal Acidosis during Early Lactation. | Animals (Basel)
+- new | 2012 | 22591324 | Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Gas chromatographic-olfactometric aroma profile and quantitative analysis of volatile carbonyls of grilled beef from different finishing feed systems. | J Food Sci
+- new | 2009 | 22444773 |  | Insulin regulation of amino-acid metabolism in the mammary gland of sheep in early lactation and fed fresh forage. | Animal
+- new | 2003 | 12738207 | Research Support, Non-U.S. Gov't | Integrated ambient ozone evaluation by passive samplers and clover biomonitoring mini-stations. | Sci Total Environ
+- new | 2002 | 12587700 | Research Support, U.S. Gov't, P.H.S. | A preliminary RAPD-PCR analysis of Cimicifuga species and other botanicals used for women's health. | Phytomedicine
+- new | 2001 | 11237298 | Research Support, Non-U.S. Gov't | Uptake of Zn by arbuscular mycorrhizal white clover from Zn-contaminated soil. | Chemosphere
+- new | 2000 | 10867320 |  | Effect of breed and age on the voluntary intake and the micromineral status of non-pregnant sheep. 1. Estimation of voluntary intake. | Small Rumin Res
+- new | 2000 | 10867321 |  | Effect of breed and age on the voluntary intake and the micromineral status of non-pregnant sheep. II. Micromineral status. | Small Rumin Res
+- new | 1994 | 24185920 |  | Interference effects in white clover genotypes grown as pure stands and binary mixtures with different grass species and varieties. | Theor Appl Genet
+
+### PubMed SR - 6 hits, 6 not already listed above, 6 new
+- new | 2025 | 41235804 | Systematic Review | Phenolic Compounds and Derivatives in Ruminant Meat and Milk: A Systematic Review. | J Agric Food Chem
+- new | 2024 | 38612241 | Review | Can the Inclusion of Forage Chicory in the Diet of Lactating Dairy Cattle Alter Milk Production and Milk Fatty Acid Composition? Findings of a Multilevel Meta-Analysis. | Animals (Basel)
+- new | 2018 | 29174151 | Meta-Analysis | Meta-analysis of the effect of white clover inclusion in perennial ryegrass swards on milk production. | J Dairy Sci
+- new | 2018 | 28560944 | Meta-Analysis | Feed intake and milk production in dairy cows fed different grass and legume species: a meta-analysis. | Animal
+- new | 2016 | 27635349 |  | Thermal treatment and leaching of biochar alleviates plant growth inhibition from mobile organic compounds. | PeerJ
+- new | 2013 | 24265803 | Research Support, Non-U.S. Gov't/Systematic Review | Are weeds hitchhiking a ride on your car? A systematic review of seed dispersal on cars. | PLoS One
+
+### PubMed SAFE - 74 hits, 69 not already listed above, 64 new
+- HELD REF-2910 | 2026 | 42117402 |  | Identification of Trifolium repens as a New Source of Glycyrrhetinic Acid: Pathway Elucidation and Heterologous Reconstruction in Yeast. | J Agric Food Chem
+- new | 2026 | 42692334 |  | Effects of perennial ryegrass, perennial ryegrass-white clover, and perennial ryegrass-white clover-plantain swards on the milk production, intake, digestibility, nitrogen excretio | J Dairy Sci
+- new | 2026 | 41903520 |  | The SCL6-AGL80-GAPC2 module regulates tolerance to aluminum toxicity via malate efflux and the reactive oxygen species pathway in white clover. | Plant Physiol
+- new | 2026 | 42865412 |  | The ALLPreT panel of legume allergen preparations: characterization of optimized protein extracts for allergen composition, IgE-binding and IgE-crosslinking properties. | Front Allergy
+- new | 2025 | 38419536 |  | Milk production and nitrogen excretion of grazed dairy cows in response to plantain (Plantago lanceolata) content and lactation season. | Anim Biosci
+- HELD REF-1323 | 2024 | 38178604 | Review | Investigation of Trifolium repens L. from the Indian Himalayan region as a phyto-therapeutic agent. | Nat Prod Res
+- HELD REF-2903 | 2024 | 39192720 |  | Bioactive potential of Mentha arvensis L. essential oil. | J Environ Sci Health B
+- new | 2024 | 37879481 |  | Physiological characteristics, rhizosphere soil properties, and root-related microbial communities of Trifolium repens L. in response to Pb toxicity. | Sci Total Environ
+- new | 2024 | 38994561 |  | Lipid remodelling and the conversion of lipids into sugars associated with tolerance to cadmium toxicity during white clover seed germination. | Physiol Plant
+- new | 2024 | 38266560 |  | Spermidine or spermine pretreatment regulates organic metabolites and ions homeostasis in favor of white clover seed germination against salt toxicity. | Plant Physiol Biochem
+- new | 2023 | 36635908 | Review | Agent in Urgent Need of Clinical Practice: Corilagin. | Mini Rev Med Chem
+- new | 2023 | 37106969 |  | A Forage Allowance by Forage Type Interaction Impacts the Daily Milk Yield of Early Lactation Dairy Cows. | Animals (Basel)
+- new | 2022 | 35298969 |  | Assessment of graphene oxide toxicity on the growth and nutrient levels of white clover (Trifolium repens L.). | Ecotoxicol Environ Saf
+- new | 2022 | 35543052 |  | [Effects of increasing CO(2) concentration and water deficit on photosynthetic performance and water use efficiency of typical green manure plants]. | Ying Yong Sheng Tai Xue Bao [chi]
+- new | 2022 | 35563002 |  | Unraveling Cadmium Toxicity in Trifolium repens L. Seedling: Insight into Regulatory Mechanisms Using Comparative Transcriptomics Combined with Physiological Analyses. | Int J Mol Sci
+- new | 2022 | 35392519 |  | Metabolites Reprogramming and Na(+)/K(+) Transportation Associated With Putrescine-Regulated White Clover Seed Germination and Seedling Tolerance to Salt Toxicity. | Front Plant Sci
+- new | 2021 | 34246900 |  | Enhanced biomass and cadmium accumulation by three cadmium-tolerant plant species following cold plasma seed treatment. | J Environ Manage
+- new | 2021 | 34025180 |  | Potential of S-containing and P-containing complexones in improving phytoextraction of mercury by Trifolium repens L. | Saudi J Biol Sci
+- new | 2021 | 32981484 |  | Chronic facial eczema in sheep: description of gross and histological changes in the liver and association with serum gamma-glutamyltransferase activity at the time of sporidesmin  | N Z Vet J
+- new | 2020 | 33016489 |  | Fluorine and white clover: Assessing fluorine's impact on Rhizobium leguminosarum. | J Environ Qual
+- new | 2020 | 32775954 |  | Biosynthesis of cyanogenic glucosides in Phaseolus lunatus and the evolution of oxime-based defenses. | Plant Direct
+- new | 2020 | 32720026 |  | The influence of association of plant growth-promoting rhizobacteria and zero-valent iron nanoparticles on removal of antimony from soil by Trifolium repens. | Environ Sci Pollut Res Int
+- new | 2019 | 31327493 |  | Cigarette butts have adverse effects on initial growth of perennial ryegrass (gramineae: Lolium perenne L.) and white clover (leguminosae: Trifolium repens L.). | Ecotoxicol Environ Saf
+- new | 2019 | 30343142 |  | Combined toxic effects and DNA damage to two plant species exposed to binary metal mixtures (Cd/Pb). | Ecotoxicol Environ Saf
+- new | 2019 | 31412527 |  | Toxicity evaluation of olive oil mill wastewater and its polar fraction using multiple whole-organism bioassays. | Sci Total Environ
+- HELD REF-2369 | 2019 | 31489655 | Research Support, Non-U.S. Gov't | Effects of phenolic compounds from aqueous extract of Trifolium repens against acetaminophen-induced hepatotoxicity in mice. | J Food Biochem
+- new | 2018 | 30080261 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S. | Freeze-induced cyanide toxicity does not maintain the cyanogenesis polymorphism in white clover (Trifolium repens). | Am J Bot
+- new | 2018 | 28964522 |  | Outdoor grazing of dairy cows on pasture versus indoor feeding on total mixed ration: Effects on gross composition and mineral content of milk during lactation. | J Dairy Sci
+- new | 2018 | 30122409 |  | Grazing of dairy cows on pasture versus indoor feeding on total mixed ration: Effects on low-moisture part-skim Mozzarella cheese yield and quality characteristics in mid and late  | J Dairy Sci
+- new | 2017 | 28482175 |  | Use of selenium to alleviate naphthalene induced oxidative stress in Trifolium repens L. | Ecotoxicol Environ Saf
+- new | 2017 | 27742682 | Research Support, Non-U.S. Gov't | Microbial N Transformations and N2O Emission after Simulated Grassland Cultivation: Effects of the Nitrification Inhibitor 3,4-Dimethylpyrazole Phosphate (DMPP). | Appl Environ Microbiol
+- new | 2016 | 27720161 |  | Effect of pasture versus indoor feeding systems on raw milk composition and quality over an entire lactation. | J Dairy Sci
+- new | 2016 | 26396009 | Research Support, Non-U.S. Gov't | Combined effect of Cd and Pb spiked field soils on bioaccumulation, DNA damage, and peroxidase activities in Trifolium repens. | Environ Sci Pollut Res Int
+- new | 2015 | 26649149 | Case Reports | Genome sequence of the clover symbiont Rhizobium leguminosarum bv. trifolii strain CC275e. | Stand Genomic Sci
+- new | 2015 | 24951273 | Research Support, Non-U.S. Gov't/Review | Antioxidant responses of Annelids, Brassicaceae and Fabaceae to pollutants: a review. | Ecotoxicol Environ Saf
+- new | 2015 | 25527726 | Evaluation Study | Recommendations for increasing alkaline comet assay reliability in plants. | Mutagenesis
+- new | 2015 | 25656209 |  | Ad libitum Pasture Feeding in Late Pregnancy Does Not Improve the Performance of Twin-bearing Ewes and Their Lambs. | Asian-Australas J Anim Sci
+- new | 2015 | 25319809 | Research Support, Non-U.S. Gov't | Mowing mitigates bioactivity of neonicotinoid insecticides in nectar of flowering lawn weeds and turfgrass guttation. | Environ Toxicol Chem
+- new | 2015 | 26104900 | Research Support, Non-U.S. Gov't | Exogenous NO depletes Cd-induced toxicity by eliminating oxidative damage, re-establishing ATPase activity, and maintaining stress-related hormone equilibrium in white clover plant | Environ Sci Pollut Res Int
+- new | 2014 | 24933915 |  | Phytoremediation efficiency of a pcp-contaminated soil using four plant species as mono- and mixed cultures. | Int J Phytoremediation
+- new | 2014 | 25005713 |  | Glyphosate herbicide affects belowground interactions between earthworms and symbiotic mycorrhizal fungi in a model ecosystem. | Sci Rep
+- new | 2014 | 24914541 | Research Support, Non-U.S. Gov't | The combined toxic and genotoxic effects of Cd and As to plant bioindicator Trifolium repens L. | PLoS One
+- new | 2014 | 24493235 | Research Support, Non-U.S. Gov't | Impacts of a neonicotinoid, neonicotinoid-pyrethroid premix, and anthranilic diamide insecticide on four species of turf-inhabiting beneficial insects. | Ecotoxicology
+- new | 2013 | 24231534 | Research Support, Non-U.S. Gov't | Is sex advantageous in adverse environments? A test of the abandon-ship hypothesis. | Am Nat
+- new | 2013 | 23775314 | Research Support, Non-U.S. Gov't | Role of silicon in alleviating salt-induced toxicity in white clover. | Bull Environ Contam Toxicol
+- new | 2013 | 23958020 | Randomized Controlled Trial | The effect of increasing the nutrient and amino acid concentration of milk diets on dairy heifer individual feed intake, growth, development, and lactation performance. | J Dairy Sci
+- new | 2012 | 22520451 | Research Support, Non-U.S. Gov't | Biomarker measurements in Trifolium repens and Eisenia fetida to assess the toxicity of soil contaminated with landfill leachate: a microcosm study. | Ecotoxicol Environ Saf
+- new | 2010 | 20013261 | Research Support, Non-U.S. Gov't | Arbuscular mycorrhizal fungi, Bacillus cereus, and Candida parapsilosis from a multicontaminated soil alleviate metal toxicity in plants. | Microb Ecol
+- new | 2009 | 19352773 | Research Support, Non-U.S. Gov't | Changes in nutritional value of cyanogenic trifolium repens grown at elevated atmospheric CO2. | J Chem Ecol
+- new | 2009 | 18594892 | Research Support, Non-U.S. Gov't | Seasonal and annual variations of metal uptake, bioaccumulation, and toxicity in Trifolium repens and Lolium perenne growing in a heavy metal-contaminated field. | Environ Sci Pollut Res Int
+- new | 2009 | 19306081 | Research Support, Non-U.S. Gov't | Assessment of the genotoxicity of endosulfan in earthworm and white clover plants using the comet assay. | Arch Environ Contam Toxicol
+- new | 2008 | 18465066 | Research Support, Non-U.S. Gov't | Vapor-phase toxicity of butylbenzyl phthalate to three plant species: white mustard, chinese cabbage, and white clover. | Bull Environ Contam Toxicol
+- new | 2008 | 18458107 | Comparative Study/Research Support, Non-U.S. Gov't | Evidence on the molecular basis of the Ac/ac adaptive cyanogenesis polymorphism in white clover (Trifolium repens L). | Genetics
+- new | 2006 | 17055033 | Research Support, Non-U.S. Gov't | Air quality biomonitoring: assessment of air pollution genotoxicity in the Province of Novara (North Italy) by using Trifolium repens L. and molecular markers. | Sci Total Environ
+- new | 2006 | 16529793 |  | Molecular evidence for benzo[a]pyrene and naphthalene genotoxicity in Trifolium repens L. | Chemosphere
+- new | 2006 | 15935447 | Research Support, Non-U.S. Gov't | Impacts of chelate-assisted phytoremediation on microbial community composition in the rhizosphere of a copper accumulator and non-accumulator. | Sci Total Environ
+- new | 2005 | 16100078 | Comparative Study/Research Support, U.S. Gov't, Non-P.H.S. | Behavior, preference for, and use of alfalfa, tall fescue, white clover, and buffalograss by pregnant gilts in an outdoor production system. | J Anim Sci
+- new | 2005 | 16287641 | Research Support, Non-U.S. Gov't | Accumulation of polycyclic aromatic hydrocarbons from creosote-contaminated soil in selected plants and the oligochaete worm Enchytraeus crypticus. | J Environ Sci Health A Tox Hazard Subst 
+- HELD REF-5667 | 2003 | 12641574 | Case Reports/Research Support, Non-U.S. Gov't | Erythema multiforme due to contact with weeds: a recurrence after patch testing. | Contact Dermatitis
+- new | 2003 | 12908887 | Research Support, Non-U.S. Gov't | Whole-body fluxes and partitioning of amino acids to the mammary gland of cows fed fresh pasture at two levels of intake during early lactation. | Br J Nutr
+- new | 2002 | 12463691 | Research Support, Non-U.S. Gov't | Effects of stage of lactation and time of year on plasmin-derived proteolytic activity in bovine milk in New Zealand. | J Dairy Res
+- new | 2002 | 16032270 |  | An investigation of the safety of oral calcium formate in dairy cows using clinical, biochemical and histopathological parameters. | N Z Vet J
+- new | 2001 | 11202735 | Research Support, Non-U.S. Gov't | Measurement of symbiotic nitrogen-fixation in leguminous host-plants grown in heavy metal-contaminated soils amended with sewage sludge. | Environ Pollut
+- new | 2000 | 10657130 |  | Identification and expression of isoflavone synthase, the key enzyme for biosynthesis of isoflavones in legumes. | Nat Biotechnol
+- new | 1999 | 10386309 | Research Support, Non-U.S. Gov't | Effect of milking frequency and pasture intake on milk yield and composition of late lactation cows. | J Dairy Sci
+- new | 1998 | 22060577 |  | Meat quality of cryptorchid lambs grazing either dryland or irrigated perennial pasture with some silage supplementation. | Meat Sci
+- new | 1992 | 16031683 |  | Red urine from red deer grazed on pure red clover swards. | N Z Vet J
+- new | 1985 | 3900722 | Research Support, Non-U.S. Gov't | Condensed tannins induce micronuclei in cultured V79 Chinese hamster cells. | Mutat Res
+- new | 1983 | 6311244 |  | Copper metabolism in growing sheep given kale (Brassica oleracea) and ryegrass (Lolium perenne)-clover (Trifolium repens) fresh forage diets. | Br J Nutr
+
+### PubMed OBS - 2 hits, 2 not already listed above, 2 new
+- new | 2018 | 29323411 | Research Support, Non-U.S. Gov't | Demographic quantification of carbon and nitrogen dynamics associated with root turnover in white clover. | Plant Cell Environ
+- new | 2014 | 24438087 | Research Support, U.S. Gov't, Non-P.H.S. | Aridity shapes cyanogenesis cline evolution in white clover (Trifolium repens L.). | Mol Ecol
+
+### PubMed REV - 23 hits, 17 not already listed above, 16 new
+- new | 2026 | 42272509 | Review | Research progress of omics technologies in forage breeding. | Fundam Res
+- new | 2026 | 42306985 | Review | Exploring research dynamics in pasture-based automatic milking systems: a bibliometric approach. | J Dairy Res
+- new | 2026 | 42335729 | Review | Pasture species selection for free-range egg production systems: Implications for laying performance, egg quality, hen welfare, and soil functioning. | Poult Sci
+- new | 2025 | 39677377 | Review | Nutritional enhancement of animal feed and forage crops via genetic modification. | J R Soc N Z
+- new | 2024 | 38194877 | Review | Mitigation of gaseous emissions from dairy livestock: A farm-level method to examine the financial implications. | J Environ Manage
+- new | 2024 | 39771176 | Review | Improving Phosphate Acquisition from Soil via Higher Plants While Approaching Peak Phosphorus Worldwide: A Critical Review of Current Concepts and Misconceptions. | Plants (Basel)
+- new | 2023 | 37375986 | Review | Intercropping Cover Crops for a Vital Ecosystem Service: A Review of the Biocontrol of Insect Pests in Tea Agroecosystems. | Plants (Basel)
+- new | 2022 | 35729415 | Review | Crosstalk and gene expression in microorganisms under metals stress. | Arch Microbiol
+- new | 2021 | 35002995 | Review | Recent Developments in Microbe-Plant-Based Bioremediation for Tackling Heavy Metal-Polluted Soils. | Front Microbiol
+- HELD REF-1324 | 2020 | 32776902 | Review | Phytochemical profile and pharmacological properties of Trifolium repens. | J Basic Clin Physiol Pharmacol
+- new | 2017 | 28531145 | Review | The Occurrence, Biosynthesis, and Molecular Structure of Proanthocyanidins and Their Effects on Legume Forage Protein Precipitation, Digestion and Absorption in the Ruminant Digest | Int J Mol Sci
+- new | 2012 | 22378838 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S./Review | Is genetic engineering ever going to take off in forage, turf and bioenergy crop breeding? | Ann Bot
+- new | 2006 | 16395456 | Review | Biological monitoring of ozone: the twenty-year Italian experience. | J Environ Monit
+- new | 2000 | 33862974 | Review | Role of proline and leaf expansion rate in the recovery of stressed white clover leaves with increased phosphorus concentration. | New Phytol
+- new | 2000 | 33862971 | Review | Phosphorus concentrations in the leaves of defoliated white clover affect abscisic acid formation and transpiration in drying soil. | New Phytol
+- new | 1988 | 3149931 | Research Support, Non-U.S. Gov't/Review | The molecular biology of cyanogenesis. | Ciba Found Symp
+- new | 1988 | 3073054 | Review | Cyanogenesis in animal-plant interactions. | Ciba Found Symp
+
+### ClinicalTrials.gov - 0 registered studies
+
+### OpenAlex no-PMID trial-worded - 3775 hits, 89 without PMID, 89 new
+- new | 2026 | 10.6084/m9.figshare.32118340 | dataset | More species trial | Figshare
+- new | 2026 | https://openalex.org/W7201939888 | report | 2025 Forage Legume Variety Trial | ScholarWorks -A service of University of
+- new | 2026 | 10.15159/ar.26.071 | article | Effectiveness of organic fertiliser from bovine carcass residues on pasture biomass yield and nutritional value: A one-year trial comparing with inorganic fertilisers | EMU DSpace
+- new | 2024 | 10.17504/protocols.io.n92ldmx1nl5b/v1 | preprint | A pot trial comparing sieved and intact soil cores v1 | 
+- new | 2021 | 10.1201/9781003211419-10 | book-chapter | Volunteer crops as weeds in soft fruit plantations | CRC Press eBooks
+- new | 2020 | https://openalex.org/W2731085798 | conference-paper | Developing genomic selection in white clover (Trifolium repens L.) | Figshare
+- new | 2018 | https://openalex.org/W3216311412 | article | Legume Variety Trial | ScholarWorks -A service of University of
+- new | 2017 | 10.4038/jnsfsr.v45i4.8230 | article | Rhizobial inoculation of Trifolium repens L. in Sri Lanka | Journal of the National Science Foundati
+- new | 2017 | 10.33584/jnzg.2017.79.562 | article | Validation of perennial ryegrass cultivar Forage Value Index rankings using independent trial data | Journal of New Zealand Grasslands
+- new | 2015 | https://openalex.org/W2537832334 | report | Herbicidal activity of Fiesta formulations applied to turfgrass infested with broadleaf weeds – 2015 trial | The Atrium (University of Guelph)
+- new | 2013 | 10.1007/s11104-013-1975-7 | article | Comparative analysis of Cd and Zn impacts on root distribution and morphology of Lolium perenne and Trifolium repens: implications for phytostabilization | Plant and Soil
+- new | 2012 | 10.1111/j.1365-2494.2012.00879.x | article | Phosphorus efficiency of naturalized C hilean white clover in a grazed field trial | Grass and Forage Science
+- new | 2012 | 10.5539/mas.v6n9p34 | article | Influence of Salinity and Temperature on Germination of Trifolium repens | Modern Applied Science
+- new | 2011 | https://openalex.org/W2360377465 | article | Cultivation Experiment of Trifolium repens as an Alternative Feed for Domesticated Moschus berezovskii | Anhui nongye kexue
+- new | 2010 | 10.1080/00288233.2010.499896 | article | Effect of clover root weevil larval feeding on growth of clover progenies from parents selected for tolerance in field trials | New Zealand Journal of Agricultural Rese
+- new | 2010 | 10.1111/j.1744-697x.2010.00184.x | article | Estimation of clover biomass and percentage in a performance trial of white clover‐timothy binary mixtures: Use of multiple regression equations incorporating plant cover measured  | Grassland Science
+- new | 2010 | https://openalex.org/W2345467467 | article | White clover variety trials 2004-2009 | 
+- new | 2010 | https://openalex.org/W2551714313 | article | yield trial on selected in lines of persian clover, natives of Kurdistan pruvince | 
+- new | 2010 | 10.5897/ajb2010.000-3139 | article | Genetic variation of white clover (Trifolium repens L.) collections from China detected by morphological traits, RAPD and SSR. | AFRICAN JOURNAL OF BIOTECHNOLOGY
+- new | 2010 | https://openalex.org/W2388705152 | article | Effects of Alternaria azukiae on Physiological and Biochemical Characteristics of Trifolium repens L | Anhui nongye kexue
+- new | 2009 | https://openalex.org/W2399469895 | article | Construction of Clonal Growth Models in Trifolium repens | Dongbei Nongye Daxue xuebao
+- new | 2008 | 10.1007/s00374-008-0288-0 | article | Isolation of culturable phosphobacteria with both phytate-mineralization and phosphate-solubilization activity from the rhizosphere of plants grown in a volcanic soil | Biology and Fertility of Soils
+- new | 2008 | 10.30843/nzpp.2008.61.6850 | article | Establishing white clover (Trifolium repens) in high pest density regions | Proceedings of the New Zealand Weed Cont
+- new | 2007 | 10.1071/ea04029 | article | Grasslands Trophy — a new white clover (Trifolium repens L.) cultivar with tolerance of summer moisture stress | Australian Journal of Experimental Agric
+- new | 2007 | 10.1080/00218839.2007.11101370 | article | Pollination effects of the bumble bee and honey bee on white clover (Trifolium repens L.) seed production | Journal of Apicultural Research
+- new | 2006 | 10.1007/s10530-005-5294-7 | article | Risk Assessment of Transgenic Virus-resistant White Clover: Non-target Plant Community Characterisation and Implications for Field Trial Design | Biological Invasions
+- new | 2006 | 10.33584/rps.12.2006.3043 | article | Statistical methods to address spatial variation in pasture evaluation trials | NZGA Research and Practice Series
+- new | 2006 | https://openalex.org/W7133475475 | conference-paper | Statistical Methods to Address Spatial Variation in Pasture Evaluation Trials | RUNE (Research UNE)
+- new | 2005 | 10.33584/jnzg.2005.67.2590 | article | Performance of nematode-resistant white clover in field trials | Proceedings of the New Zealand Grassland
+- new | 2005 | https://openalex.org/W2366024963 | article | Primary report of perennial legume introduction trial in alpine pasture of Minxian County | Caoye kexue
+- new | 2005 | 10.1016/j.soilbio.2005.04.001 | article | Soil microbial response during the phytoremediation of a PAH contaminated soil | Soil Biology and Biochemistry
+- new | 2005 | 10.1007/s10722-005-0780-4 | article | Molecular Characterization of the USDA White Clover (Trifolium repens L.) Core Collection by RAPD Markers | Genetic Resources and Crop Evolution
+- new | 2005 | https://openalex.org/W1878155186 | article | YIELD POTENTIAL AND MINERAL COMPOSITION OF WHITE CLOVER (TRIFOLIUM REPENS L.)-TALL FESCUE (FESTUCA ARUNDINACEA SCHREB.) MIXTURES | Trakya University - AVESIS
+- new | 2004 | 10.33584/jnzg.2004.66.2552 | article | Methane emissions by dairy cows fed increasing proportions of white clover (Trifolium repens) in pasture | Proceedings of the New Zealand Grassland
+- new | 2004 | 10.1111/j.1399-3054.2004.00343.x | article | Specific hypomethylation of DNA is induced by heavy metals in white clover and industrial hemp | Physiologia Plantarum
+- new | 2003 | https://openalex.org/W2374455498 | article | Trial and assessment of herbage varieties introduced to the Karst region of Guizhou | Caoye kexue
+- new | 2003 | 10.1016/s0168-9452(03)00303-0 | article | Generation and analysis of expressed sequence tags in white clover (Trifolium repens L.) | Plant Science
+- new | 2003 | 10.1016/j.eja.2003.09.002 | article | Seasonal changes of N2-fixation by Trifolium repens in an upland Mediterranean grassland | European Journal of Agronomy
+- new | 2001 | 10.33584/jnzg.2001.63.2438 | article | Milksolids production from different combinations of perennial ryegrass and white clover cultivars: I Trial design and pasture performance | Proceedings of the New Zealand Grassland
+- new | 2000 | https://openalex.org/W294637604 | article | White clover variety trials (1997-1999). | Revue suisse d'agriculture
+- new | 1999 | https://openalex.org/W2276382552 | article | Feeding Of'White Clover (Trifolium repens) Hay in Angora Rabbits | Indian Journal of Animal Nutrition
+- new | 1998 | 10.1046/j.1365-2494.1998.00137.x | article | A study of the nutritive value of white clover (Trifolium repens L.) in relation to different stages of phenological maturity in the primary growth phase in spring | Grass and Forage Science
+- new | 1997 | 10.1023/a:1004237527970 | article | Effects of white clover (Trifolium repens L.) on plant and soil nitrogen and soil organic matter in mixtures with perennial ryegrass (Lolium perenne L.) | Plant and Soil
+- new | 1997 | 10.1080/00288233.1997.9513261 | article | Effect of lime on yield, N fixation, and plant N uptake from the soil by pasture on 3 contrasting trials in New Zealand | New Zealand Journal of Agricultural Rese
+- new | 1997 | 10.1016/s0929-1393(97)00015-2 | article | Growth patterns of bacterial communities in the rhizoplane and rhizosphere of white clover (Trifolium repens L.) and perennial ryegrass (Lolium perenne L.) in long-term pasture | Applied Soil Ecology
+- new | 1997 | 10.1080/00288233.1997.9513224 | article | Breeding and description of ‘Grasslands Sustain’, a medium‐large‐leaved white clover (Trifolium repens L.) cultivar | New Zealand Journal of Agricultural Rese
+- new | 1997 | 10.33584/jnzg.1997.59.2272 | article | Development of white clover (Trifolium repens L.) cultivar Grasslands Challenge (G23) | Proceedings of the New Zealand Grassland
+- new | 1996 | 10.1007/bf00382516 | article | Effects of chitin amendment of soil on microorganisms, nematodes, and growth of white clover (Trifolium repens L.) and perennial ryegrass (Lolium perenne L.) | Biology and Fertility of Soils
+- new | 1993 | 10.1007/978-94-011-1650-3_31 | book-chapter | Inheritance of phosphorus response in white clover (Trifolium repens L.) | Springer eBooks
+- new | 1992 | 10.1111/j.1365-2494.1992.tb02282.x | article | Preliminary trials using a white clover (Trifolium repens L.) understorey to supply the nitrogen requirements of a cereal crop | Grass and Forage Science
+- new | 1992 | 10.1007/bf00012013 | article | Inheritance of phosphorus response in white clover (Trifolium repens L.) | Plant and Soil
+- new | 1991 | 10.1016/0038-0717(91)90141-6 | article | Influence of herbicides on growth and nodulation of white clover, Trifolium repens | Soil Biology and Biochemistry
+- new | 1991 | 10.1080/00288233.1991.10417660 | article | Variability of stolon characteristics and response to shading in two cultivars of white clover (Trifolium repens L.) | New Zealand Journal of Agricultural Rese
+- new | 1991 | 10.1007/bf00011895 | article | The comparative phosphorus requirements of some temperate perennial legumes | Plant and Soil
+- new | 1990 | 10.1093/oxfordjournals.aob.a087930 | article | Floral Development in Sonja White Clover (Trifolium repens) a Papilionoid Legume | Annals of Botany
+- new | 1989 | 10.1080/00288233.1989.10421763 | article | Comparative evaluation of white clover cultivars in spaced plant and small mixed species plot trials | New Zealand Journal of Agricultural Rese
+- new | 1987 | 10.1080/03015521.1987.10425552 | article | Effects of mowing interval, return of clippings, and potassium fertiliser on production and botanical composition of pasture in a mowing trial | New Zealand Journal of Crop and Horticul
+- new | 1987 | 10.1111/j.1365-2494.1987.tb02102.x | article | The effect of cutting and grazing managements on dry matter yield of white clover varieties (Trifolium repens) when grown with S23 perennial ryegrass | Grass and Forage Science
+- new | 1987 | https://openalex.org/W1586830609 | dissertation | Seed production and loss in white clover (Trifolium repens L.) | Lincoln University Research Archive (Lin
+- new | 1986 | 10.1007/bf02374351 | article | The response of white clover to different strains ofRhizobium trifolii in hill land reseeding: A second trial | Plant and Soil
+- new | 1984 | 10.1017/s0021859600042295 | article | Field trials assessing the effect of inoculating agricultural soils with endomycorrhizal fungi | The Journal of Agricultural Science
+- new | 1984 | 10.33584/jnzg.1984.45.1669 | article | PERSISTENCE OF GRASSLANDS HUIA WHITE CLOYER (Trifolium repens 1.) IN HILL COUNTRY PASTURES | Proceedings of the New Zealand Grassland
+- new | 1983 | 10.1007/bf02143618 | article | Green manure in the greenhouse — A three-year trial with inter-cropping | Plant and Soil
+- new | 1982 | 10.2307/2259867 | article | Experimental Studies on Slug-Plant Interactions: III. Differences in the Acceptability of Individual Plants of Trifolium Repens to Slugs and Snails | Journal of Ecology
+- new | 1982 | https://openalex.org/W2266593295 | article | Alfalfa, White Clover, and Red Clover Variety Trials | UKnowledge (University of Kentucky)
+- new | 1982 | 10.1080/00288233.1982.10417913 | article | Effects of kale and mustard crops on response of white clover to VA mycorrhizal inoculation in pot trials | New Zealand Journal of Agricultural Rese
+- new | 1982 | 10.1080/03015521.1982.10427840 | article | Evaluation of white clover (Trifolium repens L) populations at Gore | New Zealand Journal of Crop and Horticul
+- new | 1980 | 10.1080/03015521.1980.10426269 | article | Plant introduction trials: Evaluation of white clover ( Trifolium repens L.) introductions at Palmerston North | New Zealand Journal of Crop and Horticul
+- new | 1980 | 10.1080/00725560.1980.9648886 | article | Results of grazing trials on ladino clover | Proceedings of the Annual Congresses of 
+- new | 1979 | 10.2134/agronj1979.00021962007100040035x | article | Volunteer Legume Control in Legume Seed Crops with Carbon Bands and Herbicides. I. White Clover1 | Agronomy Journal
+- new | 1979 | 10.2134/agronj1979.00021962007100040036x | article | Volunteer Legume Control in Legume Seed Crops with Carbon Bands and Herbicides. II. Red Clover and Alfalfa1 | Agronomy Journal
+- new | 1975 | 10.1080/00288233.1975.10421058 | article | Interaction of lime and seed pelleting on the nodulation and growth of white clover: II. Oversown trials | New Zealand Journal of Agricultural Rese
+- new | 1974 | 10.1080/00288233.1974.10430562 | article | Interaction of lime and seed pelleting on the nodulation and growth of white clover: I. Glasshouse trials | New Zealand Journal of Agricultural Rese
+- new | 1971 | 10.1071/ea9710633 | article | Grazing trials on the Wallum of south-eastern Queensland. 3. A nursery grazed by sheep | Australian Journal of Experimental Agric
+- new | 1968 | 10.1071/ea9680512 | article | Grazing trials on the Wallum of south-eastern Queensland. 1. A comparison of four pastures | Australian Journal of Experimental Agric
+- new | 1968 | 10.1071/ea9680683 | article | Grazing trials on the Wallum of south-eastern Queensland. 2. Complex mixtures under common grazing | Australian Journal of Experimental Agric
+- new | 1967 | 10.1111/j.1365-2672.1967.tb00330.x | article | Comparative Trials of Seed Pelleting, Inoculation and the Use of High Lime Dressings in Upland Reclamation | Journal of Applied Bacteriology
+- new | 1967 | 10.1080/00288233.1967.10423087 | article | The effect of cattle dung patches on pasture growth, botanical composition, and pasture utilisation | New Zealand Journal of Agricultural Rese
+- new | 1967 | https://openalex.org/W2589141882 | article | Study on the yield of white clover/grass mixtures. Report of trials during 1962-5. | 
+- new | 1966 | 10.1080/00288233.1966.10429362 | article | Boron deficiency in white clover (Trifolium repens L.) seedlings grown in an organic soil | New Zealand Journal of Agricultural Rese
+- new | 1963 | 10.1080/00288233.1963.10418134 | article | Effects of treading perennial ryegrass (Lolium perenne L.) and White Clover (Trifolium repens L.) Pastures in winter and summer at two soil moisture levels | New Zealand Journal of Agricultural Rese
+- new | 1962 | 10.1080/00288233.1962.10419960 | article | Magnesium deficiency in white clover (Trifolium repens L.) on a pumice soil | New Zealand Journal of Agricultural Rese
+- new | 1961 | 10.1080/00288233.1961.10420385 | article | Pasture establishment on a podzolised soil in Northland: II. Plot trials studying nutrient deficiencies | New Zealand Journal of Agricultural Rese
+- new | 1958 | 10.1111/j.1365-2494.1958.tb00125.x | article | WHITE CLOVER TRIAL: VI. Residual Soil Fertility | Grass and Forage Science
+- new | 1958 | https://openalex.org/W2549619580 | article | Varietal trials with white clover, 1950-1957. | 
+- new | 1951 | 10.1111/j.1365-2494.1951.tb00933.x | article | WHITE CLOVER TRIAL I. PRODUCTION IN TERMS OF LIVEWEIGHT INCREASE II. CHANGES IN BOTANICAL COMPOSITION | Grass and Forage Science
+- new | 1942 | https://openalex.org/W2605412055 | article | Trials to determine the effect of fertilizers on the development of white clover. | 
+- new | 1940 | https://openalex.org/W287372451 | article | Note on observation trial of stocks of white clover. | 
+- new | 1900 | 10.1016/s0140-6736(01)97294-0 | article | THE CONTRACTOR AND THE VOLUNTEERS. | The Lancet
+
+## trigonella-foenum-graecum (Trigonella foenum-graecum) - name clause: "Trigonella foenum-graecum"[tiab] OR "Trigonella foenum graecum"[tiab] OR "fenugreek"[tiab] OR "Foenugraeci semen"[tiab] OR "Testofen"[tiab] OR "Furosap"[tiab] OR "Fenfuro"[tiab]
+
+### PubMed HT - 225 hits, 200 not already listed above, 190 new
+- new | 2026 | 42210833 |  | [Role of spices in the management of diabetes and gestational diabetes]. | Rev Med Suisse [fre]
+- new | 2026 | 42871022 | Systematic Review | Efficacy of plant extracts for metabolic dysfunction-associated steatotic liver disease: a network meta-analysis. | Front Pharmacol
+- new | 2026 | 40398486 |  | Usage of dietary supplements among diabetic patients in Vadodara, India: A cross-sectional study. | Nutr Health
+- new | 2026 | 42599942 |  | Effect of inter- row spacing and seed rate on growth; Yield and yield components of fenugreek (Trigonella foenum - graecum L.) in Tehuledere district, Northeastern Ethiopia. | PLoS One
+- new | 2026 | 40934644 |  | An exploratory study of postpartum dietary beliefs among Jordanian women. | Nutrition
+- new | 2026 | 42688439 | Systematic Review | Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials. | Front Nutr
+- new | 2026 | 42738984 | Randomized Controlled Trial | Sprouted Fenugreek-Enriched Wheat Flatbread Attenuates Postprandial Glycemic and Insulinemic Responses in Healthy Adults: A Randomized Crossover Pilot Study. | Nutrients
+- new | 2026 | 42547874 |  | The effect of fenugreek oral capsule on the sleep quality of primiparous women in the postpartum period: a triple‑blind randomized controlled trial. | Matern Health Neonatol Perinatol
+- new | 2026 | 42539366 |  | Dose-Dependent Efficacy of a Combined Standardized Extract of Fenugreek and Shatavari on Menopausal Symptoms: A Randomized, Double-Blind, Parallel, Placebo-Controlled Study. | Womens Health Rep (New Rochelle)
+- new | 2026 | 42514462 | Systematic Review | Fenugreek Is Superior to Guar Gum, Locust Bean Gum and Tara Gum for Metabolic Health: A Systematic Review. | Nutrients
+- new | 2026 | 42768317 |  | Evaluation of fenugreek under water stress: agronomic traits, seed oil quality and antioxidant capacity. | BMC Plant Biol
+- new | 2026 | 40270131 |  | The use of medicinal plants by cancer patients receiving chemotherapy: A cross-sectional study at a referral oncology hospital in Morocco. | J Oncol Pharm Pract
+- new | 2026 | 42265320 |  | Impact of herbal medicine use on HbA1c levels among type 2 diabetes mellitus patients in northwest Ethiopia. | Sci Rep
+- new | 2025 | 38628109 | Review | Withania somnifera and Trigonella foenum-graecum as ingredients of testosterone-boosting supplements: Possible clinical implications. | Adv Clin Exp Med
+- new | 2025 | 40641727 | Review | Evidence-Based Human Clinical Trials on Antidiabetic Herbal Remedies Commonly Used in the Middle East. | Sultan Qaboos Univ Med J
+- new | 2025 | 41239794 | Randomized Controlled Trial | Investigating the Effectiveness of Fenugreek on the Quantity of Breast Milk and the Level of Prolactin in Mothers of Preterm Newborns: A Randomized Controlled Clinical Trial. | Curr Drug Res Rev
+- new | 2025 | 41509111 | Review | The effects of fenugreek (Trigonella foenum-graecum) seed on glycemic parameters: An updated systematic review and meta-analysis of randomized controlled trials. | Avicenna J Phytomed
+- new | 2025 | 41406488 |  | Potential Effect of Trigonella Microgreens on Functional Parameters of HUVEC Cells in vitro. | Physiol Res
+- new | 2025 | 41038677 | Randomized Controlled Trial | Effect of 'FenuflakesTM' on 24-hour glycemic variability in adults with type 2 diabetes: A randomized crossover continuous glucose monitoring study. | Asia Pac J Clin Nutr
+- new | 2025 | 39935620 |  | The effect of the fenugreek hydrolyzed protein on lipid profile in patients with mild-to-moderate hypercholesterolemia: A confirmatory triple-blind randomized-controlled clinical t | Phytomed Plus
+- new | 2025 | 41067561 |  | From stress to strength: Improving fenugreek seed germination under saline conditions with moringa leaf extract priming as a biostimulant approach. | Plant Sci
+- new | 2025 | 40686357 |  | Human oral pharmacokinetics of 4-hydroxy isoleucine and dosage simulation studies for predicting its pharmacodynamics in diabetes. | Indian J Pharmacol
+- new | 2025 | 40868202 |  | Effects of Novel Nutraceutical Combination on Lipid Pattern of Subjects with Sub-Optimal Blood Cholesterol Levels. | Biomedicines
+- new | 2025 | 39764473 |  | The prevalence of herbal medicine use and related factors among diabetic patients in Tabriz, Iran, 2023: a cross-sectional study. | J Diabetes Metab Disord
+- new | 2025 | 41467922 | Observational Study | Prevalence of Complementary and Alternative Medicine Use in Fracture Patients: a Tertiary Trauma Center Observation. | J Epidemiol Glob Health
+- new | 2025 | 41068695 |  | Complementary and alternative medicine use among patients with type-2 diabetes mellitus attending a suburban tertiary healthcare centre in Sri Lanka. | BMC Complement Med Ther
+- new | 2025 | 39880641 |  | Medicinal Plants Exhibited Promising Potential to Inhibit Biofilm Formation by Catheter-Associated Bacteria in UTI Patients from Lahore, Pakistan. | J Oleo Sci
+- new | 2025 | 39865164 | Research Support, Non-U.S. Gov't | Assessment of the phenotypic and physicochemical traits of nine Iranian endemic fenugreek (Trigonella foenum-graecum L.). | Sci Rep
+- new | 2025 | 40410441 |  | Enhancing fenugreek productivity under water deficient Egyptian sandy soils: optimizing organic inputs and nutrients efficiencies. | Sci Rep
+- new | 2025 | 39748038 | Research Support, Non-U.S. Gov't | Influence of indole acetic acid, arginine and mango fruit waste biochar on nutrients, chlorophyll contents and antioxidants of Fenugreek in salt affected soil. | Sci Rep
+- new | 2024 | 39288153 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of a plant extract of fenugreek (Trigonella foenum-graecum) on testosterone in blood plasma and saliva in a double blind randomized controlled intervention study. | PLoS One
+- new | 2024 | 39873252 | Randomized Controlled Trial | Effectiveness of Fenugreek as an Adjuvant in the Management of Oral Potentially Malignant Disorders: A Randomized Controlled Trial. | J Contemp Dent Pract
+- new | 2024 | 37222569 | Systematic Review | The effect of flour-based foods intake in the reduction of cardiometabolic risk: A systematic review. | Crit Rev Food Sci Nutr
+- new | 2024 | 38415194 | Review | Immunomodulatory Role of Plants and Their Constituents on the Management of Metabolic Disorders: An Evidence-Based Review. | Drug Des Devel Ther
+- new | 2024 | 37594100 | Systematic Review/Meta-Analysis | The Effect of Fenugreek on the Severity of Dysmenorrhea: A Systematic Review and Meta-analysis. | Curr Drug Res Rev
+- new | 2024 | 37459747 | Randomized Controlled Trial | A Placebo-Controlled, Double-Blind Clinical Investigation to Evaluate the Efficacy of a Patented Trigonella foenum-graecum Seed Extract "Fenfuro®" in Type 2 Diabetics. | J Am Nutr Assoc
+- new | 2024 | 39398814 |  | Use of Complementary and Alternative Medicine Among Patients With Diabetes Mellitus: A Cross-Sectional Study. | Cureus
+- new | 2024 | 39157801 |  | Comparison of the Effect of Fenugreek and Metformin on Clinical and Metabolic Status of Cases with Polycystic Ovary Syndrome: A Randomized Trial. | J Reprod Infertil
+- new | 2024 | 38863744 |  | A randomized double blind placebo controlled trial to assess the safety and efficacy of a patented fenugreek (Trigonella foenum-graecum) seed extract in Type 2 diabetics. | Food Nutr Res
+- new | 2024 | 39430281 |  | The effect of Fenugreek seed dry extract supplement on glycemic indices, lipid profile, and prooxidant-antioxidant balance in patients with type 2 diabetes: A double-blind randomiz | J Cardiovasc Thorac Res
+- new | 2024 | 39343544 | Randomized Controlled Trial | Pharmacokinetics of a Natural Self-emulsifying Reversible Hybrid-Hydrogel (N'SERH) Formulation of Full-Spectrum Boswellia serrata Oleo-Gum Resin Extract: Randomised Double-Blinded  | Biol Pharm Bull
+- new | 2024 | 38873453 |  | Formulation and assessment of chickpea pulao using fenugreek seeds and Indian rennet to improve blood glycemic levels. | Food Sci Nutr
+- new | 2024 | 38464716 | Systematic Review | The additive effect of herbal medicines on lifestyle modification in the treatment of non-alcoholic fatty liver disease: a systematic review and meta-analysis. | Front Pharmacol
+- new | 2024 | 38846904 |  | Enhancing glycaemic control and promoting cardiovascular health: the therapeutic potential of Trigonella foenumgraecum in diabetic patients - a systematic review and meta-analysis. | Ann Med Surg (Lond)
+- new | 2024 | 39734992 |  | Effect of Furocyst on Lipid Profile and Insulin Resistance Across Different Categories of Body Mass Index in Women With Polycystic Ovarian Syndrome (PCOS). | Cureus
+- new | 2024 | 39609486 |  | Impact of gibberellic acid GA3, quantum dot biochar, and rhizosphere bacteria on fenugreek plant growth and stress responses under lead stress. | Sci Rep
+- new | 2023 | 36983608 | Review | Fenugreek and Its Effects on Muscle Performance: A Systematic Review. | J Pers Med
+- HELD REF-3817 | 2023 | 36837450 | Meta-Analysis/Systematic Review | Effect of Fenugreek on Hyperglycemia: A Systematic Review and Meta-Analysis. | Medicina (Kaunas)
+- new | 2023 | 36219198 |  | Efficacy of a Proprietary Fenugreek Seed Extract (Trigonella foenum-graecum, Furocyst®) in Women with Polycystic Ovary Syndrome (PCOS): a Randomized, Double-Blind, Placebo-Controll | J Am Nutr Assoc
+- new | 2023 | 36441141 |  | Beneficial Effects of a Novel Fenugreek Seed Extract (Trigonella foenum-graecum, Furocyst®) in Women with Polycystic Ovary Syndrome (PCOS): A Follow-up Compliance Clinical Investig | J Am Nutr Assoc
+- new | 2023 | 37451111 | Systematic Review/Network Meta-Analysis | Comparative effectiveness of six herbs in the management of glycemic status of type 2 diabetes mellitus patients: A systematic review and network meta-analysis of randomized contro | Diabetes Metab Syndr
+- new | 2023 | 36199177 | Randomized Controlled Trial | The effects of fenugreek seed extract supplementation in patients with Alzheimer's disease: A randomized, double-blind, placebo-controlled trial. | Phytother Res
+- new | 2023 | 37255810 |  | Validation of standardized polyherbal formulation in the management of type 2 diabetes mellitus: A randomized, double-blind, placebo-controlled trial. | J Diabetes Metab Disord
+- HELD REF-2515 | 2023 | 37762302 | Systematic Review/Meta-Analysis | The Effect of Fenugreek in Type 2 Diabetes and Prediabetes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. | Int J Mol Sci
+- new | 2023 | 37259343 |  | A Dietary Plant Extract Formulation Helps Reduce Flea Populations in Cats: A Double-Blind Randomized Study. | Pharmaceuticals (Basel)
+- new | 2023 | 37637219 |  | Libifem® (Trigonella foenum-graecum) in conjunction with exercise on muscle strength, power, endurance, and body composition in females aged between 25 and 45 years. | Front Sports Act Living
+- new | 2023 | 34694954 | Research Support, Non-U.S. Gov't | Safety and Efficacy of Furosap®, a Patented Trigonella foenum-graecum Seed Extract, in Boosting Testosterone Level, Reproductive Health and Mood Alleviation in Male Volunteers. | J Am Nutr Assoc
+- HELD REF-3820 | 2023 | 36763260 | Meta-Analysis/Systematic Review | The Effects of Fenugreek Seed Consumption on Blood Pressure: A Systematic Review and Meta-analysis of Randomized Controlled Trials. | High Blood Press Cardiovasc Prev
+- new | 2023 | 36470549 | Systematic Review/Meta-Analysis | Effects of fenugreek supplementation on the components of metabolic syndrome: A systematic review and dose-response meta-analysis of randomized clinical trials. | Pharmacol Res
+- new | 2023 | 37328807 |  | Multivariate analysis of seed chemical diversity among wild fenugreek (Trigonella monantha C. A. Mey.) ecotypes. | BMC Plant Biol
+- new | 2023 | 36921902 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effectiveness of lactation cookies on human milk production rates: a randomized controlled trial. | Am J Clin Nutr
+- new | 2023 | 37091011 |  | Perception of herbs use in treating diabetes among patients attending specialized polyclinics of National Guard Health Affairs, Jeddah. | J Family Med Prim Care
+- new | 2023 | 37496541 |  | Assessment of the Attitudes, Beliefs, and Potential Effects of Nutritional Phytoestrogenic Plant Consumption on Women's Health in Saudi Arabia. | Cureus
+- new | 2022 | 34775481 | Review | Functional hypogonadism among patients with obesity, diabetes, and metabolic syndrome. | Int J Impot Res
+- new | 2022 | 35936152 |  | A Comparative Study on Clinical Evaluation of the Hypolipidemic Effects of Allium sativum, Trigonella foenum-graecum, Commiphora mukul, Picrorhiza kurroa, and Piper nigrum: A Pilot | Cureus
+- new | 2022 | 36570285 |  | Enhanced Bioavailability and Pharmacokinetics of a Natural Self-Emulsifying Reversible Hybrid-Hydrogel System of Quercetin: A Randomized Double-Blinded Comparative Crossover Study. | ACS Omega
+- new | 2022 | 36432644 |  | An Exploratory Study of the Safety and Efficacy of a Trigonella foenum-graecum Seed Extract in Early Glucose Dysregulation: A Double-Blind Randomized Placebo-Controlled Trial. | Pharmaceutics
+- new | 2022 | 35528469 |  | Prophylactic effect of Trigonella foenum-graecum L. seed extract on inflammatory markers and histopathological changes in high-fat-fed ovariectomized rats. | J Tradit Complement Med
+- new | 2022 | 35783511 |  | A Comparative Study on the Effects of "Honey and Fenugreek" with "Fenugreek" on the Breastfeeding Success: A Randomized Trial. | Evid Based Complement Alternat Med
+- new | 2022 | 35453306 | Review | Efficacy of Antioxidant Supplementation to Non-Surgical Periodontal Therapy on Metabolic Control in Type 2 Diabetes Patients: A Network Meta-Analysis. | Antioxidants (Basel)
+- new | 2022 | 35999562 |  | The effect of berberine and fenugreek seed co-supplementation on inflammatory factor, lipid and glycemic profile in patients with type 2 diabetes mellitus: a double-blind controlle | Diabetol Metab Syndr
+- new | 2022 | 33789272 | Systematic Review | Efficacy and Safety of Ginger regarding Human Milk Volume and Related Clinical Outcomes: A Systematic Review of Randomized Controlled Trials. | Complement Med Res
+- new | 2022 | 36457598 |  | The Prevalence and Pattern of Using Complementary and Alternative Medicine in Saudi Patients With Diabetes: A Cross-Sectional Study. | Cureus
+- new | 2022 | 35474815 |  | Micelle/Hydrogel Composite as a "Natural Self-Emulsifying Reversible Hybrid Hydrogel (N'SERH)" Enhances the Oral Bioavailability of Free (Unconjugated) Resveratrol. | ACS Omega
+- new | 2022 | 36199383 |  | Evaluation of the Efficacy and Safety of Blue Fenugreek Kale Extract on Skin Health and Aging: In-vitro and Clinical Evidences. | Clin Cosmet Investig Dermatol
+- new | 2022 | 36254459 |  | Use of Medicinal Plants by Cancer Patients Under Chemotherapy in the Northwest of Morocco (Rabat Area) : Cross-Sectional Study. | J Evid Based Integr Med
+- new | 2022 | 36726682 |  | Frequency and spectrum of M(2) mutants and genetic variability in cyto-agronomic characteristics of fenugreek induced by caffeine and sodium azide. | Front Plant Sci
+- new | 2022 | 36304817 | Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Enhanced bioavailability and pharmacokinetics of a novel hybrid-hydrogel formulation of fisetin orally administered in healthy individuals: a randomised double-blinded comparative  | J Nutr Sci
+- new | 2022 | 34951097 | Research Support, Non-U.S. Gov't | Demographics, health literacy and health locus of control beliefs of Australian women who take complementary medicine products during pregnancy and breastfeeding: A cross-sectional | Health Expect
+- new | 2022 | 36324436 |  | Dietary fenugreek seed extract improves dry matter intake, apparent total tract nutrient digestibility, and alters whole blood transcriptome of Holstein dairy heifers. | Transl Anim Sci
+- new | 2021 | 33150931 | Systematic Review | Examining the Effects of Herbs on Testosterone Concentrations in Men: A Systematic Review. | Adv Nutr
+- new | 2021 | 33089557 | Letter/Comment | No evidence that fenugreek is more effective than placebo as a galactagogue. | Phytother Res
+- HELD REF-2485 | 2021 | 34899340 | Review | Effectiveness of Medicinal Plants for Glycaemic Control in Type 2 Diabetes: An Overview of Meta-Analyses of Clinical Trials. | Front Pharmacol
+- new | 2021 | 34104201 |  | The Effect of a Persian Herbal Medicine Compound on the Lipid Profiles of Patients with Dyslipidemia: A Randomized Double-Blind Placebo-Controlled Clinical Trial. | Evid Based Complement Alternat Med
+- new | 2021 | 33151048 |  | Oral Testofen, L-Citrulline, Resveratrol, and Caffeine Supplement Drink Improves Sexual Function in Men with Phosphodiesterase 5 Inhibitors: Randomized, Double-Blind, Placebo-Contr | World J Mens Health
+- new | 2021 | 32578488 | Randomized Controlled Trial | Influence of a Novel Food-Grade Formulation of Red Chili Extract (Capsicum annum) on Overweight Subjects: Randomized, Double-Blinded, Placebo-Controlled Study. | J Diet Suppl
+- new | 2021 | 34197558 | Research Support, Non-U.S. Gov't | Use and experiences of galactagogues while breastfeeding among Australian women. | PLoS One
+- new | 2021 | 32081056 | Randomized Controlled Trial | Efficacy and Safety of a Traditional Herbal Combination in Patients with Type II Diabetes Mellitus: A Randomized Controlled Trial. | J Diet Suppl
+- new | 2021 | 35498071 |  | Surface-engineered liposomal particles of calcium ascorbate with fenugreek galactomannan enhanced the oral bioavailability of ascorbic acid: a randomized, double-blinded, 3-sequenc | RSC Adv
+- new | 2020 | 32048383 | Meta-Analysis/Review | Effect of fenugreek extract supplement on testosterone levels in male: A meta-analysis of clinical trials. | Phytother Res
+- new | 2020 | 32537107 |  | The effect of different levels of Fenugreek (Trigonella foenum-graecum L.) powder and extract on performance, egg quality, blood parameters and immune responses of laying hens in s | Vet Res Forum
+- new | 2020 | 32421208 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Oral galactagogues (natural therapies or drugs) for increasing breast milk production in mothers of non-hospitalised term infants. | Cochrane Database Syst Rev
+- new | 2020 | 32984113 |  | Effect of Trigonella foenum (fenugreek) vaginal cream on vaginal atrophy in postmenopausal women. | J Family Med Prim Care
+- HELD REF-3819 | 2020 | 32385866 | Meta-Analysis/Systematic Review | Effect of fenugreek consumption on serum lipid profile: A systematic review and meta-analysis. | Phytother Res
+- new | 2020 | 32758056 | Clinical Trial | Nigella sativa and Trigonella foenum-graecum Supplemented Chapatis Safely Improve HbA1c, Body Weight, Waist Circumference, Blood Lipids, and Fatty Liver in Overweight and Diabetic  | J Med Food
+- new | 2020 | 32042381 |  | Evaluating the effect of a herb on the control of blood glucose and insulin-resistance in patients with advanced type 2 diabetes (a double-blind clinical trial). | Caspian J Intern Med
+- HELD REF-3818 | 2020 | 32087319 | Meta-Analysis/Systematic Review | Effect of fenugreek supplementation on blood lipids and body weight: A systematic review and meta-analysis of randomized controlled trials. | J Ethnopharmacol
+- new | 2020 | 31793087 | Meta-Analysis/Systematic Review | Effect of the herbal medicines in obesity and metabolic syndrome: A systematic review and meta-analysis of clinical trials. | Phytother Res
+- new | 2020 | 32229652 | Review | The Role of medicinal herbs in treatment of insulin resistance in patients with Polycystic Ovary Syndrome: A literature review. | Biomol Concepts
+- new | 2020 | 32951700 | Meta-Analysis/Systematic Review | The Effects of Fenugreek on Cardiometabolic Risk Factors in Adults: A Systematic Review and Meta-analysis. | Complement Ther Med
+- new | 2020 | 32441668 | Randomized Controlled Trial | Efficacy of fenugreek seed extract on men's psychological and physical health: a randomized placebo-controlled double-blind clinical trial. | J Complement Integr Med
+- new | 2020 | 33467250 |  | Examination of Curcumin and Fenugreek Soluble Fiber Supplementation on Submaximal and Maximal Aerobic Performance Indices. | J Funct Morphol Kinesiol
+- new | 2020 | 31828857 | Randomized Controlled Trial | The effect of Trigonella foenum-graecum extract on prostate-specific antigen, and prostate function in otherwise healthy men with benign prostate hyperplasia. | Phytother Res
+- new | 2020 | 32147060 | Randomized Controlled Trial | The effect of fenugreek seed supplementation on serum irisin levels, blood pressure, and liver and kidney function in patients with type 2 diabetes mellitus: A parallel randomized  | Complement Ther Med
+- new | 2020 | 33520869 | Review | Medicinal plants in the adjunctive treatment of patients with type-1 diabetes: a systematic review of randomized clinical trials. | J Diabetes Metab Disord
+- new | 2020 | 32617109 |  | Concomitant Use of Herbal and Conventional Medicines among Patients with Diabetes Mellitus in Public Hospitals of Addis Ababa, Ethiopia: A Cross-Sectional Study. | Evid Based Complement Alternat Med
+- new | 2020 | 32670971 |  | Prevalence and predictors of using complementary and alternative medicine among diabetic patients in Taif city, Saudi Arabia. | J Family Med Prim Care
+- new | 2020 | 33044367 | Randomized Controlled Trial | Effects of Curcumin and Fenugreek Soluble Fiber on the Physical Working Capacity at the Fatigue Threshold, Peak Oxygen Consumption, and Time to Exhaustion. | J Strength Cond Res
+- new | 2020 | 32502006 |  | Effect of Fenugreek on vasomotor symptoms in menopausal women: A protocol for systematic review and meta-analysis. | Medicine (Baltimore)
+- new | 2020 | 32316951 |  | The prevalence, perceptions and behaviors associated with traditional/complementary medicine use by breastfeeding women living in Macau: a cross-sectional survey study. | BMC Complement Med Ther
+- new | 2020 | 32443239 |  | Efficacy of fenugreek plant for ascorbic acid assisted phytoextraction of copper (Cu); A detailed study of Cu induced morpho-physiological and biochemical alterations. | Chemosphere
+- new | 2020 | 32565595 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Comparison of the efficacy of oral fenugreek seeds hydroalcoholic extract versus placebo in nonalcoholic fatty liver disease; a randomized, triple-blind controlled pilot clinical t | Indian J Pharmacol
+- HELD REF-3821 | 2020 | 33025616 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Efficacy of a novel extract of fenugreek seeds in alleviating vasomotor symptoms and depression in perimenopausal women: A randomized, double-blinded, placebo-controlled study. | J Food Biochem
+- new | 2020 | 32111222 | Multicenter Study | Herbal medicine from the perspective of type II diabetic patients and physicians: what is the relationship? | BMC Complement Med Ther
+- new | 2020 | 32640956 | Randomized Controlled Trial | Comparison of the Effects of Fenugreek Vaginal Cream and Ultra Low- Dose Estrogen on Atrophic Vaginitis. | Curr Drug Deliv
+- new | 2019 | 31741280 | Review | A comprehensive review of clinical studies with herbal medicine on polycystic ovary syndrome (PCOS). | Daru
+- new | 2019 | 30727929 | Randomized Controlled Trial | A Randomized Controlled Trial of a Herbal Compound for Improving Metabolic Parameters in Diabetic Patients with Uncontrolled Dyslipidemia. | Endocr Metab Immune Disord Drug Targets
+- new | 2019 | 31583253 | Randomized Controlled Trial | Antidiabetic Effect of Fenugreek Seed Powder Solution (Trigonella foenum-graecum L.) on Hyperlipidemia in Diabetic Patients. | J Diabetes Res
+- new | 2019 | 31148988 | Randomized Controlled Trial | A randomized controlled clinical trial evaluating the effect of Trigonella foenum-graecum (fenugreek) versus glibenclamide in patients with diabetes. | Afr Health Sci
+- new | 2019 | 30616613 | Clinical Trial Protocol | Polyherbal dietary supplementation for prediabetic adults: study protocol for a randomized controlled trial. | Trials
+- new | 2019 | 30005170 | Randomized Controlled Trial | The Safety of Mother's Milk® Tea: Results of a Randomized Double-Blind, Controlled Study in Fully Breastfeeding Mothers and Their Infants. | J Hum Lact
+- new | 2019 | 31448348 |  | No effect of fenugreek, bergamot and olive leaf extract on glucose homeostasis in patients with prediabetes: a randomized double-blind placebo-controlled study. | Arch Med Sci Atheroscler Dis
+- new | 2019 | 30721143 | Randomized Controlled Trial | Fenugreek dermal patch, a new natural topical antinociceptive medication for relieving the postherniotomy pain, a double-blind placebo controlled trial. | J Complement Integr Med
+- new | 2019 | 34466512 |  | Effect of Fenugreek Use on Fasting Blood Glucose, Glycosylated Hemoglobin, Body Mass Index, Waist Circumference, Blood Pressure and Quality of Life in Patients with Type 2 Diabetes | Galen Med J
+- new | 2019 | 29958034 | Randomized Controlled Trial | A Purported Detoxification Supplement Does Not Improve Body Composition, Waist Circumference, Blood Markers, or Gastrointestinal Symptoms in Healthy Adult Females. | J Diet Suppl
+- new | 2019 | 31039769 | Observational Study | Effect of a multi-ingredient based food supplement on sexual function in women with low sexual desire. | BMC Womens Health
+- new | 2019 | 31997900 |  | Prevalence of complementary and alternative medicine use among rheumatoid arthritis patients in Saudi Arabia. | Saudi Pharm J
+- new | 2019 | 30889454 | Randomized Controlled Trial/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Influence of enhanced bioavailable curcumin on obesity-associated cardiovascular disease risk factors and arterial function: A double-blinded, randomized, controlled trial. | Nutrition
+- new | 2018 | 29193352 | Network Meta-Analysis/Systematic Review | Effectiveness of fenugreek as a galactagogue: A network meta-analysis. | Phytother Res
+- new | 2018 | 30799894 |  | Herbs use in Saudi children with acute respiratory illnesses. | Sudan J Paediatr
+- new | 2018 | 30109827 | Review | Prevention of Cardiovascular Diseases with Anti-Inflammatory and Anti- Oxidant Nutraceuticals and Herbal Products: An Overview of Pre-Clinical and Clinical Studies. | Recent Pat Inflamm Allergy Drug Discov
+- new | 2018 | 30228928 | Review | A Descriptive Review of the Prevalence and Usage of Traditional and Complementary Medicine among Saudi Diabetic Patients. | Scientifica (Cairo)
+- new | 2018 | 29743896 |  | Investigating the effectiveness of the Trigonella foenum-graecum L. (fenugreek) seeds in mild asthma: a randomized controlled trial. | Allergy Asthma Clin Immunol
+- new | 2018 | 30156931 | Meta-Analysis/Systematic Review | Effect of phytoestrogens on sexual function in menopausal women: a systematic review and meta-analysis. | Climacteric
+- new | 2018 | 29623697 |  | Efficacy and Safety of a Mixed Extract of Trigonella foenum-graecum Seed and Lespedeza cuneata in the Treatment of Testosterone Deficiency Syndrome: A Randomized, Double-Blind, Pla | World J Mens Health
+- new | 2018 | 32099715 | Published Erratum | Corrigendum to "Beneficial effects of fenugreek glycoside supplementation in male subjects during resistance training: A randomized controlled pilot study" [J Sport Health Sci 5 (2 | J Sport Health Sci
+- new | 2018 | 29518003 | Randomized Controlled Trial | Insulin-Sensitizer Effects of Fenugreek Seeds in Parallel with Changes in Plasma MCH Levels in Healthy Volunteers. | Int J Mol Sci
+- new | 2018 | 30411974 |  | Effects of Fenugreek, Ginger, and Turmeric Supplementation on Human Milk Volume and Nutrient Content in Breastfeeding Mothers: A Randomized Double-Blind Controlled Trial. | Breastfeed Med
+- new | 2018 | 29849697 |  | Which Benefits and Harms of Using Fenugreek as a Galactogogue Need to Be Discussed during Clinical Consultations? A Delphi Study among Breastfeeding Women, Gynecologists, Pediatric | Evid Based Complement Alternat Med
+- new | 2017 | 28581555 | Clinical Trial | Investigation of mechanisms involved in postprandial glycemia and insulinemia attenuation with dietary fibre consumption. | Food Funct
+- new | 2017 | 28750220 | Systematic Review | Effects of medicinal food plants on impaired glucose tolerance: A systematic review of randomized controlled trials. | Diabetes Res Clin Pract
+- new | 2017 | 28707431 | Randomized Controlled Trial | Efficacy of a Proprietary Trigonella foenum-graecum L. De-Husked Seed Extract in Reducing Menopausal Symptoms in Otherwise Healthy Women: A Double-Blind, Randomized, Placebo-Contro | Phytother Res
+- new | 2017 | 29234367 |  | The Use of Herbal Remedies among Mothers of Young Children Living in the Central Appalachian Region. | Evid Based Complement Alternat Med
+- new | 2017 | 28214690 | Clinical Trial, Phase I | Safety and efficacy of a polyherbal formulation for the management of dyslipidemia and hyperglycemia in patients with advanced-stage of type-2 diabetes. | Biomed Pharmacother
+- new | 2017 | 28479738 |  | Prenatal Developmental Toxicity Study of Glycosides-based Standardized Fenugreek Seed Extract in Rats. | Pharmacogn Mag
+- new | 2017 | 29861588 |  | A simple dietary addition of fenugreek seed leads to the reduction in blood glucose levels: A parallel group, randomized single-blind trial. | Ayu
+- new | 2017 | 28138310 | Clinical Trial | Efficacy of Furosap(TM), a novel Trigonella foenum-graecum seed extract, in Enhancing Testosterone Level and Improving Sperm Profile in Male Volunteers. | Int J Med Sci
+- HELD REF-2586 | 2016 | 27000311 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Dietary supplements for dysmenorrhoea. | Cochrane Database Syst Rev
+- HELD REF-0841 | 2016 | 27677719 | Review | Botanicals and Their Bioactive Phytochemicals for Women's Health. | Pharmacol Rev
+- HELD REF-1116 | 2016 | 26791805 | Randomized Controlled Trial | Testofen, a specialised Trigonella foenum-graecum seed extract reduces age-related symptoms of androgen decrease, increases testosterone levels and improves sexual function in heal | Aging Male
+- new | 2016 | 27999511 | Review | A Review of Herbal and Pharmaceutical Galactagogues for Breast-Feeding. | Ochsner J
+- new | 2016 | 27496582 | Meta-Analysis/Review | Effect of fenugreek on hyperglycaemia and hyperlipidemia in diabetes and prediabetes: A meta-analysis. | J Ethnopharmacol
+- new | 2016 | 27225291 |  | Clinical efficacy of Trigonella foenum graecum (Fenugreek) and dry cupping therapy on intensity of pain in patients with primary dysmenorrhea. | Chin J Integr Med
+- new | 2016 | 30356905 |  | Beneficial effects of fenugreek glycoside supplementation in male subjects during resistance training: A randomized controlled pilot study. | J Sport Health Sci
+- new | 2016 | 27406028 | Randomized Controlled Trial | A Novel Extract of Fenugreek Husk (FenuSMART™) Alleviates Postmenopausal Symptoms and Helps to Establish the Hormonal Balance: A Randomized, Double-Blind, Placebo-Controlled Study. | Phytother Res
+- new | 2016 | 26358163 | Randomized Controlled Trial | Reduction of postprandial blood glucose in healthy subjects by buns and flatbreads incorporated with fenugreek seed powder. | Eur J Nutr
+- new | 2016 | 27733237 |  | A multicenter clinical study to determine the efficacy of a novel fenugreek seed (Trigonella foenum-graecum) extract (Fenfuro™) in patients with type 2 diabetes. | Food Nutr Res
+- new | 2016 | 27043120 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Safety, Tolerance, and Enhanced Efficacy of a Bioavailable Formulation of Curcumin With Fenugreek Dietary Fiber on Occupational Stress: A Randomized, Double-Blind, Placebo-Controll | J Clin Psychopharmacol
+- new | 2015 | 26436069 |  | Role of Fenugreek in the prevention of type 2 diabetes mellitus in prediabetes. | J Diabetes Metab Disord
+- new | 2015 | 26251835 |  | Fennel (Foeniculum vulgare) and Fenugreek (Trigonella foenum-graecum) Tea Drinking Suppresses Subjective Short-term Appetite in Overweight Women. | Clin Nutr Res
+- new | 2015 | 26516311 | Multicenter Study/Randomized Controlled Trial | Efficacy of a Novel Fenugreek Seed Extract (Trigonella foenum-graecum, Furocyst) in Polycystic Ovary Syndrome (PCOS). | Int J Med Sci
+- new | 2015 | 26335391 | Clinical Trial/Research Support, Non-U.S. Gov't | Effect of Trigonella foenum-graecum L. on Metabolic Activity of CYP2D6 and CYP3A4. | Forsch Komplementmed
+- new | 2015 | 26929572 |  | Effects of 4-hydroxyisoleucine from Fenugreek Seeds on Depression-like Behavior in Socially Isolated Olfactory Bulbectomized Rats. | Pharmacogn Mag
+- new | 2015 | 26433653 |  | A pilot study of antioxidant potential of endophytic fungi from some Sudanese medicinal plants. | Asian Pac J Trop Med
+- new | 2015 | 25914334 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Influence of a Specialized Trigonella foenum-graecum Seed Extract (Libifem), on Testosterone, Estradiol and Sexual Function in Healthy Menstruating Women, a Randomised Placebo Cont | Phytother Res
+- new | 2015 | 26401401 |  | Use of household ingredients as complementary medicines for perceived hypoglycemic benefit among Sri Lankan diabetic patients; a cross-sectional survey. | J Intercult Ethnopharmacol
+- new | 2014 | 23512705 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Efficacy and safety of standardized extract of Trigonella foenum-graecum L seeds as an adjuvant to L-Dopa in the management of patients with Parkinson's disease. | Phytother Res
+- new | 2014 | 26098483 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of Fenugreek Seeds on Serum Metabolic Factors and Adiponectin Levels in Type 2 Diabetic Patients. | Int J Vitam Nutr Res
+- new | 2014 | 24695380 |  | Effects of fenugreek seed on the severity and systemic symptoms of dysmenorrhea. | J Reprod Infertil
+- new | 2013 | 23363373 | Randomized Controlled Trial | The effect of galactagogue herbal tea on oxidant and anti-oxidant status of human milk. | J Matern Fetal Neonatal Med
+- new | 2013 | 24250624 |  | Evaluation of Fenugreek (Trigonella foenum-graceum L.), Effects Seeds Extract on Insulin Resistance in Women with Polycystic Ovarian Syndrome. | Iran J Pharm Res
+- new | 2013 | 23106949 |  | Dietary practices of Saudi women during puerperium. | J Obstet Gynaecol Res
+- new | 2011 | 22071637 | Systematic Review | Antidiabetic plants of Iran. | Acta Med Iran
+- new | 2011 | 21843614 | Meta-Analysis/Systematic Review | Meta-analysis of the effect of herbal supplement on glycemic control in type 2 diabetes. | J Ethnopharmacol
+- new | 2011 | 22125991 | Review | Diabetes mellitus and phytotherapy in Turkey. | J Pak Med Assoc
+- new | 2011 | 21312304 | Randomized Controlled Trial | Physiological aspects of male libido enhanced by standardized Trigonella foenum-graecum extract and mineral formulation. | Phytother Res
+- new | 2011 | 21584252 |  | Traditional chinese medicines in treatment of patients with type 2 diabetes mellitus. | Evid Based Complement Alternat Med
+- new | 2011 | 21261516 | Randomized Controlled Trial | The effect of galactagogue herbal tea on breast milk production and short-term catch-up of birth weight in the first week of life. | J Altern Complement Med
+- new | 2011 | 24149869 |  | Effects of Combined Creatine Plus Fenugreek Extract vs. Creatine Plus Carbohydrate Supplementation on Resistance Training Adaptations. | J Sports Sci Med
+- new | 2009 | 19509199 | Review | Complementary and alternative medicine for the treatment of type 2 diabetes. | Can Fam Physician
+- new | 2009 | 19922253 | Review | Indigenous drugs in ischemic heart disease in patients with diabetes. | J Altern Complement Med
+- new | 2009 | 19809809 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A fenugreek seed extract selectively reduces spontaneous fat consumption in healthy volunteers. | Eur J Clin Pharmacol
+- new | 2009 | 19839001 | Clinical Trial | Effect of fenugreek seeds on blood glucose and lipid profiles in type 2 diabetic patients. | Int J Vitam Nutr Res
+- new | 2009 | 19857068 | Randomized Controlled Trial | Fenugreek bread: a treatment for diabetes mellitus. | J Med Food
+- new | 2008 | 18537692 | Research Support, N.I.H., Extramural/Review | Efficacy of dietary supplementation with botanicals on carbohydrate metabolism in humans. | Endocr Metab Immune Disord Drug Targets
+- new | 2008 | 18219452 | Randomized Controlled Trial | Clinical observation on trigonella foenum-graecum L. total saponins in combination with sulfonylureas in the treatment of type 2 diabetes mellitus. | Chin J Integr Med
+- new | 2006 | 17333802 | Research Support, Non-U.S. Gov't | Fattening practices among Moroccan Saharawi women. | East Mediterr Health J
+- new | 2006 | 16672214 | Randomized Controlled Trial | Lactagogue effects of Torbangun, a Bataknese traditional cuisine. | Asia Pac J Clin Nutr
+- new | 2005 | 16202376 | Clinical Conference/Research Support, U.S. Gov't, P.H.S./Systematic Review | Are Ayurvedic herbs for diabetes effective? | J Fam Pract
+- new | 2004 | 15666575 | Review | What do herbalists suggest to diabetic patients in order to improve glycemic control? Evaluation of scientific evidence and potential risks. | Acta Diabetol
+- new | 2003 | 12791229 | Research Support, Non-U.S. Gov't/Systematic Review | Herbs for serum cholesterol reduction: a systematic view. | J Fam Pract
+- new | 2002 | 12187133 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S./Research Support, U.S. Gov't, P.H.S./Review | The importance of cultural and linguistic issues in the emergency care of children. | Pediatr Emerg Care
+- new | 2002 | 11860402 |  | Antioxidant effects of herbal therapies used by patients with inflammatory bowel disease: an in vitro study. | Aliment Pharmacol Ther
+- new | 2001 | 11868855 | Clinical Trial/Comparative Study/Randomized Controlled Trial | Effect of Trigonella foenum-graecum (fenugreek) seeds on glycaemic control and insulin resistance in type 2 diabetes mellitus: a double blind placebo controlled study. | J Assoc Physicians India
+- new | 2000 | 11198784 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Is dietary fiber beneficial in chronic ischemic heart disease? | J Assoc Physicians India
+- new | 2000 | 11370345 | Clinical Trial/Randomized Controlled Trial | Hypoglycaemic effect of aqueous extract of the leaves of Trigonella foenum-graecum in healthy volunteers. | East Mediterr Health J
+- new | 2000 | 10997530 | Review | Alternative therapies: Part I. Depression, diabetes, obesity. | Am Fam Physician
+- new | 1997 | 9087156 | Case Reports/Clinical Trial/Controlled Clinical Trial/Research Support, Non-U.S. Gov't | Allergy to fenugreek (Trigonella foenum graecum). | Ann Allergy Asthma Immunol
+- new | 1997 | 9175175 | Clinical Trial/Comparative Study/Controlled Clinical Trial/Research Support, Non-U.S. Gov't | Effect of ginger (Zingiber officinale Rosc.) and fenugreek (Trigonella foenumgraecum L.) on blood lipids, blood sugar and platelet aggregation in patients with coronary artery dise | Prostaglandins Leukot Essent Fatty Acids
+- new | 1990 | 2194788 | Clinical Trial/Randomized Controlled Trial | Effect of fenugreek seeds on blood glucose and serum lipids in type I diabetes. | Eur J Clin Nutr
+
+### PubMed SR - 69 hits, 31 not already listed above, 28 new
+- new | 2026 | 42558777 | Review | The Effect of Fenugreek (Trigonella foenum-graecum) Supplementation on Liver Function Enzymes; a Systematic Review and Meta-Analysis of Controlled Clinical Trials. | Health Sci Rep
+- new | 2026 | 41941318 |  | Fenugreek (Trigonella foenum-graecum) and its Active Compounds, Diosgenin and Trigonelline, in the Prevention of Cancer and Aging: A Systematic Review of Preclinical Studies. | Curr Drug Res Rev
+- new | 2026 | 41625343 | Scoping Review | Exploring the Adverse Effects of Fenugreek in Humans: A Scoping Review. | Iran J Med Sci
+- new | 2026 | 42480309 | Systematic Review | Seed-derived mucilage polysaccharides as biomaterials for in vivo tissue regeneration: A systematic review. | Biomater Adv
+- new | 2026 | 42133067 | Scoping Review | Exploring the role of medicinal plants and nanotechnology in the management of polycystic ovarian syndrome (PCOS): a scoping review. | Naunyn Schmiedebergs Arch Pharmacol
+- new | 2026 | 41539457 | Systematic Review/Meta-Analysis | Assessing the safety of herbal medicine use among type 2 diabetes mellitus patients: A systematic review and meta-analysis. | Complement Ther Med
+- new | 2025 | 40037045 | Meta-Analysis/Systematic Review | Improving quercetin bioavailability: A systematic review and meta-analysis of human intervention studies. | Food Chem
+- new | 2025 | 40731351 | Scoping Review | Herbs impact on poultry health and antimicrobial resistance: a scoping review with one health perspective. | BMC Vet Res
+- new | 2025 | 41281304 | Review | Role of bio-synthesized nanoparticles in enhancement of antidiabetic herbal treatments: a systematic review. | J Diabetes Metab Disord
+- new | 2024 | 39479631 | Review | Antidiabetic potential of fenugreek (Trigonella foenum-graecum): A magic herb for diabetes mellitus. | Food Sci Nutr
+- new | 2024 | 38644706 | Systematic Review | Antioxidative and Anti-inflammatory Effects of Plant-derived Hypoglycemic Medicines: An In vivo/In vitro Systematic Review. | Curr Top Med Chem
+- new | 2024 | 39286181 |  | Therapeutic effect of fenugreek supplementation on type 2 diabetes mellitus: A systematic review and meta-analysis of clinical trials. | Heliyon
+- HELD REF-1114 | 2023 | 37039783 | Systematic Review | Effects of Trigonella foenum graecum (fenugreek) on rheumatoid arthritis: a systematic review. | Immunopharmacol Immunotoxicol
+- new | 2023 | 37253363 | Meta-Analysis/Systematic Review | The Anabolic Effect of Fenugreek: A Systematic Review with Meta-analysis. | Int J Sports Med
+- new | 2023 | 35081820 | Review | The effects of dietary supplements and natural products targeting glucose levels: an overview. | Crit Rev Food Sci Nutr
+- new | 2023 | 36992660 | Meta-Analysis/Systematic Review | Effect of saffron and fenugreek on lowering blood glucose: A systematic review with meta-analysis. | Phytother Res
+- new | 2023 | 38068725 | Scoping Review | A Scoping Review of the Clinical Evidence for the Health Benefits of Culinary Doses of Herbs and Spices for the Prevention and Treatment of Metabolic Syndrome. | Nutrients
+- new | 2022 | 35911428 | Review | Complementary and alternative medicine for glycemic control of diabetes mellitus: A systematic review. | J Public Health Res
+- new | 2022 | 35490427 | Systematic Review | Native Iranian Medicinal Plants with Anti-Vaginal Infection Properties: A Systematic Review. | Infect Disord Drug Targets
+- new | 2022 | 35754481 | Systematic Review | Effectiveness and Safety of Ayurvedic Medicines in Type 2 Diabetes Mellitus Management: A Systematic Review and Meta-Analysis. | Front Pharmacol
+- new | 2021 | 33475054 | Systematic Review | Ethnomedicinal Plants for the Management of Diabetes Worldwide: A Systematic Review. | Curr Med Chem
+- new | 2019 | 31243622 | Scoping Review | Herbal Teas and their Health Benefits: A Scoping Review. | Plant Foods Hum Nutr
+- new | 2019 | 30959140 | Systematic Review | A review of Algerian medicinal plants used in the treatment of diabetes. | J Ethnopharmacol
+- new | 2019 | 31143299 | Review | Herbs and Spices- Biomarkers of Intake Based on Human Intervention Studies - A Systematic Review. | Genes Nutr
+- new | 2018 | 29744355 | Systematic Review | Herbal Medicine for Oligomenorrhea and Amenorrhea: A Systematic Review of Ancient and Conventional Medicine. | Biomed Res Int
+- HELD REF-2449 | 2014 | 24438170 | Meta-Analysis/Research Support, Non-U.S. Gov't | Effect of fenugreek (Trigonella foenum-graecum L.) intake on glycemia: a meta-analysis of clinical trials. | Nutr J
+- new | 2013 | 23468043 | Systematic Review | Systematic review of the efficacy of herbal galactogogues. | J Hum Lact
+- new | 2010 | 20858178 | Systematic Review | The efficacy and safety of herbal medicines used in the treatment of hyperlipidemia; a systematic review. | Curr Pharm Des
+- HELD REF-1119 | 2007 | 18928139 | Systematic Review | Fenugreek (Trigonella foenum-graecum L. Leguminosae): an evidence-based systematic review by the natural standard research collaboration. | J Herb Pharmacother
+- new | 2006 | 30000934 | Review | Coleus. | 
+- new | 2006 | 30000838 | Review | Fenugreek. | 
+
+### PubMed SAFE - 413 hits, 152 not already listed above, 150 new
+- new | 2026 | 42894270 |  | Protective Effects of Trigonella foenum-graecum Extract Against Lead Toxicity: Integrated Redox, Endocrine, and Spermatogenic Responses. | Environ Toxicol
+- new | 2026 | 41873124 |  | Frequency and Severity of Allergic Reactions to Non-Mandatory Labelled Allergenic Foods-Data From Two Large European Cohorts. | Allergy
+- new | 2026 | 42669178 |  | Biodegradation and detoxification of Congo red by thermophilic Bacillus smithii AMPNK. | J Environ Sci Health A Tox Hazard Subst 
+- new | 2025 | 40516329 |  | Fermented Morinda citrifolia extract improves late-onset hypogonadism in aged rats. | Biomed Pharmacother
+- new | 2025 | 40499430 |  | Fenugreek-derived exosome-like nanovesicles containing bioavailable phytoferritin for the management of iron deficiency anemia. | Food Chem
+- new | 2025 | 40016285 |  | Fenugreek seeds as a natural source of L-arginine-encapsulated lipid nanoparticles against diabetes. | Sci Rep
+- new | 2025 | 40626531 |  | The Effect of Sri Lankan Medicinal Herbs on the Reduction of Dyslipidemia. | Cardiovasc Hematol Agents Med Chem
+- new | 2025 | 40004564 |  | Exploring the Genotoxic Stress Response in Primed Orphan Legume Seeds Challenged with Heat Stress. | Genes (Basel)
+- new | 2025 | 40773871 | Review | Structural, functional characteristics and diverse applications of galactomannans: A comprehensive review. | Carbohydr Res
+- new | 2025 | 40906412 |  | Development, Molecular Docking, and Anti-Anemia Potential of Polyherbal Formulation. | Biology (Basel)
+- new | 2025 | 39784918 | Case Reports | Suspected fenugreek (Trigonella foenum-graecum L.) toxicosis in a herd of Saskatchewan beef cattle. | J Vet Diagn Invest
+- new | 2025 | 41287595 | Review | Persian Medicinal Plants as Antidiabetic Agents: Mechanisms and Evidence from Bench to Bedside . | Iran Biomed J
+- new | 2025 | 40191975 | Review | Harnessing plant metabolic pathways for innovative diabetes management: unlocking the therapeutic potential of medicinal plants. | Plant Signal Behav
+- new | 2025 | 40679012 |  | Formulation and evaluation of safe and effective polyherbal antidiabetic drug. | Pak J Pharm Sci
+- new | 2025 | 40395369 |  | Computational drug discovery of potential 5α-reductase phytochemical inhibitors and hair growth promotion using in silico techniques. | Front Bioinform
+- new | 2025 | 38500279 | Review | Herbal Nanoformulations for Diabetes: Mechanisms, Formulations, and Clinical Impact. | Curr Diabetes Rev
+- new | 2025 | 40083886 |  | Deciphering agronomic traits, biochemical components, and color in unique green-seeded fenugreek (Trigonella foenum-graecum L.) genotypes. | Front Nutr
+- new | 2025 | 40455365 |  | Ameliorative Effects of Blue LED Irradiated and Non-Irradiated Fenugreek Seed Extracts on Murine Trichinosis. | Acta Parasitol
+- new | 2025 | 39631596 |  | Self-assembled nano delivery system of fenugreek polysaccharides: Effects on curcumin bioavailability and molecular mechanisms. | Int J Biol Macromol
+- new | 2025 | 41049197 |  | Tissue-specific biosynthesis and regulation of alkaloids, flavonoids, and terpenoids in fenugreek (Trigonella foenum-graecum L.): insights from integrated metabolomics and transcri | Front Plant Sci
+- new | 2025 | 41003917 |  | Role of aqueous fenugreek (Trigonella foenum-graecum) extract against DBP-induced renal and adrenal pathologies in male rats. | J Mol Histol
+- new | 2025 | 40057927 |  | Positive Effect of Serendipita indica on Fenugreek and Its Tolerance Against Cadmium Stress. | Curr Microbiol
+- new | 2024 | 39000103 | Review | The Role of Fenugreek in the Management of Type 2 Diabetes. | Int J Mol Sci
+- new | 2024 | 39252753 | Review | Rare causes of pediatric anaphylaxis due to obscure allergens. | Front Allergy
+- new | 2024 | 39040656 | Case Reports | Fenugreek allergy caused by cross-reactivity with peanut: An in vitro analysis. | J Allergy Clin Immunol Glob
+- new | 2024 | 36655498 | Review/Research Support, Non-U.S. Gov't | Review: bioavailability and efficacy of 'free' curcuminoids from curcumagalactomannoside (CGM) curcumin formulation. | Nutr Res Rev
+- new | 2024 | 38477208 | Review | The Potential of Natural Products in the Management of Cardiovascular Disease. | Curr Pharm Des
+- new | 2024 | 38545154 |  | "Salicylic acid enhances thermotolerance and antioxidant defense in Trigonella foenum graecum L. under heat stress". | Heliyon
+- new | 2024 | 39327545 |  | Effect of fenugreek (Trigonella foenum-graecum L.) seed extract on glycemic index, in vitro digestibility, and physical characterization of wheat (Triticum aestivum L.) starch. | J Food Sci
+- new | 2024 | 39199185 |  | Phytochemical Evaluation of Lepidium meyenii, Trigonella foenum-graecum, Spirulina platensis, and Tribulus arabica, and Their Potential Effect on Monosodium Glutamate Induced Male  | Antioxidants (Basel)
+- new | 2024 | 39716929 |  | Eco-friendly synthesis of silver nanoparticles by Trigonella foenum-graecum: formulations, characterizations, and application in wound healing. | Drug Dev Ind Pharm
+- new | 2024 | 38672692 | Review | An Overview of the Spices Used for the Prevention and Potential Treatment of Gastric Cancer. | Cancers (Basel)
+- new | 2024 | 39770575 |  | Mass Spectrometric Based Metabolomics of the Saudi Cultivar of Fenugreek (Trigonella foenum-graecum L.): A Combined GC-MS, Antimicrobial and Computational Approach. | Pharmaceuticals (Basel)
+- new | 2023 | 36753603 |  | Biosynthetic Gene Expression and Tissue Distribution of Diosgenin in Dioscorea japonica. | J Agric Food Chem
+- new | 2023 | 36760100 |  | Simultaneous pharmacokinetic assessment of phytopharmaceuticals in fenugreek extract using LC-MS/MS in Sprague-Dawley rats. | Biomed Chromatogr
+- new | 2023 | 35150423 |  | Development of food-grade antimicrobials of fenugreek oil nanoemulsion-bioactivity and toxicity analysis. | Environ Sci Pollut Res Int
+- new | 2023 | 37678505 |  | Mitigation of hydrocarbon toxicity using bacterial consortium in microcosm environment for agrarian fecundity. | Environ Res
+- new | 2023 | 38024695 |  | Assessing the Efficacy of Fenugreek Saponin Nanoparticles in Attenuating Nicotine-Induced Hepatotoxicity in Male Rats. | ACS Omega
+- new | 2023 | 36257493 | Review | The neuroprotective and antidiabetic effects of trigonelline: A review of signaling pathways and molecular mechanisms. | Biochimie
+- new | 2023 | 38098736 | Case Reports | The Healing Callus-Promoting Effect of Fenugreek in a Humerus Shaft Fracture: A Case Report. | Cureus
+- new | 2023 | 37402048 |  | Increased health risk assessment in different vegetables grown under untreated sewerage irrigation regime due to higher heavy metals accumulation. | Environ Sci Pollut Res Int
+- new | 2023 | 35907074 |  | Assessment of health risk, genotoxicity, and thiol compounds in Trigonella foenum-graecum (Fenugreek) under arsenic stress. | Environ Sci Pollut Res Int
+- new | 2023 | 37336337 |  | Isolation of alkaloidal and glycosidal fractions from leaves of Trigonella foenum-graecum L. cv. Desi indigenous to Pakistan for antiprostaglandin evaluation as substitute of nonst | J Ethnopharmacol
+- new | 2023 | 37111272 | Review | Role of Fenugreek, Cinnamon, Curcuma longa, Berberine and Momordica charantia in Type 2 Diabetes Mellitus Treatment: A Review. | Pharmaceuticals (Basel)
+- new | 2023 | 37345436 |  | Fenugreek Seed Extract Regulates Human Umbilical Vein Endothelial Cell Angiogenesis and Proliferation via the PI3K/Akt/Cyclin D1 Pathway. | Altern Lab Anim
+- new | 2023 | 36384340 | Research Support, Non-U.S. Gov't | Peripheral neuropathy caused by fenugreek (Trigonella foenum-graecum) straw intoxication in cattle and experimental reproduction in sheep and goats. | Vet Pathol
+- new | 2023 | 35546647 |  | Evaluation of oxidative stress and genotoxicity of 900 MHz electromagnetic radiations using Trigonella foenum-graecum test system. | Protoplasma
+- new | 2023 | 37624934 |  | Effect of the supplementation with a combination of plant extracts on sow and piglet performance and physiology during lactation and around weaning. | J Anim Sci
+- new | 2023 | 37156353 | Research Support, Non-U.S. Gov't | Synergism and toxicity of iron nanoparticles derived from Trigonella foenum-graecum against pyrethriod treatment in S. litura and H. armigera (Lepidoptera: Noctuidae). | Environ Res
+- new | 2023 | 38008967 |  | Formulation design and evaluation of epalrestat mouth dissolving tablets comprising superdisintegrant from natural sources manufactured by direct compression method and stability s | Pak J Pharm Sci
+- new | 2022 | 34816537 | Research Support, Non-U.S. Gov't | 22R- but not 22S-hydroxycholesterol is recruited for diosgenin biosynthesis. | Plant J
+- new | 2022 | 36235392 |  | Evaluation of Trigonella foenum-graecum L. Plant Food Safety after Lead Exposure: Phytochemical Processes. | Plants (Basel)
+- new | 2022 | 35733496 | Case Reports | First-Time Submassive Pulmonary Embolism Likely Caused by Testosterone-Enhancing Supplement. | Cureus
+- new | 2022 | 36438833 | Review | From kitchen to clinic: Pharmacotherapeutic potential of common spices in Indian cooking in age-related neurological disorders. | Front Pharmacol
+- new | 2022 | 36786994 |  | Hepatorenal Protective Effect of Fenugreek Aqueous Extract against Lead Toxicity in Experimental Rats. | Dokl Biochem Biophys
+- new | 2022 | 35041883 |  | Fenugreek seed mucilage grafted poly methacrylate pH-responsive hydrogel: A promising tool to enhance the oral bioavailability of methotrexate. | Int J Biol Macromol
+- new | 2022 | 35707468 |  | Profile of Medicinal Plants Traditionally Used for the Treatment of Skin Burns. | Evid Based Complement Alternat Med
+- new | 2022 | 35415897 |  | Effect of Trigonella foenum-graecum L. seed extract on the reproductive system of male mice and possible mechanism of its action on spermatogenesis. | Andrologia
+- new | 2022 | 36547299 |  | pH Responsive Hydrogels for the Delivery of Capecitabine: Development, Optimization and Pharmacokinetic Studies. | Gels
+- new | 2022 | 35056122 | Review | Some Common Medicinal Plants with Antidiabetic Activity, Known and Available in Europe (A Mini-Review). | Pharmaceuticals (Basel)
+- new | 2022 | 36421651 |  | Use of Medicinal Plants during Pregnancy, Childbirth and Postpartum in Southern Morocco. | Healthcare (Basel)
+- new | 2022 | 34738247 |  | A novel UPLC-MS/MS method for simultaneous quantification of trigonelline, 4-hydroxyisoleucine, and diosgenin from Trigonella foenum-graecum extract: Application to pharmacokinetic | Biomed Chromatogr
+- new | 2022 | 35277031 | Review | Effectiveness of Nutritional Ingredients on Upper Gastrointestinal Conditions and Symptoms: A Narrative Review. | Nutrients
+- new | 2022 | 35914618 |  | Priming with EDTA, IAA and Fe alleviates Pb toxicity in Trigonella Foneum graecum L. growth: Phytochemicals and secondary metabolites. | J Biotechnol
+- HELD REF-0840 | 2021 | 34946512 | Review | Herbal Products Used in Menopause and for Gynecological Disorders. | Molecules
+- new | 2021 | 33164294 | Review | Is it safe to consume traditional medicinal plants during pregnancy? | Phytother Res
+- new | 2021 | 33143632 | Review | Herbal Medicines for Diabetes Management and its Secondary Complications. | Curr Diabetes Rev
+- new | 2021 | 34217743 |  | Fenugreek steroidal saponins hinder osteoclastogenic bone resorption by targeting CSF-1R which diminishes the RANKL/OPG ratio. | Int J Biol Macromol
+- new | 2021 | 34719359 |  | Clopidogrel-herb Interactions: A Pharmacokinetic and Pharmacodynamic Assessment in a Rat Model. | Curr Drug Metab
+- new | 2021 | 34552341 | Review | The Effects of Diosgenin on Hypolipidemia and Its Underlying Mechanism: A Review. | Diabetes Metab Syndr Obes
+- new | 2021 | 34275784 |  | Assessment of ameliorative effect of Trigonella foenum-graecum against CuO-NPs induced toxicity in Oreochromis mossambicus. | Pak J Pharm Sci
+- new | 2021 | 32447972 |  | Pharmacokinetic profile of diosgenin and trigonelline following intravenous and oral administration of fenugreek seed extract and pure compound in rabbit. | J Asian Nat Prod Res
+- new | 2021 | 34675483 | Validation Study | Novel Anti-Tubulin Compounds from Trigonella foenum-graecum Seeds; Insights into In-vitro and Molecular Docking Studies. | Drug Des Devel Ther
+- new | 2021 | 34377956 | Review | Topical and nutricosmetic products for healthy hair and dermal antiaging using "dual-acting" (2 for 1) plant-based peptides, hormones, and cannabinoids. | FASEB Bioadv
+- new | 2021 | 33995027 |  | Pharmacokinetic Profile and Oral Bioavailability of Diosgenin, Charantin, and Hydroxychalcone From a Polyherbal Formulation. | Front Pharmacol
+- new | 2020 | 31469464 |  | New insights into diosgenin biosynthesis pathway and its regulation in Trigonella foenum-graecum L. | Phytochem Anal
+- new | 2020 | 33250653 |  | Ethnopharmacological study of natural products used for traditional cancer therapy in Algeria. | Saudi Pharm J
+- new | 2020 | 32994710 |  | Potential pharmacodynamic and pharmacokinetic interactions of Nigella Sativa and Trigonella Foenum-graecum with losartan in L-NAME induced hypertensive rats. | Saudi J Biol Sci
+- new | 2020 | 32328121 |  | Trigonella foenum-graecum L. Sprouted Seed Extract: Its Chemical HPLC Analysis, Abortive Effect, and Neurodevelopmental Toxicity on Mice. | Evid Based Complement Alternat Med
+- new | 2020 | 32114287 | Randomized Controlled Trial, Veterinary/Research Support, Non-U.S. Gov't | Evaluation of a plant-based food supplement to control flea populations in dogs: A prospective double-blind randomized study. | Int J Parasitol Drugs Drug Resist
+- new | 2020 | 32407268 |  | Effect of Nigella sativa and Fenugreek on the Pharmacokinetics and Pharmacodynamics of Amlodipine in Hypertensive Rats. | Curr Drug Metab
+- new | 2020 | 33055445 |  | Physico-Chemical Analysis and Fatty Acid Profiling of Fenugreek (Trigonella foenum-graecum) Seed Oil Using Different Solvents. | J Oleo Sci
+- new | 2019 | 30609669 |  | Comparative Transcriptome Analysis Identifies Genes Involved in Diosgenin Biosynthesis in Trigonella foenum-graecum L. | Molecules
+- new | 2019 | 31324795 | Research Support, Non-U.S. Gov't | Repeated evolution of cytochrome P450-mediated spiroketal steroid biosynthesis in plants. | Nat Commun
+- new | 2019 | 30976694 |  | An ethnobotanical survey of medicinal plants used for diabetes treatment in Rabat, Morocco. | Heliyon
+- new | 2019 | 31880516 |  | Evaluation of vegetables and fish oils for the attenuation of diabetes complications. | Cell Mol Biol (Noisy-le-grand)
+- new | 2019 | 30925798 |  | Protein Hydrolysates from Fenugreek (Trigonella foenum graecum) as Nutraceutical Molecules in Colon Cancer Treatment. | Nutrients
+- new | 2019 | 30785103 | Case Reports | Report of a Case of IgE-Mediated Anaphylaxis to Fenugreek. | J Investig Allergol Clin Immunol
+- new | 2019 | 31881805 |  | Induction of G2/M Phase Arrest by Diosgenin via Activation of Chk1 Kinase and Cdc25C Regulatory Pathways to Promote Apoptosis in Human Breast Cancer Cells. | Int J Mol Sci
+- new | 2019 | 31080828 |  | Diosgenin and Its Fenugreek Based Biological Matrix Affect Insulin Resistance and Anabolic Hormones in a Rat Based Insulin Resistance Model. | Biomed Res Int
+- new | 2019 | 31653107 |  | Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge. | Nutrients
+- new | 2018 | 28504078 | Review | A review on therapeutic potentials of Trigonella foenum graecum (fenugreek) and its chemical constituents in neurological disorders: Complementary roles to its hypolipidemic, hypog | Nutr Neurosci
+- new | 2018 | 29057459 |  | Phone calls to an Australian pregnancy and lactation counselling service regarding use of galactagogues during lactation - the MotherSafe experience. | Aust N Z J Obstet Gynaecol
+- new | 2018 | 28816550 | Review | A Review on Biosynthesis, Analytical Techniques, and Pharmacological Activities of Trigonelline as a Plant Alkaloid. | J Diet Suppl
+- new | 2018 | 29783752 | Review | Pro-Apoptotic and Anti-Cancer Properties of Diosgenin: A Comprehensive and Critical Review. | Nutrients
+- new | 2018 | 29977649 |  | Fenugreek Anaphylaxis in a Pediatric Patient. | Allergy Rhinol (Providence)
+- new | 2018 | 29621421 |  | Role of bulk and Nanosized SiO(2) to overcome salt stress during Fenugreek germination (Trigonella foenum- graceum L.). | Plant Signal Behav
+- new | 2017 | 29403626 | Review | A review of effective herbal medicines in controlling menopausal symptoms. | Electron Physician
+- new | 2017 | 28918484 | Review | Drug-Herb Interactions in the Elderly Patient with IBD: a Growing Concern. | Curr Treat Options Gastroenterol
+- new | 2017 | 28484691 |  | Inflammatory Effects of the Plant Protection Product Stifenia (FEN560) on Vertebrates. | Front Public Health
+- new | 2017 | 28679380 |  | A novel botanical formula prevents diabetes by improving insulin resistance. | BMC Complement Altern Med
+- new | 2017 | 28610933 | Review | Herbal laxatives and antiemetics in pregnancy. | Reprod Toxicol
+- new | 2017 | 28125204 |  | Fenugreek Incorporated Silk Fibroin Nanofibers-A Potential Antioxidant Scaffold for Enhanced Wound Healing. | ACS Appl Mater Interfaces
+- new | 2017 | 28543097 | Review | Contact dermatitis as an adverse reaction to some topically used European herbal medicinal products - part 4: Solidago virgaurea-Vitis vinifera. | Contact Dermatitis
+- new | 2017 | 29105723 |  | New horizons in microbiological food safety: Photodynamic Decontamination based on a curcumin derivative. | Photochem Photobiol Sci
+- new | 2017 | 29122263 |  | Knowledge, attitude, and beliefs toward traditional herbal medicine use among diabetics in Jeddah Saudi Arabia. | Complement Ther Clin Pract
+- new | 2017 | 28986580 | Research Support, N.I.H., Extramural | Fenugreek supplementation during high-fat feeding improves specific markers of metabolic health. | Sci Rep
+- new | 2017 | 28826695 | Review | Natural Health Products and Diabetes: A Practical Review. | Can J Diabetes
+- new | 2017 | 28975089 | Review | Traditional uses of medicinal plants to prevent and treat diabetes; an updated review of ethnobotanical studies in Iran. | J Nephropathol
+- new | 2017 | 27639708 | Research Support, Non-U.S. Gov't | Effect of methanol extract of Trigonella foenum-graecum L. seeds on anxiety, sedation and motor coordination. | Metab Brain Dis
+- new | 2017 | 28092841 |  | Phytochemical study and protective effect of Trigonella foenum graecum (Fenugreek seeds) against carbon tetrachloride-induced toxicity in liver and kidney of male rat. | Biomed Pharmacother
+- new | 2016 | 26269377 | Review | Obesity Phytotherapy: Review of Native Herbs Used in Traditional Medicine for Obesity. | J Evid Based Complementary Altern Med
+- new | 2016 | 27895489 |  | Health provider experiences with galactagogues to support breastfeeding: a cross-sectional survey. | J Multidiscip Healthc
+- HELD REF-1115 | 2016 | 27498339 | Review | Toxicological properties of fenugreek (Trigonella foenum graecum). | Food Chem Toxicol
+- new | 2015 | 26366255 | Review | Herbal Medicines Use During Pregnancy: A Review from the Middle East. | Oman Med J
+- new | 2015 | 26138328 |  | The Phytotherapeutic Fenugreek as Trigger of Toxic Epidermal Necrolysis. | Dermatology
+- new | 2015 | 26598817 |  | Food and Natural Materials Target Mechanisms to Effectively Regulate Allergic Responses. | J Nutr Sci Vitaminol (Tokyo)
+- new | 2015 | 25878948 |  | A molecular docking study of phytochemical estrogen mimics from dietary herbal supplements. | In Silico Pharmacol
+- new | 2015 | 26284174 |  | The Effects of Fenugreek on Radiation Induced Toxicity for Human Blood T-Cells in Radiotherapy. | J Med Signals Sens
+- new | 2015 | 26336108 | Research Support, Non-U.S. Gov't | Isolation of Positive Modulator of Glucagon-like Peptide-1 Signaling from Trigonella foenum-graecum (Fenugreek) Seed. | J Biol Chem
+- new | 2015 | 26612737 |  | Ethanolic extract of Trigonella Foenum Graecum attenuates cisplatin-induced nephro- and hepatotoxicities in rats. | Cell Mol Biol (Noisy-le-grand)
+- new | 2015 | 26052873 |  | The Use of Complementary and Alternative Medicine in Hospitalized Patients with Type 2 Diabetes Mellitus in Israel. | J Altern Complement Med
+- new | 2015 | 24719213 | Research Support, Non-U.S. Gov't | Effects of Nigella sativa, Lepidium sativum and Trigonella foenum-graecum on sildenafil disposition in beagle dogs. | Eur J Drug Metab Pharmacokinet
+- new | 2015 | 25607344 |  | Trigonella foenum-graecum ameliorates acrylamide-induced toxicity in rats: Roles of oxidative stress, proinflammatory cytokines, and DNA damage. | Biochem Cell Biol
+- new | 2015 | 26600643 | Comparative Study/Research Support, Non-U.S. Gov't | Interaction potential of Trigonella foenum graceum through cytochrome P450 mediated inhibition. | Indian J Pharmacol
+- new | 2014 | 24102093 | Review | Pharmacological effects of Trigonella foenum-graecum L. in health and disease. | Pharm Biol
+- new | 2014 | 24293658 | Research Support, Non-U.S. Gov't | Outbreak of Escherichia coli O104:H4 haemolytic uraemic syndrome in France: outcome with eculizumab. | Nephrol Dial Transplant
+- new | 2014 | 23104728 |  | Nutraceuticals of anti-inflammatory activity as complementary therapy for rheumatoid arthritis. | Toxicol Ind Health
+- new | 2014 | 24022709 | Research Support, Non-U.S. Gov't | Pharmacokinetic interaction studies of fenugreek with CYP3A substrates cyclosporine and carbamazepine. | Eur J Drug Metab Pharmacokinet
+- new | 2014 | 24600306 |  | Protective effect of Trigonella foenum-graecum on thioacetamide induced hepatotoxicity in rats. | Saudi J Biol Sci
+- new | 2014 | 25045923 |  | Safety, efficacy and toxicological evaluation of a novel, patented anti-diabetic extract of Trigonella Foenum-Graecum seed extract (Fenfuro). | Toxicol Mech Methods
+- new | 2013 | 23472485 | Research Support, Non-U.S. Gov't/Review | Adverse effects of herbal medicines: an overview of systematic reviews. | Clin Med (Lond)
+- new | 2012 | 31644133 | Review | Fenugreek. | 
+- new | 2012 | 22119904 | Review | Dietary agents in the prevention of alcohol-induced hepatotoxicty: preclinical observations. | Food Funct
+- new | 2012 | 22392841 | Review | Use of herbals as galactagogues. | J Pharm Pract
+- new | 2012 | 22234597 | Comparative Study/Research Support, Non-U.S. Gov't | A novel synergistic galactomannan-based unit dosage form for sustained release of acarbose. | AAPS PharmSciTech
+- new | 2012 | 23293468 |  | Chemomodulatory Effect of Trigonella foenum graecum (L.) Seed Extract on Two Stage Mouse Skin Carcinogenesis. | Toxicol Int
+- new | 2012 | 23216637 |  | Diosgenin, a steroidal saponin, exhibits anticancer activity by attenuating lipid peroxidation via enhancing antioxidant defense system during NMU-induced breast carcinoma. | J Environ Pathol Toxicol Oncol
+- new | 2011 | 21654091 | Research Support, Non-U.S. Gov't/Review | Metabolic and molecular action of Trigonella foenum-graecum (fenugreek) and trace metals in experimental diabetic tissues. | J Biosci
+- new | 2010 | 20816003 | Review | Safety and efficacy of galactogogues: substances that induce, maintain and increase breast milk production. | J Pharm Pharm Sci
+- new | 2009 | 18930518 | Research Support, Non-U.S. Gov't | Allergenicity and antigenicity of fenugreek (Trigonella foenum-graecum) proteins in foods. | J Allergy Clin Immunol
+- new | 2009 | 19339220 |  | Toxicity of Trigonella foenum graecum (Fenugreek) in bone marrow cell proliferation in rat. | Pak J Pharm Sci
+- new | 2007 | 18398493 |  | Indian herbs and herbal drugs used for the treatment of diabetes. | J Clin Biochem Nutr
+- new | 2007 | 17511351 | Research Support, Non-U.S. Gov't | Fenugreek seeds modulate 1,2-dimethylhydrazine-induced hepatic oxidative stress during colon carcinogenesis. | Ital J Biochem
+- new | 2006 | 16881566 | Case Reports | Coriander anaphylaxis in a spice grinder with undetected occupational allergy. | Acta Clin Belg
+- new | 2006 | 16574673 | Research Support, Non-U.S. Gov't | Fenugreek (Trigonella foenum graecum) seed extract prevents ethanol-induced toxicity and apoptosis in Chang liver cells. | Alcohol Alcohol
+- new | 2005 | 15936223 | Comparative Study/Research Support, Non-U.S. Gov't | Chemopreventive activities of Trigonella foenum graecum (Fenugreek) against breast cancer. | Cell Biol Int
+- new | 2005 | 15676159 | Research Support, Non-U.S. Gov't/Review | Cardiovascular pharmacotherapy and herbal medicines: the risk of drug interaction. | Int J Cardiol
+- new | 2003 | 12916070 |  | Protective effect of fenugreek (Trigonella foenum graecum) seeds in experimental ethanol toxicity. | Phytother Res
+- new | 2002 | 12192964 | Review | Galactogogues: medications that induce lactation. | J Hum Lact
+- new | 1989 | 2628260 |  | Influence of spices and spice principles on hepatic mixed function oxygenase system in rats. | Indian J Biochem Biophys
+- new | 1987 | 2819947 | Review | Dietary fiber. | Prog Food Nutr Sci
+
+### PubMed OBS - 44 hits, 13 not already listed above, 13 new
+- new | 2026 | 43048028 |  | Fenugreek consumption and its association with breastfeeding duration: A single-center study in Riyadh, Saudi Arabia. | Womens Health Rep (New Rochelle)
+- new | 2026 | 42445324 |  | Self-Medication With Herbal Remedies During Pregnancy: Practices, Reasons, and Adverse Effects. | Scientifica (Cairo)
+- new | 2024 | 39328640 |  | Prevalence and Factors Associated With Using Complementary Medicine Among Adults With Type 2 Diabetes in Primary Healthcare Centers of Al-Ahsa, Eastern Saudi Arabia. | Cureus
+- new | 2024 | 39143562 |  | The prevalence of herbal medicine among Sudanese adults: a cross-sectional study 2021. | BMC Complement Med Ther
+- new | 2022 | 35236166 | Research Support, Non-U.S. Gov't | Knowledge of Galactagogue Use During Breastfeeding in Australia: A Cross Sectional Online Survey. | J Hum Lact
+- new | 2021 | 34733386 |  | Use of medicinal plants by cancer patients at the National Institute of Oncology, Rabat: a cross-sectional survey. | Pan Afr Med J
+- new | 2021 | 33722213 |  | Incidence of neural tube defects and their risk factors within a cohort of Moroccan newborn infants. | BMC Pediatr
+- new | 2013 | 24374946 |  | Pattern of use of complementary and alternative medicine among type 2 diabetes mellitus patients in Alexandria, Egypt. | J Egypt Public Health Assoc
+- new | 2012 | 24688941 |  | Nitrate Determination of Vegetables in Varzeghan City, North-western Iran. | Health Promot Perspect
+- new | 2012 | 22460976 | Research Support, Non-U.S. Gov't | Outbreak of Shiga toxin-producing Escherichia coli O104:H4 associated with organic fenugreek sprouts, France, June 2011. | Clin Infect Dis
+- new | 2006 | 16523010 |  | Correlates between vegetable consumption and gallbladder cancer. | Eur J Cancer Prev
+- new | 2002 | 12506289 |  | Herbal medicine in the treatment of diabetes mellitus. | Saudi Med J
+- new | 1999 | 10512558 | Research Support, Non-U.S. Gov't | Risk factors for iron deficiency anaemia in preschool children in northern Ethiopia. | Public Health Nutr
+
+### PubMed REV - 228 hits, 10 not already listed above, 10 new
+- new | 2025 | 40918167 | Review | Bioactive Potential and Health Benefits of Trigonella foenum-graecum L.: A Comprehensive Review. | Food Sci Nutr
+- new | 2024 | 38542359 | Review | Pharmacological Activities, Therapeutic Effects, and Mechanistic Actions of Trigonelline. | Int J Mol Sci
+- new | 2024 | 39452489 | Review | A Comprehensive Review of Moroccan Medicinal Plants for Diabetes Management. | Diseases
+- new | 2022 | 36304597 | Review | Dietary supplements and bleeding. | Proc (Bayl Univ Med Cent)
+- new | 2022 | 35755964 | Review | Hair Oils: Indigenous Knowledge Revisited. | Int J Trichology
+- new | 2021 | 34281584 | Review | West meets east: open up a dialogue on phytomedicine. | Chin Med
+- new | 2019 | 30651162 | Review | Health Benefits of Culinary Herbs and Spices. | J AOAC Int
+- new | 2015 | 26448818 | Review | Anti-Aging Potential of Phytoextract Loaded-Pharmaceutical Creams for Human Skin Cell Longetivity. | Oxid Med Cell Longev
+- new | 2006 | 30000876 | Review | Goat’s Rue. | 
+- new | 2006 | 30000852 | Review | Fennel. | 
+
+### ClinicalTrials.gov - 56 registered studies
+- NCT04544982 | COMPLETED | results=False | NA | Study to Evaluate the Efficacy of Blue Fenugreek Kale Extract (BFKE) on Skin | conds: Skin Health | intr: Blue fenugreek kale extract, Placebo
+- NCT06868407 | NOT_YET_RECRUITING | results=False | NA | Electronic, Self-Guided Safety Plan in Adolescents: Project SAFER | conds: Suicide Attempt, Suicide Ideation | intr: Psychoeducation about Suicide Crisis Resources (Control Intervention), Experimental: Self-Guided Ele
+- NCT02703064 | COMPLETED | results=False | NA | Furocyst - Poly Cystic Ovary Syndrome Study | conds: PCOS | intr: Furocyst
+- NCT05966935 | COMPLETED | results=False | NA | Effect of Fenugreek and Cumin Powder on Overweight and Obese People | conds: Overweight and Obesity | intr: Fenugreek Cumin Powder
+- NCT04949932 | COMPLETED | results=False | NA | Application of Poly-herbal Powder for Treating Acne Vulgaris | conds: Acne Vulgaris | intr: Mixed powder of Lens culinaris, Curcuma longa, Mentha arvensis, Azadirachta indica, and Trigonella f
+- NCT06114134 | UNKNOWN | results=False | NA | The Effects of Fenugreek Extract (Fenobet) on Metabolic Syndrome | conds: Metabolic Syndrome, Complementary Therapies, Diabetes Mellitus, Type 2 | intr: Fenobet, Placebo
+- NCT06911073 | COMPLETED | results=False | NA | A Study to Evaluate a Postbiotic in Supporting Weight Loss and Metabolic Health | conds: Obesity and Overweight | intr: Postbiotic, Placebo
+- NCT04428606 | COMPLETED | results=False | NA | Study to Determine the Effect of Synbiotics in Patients With Pre-diabetes | conds: PreDiabetes | intr: Metabolic Rheostat, Butyrate Ultra, Placebo
+- NCT05267925 | TERMINATED | results=False | NA | CuraLin Herbal Supplement for Type 2 Diabetes | conds: Type 2 Diabetes | intr: CuraLin
+- NCT03272295 | COMPLETED | results=False | NA | A Nicotine Pharmacokinetics and Smoking Behaviour Study Examining Cigarette Ingredients | conds: Healthy Volunteers, Smoking | intr: Reference cigarette, Cigarette with carob bean extract, Cigarette with cocoa powder, Cigarette with 
+- NCT07038577 | COMPLETED | results=False | NA | Impact of Fenugreek Supplementation on Obesity and Hyperglycemia Among Diabetic Adults in Saudi Arabia | conds: Type 2 Diabetes Mellitus (T2DM), Obesity and Type 2 Diabetes, Hyperglycemia | intr: Fenugreek Seed Powder | pubs: ['24438170:RESULT (SEEN)']
+- NCT06095622 | COMPLETED | results=False | NA | Chickpea Pulao Using Fenugreek Seeds and Indian Rennet for Improving Blood Glycaemic Levels | conds: Glucose Metabolism Disorders (Including Diabetes Mellitus) | intr: Fenugreek Seeds and Indian Rennet
+- NCT05880589 | UNKNOWN | results=False | NA | Efficacy and Safety of Milk Secretory Supplement in Breast-feeding Volunteers | conds: Lactation | intr: Milk secretory supplement group, Placebo group
+- NCT05858671 | COMPLETED | results=False | NA | Determining the Lipid Lowering Effect of Fenugreek Seed Tea | conds: Hyperlipidemias | intr: Fenugreek Seed Tea, Black Tea
+- NCT02748005 | COMPLETED | results=False | NA | Evaluation of Furosap in Human Volunteers | conds: Hypogonadism | intr: Fenugreek seeds extract 500 mg
+- NCT04188600 | WITHDRAWN | results=False | NA | Study to Evaluate the Effectiveness and Safety of Libicare® in Women With Low Arousal and Sexual Desire Levels | conds: Female Sexual Interest/Arousal Disorder | intr: Libicare, active control | pubs: ['25914334:RESULT (new)', '24773615:RESULT (new)', '18948180:RESULT (new)']
+- NCT02702882 | COMPLETED | results=False | NA | The Efficacy Study of FUROSAP: A Testosterone Booster Supplement In Humans. | conds: Hypogonadism | intr: Fenugreek Seeds Extract
+- NCT00851591 | TERMINATED | results=True | NA | Effect of Fenugreek on Milk Production | conds: Lactation | intr: fenugreek, Placebo (Psyllium) | pubs: ['32421208:DERIVED (new)']
+- NCT02303314 | COMPLETED | results=False | PHASE2,PHASE3 | Efficacy of Oral Trigonella Foenum-graecum Seed Extract Vs Placebo in Treatment of None Alcoholic Fatty Liver Disease | conds: Non-alcoholic Fatty Liver Disease | intr: Trigonella Foenum-graecum Seed Extract, Drug: Placebo
+- NCT03528538 | COMPLETED | results=False | NA | The Efficacy of Fenugreek Supplementation on Men's Health | conds: Aging, Testosterone Deficiency | intr: AlphaFen fenugreek 400 mg, AlphaFen fenugreek 500 mg, Placebo | pubs: ['32441668:DERIVED (new)']
+- NCT05947513 | RECRUITING | results=False | NA | Concomitant Curcumin Palliative Radiotherapy in Advanced Cervical Cancer Trial | conds: Cervical Cancer | intr: Curcumin, Palliative radiotherapy
+- NCT06748313 | COMPLETED | results=False | NA | Fermented Food - Achars (fermented Pickles) in Pakistan | conds: Maternal Health, Gut Health | intr: Mango Pickle (Water-Based), Mango Pickle (Oil Based), Carrot Pickle (Water-Based), Radish Pickle (Wa
+- NCT06826716 | NOT_YET_RECRUITING | results=False | NA | A Study to Assess the Effect of Libifem® (VL-GF-01) on Fertility in Women With Diminished Ovarian Reserve | conds: Female Fertility | intr: Fenugreek (Trigonella foenum graecum), Placebo (Maltodextrin)
+- NCT06333496 | COMPLETED | results=False | NA | Effect of a Glucagon Like Peptide 1 (GLP1) Booster in Healthy Humans | conds: Blood Sugar; High, Overweight and Obesity, Fat Burn, Obesity | intr: GLP-1 Booster (GB)
+- NCT06515652 | UNKNOWN | results=False | NA | To Compare the Effects of Herbal Medicines With Traditional Allopathic Medicines in Cases of Patients With Metabolic Syndrome | conds: Metabolic Syndrome | intr: rosuvastatin, METFORMIN, Sitagliptin, Telmisartan, Cinnamon. garlic, Ginger, Methi dana, Arjun
+- NCT02289612 | COMPLETED | results=False | NA | Glycemic and Satiety Response Study of Fibre-Enriched Pudding Products | conds: Type 2 Diabetes Mellitus | intr: Yellow Mustard Gum Fibre, Soluble Flaxseed Gum Fibre, Fenugreek Gum Fibre
+- NCT06006416 | WITHDRAWN | results=False | PHASE3 | Effect of Fenugreek Fibre on Gut Microbiome | conds: Gut Microbiome | intr: Fenugreek Fibre
+- NCT03878381 | COMPLETED | results=False | EARLY_PHASE1 | Investigating the Wrinkle Reduction Potential of a Novel Compounded Skin Care Cream | conds: Skin Care | intr: Skin Care Cream, Placebo
+- NCT07798440 | NOT_YET_RECRUITING | results=False | NA | Iron-Rich Snack Intervention for Anemia in Adolescent Girls | conds: Iron Deficiency Anemia (IDA) | intr: Iron Rich Bars
+- NCT05700513 | UNKNOWN | results=False | PHASE1,PHASE2 | Dog-rose, Cranberry Leaves, Cranberry Berries, Alfalfa, Fenugreek, Lemon Beebrush, Urtica and Sumac in Diabetes Mellitus | conds: Type 2 Diabetes | intr: Capsules containing the combination products, Placebo capsules
+- NCT02693392 | COMPLETED | results=False | NA | Clinical Evaluation of Fenugreek Seed Extract, a Nutraceutical in Patients With Type- 2 Diabetes | conds: Type-2 Diabetes Mellitus | intr: Oral hypoglycemic agents (pre-specified) [Metformin, Sulfonylurea], Fenugreek Seed extract | pubs: ['11868855:RESULT (new)', '24438170:RESULT (SEEN)', '21654091:RESULT (new)', '17313713:RESULT (new)']
+- NCT07478497 | RECRUITING | results=False | NA | 30 Day Insulin Balance Metabolic Health Optimization Protocol | conds: Insulin | intr: Insulin Balance Formula - Hormetics Weight Optimization System
+- NCT06340308 | UNKNOWN | results=False | NA | Clinical Study With Berberine-based Food Supplement, Artichoke Extract, Phytosterols, Fenugreek and SelectSIEVE® OptiChol | conds: Dyslipidemias | intr: Berberine-based Food Supplement, Artichoke Extract, Phytosterols, Fenugreek and SelectSIEVE® OptiCho
+- NCT05340920 | UNKNOWN | results=False |  | Relevance of Sensitization to Fenugreek in Children | conds: Allergy to Fenugreek | intr: Oral Food Challenge
+- NCT03057899 | COMPLETED | results=False | PHASE4 | Efficacy of Fenugreek Seed and Lespedeza Cuneata in TDS | conds: Hypogonadism | intr: TFG capsules (200 mg /capsule), Placebo oral capsule
+- NCT03318731 | COMPLETED | results=False | NA | Efficacy and Safety of Fenugreek Extract on Markers of Muscle Damage and Inflammation in Untrained Males | conds: Muscle Damage, Inflammation | intr: Sugar Pill, Fenugreek Extract, Low Dose, Fenugreek Extract, High Dose
+- NCT06257797 | COMPLETED | results=False |  | Fenugreek: an Emergent Allergen | conds: Fenugreek Hypersensitivity - Cross-reactivity - Food Allergy | intr: Skin prick test
+- NCT06634992 | UNKNOWN | results=False |  | Observatory of the Lille Paediatric Allergy Unit | conds: Child Allergy, IgE-Mediated Allergic Process, Food Allergy | intr: Oral immunotherapy
+- NCT00597350 | COMPLETED | results=False |  | Effect of Fenugreek on Blood Sugar and Insulin in Diabetic Humans | conds: Diabetes Mellitus | intr: Trigonella foenum-graecum (fenugreek)
+- NCT06516744 | COMPLETED | results=False | NA | A Single Group Study to Evaluate the Efficacy of Bye Bye Bloat Capsules in Relieving Bloating and Promoting Healthy Digestion. | conds: Digestive Health, Digestion | intr: Bye Bye Bloat Capsules
+- NCT07030491 | NOT_YET_RECRUITING | results=False | NA | The Effect of Lactation Cookies on Breastfeeding Outcomes in Lactating Women | conds: Breastfeeding | intr: Lactation Cookies, Control Cookies
+- NCT07056712 | NOT_YET_RECRUITING | results=False | NA | Effect of Fenugreek Seed Administration on Metabolic Syndrome, Insulin Sensitivity, and Insulin Secretion | conds: Metabolic Syndrome | intr: Fenugreek seed, Placebo
+- NCT02700477 | COMPLETED | results=False | PHASE4 | Evaluation of Fenugreek Seed Extract In Type- 2 Diabetes: An Add-On Study | conds: Diabetes | intr: Fenugreek seeds extract, Placebo | pubs: ['22848329:RESULT (new)']
+- NCT03528824 | COMPLETED | results=False | NA | Fenugreek Wraps in Osteoarthritis of the Knee | conds: Osteoarthritis, Knee | intr: Fenugreek wrap, Diclofenac Gel
+- NCT05439473 | COMPLETED | results=False | PHASE2 | Evaluation of the Efficacy and Safety of Curalin as Add-On Therapy in Adults With Type 2 Diabetes Mellitus | conds: Type2 Diabetes | intr: Curalin
+- NCT02789488 | COMPLETED | results=False | PHASE4 | Clinical Evaluation of Furocyst in Patients With Poly Cystic Ovary Syndrome | conds: Poly Cystic Ovary Syndrome | intr: Fenugreek seeds extract 500 mg
+- NCT04123743 | COMPLETED | results=False | PHASE1,PHASE2 | Efficacy of Extract of Trigonella Foenum-graceum as Topical Phytoestrogen in Skin Aging Treatment of Post Menopausal Women | conds: Skin Aging | intr: Trigonella foenum-graceum extract topical cream, Facial Wash, Sunscreen Cream, Placebo
+- NCT06849323 | NOT_YET_RECRUITING | results=False | NA | Effect of Su Jok Therapy on Neck Pain | conds: Pain, Alternative Medicine, Neck | intr: Sujok therapy
+- NCT02384655 | UNKNOWN | results=False | PHASE1,PHASE2 | Effect of Fenugreek Use in Mothers of Preterm on Breast Milk Production and Macronutrient Content | conds: Preterms, Lactation | intr: Fenugreek seed meal
+- NCT03066089 | COMPLETED | results=False | PHASE4 | Clinical Evaluation of Fenfuro (Fenugreek Seed Extract) in Type-2 Diabetic Subjects: an add-on Study | conds: Type 2 Diabetes Mellitus | intr: Fenfuro
+- NCT07141472 | COMPLETED | results=False | NA | Glucagon Like Peptide 1 (GLP-1) Booster™ RCT Study | conds: Blood Sugar; High, Overweight and Obesity, Fat Loss, GLP-1 | intr: GB, Placebo
+- NCT02794454 | COMPLETED | results=False | NA | A Study to Evaluate Efficacy of Investigational Product HeezOn Ultra -1/ HeezOn Ultra-2 on Male Sexual Health | conds: Erectile Dysfunction, Premature Ejaculation | intr: HeezOn Ultra-1, HeezOn Ultra-2, Placebo
+- NCT05550870 | COMPLETED | results=False | NA | Effect of Raw Versus Roasted Fenugreek Seed Powder in Reducing Blood Glucose Levels in Type 2 Diabetic Patients | conds: Type 2 Diabetes | intr: Raw fenugreek seed powder, Roasted fenugreek seed powder
+- NCT07586969 | COMPLETED | results=False | NA | Modulation of Hyperandrogenic Anovulation Through Fenugreek Seeds | conds: Poly Cystic Ovary Syndrome | intr: Control, Fenugreek seeds (G1):, Fenugreek seeds (G2) | pubs: ['26516311:RESULT (new)']
+- NCT03388762 | COMPLETED | results=False | NA | RCT of a Polyherbal Dietary Supplement for Prediabetes | conds: Prediabetic State | intr: GlucoSupreme™ Herbal, Placebo | pubs: ['30616613:DERIVED (new)']
+- NCT05631431 | TERMINATED | results=False | PHASE2 | Evaluation of Efficacy and Safety of Curalin As Add-On Therapy in Adults With Type 2 Diabetes Mellitus | conds: Type2 Diabetes | intr: Curalin
+
+### OpenAlex no-PMID trial-worded - 4600 hits, 49 without PMID, 49 new
+- new | 2026 | 10.1002/ffj.70176 | article | Trigonella Foenum Graecum Seed Extract Attenuated the hs‐ CRP Level in Patients With Myocardial Infarction: A Randomized, Triple‐Blind, Placebo‐Controlled Clinical Trial | Flavour and Fragrance Journal
+- new | 2026 | 10.1021/acsnutrsci.6c00093 | article | Testolift, a Novel InSitu360 Nutraceutical Formulation, Improves Testosterone Status, Physical Performance, Mood, Fatigue, and Quality of Life in Healthy Adult Men: A Randomized, D | ACS Nutrition Science
+- new | 2026 | 10.64898/2026.07.23.26358809 | preprint | An Oral Heat-Inactivated Postbiotic Increases Endogenous GLP-1 and Promotes Weight Loss in Adults with Overweight or Obesity: A Randomized Placebo-Controlled Trial | medRxiv
+- new | 2026 | 10.68108/intemed.v2.i10.21 | article | Efficacy of Methika (Trigonella foenum-graecum L.) Seed Powder on Glycemic Control and Insulin Resistance in Adults with Prediabetes: Protocol for a Multicentre Randomized Controll | Intemed International Journal of Researc
+- new | 2026 | 10.17605/osf.io/7jeh8 | preprint | Effect of a Multi-Spice Herbal Tea on Glycaemic Variability and Immune Markers in Adults with Type 1 Diabetes Mellitus: A Randomized, Double-Blind, Placebo-Controlled Trial Protoco | 
+- new | 2025 | 10.36948/ijfmr.2025.v07i06.62728 | article | Effect of 50% Saponin-Standardized Fenugreek Extract on Free Testosterone: An 8-Week Randomized Controlled Trial | International Journal For Multidisciplin
+- new | 2025 | 10.66281/70130/8812 | conference-abstract | Efficacy and safety of herbal therapies in the treatment of hyperlipidemia: A systematic review of randomized controlled trials | University of Colombo Annual Research Sy
+- new | 2025 | 10.5530/pj.2025.17.60 | article | Anti-aging Efficacy and Safety of Topical Application of Two Standardized Fenugreek Seed Extracts on Facial Skin in Women: Randomized, Double-Blind, Placebo-Controlled, Clinical St | Pharmacognosy Journal
+- new | 2025 | 10.34172/biomedrb.9071 | article | The Efficacy of a Combination of Cinnamomum zeylanicum, Tribulus terrestris, Silybum marianum, and Trigonella foenum-graecum as the Treatment of Type II Diabetes Mellitus: A Double | Biomedical Research Bulletin
+- new | 2025 | 10.48047/jbhwps23 | article | Comparative Study on Effect Of Fenugreek Seed Supplementation On WBC, Platelets Among Females Between 18-20 Years: A Parallel Randomized Clinical Trial. | Cuestiones de Fisioterapia
+- new | 2024 | 10.18502/jabs.v14i2.15753 | article | A Complementary Therapy with Trigonella foenum -graecum L. and Citrullus colocynthis (L.) in Type 2 Diabetes Mellitus: A Double -Blind Randomized Controlled Clinical Trial | Journal of Advanced Biomedical Sciences
+- new | 2023 | 10.61186/jmp.22.86.1 | article | Antihyperglycemic efficacy and safety of AKROPOL, a Persian medicine poly-herbal extract mixture, in the treatment of type 2 diabetic patients: a randomized, double-blind and place | Payam Marafat Journal of Social Sciences
+- new | 2023 | 10.18502/tim.v8i3.13712 | article | The Efficacy of Cichorium intybus L., Trigonella foenum-graecum L. and Foeniculum vulgare Mill. in Improvement of Ulcerative Colitis Symptoms: A Randomized Clinical Trial | Traditional and Integrative Medicine
+- new | 2023 | 10.17727/jmsr.2023/11-22 | article | Effect of fenugreek (Trigonella foenum-graecum) seed powder on lipid profile: A single blind placebo controlled study | Journal of Medical and Scientific Resear
+- new | 2022 | 10.1016/j.hermed.2022.100617 | article | Evaluation of a new herbal formulation (Viabet®) efficacy in patients with type 2 diabetes as an adjuvant to metformin: A randomized, triple-blind, placebo-controlled clinical tria | Journal of Herbal Medicine
+- new | 2022 | 10.1016/j.fbio.2022.101546 | article | Ethnopharmacological, phytochemical and clinical studies on Fenugreek (Trigonella foenum-graecum L.) | Food Bioscience
+- new | 2021 | 10.1016/j.hermed.2021.100499 | article | Combination of traditional herbal medicine for the treatment of cancer-induced Anorexia/Cachexia: A pilot, randomized, double-blinded and placebo-controlled clinical trial | Journal of Herbal Medicine
+- new | 2021 | 10.1186/s40816-021-00296-y | article | Safety and influence of a novel extract of fenugreek on healthy young women: a randomized, double-blinded, placebo-controlled study | Clinical Phytoscience
+- new | 2021 | 10.7324/japs.2021.1101113 | article | Anti-aging effects of fenugreek cream on postmenopausal skin: A randomized controlled trial | Journal of Applied Pharmaceutical Scienc
+- new | 2021 | 10.1016/j.jtcms.2021.05.003 | article | Effect of fenugreek (Trigonella foenum-graceum L.) seeds powder on gastrointestinal bleeding in mechanically ventilated patients: A double-blind, randomized controlled clinical tri | Journal of Traditional Chinese Medical S
+- new | 2021 | 10.2174/1573401317666210706121806 | article | Antihyperglycemic Effect of Fenugreek and Ginger in Patients with Type 2 Diabetes: A Double-Blind, Placebo-controlled Study | Current Nutrition & Food Science
+- new | 2020 | 10.1177/1934578x20918687 | article | Nutraceutical Improves Glycemic Control, Insulin Sensitivity, and Oxidative Stress in Hyperglycemic Subjects: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial | Natural Product Communications
+- new | 2019 | 10.1002/central/cn-01812798 | article | A double-blind, randomised, placebo-controlled study to evaluate the effect of Testofen, a specialized extract of Trigonella foenum-graecum (Fenugreek) seed on sexual function and  | 
+- new | 2019 | 10.31661/gmj.v8i.1432 | article | Effect of Fenugreek Use on Fasting Blood Glucose, Glycosylated Hemoglobin, Body Mass Index, Waist Circumference, Blood Pressure and Quality of Life in Patients with Type 2 Diabetes | Galen Medical Journal
+- new | 2019 | https://openalex.org/W3169640734 | dissertation | بررسی اثر ژل دانه گیاه شنبلیله (. Trigonella foenum-graecum L) در پیشگیری از موخوره در یک کارآزمایی بالینی تصادفی کنترل شده با پلاسبوEvaluation of Gel Formulation of Trigonella foe | 
+- new | 2019 | 10.1097/01.ju.0000555756.74398.32 | conference-abstract | EFFICACY AND SAFETY OF A MIXED EXTRACT OF TRIGONELLA FOENUM-GRAECUM SEED AND LESPEDEZA CUNEATA IN THE TREATMENT OF TESTOSTERONE DEFICIENCY SYNDROME: A RANDOMIZED, DOUBLE-BLIND, PLA | The Journal of Urology
+- new | 2019 | 10.1096/fasebj.2019.33.1_supplement.514.12 | conference-abstract | Fenugreek Saponins Lower HOMA‐IR Estimate in Insulin‐Resistant Subjects: A Randomized, Placebo‐Controlled, Study | The FASEB Journal
+- new | 2019 | 10.1016/j.jsxm.2019.01.130 | conference-abstract | Efficacy and Safety of a Mixed Extract of Trigonella foenum-graecum Seed and Lespedeza cuneata in the Treatment of Testosterone Deficiency Syndrome: A Randomized, Double-Blind, Pla | The Journal of Sexual Medicine
+- new | 2019 | 10.30699/jambs.27.120.37 | article | The Effect of Combined Therapy with Fenugreek and Nutrition Training Based on Iranian Traditional Medicine on FBS, HgA1c, BMI, and Waist Circumference in Type 2 Diabetic Patients:  | Journal of Advances in Medical and Biome
+- new | 2018 | 10.1016/j.eujim.2018.01.005 | article | Does fenugreek ( Trigonella foenum-graecum ) seed improve inflammation, and oxidative stress in patients with type 2 diabetes mellitus? A parallel group randomized clinical trial | European Journal of Integrative Medicine
+- new | 2018 | 10.31989/ffhd.v8i11.565 | article | Furosap, a novel Fenugreek seed extract improves lean body mass and serum testosterone in a randomized, placebo-controlled, double-blind clinical investigation | Functional Foods in Health and Disease
+- new | 2018 | 10.7910/dvn/i9gf7b | dataset | Efficacy and Safety of a Mixed Extract of Trigonella foenum-graecum Seed and Lespedeza cuneata in the Treatment of Testosterone Deficiency Syndrome: A Randomized, Double-Blind, Pla | Harvard Dataverse
+- new | 2018 | 10.22038/ijogi.2018.11059 | article | Effect of Fenugreek Vaginal Cream on Dyspareunia and Sexual Satisfaction in Menopausal Women: A Randomized Clinical Trial | DOAJ (DOAJ: Directory of Open Access Jou
+- new | 2017 | 10.1016/j.aimed.2016.12.002 | article | Fenugreek: A therapeutic complement for patients with borderline hyperlipidemia: A randomised, double-blind, placebo-controlled, clinical trial | Advances in Integrative Medicine
+- new | 2017 | https://openalex.org/W2620289997 | article | Diuretic effect of Fenugreek (Trigonella foenum-graecum Linn) in cirrhotic ascitic patients | Journal of Pharmacognosy and Phytochemis
+- new | 2017 | 10.31989/ffhd.v7i4.326 | article | A novel protodioscin-enriched fenugreek seed extract (Trigonella foenum-graecum, family Fabaceae) improves free testosterone level and sperm profile in healthy volunteers | Functional Foods in Health and Disease
+- new | 2017 | 10.1096/fasebj.31.1_supplement.795.10 | conference-abstract | Safety and Efficacy of Furosap, a novel Trigonella foenum‐graecum seed extract, in Enhancing Testosterone Level and Improving Sperm Profile in Male Human Volunteers | The FASEB Journal
+- new | 2016 | 10.1096/fasebj.30.1_supplement.1156.7 | conference-abstract | Efficacy of Furosap, a novel Trigonella foenum‐graecum seed extract, in Enhancing Healthy Testosterone Level and Improving Sperm Profile in Male Volunteers | The FASEB Journal
+- new | 2014 | 10.1136/archdischild-2014-307384.271 | conference-abstract | O-203 Triple-blind, Randomised Controlled Trial On The Use Of Fenugreek (trigonella Foenum-graecum L.) For Augmentation Of Breastmilk Volume Among Postpartum Mothers | 
+- new | 2014 | https://openalex.org/W2244415981 | article | Influence of a specialized Trigonella foenum-graecum seed extract (Libifem), on testosterone, estradiol and sexual function, a randomized placebo controlled study | Menopause The Journal of The North Ameri
+- new | 2013 | 10.2217/clp.13.26 | article | Phytotherapy for diabetic dyslipidemia: evidence from clinical trials | Clinical Lipidology
+- new | 2013 | 10.5897/ajpp12.1106 | article | Effect of diabetan on blood glucose, glycosylated hemoglobin, lipid profile, liver and kidney function tests of diabetic patients: A clinical, double blind, randomized trial | African Journal of Pharmacy and Pharmaco
+- new | 2012 | https://openalex.org/W1572238096 | article | Clinical trial of a herbal topical cream in treatment of acne vulgaris | Research in Pharmaceutical Sciences
+- new | 2011 | 10.5772/20591 | book-chapter | Effectiveness of Fenugreek for Lowering Hemoglobin (HbA1c) in Patients with Self-Management of Type 2 Diabetes: A Randomized Controlled Trial | InTech eBooks
+- new | 2006 | 10.1080/87559120600586315 | article | Fenugreek (Trigonella foenum-graecum): A Review of Health Beneficial Physiological Effects | Food Reviews International
+- new | 2006 | https://openalex.org/W4394932827 | article | Improvement in the nutraceutical properties of fenugreek (Trigonella foenum-graecum L.) | Songklanakarin Journal of Science and Te
+- new | 1996 | 10.1002/(sici)1099-1573(199606)10:4<332::aid-ptr827>3.0.co;2-j | article | Hypolipidaemic Effect of Fenugreek Seeds: a Chronic Study in Non-insulin Dependent Diabetic Patients | Phytotherapy Research
+- new | 1994 | 10.1002/ptr.2650080206 | article | Effect of fenugreek seeds on intravenous glucose disposition in non‐insulin dependent diabetic patients | Phytotherapy Research
+- new | 1969 | 10.1111/j.1469-8137.1969.tb06450.x | article | RANDOMNESS IN THE GENESIS OF PHYLLOTAXIS: II. INITIATION OF THE THIRD LEAF IN TRIGONELLA FOENUM‐GRAECUM L. | New Phytologist
+
+## tussilago-farfara (Tussilago farfara) - name clause: "Tussilago farfara"[tiab] OR "coltsfoot"[tiab] OR "Farfarae folium"[tiab] OR "Farfarae flos"[tiab]
+
+### PubMed HT - 5 hits, 5 not already listed above, 5 new
+- new | 1981 | 6976947 | Clinical Trial/Controlled Clinical Trial/Research Support, Non-U.S. Gov't | The subjective marijuana experience: great expectations. | Int J Addict
+- new | 1978 | 681543 | Clinical Trial/Controlled Clinical Trial | The effect of marihuana intoxication on blood pressure. | J Clin Psychol
+- new | 1978 | 690226 | Clinical Trial/Controlled Clinical Trial | Odor and marijuana intoxication. | J Clin Psychol
+- new | 1977 | 406624 | Clinical Trial/Comparative Study/Controlled Clinical Trial/Randomized Controlled Trial | The disruption of marijuana intoxication. | Psychopharmacology (Berl)
+- new | 1977 | 893733 |  | The discrimination of marijuana intoxication. | J Clin Psychol
+
+### PubMed SR - 2 hits, 2 not already listed above, 1 new
+- HELD REF-0914 | 2020 | 32105669 | Case Reports/Systematic Review | A systematic review and quality assessment of case reports of adverse events for borage (Borago officinalis), coltsfoot (Tussilago farfara) and comfrey (Symphytum officinale). | Fitoterapia
+- new | 1999 | 10030529 | Meta-Analysis | Unsafe and potentially safe herbal therapies. | Am J Health Syst Pharm
+
+### PubMed SAFE - 45 hits, 39 not already listed above, 37 new
+- new | 2026 | 41707990 |  | Tussilagone inhibits MRGPRX2-mediated mast cell degranulation and suppresses pseudo-allergic reactions. | Toxicol Appl Pharmacol
+- new | 2026 | 41897716 | Review | The Wild Plants from the Family Asteraceae That Are Traditionally Used for Food in Sicily and Bulgaria and Their Health Benefits. | Foods
+- new | 2026 | 42628141 |  | GDD, a first-in-class APPL1 activator, restores mitochondrial homeostasis and insulin sensitivity with regulation of LKB1-AMPK axis. | Phytomedicine
+- new | 2026 | 41566996 |  | Caffeoylquinic acid derivatives isolated from Tussilago farfara L. as potential anti-leishmanial agents; in vitro and in silico studies. | Nat Prod Res
+- new | 2024 | 38381516 |  | Middle Eastern Plants with Potent Cytotoxic Effect Against Lung Cancer Cells. | J Med Food
+- new | 2024 | 37010930 |  | Tussilagone ameliorates high-fat diet-induced hepatic steatosis by enhancing energy metabolism and antioxidant activity. | Phytother Res
+- new | 2022 | 35368762 |  | Simultaneous Determination of Seven Phenolic Acids, Two Flavonoids, and Tussilagone in Rat Plasma after Administration of Farfarae Flos Extract by LC-MS/MS. | Evid Based Complement Alternat Med
+- new | 2022 | 35866688 |  | Effect of Adulteration on Quality and Preliminary Risk Assessment of the Decoction Pieces of Farfarae Flos Based on the Determination of Hepatotoxic Pyrrolizidine Alkaloids by UHPL | J AOAC Int
+- HELD REF-0911 | 2021 | 33069788 | Review | A review of the ethnobotanical value, phytochemistry, pharmacology, toxicity and quality control of Tussilago farfara L. (coltsfoot). | J Ethnopharmacol
+- new | 2021 | 33390825 |  | Petroleum extract of Farfarae Flos alleviates nasal symptoms by regulating the Th1-Th2 cytokine balance in a mouse model of Allergic Rhinitis. | Int J Med Sci
+- new | 2021 | 33562751 |  | Potential Ecological and Human Health Risks of Heavy Metals in Soils in Selected Copper Mining Areas-A Case Study: The Bor Area. | Int J Environ Res Public Health
+- new | 2020 | 31634933 |  | Efficient Extraction of Pyrrolizidine Alkaloids from Plants by Pressurised Liquid Extraction - A Preliminary Study. | Planta Med
+- new | 2020 | 32290483 |  | Tussilagone Reduces Tumorigenesis by Diminishing Inflammation in Experimental Colitis-Associated Colon Cancer. | Biomedicines
+- new | 2020 | 33231808 |  | Effect of Tussilago farfara L. Polysaccharides on the Content of Hematopoietic Stem Cells (CD117(+)34(+)) in the Bone Marrow of Mice Treated with Cyclophosphamide. | Bull Exp Biol Med
+- new | 2020 | 32566356 |  | Pharmacokinetic Comparisons of Eight Active Components from Raw Farfarae Flos and Honey-Processed Farfarae Flos after Oral Administration in Rats by UHPLC-MS/MS Approaches. | J Anal Methods Chem
+- new | 2020 | 32526340 | Review | Farfarae Flos: A review of botany, traditional uses, phytochemistry, pharmacology, and toxicology. | J Ethnopharmacol
+- new | 2020 | 32294941 | Evaluation Study/Validation Study | Development and Validation of Liquid Chromatography-Tandem Mass Spectrometry Method for Pharmacokinetic Evaluation of 7β-(3-Ethyl-cis-crotonoyloxy)-1α-(2-methylbutyryloxy)-3,14-deh | Molecules
+- new | 2020 | 32317967 |  | Tussilagone Inhibits Osteoclastogenesis and Periprosthetic Osteolysis by Suppressing the NF-κB and P38 MAPK Signaling Pathways. | Front Pharmacol
+- new | 2020 | 32058052 |  | Tussilagone inhibits allergic responses in OVA-induced allergic rhinitis guinea pigs and IgE-stimulated RBL-2H3 cells. | Fitoterapia
+- new | 2019 | 31406026 |  | Development of UPLC-Q-TOF-MS Coupled with Cation-exchange Solid-phase Extraction Method for the Determination of Ten Pyrrolizidine Alkaloids in Herbal Medicines. | Anal Sci
+- new | 2018 | 28942136 | Review | Traditional wound-healing plants used in the Balkan region (Southeast Europe). | J Ethnopharmacol
+- new | 2018 | 29620235 |  | Toxicity of plant extracts containing pyrrolizidine alkaloids using alternative invertebrate models. | Mol Med Rep
+- new | 2018 | 29890337 | Research Support, Non-U.S. Gov't | Neuroprotection against 6-OHDA toxicity in PC12 cells and mice through the Nrf2 pathway by a sesquiterpenoid from Tussilago farfara. | Redox Biol
+- new | 2018 | 28702943 |  | Screening and identification of metabolites of two kinds of main active ingredients and hepatotoxic pyrrolizidine alkaloids in rat after lavage Farfarae Flos extract by UHPLC-Q-TOF | Biomed Chromatogr
+- new | 2017 | 29169731 |  | A composition of medicinal plants with an enhanced ability to suppress microsomal lipid peroxidation and a protective activity against carbon tetrachloride-induced hepatotoxicity. | Biomed Pharmacother
+- new | 2016 | 27383155 |  | Plant Polysaccharides Attenuate Fluorouracil Toxicity for the Small Intestinal Epithelium. | Bull Exp Biol Med
+- new | 2016 | 28002518 |  | Oral toxicity study of certain plant extracts containing pyrrolizidine alkaloids. | Rom J Morphol Embryol
+- new | 2015 | 26467116 | Research Support, Non-U.S. Gov't | Comparative metabolism of tussilagone in rat and human liver microsomes using ultra-high-performance liquid chromatography coupled with high-resolution LTQ-Orbitrap mass spectromet | Rapid Commun Mass Spectrom
+- new | 2013 | 23286904 | Research Support, Non-U.S. Gov't | Evidence-based toxicity evaluation and scheduling of Chinese herbal medicines. | J Ethnopharmacol
+- new | 2012 | 22876743 | Case Reports | Coltsfoot as a potential cause of deep vein thrombosis and pulmonary embolism in a patient also consuming kava and blue vervain. | J Diet Suppl
+- new | 2012 | 22465769 |  | Vibrational spectroscopy and electrophoresis as a "golden means" in monitoring of polysaccharides in medical plant and gels. | Spectrochim Acta A Mol Biomol Spectrosc
+- new | 2008 | 18651585 | Evaluation Study/Research Support, Non-U.S. Gov't | Determination and pharmacokinetic study of tussilagone in rat plasma by RP-HPLC method. | Biomed Chromatogr
+- new | 2008 | 18075897 | Research Support, Non-U.S. Gov't | Biological screening of some Turkish medicinal plant extracts for antimicrobial and toxicity activities. | Nat Prod Res
+- new | 2008 | 18618436 |  | Safety assessment of food and herbal products containing hepatotoxic pyrrolizidine alkaloids: interlaboratory consistency and the importance of N-oxide determination. | Phytochem Anal
+- new | 2008 | 19526097 | Research Support, Non-U.S. Gov't | Effects of plant water-soluble polysaccharides on the production of immunoglobulins E and G1 by lymphocytes of mice sensitized with ovalbumin. | Bull Exp Biol Med
+- new | 2006 | 17120530 |  | Formation of DHP-derived DNA adducts in vivo from dietary supplements and chinese herbal plant extracts containing carcinogenic pyrrolizidine alkaloids. | Toxicol Ind Health
+- HELD REF-2688 | 1995 | 7720737 | Case Reports | Reversible hepatic veno-occlusive disease in an infant after consumption of pyrrolizidine-containing herbal tea. | Eur J Pediatr
+- new | 1976 | 1269853 |  | Carcinogenic activity of coltsfoot, Tussilago farfara l. | Gan
+- new | 1973 | 4769742 |  | Carcinogenic activity of Petasites japonicus Maxim., a kind of coltsfoot. | Gan
+
+### PubMed OBS - 0 hits, 0 not already listed above, 0 new
+
+### PubMed REV - 10 hits, 5 not already listed above, 4 new
+- HELD REF-0910 | 2025 | 40892112 | Review | Coltsfoot (Tussilago farfara L.; Asteraceae): modern methods of extraction, phytochemistry, nanoparticles synthesis, ethnopharmacology, and biological activities. | Nat Prod Res
+- new | 2014 | 24742754 | Review | Medicinal plants of the Russian Pharmacopoeia; their history and applications. | J Ethnopharmacol
+- new | 2012 | 22574461 | Review | Terpenoids and related compounds from plants of the family Compositae (Asteraceae). | Nat Prod Commun
+- new | 2012 | 22864346 | Review | [New sesquiterpenoids from the rhizomes of Petasites japonicus MAXIM. and the roots of Ligularia dentata HARA]. | Yakugaku Zasshi [jpn]
+- new | 2006 | 17285977 | Review | [Phytochemical and pharmacological research progress in Tussilago farfara]. | Zhongguo Zhong Yao Za Zhi [chi]
+
+### ClinicalTrials.gov - 2 registered studies
+- NCT04994262 | COMPLETED | results=False | NA | The Effect on Thirst, Nausea-Vomiting and Comfort Levels of Menthol Lozenge Applied After Extubation | conds: Nausea, Vomiting, Thirst | intr: Menthol Lozenge
+- NCT06796660 | NOT_YET_RECRUITING | results=False | EARLY_PHASE1 | Exploring the Impact of Nephropathy Formula No. 1 on Chronic Kidney Disease Patients | conds: Renal Insufficiency, Chronic | intr: Nephropathy Formula No. 1, integrated basic treatment for chronic kidney disease
+
+### OpenAlex no-PMID trial-worded - 268 hits, 45 without PMID, 45 new
+- new | 2026 | https://openalex.org/W7220274826 | article | THE EFFECTIVENESS OF EXPECTORANT HERBS IN CHRONIC OBSTRUCTIVE PULMONARY DISEASE | Journal of Multidisciplinary Sciences an
+- new | 2026 | 10.1055/s-0045-1815388 | conference-paper | Comparison of the extraction efficiency of phytochemicals from plants used to support respiratory system function | Planta Medica
+- new | 2026 | 10.37360/blacpma.26.25.1.5 | article | Efficacy of sequential azithromycin and modified Zhisou San in treating Mycoplasma pneumoniae pneumonia in children: A clinical study | Boletin Latinoamericano y del Caribe de 
+- new | 2025 | 10.51415/10321/6129 | dissertation | An in vitro study on the effects of homeopathic Radium bromatum (9CH, 12CH, and 30CH potencies) on cancer cells | 
+- new | 2025 | 10.24917/25438832.10.13 | article | Analysis of Traditional Medical Sciences in Asia and the Middle East in phytotherapeutic aspects | Annales Universitatis Paedagogicae Craco
+- new | 2025 | 10.47278/journal.ijvs/2025.055 | article | Some Medicinal Plants used in Animal Health in Nakhchivan Autonomous Republic | International Journal of Veterinary Scie
+- new | 2025 | 10.4025/actascianimsci.v47i1.71940 | article | Evaluation of drinking water supplementation of two different herbal blends on productive performance and immune responses of broiler chickens | Acta Scientiarum Animal Sciences
+- new | 2024 | 10.1016/j.foreco.2024.121860 | article | Facilitating early boreal forest succession on waste rock using Ramial Chipped Wood mulch: A five-year study | Forest Ecology and Management
+- new | 2024 | 10.34660/inf.2022.22.67.246 | conference-paper | ACTIVATION OF DONOR LYMPHOCYTE SUBPOPULATIONS WITH IGG-CLASS AUTOANTIBODIES TO ELASTIN IN PATIENTS WITH ATOPIC DERMATITIS | Scientific Research of the SCO Countries
+- new | 2024 | 10.53022/oarjbp.2024.10.2.0013 | article | Triple Negative Breast Cancer (TNBC): Signalling pathways-Role of plant-based inhibitors | Open Access Research Journal of Biology 
+- new | 2024 | 10.1016/j.ecoleng.2024.107353 | article | Ten year re-assessment after introduction of forb communities into species poor temperate grassland | Ecological Engineering
+- new | 2023 | 10.22246/jikm.2023.44.4.621 | article | A Review of Recent Chinese Clinical Studies on Herbal Medicine Treatments for Chronic Pancreatitis | The Journal of Internal Korean Medicine
+- new | 2022 | 10.52547/sjimu.30.4.15 | article | Evaluation of Antioxidant Activity, Phenolic, and Flavonoid Content of Tussilago farfara L. in Different Altitudes and Phenological Stages | journal of ilam university of medical sc
+- new | 2022 | 10.62773/jcocs.v3i3.180 | article | Floristic diversity of Threatened medicinal plants at two major reservoirs associated regions in Lahaul Valley, Western Himalayas, India | Journal of Current Opinion in Crop Scien
+- new | 2022 | 10.18174/571147 | report | Tiny Forests: groene mini-oases in de stad : Monitoring van biodiversiteit en bijdragen aan CO2-opslag, wateropvang en tegengaan hittestress in elf Tiny Forests | 
+- new | 2022 | 10.37469/0507-3758-2022-68-5-527-538 | article | Antitumor factors of natural origin and some approaches to the develop-ment of effective regimens of phytotherapy in oncology | Voprosy Onkologii
+- new | 2022 | 10.37349/emed.2022.00098 | article | Signaling pathways and targets of natural products in psoriasis treatment | Exploration of Medicine
+- new | 2020 | 10.3390/pr8080937 | article | The Significance of Natural Product Derivatives and Traditional Medicine for COVID-19 | Processes
+- new | 2019 | 10.3897/pharmacia.66.e37954 | article | Phytotherapeutic approaches to treatment and prophylaxis in pediatric practice | Pharmacia
+- new | 2019 | 10.3390/app9163232 | article | Gold Nanoparticles and Nanorods in Nuclear Medicine: A Mini Review | Applied Sciences
+- new | 2019 | 10.5194/essd-11-1645-2019 | article | The BernClim plant phenological data set from the canton of Bern (Switzerland) 1970–2018 | Earth system science data
+- new | 2018 | https://openalex.org/W2908806450 | dissertation | Les plantes antitussives à l’officine | HAL
+- new | 2018 | https://openalex.org/W7155285528 | article | Three Chinese Medicine Interventions Used in the Treatment of Pediatric Asthma: An Investigation of Clinical Trials | Indiana Magazine of History (Indiana Uni
+- new | 2018 | 10.1111/oik.04430 | article | Costs and benefits of non‐random seed release for long‐distance dispersal in wind‐dispersed plant species | Oikos
+- new | 2018 | https://openalex.org/W7217847743 | article | Analysing of Natural Drugs Plants and Herbal Drugs for Cancer Patients Treatment: Exploring the Potential of Herbal Drugs in Cancer Treatment | Journal of Advances and Scholarly Resear
+- new | 2018 | https://openalex.org/W2951475803 | article | Рецептурный состав и функциональная направленность специализированного продукта для коррекции обменных нарушений при воспалительных заболеваниях | New Technologies
+- new | 2018 | 10.3390/agriculture8050065 | article | Multi-Temporal Site-Specific Weed Control of Cirsium arvense (L.) Scop. and Rumex crispus L. in Maize and Sugar Beet Using Unmanned Aerial Vehicle Based Mapping | Agriculture
+- new | 2017 | 10.15761/cmi.1000134 | article | Herb lotions to regrow hair in patients with intractable alopecia areata | Clinical and Medical Investigations
+- new | 2014 | https://openalex.org/W46572269 | article | Динаміка показників допплерографічного дослідження гемодинаміки arteria profunda linguae в процесі лікування хворих на глосодинію | Український стоматологічний альманах
+- new | 2013 | https://openalex.org/W2369598258 | article | Antitussive and Expectorant Activity of Different Extracts from the Crude and Honey-stir-baked Tussilago farfara Flower | Zhongguo shiyan fangjixue zazhi
+- new | 2011 | https://openalex.org/W1530454891 | other | Control of perennial weeds by mechanical methods and anaerobic soil disinfection | Wageningen University & Research Publica
+- new | 2011 | 10.17221/88/2010-jfs | article | Effects of microsite variation on growth and adaptive traits in a beech provenance trial | Journal of Forest Science
+- new | 2011 | 10.21000/jasmr11010090 | article | REFORESTATION GUIDELINES FOR UNUSED SURFACE MINED LANDS: DEVELOPMENT, APPLICATION AND ADOPTION | Journal American Society of Mining and R
+- new | 2009 | https://openalex.org/W2257694660 | article | Perennial weed control by two layer ploughing | Agronomy Research
+- new | 2008 | 10.21000/jasmr08010028 | article | FOREST ESTABLISHMENT AND WATER QUALITY CHARACTERISTICS AS INFLUENCED BY SPOIL TYPE ON A LOOSE-GRADED SURFACE MINE IN EASTERN KENTUCKY | Journal American Society of Mining and R
+- new | 2008 | https://openalex.org/W2595842410 | article | Impacts of recreational trails on breeding birds in forested urban parks | OhioLink ETD Center (Ohio Library and In
+- new | 2007 | 10.21000/jasmr07010029 | article | TREE GROWTH AND NATURAL REGENERATION ON THREE LOOSE-GRADED SURFACE MINE SPOIL TYPES IN KENTUCKY: PRELIMINARY FINDINGS | Journal American Society of Mining and R
+- new | 2005 | 10.1097/01.cpm.0000156276.87952.2c | article | Herbs and Dietary Supplements for Asthma | Clinical Pulmonary Medicine
+- new | 2004 | 10.2202/1553-3840.1000 | article | Herbal Remedies: The Good, The Bad, and The Ugly | Journal of Complementary and Integrative
+- new | 2003 | 10.23986/afsci.5748 | article | Effect of conservation tillage and peat application on weed infestation on a clay soil | Agricultural and Food Science
+- new | 1986 | 10.17660/actahortic.1986.177.78 | conference-paper | CONTROL OF SOIL-BORNE DISEASES, NEMATODES AND WEEDS IN ORNAMENTAL BULB CULTIVATION BY MEANS OF FLOODING | Acta Horticulturae
+- new | 1982 | 10.1016/s0378-6080(82)80054-8 | book-chapter | Drugs used in non-orthodox medicine | Side effects of drugs annual
+- new | 1978 | 10.1111/j.1471-6402.1978.tb00513.x | article | Sex Differences in Response to Marijuana in a Social Setting | Psychology of Women Quarterly
+- new | 1963 | 10.5962/p.249470 | article | Results of Trials in the Gound Cover Demonstration Plots | Arnoldia.
+- new | 1962 | 10.1111/j.1365-3180.1962.tb00195.x | article | HERBICIDE PRACTICE IN ARABLE FARMING DISTRICTS OF EASTERN ENGLAND, 1959‐60 | Weed Research
+
+## urtica-dioica (Urtica dioica) - name clause: "Urtica dioica"[tiab] OR "stinging nettle"[tiab] OR "common nettle"[tiab] OR "nettle root"[tiab] OR "nettle leaf"[tiab] OR "nettle leaves"[tiab] OR "Urticae radix"[tiab] OR "Urticae folium"[tiab] OR "Urticae herba"[tiab] OR "Bazoton"[tiab] OR "nettle"[ti]
+
+### PubMed HT - 105 hits, 105 not already listed above, 92 new
+- new | 2026 | 42822056 | Randomized Controlled Trial | The impact of Urtica dioica vaginal cream on the sexual quality of life of postmenopausal women: A randomized, triple-blind, placebo-controlled trial. | Explore (NY)
+- new | 2026 | 41737297 |  | Safety, Tolerability, and Efficacy of Hox Alpha, a Dry Extract from Stinging Nettle Leaves versus OTC NSAIDs in Osteoarthritis: A Retrospective, Propensity-Matched 12-Week Analysis | J Pain Res
+- new | 2026 | 41986544 |  | Biostimulant-based nutrient management for energy-efficient and low-carbon mustard cultivation: a life cycle assessment approach for sustainable development. | Sci Rep
+- new | 2025 | 38411727 | Review | Natural Products in the Treatment of Lower Urinary Tract Dysfunction and Infection. | Handb Exp Pharmacol
+- new | 2025 | 39764473 |  | The prevalence of herbal medicine use and related factors among diabetic patients in Tabriz, Iran, 2023: a cross-sectional study. | J Diabetes Metab Disord
+- new | 2024 | 39074965 | Randomized Controlled Trial | Nettle-induced Urticaria Treatment Study (NUTS): demonstrating the joy of research through a randomised, blinded, placebo-controlled trial. | Emerg Med J
+- new | 2024 | 39713116 |  | Comparative Effects of Premedication with Ibuprofen and Essential Oil of Urtica Dioica on Post-Endodontic Pain: Clinical Trial. | J Dent (Shiraz)
+- new | 2024 | 38391402 |  | Phytotherapy Might Have a Role in Reducing Unnecessary Prostate Biopsies: Results from an Exploratory, Randomized Controlled Trial of Two Different Phytotherapeutic Agents. | Clin Pract
+- new | 2024 | 38828245 |  | Comparison of the Effect of Cumin Cyminum and Nettle Oral Drops on the Breast Milk Sufficiency Indicators in New Mothers. | Sultan Qaboos Univ Med J
+- new | 2023 | 37314422 | Observational Study/Multicenter Study | Variation of inflammatory indexes in patients with chronic abacterial prostatitis treated with an herbal compound/extract. | Arch Ital Urol Androl
+- new | 2023 | 38716323 |  | Efficacy of an Oral Solution Containing Five Herbal Extracts in the Treatment of Urolithiasis: A Randomized, Single-blind, Placebo-controlled Clinical Trial. | J Res Pharm Pract
+- SEEN | 2023 | 36268807 | Randomized Controlled Trial | Therapeutic effects of Rosa canina, Urtica dioica and Tanacetum vulgare herbal combination in treatment of tinnitus symptoms: A double-blind randomised clinical trial. | Clin Otolaryngol
+- new | 2023 | 37044017 | Randomized Controlled Trial | The effect of nettle vaginal cream on subjective symptoms of vaginal atrophy in postmenopausal women. | Eur J Obstet Gynecol Reprod Biol
+- new | 2022 | 35809378 |  | Aqueous extract from Equisetum arvense stimulates the secretion of Tamm-Horsfall protein in human urine after oral intake. | Phytomedicine
+- new | 2021 | 33915962 | Randomized Controlled Trial/Research Support, N.I.H., Extramural/Research Support, U.S. Gov't, Non-P.H.S. | A Placebo-Controlled, Pseudo-Randomized, Crossover Trial of Botanical Agents for Gulf War Illness: Reishi Mushroom (Ganoderma lucidum), Stinging Nettle (Urtica dioica), and Epimedi | Int J Environ Res Public Health
+- new | 2021 | 32081056 | Randomized Controlled Trial | Efficacy and Safety of a Traditional Herbal Combination in Patients with Type II Diabetes Mellitus: A Randomized Controlled Trial. | J Diet Suppl
+- HELD REF-1331 | 2020 | 31802554 | Meta-Analysis/Systematic Review | The effect of nettle (Urtica dioica) supplementation on the glycemic control of patients with type 2 diabetes mellitus: A systematic review and meta-analysis. | Phytother Res
+- new | 2020 | 33183653 | Letter/Comment | Commentary on "Urtica dioica in comparison with placebo and acupuncture: A new possibility for menopausal hot flashes: A randomized clinical trial" by Rahele Kargozar et al., 2019. | Complement Ther Med
+- HELD REF-3824 | 2020 | 32981268 | Randomized Controlled Trial | Urtica Dioica Root Extract on Clinical and Biochemical Parameters in Patients with Benign Prostatic Hyperplasia, Randomized Controlled Trial. | Pak J Biol Sci
+- new | 2020 | 32042381 |  | Evaluating the effect of a herb on the control of blood glucose and insulin-resistance in patients with advanced type 2 diabetes (a double-blind clinical trial). | Caspian J Intern Med
+- new | 2020 | 30602313 |  | Effect of a mixture of botanicals extracts plus mannitol on hydration and bloating sensation. An open label study in women with high extra cellular water. | Nat Prod Res
+- HELD REF-0804 | 2019 | 31577095 | Review | Nutraceutical treatment and prevention of benign prostatic hyperplasia and prostate cancer. | Arch Ital Urol Androl
+- new | 2019 | 31330767 | Randomized Controlled Trial | Antihypertensive Indigenous Lebanese Plants: Ethnopharmacology and a Clinical Trial. | Biomolecules
+- HELD REF-3826 | 2019 | 31126551 | Randomized Controlled Trial | Urtica dioica in comparison with placebo and acupuncture: A new possibility for menopausal hot flashes: A randomized clinical trial. | Complement Ther Med
+- new | 2019 | 30942935 |  | Producing hybrid nanofiber-based on /PAN/Fe(3) O(4) /zeolite/nettle plant extract/urease and a deformed coaxial natural polymer to reduce toxicity materials in the blood of dialysi | J Biomed Mater Res A
+- new | 2019 | 34466504 |  | Efficacy of a Persian Herbal Remedy and Electroacupuncture on Metabolic Profiles and Anthropometric Parameters in Women with Polycystic Ovary Syndrome: A Randomized Controlled Tria | Galen Med J
+- new | 2018 | 32734053 |  | Immunomodulatory effect of Stinging nettle (Urtica dioica) and Aloe vera (Aloe barbadensis) in broiler chickens. | Vet Anim Sci
+- new | 2018 | 30271713 |  | Study of the effect of the herbal composition SR2004 on hemoglobin A1c, fasting blood glucose, and lipids in patients with type 2 diabetes mellitus. | Integr Med Res
+- new | 2018 | 29411721 | Randomized Controlled Trial | Effect of a galactagogue herbal tea on breast milk production and prolactin secretion by mothers of preterm babies. | Niger J Clin Pract
+- new | 2017 | 28839937 | Review | Proteomic and transcriptomic analyses to explain the pleiotropic effects of Ankaferd blood stopper. | SAGE Open Med
+- new | 2017 | 29844782 |  | Efficacy of Supportive Therapy of Allergic Rhinitis by Stinging Nettle (Urtica dioica) root extract: a Randomized, Double-Blind, Placebo- Controlled, Clinical Trial. | Iran J Pharm Res
+- HELD REF-1888 | 2017 | 28436684 | Review | Serenoa repens for Lower Urinary Tract Symptoms/Benign Prostatic Hyperplasia: Current Evidence and Its Clinical Implications in Naturopathic Medicine. | J Altern Complement Med
+- SEEN | 2017 | 28614869 | Randomized Controlled Trial | A Rosa canina - Urtica dioica - Harpagophytum procumbens/zeyheri Combination Significantly Reduces Gonarthritis Symptoms in a Randomized, Placebo-Controlled Double-Blind Study. | Planta Med
+- new | 2017 | 28160759 |  | Five Herbs Plus Thiamine Reduce Pain and Improve Functional Mobility in Patients With Pain: A Pilot Study. | Altern Ther Health Med
+- new | 2017 | 29228792 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Silymarin, Olibanum, and Nettle, A Mixed Herbal Formulation in the Treatment of Type II Diabetes: A Randomized, Double-Blind, Placebo-Controlled, Clinical Trial. | J Evid Based Complementary Altern Med
+- new | 2017 | 28573249 |  | HERBAL PRODUCT USE BY THE CANCER PATIENTS IN BOTH THE PRE AND POST SURGERY PERIODS AND DURING CHEMOTHERAPY. | Afr J Tradit Complement Altern Med
+- new | 2016 | 28078249 |  | Effects of Urtica dioica supplementation on blood lipids, hepatic enzymes and nitric oxide levels in type 2 diabetic patients: A double blind, randomized clinical trial. | Avicenna J Phytomed
+- new | 2015 | 25703069 | Research Support, Non-U.S. Gov't/Review | What do we know about phytotherapy of benign prostatic hyperplasia? | Life Sci
+- new | 2015 | 26465625 |  | Complementary and Alternative Medicine Use Among Cancer Patients and Determination of Affecting Factors: A Questionnaire Study. | Holist Nurs Pract
+- new | 2015 | 26181854 | Clinical Trial, Phase I/Research Support, Non-U.S. Gov't | NeuroEndocrine Tumor Therapy with Lutetium-177-octreotate and Everolimus (NETTLE): A Phase I Study. | Cancer Biother Radiopharm
+- new | 2015 | 26031163 |  | [The comparative characteristic of cytokine production in serum and whole blood in patients with chronic autoimmune nettle rash]. | Klin Lab Diagn [rus]
+- new | 2014 | 24938176 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Fixed-dose combination PRO 160/120 of sabal and urtica extracts improves nocturia in men with LUTS suggestive of BPH: re-evaluation of four controlled clinical studies. | World J Urol
+- new | 2014 | 25579537 |  | Depression, anxiety and quality of life through the use of complementary and alternative medicine among breast cancer patients in Turkey. | J Cancer Res Ther
+- new | 2013 | 23487561 |  | The efficacy of stinging nettle (urtica dioica) in patients with benign prostatic hyperplasia: a randomized double-blind study in 100 patients. | Iran Red Crescent Med J
+- new | 2013 | 24498803 | Research Support, Non-U.S. Gov't/Systematic Review | Iranian medicinal plants for diabetes mellitus: a systematic review. | Pak J Biol Sci
+- new | 2013 | 24383002 |  | Antihyperlipidemic effect of a polyherbal mixture in streptozotocin-induced diabetic rats. | J Lipids
+- new | 2013 | 23728701 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Systematic Review | Topical herbal therapies for treating osteoarthritis. | Cochrane Database Syst Rev
+- new | 2013 | 23785222 |  | Final Formulary Rules for Health Exchanges Nettle Drug Manufacturers: Health Plans and PBMs Block Broader Drug Access For Patients and Businesses. | P T
+- new | 2013 | 24273930 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Improved glycemic control in patients with advanced type 2 diabetes mellitus taking Urtica dioica leaf extract: a randomized double-blind placebo-controlled clinical trial. | Clin Lab
+- new | 2013 | 23724529 | Randomized Controlled Trial | Ankaferd blood stopper in episiotomy repair. | Clin Exp Obstet Gynecol
+- new | 2013 | 23900938 | Research Support, Non-U.S. Gov't | Effects of bioactive-rich extracts of pomegranate, persimmon, nettle, dill, kale and Sideritis and isolated bioactives on arachidonic acid induced markers of platelet activation an | J Sci Food Agric
+- new | 2013 | 22375021 | Review | Patent ductus arteriosus: time to grasp the nettle? | Arch Dis Child Fetal Neonatal Ed
+- new | 2012 | 22545363 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effect of hydro alcoholic nettle (Urtica dioica) extract on oxidative stress in patients with type 2 diabetes: a randomized double-blind clinical trial. | Pak J Biol Sci
+- new | 2012 | 24082321 |  | Complementary and alternative medicine usage in cancer patients in southeast of Turkey. | Afr J Tradit Complement Altern Med
+- new | 2012 | 22766473 | Controlled Clinical Trial | The effectiveness of jewelweed, Impatiens capensis, the related cultivar I. balsamina and the component, lawsone in preventing post poison ivy exposure contact dermatitis. | J Ethnopharmacol
+- new | 2012 | 22568796 | Clinical Trial | Use of complementary and alternative medicine in children with cancer: effect on survival. | Pediatr Hematol Oncol
+- new | 2011 | 21944657 | Randomized Controlled Trial | Arnica and stinging nettle for treating burns - a self-experiment. | Complement Ther Med
+- new | 2011 | 22303583 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effect of hydro alcoholic Nettle (Urtica dioica) extracts on insulin sensitivity and some inflammatory indicators in patients with type 2 diabetes: a randomized double-blind co | Pak J Biol Sci
+- new | 2010 | 20156334 | Editorial/Review/Comment | Is Phytalgic(R) a goldmine for osteoarthritis patients or is there something fishy about this nutraceutical? A summary of findings and risk-of-bias assessment. | Arthritis Res Ther
+- new | 2010 | 20931547 | Randomized Controlled Trial | Analysis of the results obtained with a new phytotherapeutic association for LUTS versus control. [corrected]. | Urologia
+- new | 2010 | 21234288 | Research Support, Non-U.S. Gov't | Effects of a breast-health herbal formula supplement on estrogen metabolism in pre- and post-menopausal women not taking hormonal contraceptives or supplements: a randomized contro | Breast Cancer (Auckl)
+- new | 2010 | 20890858 | Clinical Trial | [Associating Serenoa repens, Urtica dioica and Pinus pinaster. Safety and efficacy in the treatment of lower urinary tract symptoms. Prospective study on 320 patients]. | Urologia [ita]
+- new | 2009 | 19394800 | Comment/Letter | Re: Serenoa repens associated with Urtica dioica (ProstaMEV) and curcumin and quercitin (FlogMEV) extracts are able to improve the efficacy of prulifloxacin in bacterial prostatiti | Int J Antimicrob Agents
+- new | 2009 | 19077023 |  | Complementary alternative medicine use in children with type 1 diabetes mellitus in Erzurum, Turkey. | J Clin Nurs
+- new | 2009 | 20015358 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Phytalgic, a food supplement, vs placebo in patients with osteoarthritis of the knee or hip: a randomised double-blind placebo-controlled clinical trial. | Arthritis Res Ther
+- new | 2009 | 19181486 | Randomized Controlled Trial | Serenoa repens associated with Urtica dioica (ProstaMEV) and curcumin and quercitin (FlogMEV) extracts are able to improve the efficacy of prulifloxacin in bacterial prostatitis pa | Int J Antimicrob Agents
+- new | 2009 | 19650177 |  | Complementary-alternative medicine among cancer patients in the western region of Turkey. | J BUON
+- new | 2009 | 19623834 | Clinical Trial/Research Support, Non-U.S. Gov't | Stinging nettle cream for osteoarthritis. | Altern Ther Health Med
+- new | 2009 | 20192589 |  | Complementary and alternative medicine in cancer patients - analysis of influencing factors in Turkey. | Asian Pac J Cancer Prev
+- HELD REF-0332 | 2008 | 18037151 | Review | Risks and benefits of commonly used herbal medicines in Mexico. | Toxicol Appl Pharmacol
+- new | 2008 | 18197431 | Research Support, Non-U.S. Gov't | Effect of complementary and alternative medicine during radiotherapy on radiation toxicity. | Support Care Cancer
+- HELD REF-3828 | 2008 | 18514907 | Multicenter Study/Randomized Controlled Trial | Nettle sting for chronic knee pain: a randomised controlled pilot study. | Complement Ther Med
+- new | 2008 | 19267101 |  | Factors related to complementary/alternative medicine use among cancer patients in central Anatolia. | Tumori
+- new | 2008 | 19060593 |  | The use of complementary therapies in cancer patients: a questionnaire-based descriptive survey from southeastern Turkey. | Am J Clin Oncol
+- HELD REF-1332 | 2007 | 17509841 | Review | A comprehensive review on the stinging nettle effect and efficacy profiles. Part II: urticae radix. | Phytomedicine
+- new | 2007 | 17235218 |  | Complementary and alternative medicine use in pediatric oncology patients in eastern Turkey. | Cancer Nurs
+- new | 2006 | 16708583 | Multicenter Study/Randomized Controlled Trial | [Combined extract of Sabal palm and nettle in the treatment of patients with lower urinary tract symptoms in double blind, placebo-controlled trial]. | Urologiia [rus]
+- new | 2006 | 17182483 |  | The use of medicinal herbs by diabetic Jordanian patients. | J Herb Pharmacother
+- HELD REF-3823 | 2005 | 16635963 | Randomized Controlled Trial | Urtica dioica for treatment of benign prostatic hyperplasia: a prospective, randomized, double-blind, placebo-controlled, crossover study. | J Herb Pharmacother
+- new | 2005 | 15788296 | Comparative Study | The prevalence and determinants of the use of complementary and alternative medicine in adult Turkish cancer patients. | Acta Oncol
+- new | 2005 | 15899593 |  | The use of complementary and alternative (non-conventional) medicine in cancer patients in Turkey. | Eur J Oncol Nurs
+- HELD REF-3825 | 2004 | 15045190 | Clinical Trial/Multicenter Study/Randomized Controlled Trial | [Stinging nettle root extract (Bazoton-uno) in long term treatment of benign prostatic syndrome (BPS). Results of a randomized, double-blind, placebo controlled multicenter study a | Urologe A [ger]
+- new | 2004 | 15254411 |  | Aqueous extract of Urtica dioica makes significant inhibition on adenosine deaminase activity in prostate tissue from patients with prostate cancer. | Cancer Biol Ther
+- new | 2003 | 12511466 | Letter/Comment | Delayed discharge and hospital congestion. One nettle to be grasped is discharging patients against their or their families' wishes . . | BMJ
+- new | 2003 | 12832956 |  | Complementary alternative treatments used by patients with cancer in eastern Turkey. | Cancer Nurs
+- new | 2002 | 11991095 |  | Doctors, patients and the Internet: time to grasp the nettle. | Clin Med (Lond)
+- new | 2002 | 12391710 | Review | Respiratory and allergic diseases: from upper respiratory tract infections to asthma. | Prim Care
+- new | 2002 | 12017748 | Comparative Study/Review | [Pain management with herbal antirheumatic drugs]. | Wien Med Wochenschr [ger]
+- new | 2002 | 12161576 | Legal Case | Grasping the nettle--what to do when patients withdraw their consent for treatment: (a clinical perspective on the case of Ms B). | J Med Ethics
+- new | 2002 | 15748367 |  | Evaluating the efficiency of a combination of Pygeum africanum and stinging nettle (Urtica dioica) extracts in treating benign prostatic hyperplasia (BPH): double-blind, randomized | Int Braz J Urol
+- new | 2002 | 12043098 | Comparative Study | [With alpha blockers, finasteride and nettle root against benign prostatic hyperplasia. Which patients are helped by conservative therapy?]. | MMW Fortschr Med [ger]
+- new | 2001 | 11585272 |  | Factors associated with utilization of nonproven cancer therapies in Turkey. A study of 135 patients from a single center. | Support Care Cancer
+- new | 2000 | 12084323 | Review | Phytotherapeutic agents in the treatment of benign prostatic hyperplasia. | Curr Urol Rep
+- new | 2000 | 11276294 | Meta-Analysis | Phytotherapy for benign prostatic hyperplasia. | Public Health Nutr
+- HELD REF-3827 | 2000 | 10911825 | Clinical Trial/Randomized Controlled Trial | Randomized controlled trial of nettle sting for treatment of base-of-thumb pain. | J R Soc Med
+- new | 2000 | 10971268 | Clinical Trial/Comparative Study/Multicenter Study/Randomized Controlled Trial | Combined sabal and urtica extract compared with finasteride in men with benign prostatic hyperplasia: analysis of prostate volume and therapeutic outcome. | BJU Int
+- new | 1999 | 10581821 | Clinical Trial | Nettle sting of Urtica dioica for joint pain--an exploratory study of this complementary therapy. | Complement Ther Med
+- new | 1996 | 8967906 | Clinical Trial | [Cytokine secretion in whole blood of healthy subjects following oral administration of Urtica dioica L. plant extract]. | Arzneimittelforschung [ger]
+- new | 1996 | 8740085 | Clinical Trial | Ex-vivo in-vitro inhibition of lipopolysaccharide stimulated tumor necrosis factor-alpha and interleukin-1 beta secretion in human whole blood by extractum urticae dioicae foliorum | Arzneimittelforschung
+- new | 1995 | 7538709 | Review | [Status of phytotherapeutic drugs in treatment of benign prostatic hyperplasia]. | Urologe A [ger]
+- new | 1994 | 7508559 | Comparative Study | Comparative investigation of anticlastogenic effects in cell cultures of healthy donors and patients with nettle-rash. | Mutat Res
+- new | 1993 | 7509261 | Clinical Trial/Comparative Study/Multicenter Study/Randomized Controlled Trial | Combined extracts of Urtica dioica and Pygeum africanum in the treatment of benign prostatic hyperplasia: double-blind comparison of two doses. | Clin Ther
+- new | 1993 | 8381228 | Clinical Trial/Comparative Study/Controlled Clinical Trial | Comparison of finasteride (Proscar), a 5 alpha reductase inhibitor, and various commercial plant extracts in in vitro and in vivo 5 alpha reductase inhibition. | Prostate
+- new | 1990 | 2192379 | Clinical Trial/Randomized Controlled Trial | Randomized, double-blind study of freeze-dried Urtica dioica in the treatment of allergic rhinitis. | Planta Med
+- new | 1975 | 237377 |  | [Certain data on lactation and qualitative composition of milk in women having received hedge nettle extract (according to materials of the maternity home no 1)]. | Zdravookhr Kirg [rus]
+
+### PubMed SR - 16 hits, 10 not already listed above, 9 new
+- new | 2026 | 41167570 | Systematic Review | Neuroprotective effects of Urtica dioica Linn. on diabetic animal models: A systematic review. | J Ethnopharmacol
+- new | 2026 | 42216861 | Review | Traditional Respiratory Remedies From Anatolia: Ethnobotanical Insights and Bioactive Properties. | Chem Biodivers
+- new | 2026 | 42312292 | Review | Bioactive plant metabolites with antihyperglycemic properties: prospects for the prevention and treatment of diabetes mellitus. | 3 Biotech
+- new | 2023 | 37035014 | Review | A Systematic Review of Ethnobotanical, Phytochemical, and Ethnopharmacological Studies of Urtica simensis (Stinging Nettle). | J Exp Pharmacol
+- HELD REF-3822 | 2022 | 34587883 | Meta-Analysis/Systematic Review | Effects of Urtica dioica on Metabolic Profiles in Type 2 Diabetes: A Systematic Review and Meta-analysis of Clinical Trials. | Mini Rev Med Chem
+- new | 2022 | 35693473 |  | An assessment of the evidence for antibacterial activity of stinging nettle (Urtica dioica) extracts. | Access Microbiol
+- new | 2022 | 35754481 | Systematic Review | Effectiveness and Safety of Ayurvedic Medicines in Type 2 Diabetes Mellitus Management: A Systematic Review and Meta-Analysis. | Front Pharmacol
+- new | 2019 | 31243622 | Scoping Review | Herbal Teas and their Health Benefits: A Scoping Review. | Plant Foods Hum Nutr
+- new | 2018 | 29744355 | Systematic Review | Herbal Medicine for Oligomenorrhea and Amenorrhea: A Systematic Review of Ancient and Conventional Medicine. | Biomed Res Int
+- new | 2013 | 23391017 | Research Support, Non-U.S. Gov't/Systematic Review | Plant food supplements with anti-inflammatory properties: a systematic review (II). | Crit Rev Food Sci Nutr
+
+### PubMed SAFE - 185 hits, 145 not already listed above, 140 new
+- new | 2026 | 41754167 |  | A Multi-Target Phytotherapeutic Approach to Benign Prostatic Hyperplasia: Preclinical Characterization of a PhytoBPH-Mix. | Nutrients
+- new | 2026 | 41731937 |  | How nettle (Urtica dioica) 'stings' Candida albicans by affecting its virulence factors. | J Biosci
+- new | 2026 | 42883333 |  | Analysis of Mercury Content in Medicinal Plants Popular in Poland. | Molecules
+- new | 2026 | 42655860 |  | Urtica dioica L. Alleviates Bisphenol A-Induced Testicular Toxicity in Rats via Modulation of Oxidative Stress, Inflammation, and Apoptosis. | Vet Sci
+- new | 2026 | 40601286 |  | Assessment of Trace and Macro Elements in Medicinal Plants: Implications for Safety and Phytoremediation. | Biol Trace Elem Res
+- new | 2026 | 42925973 | Review | Medicinal plants and functional foods with diuretic effects: a nutraceutical approach to cardiovascular health. | Fitoterapia
+- new | 2026 | 41996609 |  | Multi-Targeted Hepatoprotection: A Combined Extract of Moringa oleifera and Urtica dioica (MU) Combats Drug-Induced Oxidative Stress and Inflammation via Antioxidant and Molecular  | Chem Biodivers
+- new | 2026 | 43089920 |  | From Soil to Food: An Integrated Assessment of Mineral Composition, Environmental Contamination, Element Transfer, and Food Safety Potential of Stinging Nettle (Urtica dioica). | Foods
+- new | 2026 | 42840537 |  | Safety and efficacy of a feed additive consisting of a tincture derived from the leaves of Urtica urens L. (dwarf nettle tincture) for use in all animal species (FEFANA asbl). | EFSA J
+- new | 2026 | 43058453 |  | Development of urtica dioica-functionalized tragacanth hydrogels for improving early growth, physiological performance, and drought tolerance in basil (Ocimum basilicum). | BMC Plant Biol
+- new | 2026 | 43093400 | Review | Weed-Derived Secondary Metabolites in Polycystic Ovary Syndrome: Target Engagement, Exposure Plausibility and a Safety-Gated Framework for Candidate Prioritization. | Pharmaceuticals (Basel)
+- new | 2026 | 42801185 |  | Awareness and Use of Saw Palmetto and Other Alternative Medicines Used for Treating Prostate Diseases Among Men Visiting a Urology Clinic in Guyana. | Cureus
+- new | 2025 | 41287595 | Review | Persian Medicinal Plants as Antidiabetic Agents: Mechanisms and Evidence from Bench to Bedside . | Iran Biomed J
+- new | 2025 | 40395369 |  | Computational drug discovery of potential 5α-reductase phytochemical inhibitors and hair growth promotion using in silico techniques. | Front Bioinform
+- new | 2025 | 40092451 |  | Neuroprotective and antioxidant effects of Urtica dioica extract against chlorpyrifos-induced toxicity: an in vivo study. | 3 Biotech
+- new | 2025 | 41328051 |  | Urtica dioica From El Menzel (Morocco): Phytochemical Analysis, In Vivo and In Silico Evaluation of Analgesic and Anti-Inflammatory Effects, and Toxicological Study With ADME Profi | Food Sci Nutr
+- new | 2025 | 40732323 | Review | The Antidiabetic Activity of Wild-Growing and Cultivated Medicinal Plants Used in Romania for Diabetes Mellitus Management: A Phytochemical and Pharmacological Review. | Pharmaceuticals (Basel)
+- new | 2025 | 41479423 |  | Vegetable waste-based diet supplemented with phytogenic feed additives improves growth performance, carcass characteristics, and economic efficiency in broilers under varying energ | Front Vet Sci
+- new | 2024 | 37867291 |  | Effects of algerian nettle (Urtica dioica L.) on benign prostatic hyperplasia and their mechanism of action elucidation: in vivo and in silico approaches. | Nat Prod Res
+- new | 2024 | 38616498 | Case Reports | Dermatitis and prolonged dysesthesia from the poisonous wood nettle, Dendrocnide meyeniana (Urticaceae). | Australas J Dermatol
+- new | 2024 | 38928336 |  | Urtica dioica Extract Abrogates Chlorpyrifos-Induced Toxicity in Zebrafish Larvae. | Int J Mol Sci
+- new | 2024 | 39000608 | Review | Urtica dioica: Anticancer Properties and Other Systemic Health Benefits from In Vitro to Clinical Trials. | Int J Mol Sci
+- new | 2024 | 38592867 |  | Potential of Plant-Based Extracts to Alleviate Sorbitol-Induced Osmotic Stress in Cabbage Seedlings. | Plants (Basel)
+- new | 2024 | 38675586 |  | Evaluation of Urtica dioica Phytochemicals against Therapeutic Targets of Allergic Rhinitis Using Computational Studies. | Molecules
+- new | 2024 | 39207615 |  | LC-MS/MS phenolic profileand remedial role of Urtica dioica extract against Li(2)CO(3)-induced toxicity. | Environ Sci Pollut Res Int
+- new | 2024 | 39124271 |  | Ethnobotany around the Virovitica Area in NW Slavonia (Continental Croatia)-Record of Rare Edible Use of Fungus Sarccoscypha coccinea. | Plants (Basel)
+- new | 2024 | 38794144 | Review | Potential Anti-Tumorigenic Properties of Diverse Medicinal Plants against the Majority of Common Types of Cancer. | Pharmaceuticals (Basel)
+- new | 2024 | 38017656 |  | Protective effects of Urtica dioica on the cerebral cortex damage induced by Potassium bromate in adult male albino rats. | Ultrastruct Pathol
+- new | 2023 | 37151166 | Review | Natural Compounds Used for Treating Hair Loss. | Curr Pharm Des
+- new | 2023 | 37599855 |  | Phytoconstituents from Urtica dioica (stinging nettle) of Sikkim Himalaya and their molecular docking interactions revealed their nutraceutical potential as α-amylase and α-glucosi | J Food Sci Technol
+- new | 2023 | 36479862 | Review | A comprehensive review on medicinal plants possessing antioxidant potential. | Clin Exp Pharmacol Physiol
+- new | 2023 | 37806999 |  | Identification of novel inhibitors from Urtica spp against TNBC targeting JAK2 receptor for breast cancer therapy. | Med Oncol
+- new | 2023 | 36923735 |  | Investigating the Effects of Hydro-alcoholic Urtica Dioica Extract and Retinoic Acid on Follicular Development: An Animal Study. | Med J Islam Repub Iran
+- new | 2023 | 37476879 |  | Drug interaction potential of Ankaferd blood stopper® in human hepatocarcinoma cells. | Turk J Med Sci
+- new | 2023 | 37305057 | Research Support, Non-U.S. Gov't | Synergistic effect of endurance training and nettle leaf extract on the IDO1-KYN-AHR pathway homeostasis and inhibiting of liver toxicity in rats with STZ-induced diabetes. | Front Endocrinol (Lausanne)
+- new | 2023 | 37924457 |  | Urtica dioica Extract Leads to Cyst Reduction, Enhanced Cell-Mediated Immune Response, and Antioxidant Activity in Experimental Toxoplasmosis. | Acta Parasitol
+- new | 2023 | 37176022 |  | Efficacy of a Multicomponent Nutraceutical Formulation for the Prevention and Treatment of Urinary Tract Stones. | Int J Mol Sci
+- new | 2023 | 37389058 |  | The modulator role of Urtica dioica on deleterious effects of retinoic acid high doses on histological parameters and fertilization of rats. | Heliyon
+- new | 2023 | 37110160 |  | An Experimental and Computational Analysis of Plant Compounds from Whole Urtica dioica L. Plant's Essential Oil for Antioxidant and Antibacterial Activities. | Metabolites
+- new | 2023 | 37523956 | Research Support, Non-U.S. Gov't | Floristic survey, trace element transfers between soil and vegetation and human health risk at an urban industrial wasteland. | J Hazard Mater
+- new | 2022 | 35673511 | Review | Anti-diabetic potential of Urtica Dioica: current knowledge and future direction. | J Diabetes Metab Disord
+- new | 2022 | 35603549 |  | Grasping the nettle of danger: a commentary on how people perceive their health risks, impacting on their health behaviours. | Australas Psychiatry
+- new | 2022 | 35509487 | Review | An overview of benign prostatic hyperplasia and its appreciation in Greco-Arab (Unani) system of medicine. | Asian J Urol
+- new | 2022 | 33560145 | Research Support, Non-U.S. Gov't | The Protective Role of Urtica dioica Seed Extract Against Azoxymethane-Induced Colon Carcinogenesis in Rats. | Nutr Cancer
+- new | 2022 | 36551347 |  | Synthesis of Green Engineered Silver Nanoparticles through Urtica dioica: An Inhibition of Microbes and Alleviation of Cellular and Organismal Toxicity in Drosophila melanogaster. | Antibiotics (Basel)
+- new | 2022 | 35238778 |  | Changes in Gastric Mucosal Glycosylation Before and After Helicobacter pylori Eradication Using Lectin Microarray Analysis. | Turk J Gastroenterol
+- new | 2022 | 31736373 |  | Differential effect of herbal tea extracts on free fatty acids-, ethanol- and acetaminophen-induced hepatotoxicity in FL83B hepatocytes. | Drug Chem Toxicol
+- HELD REF-5167 | 2022 | 36636365 | Case Reports | Drug-Induced Liver Injury from Herbal Liver Detoxification Tea. | Case Rep Gastroenterol
+- new | 2021 | 34876549 | Case Reports | Stinging Nettle (Urtica dioica): An Unusual Case of Galactorrhea. | Am J Case Rep
+- new | 2021 | 33747468 |  | Efficacy of stinging nettle extract in combination with ε-polylysine on the quality, safety, and shelf life of rainbow trout fillets. | Food Sci Nutr
+- new | 2021 | 34072709 |  | Potential Toxicity of Medicinal Plants Inventoried in Northeastern Morocco: An Ethnobotanical Approach. | Plants (Basel)
+- new | 2021 | 35851234 |  | In Vitro Antimicrobial and Cytotoxicity Activities of Some Medicinal Plant Extracts against Oral Microbial Pathogens. | Folia Med (Plovdiv)
+- new | 2021 | 33746387 |  | Scolicidal effects of Cassia fistula and Urtica dioica extracts on protoscoleces of hydatid cysts. | J Parasit Dis
+- new | 2021 | 34228958 | Review | Exploration of plant products and phytochemicals against aflatoxin toxicity in broiler chicken production: Present status. | Toxicon
+- new | 2021 | 34435563 |  | Protective effect of Urtica dioica in induced neurobehavioral changes, nephrotoxicity and hepatotoxicity after chronic exposure to potassium bromate in rats. | Environ Pollut
+- new | 2021 | 35399803 |  | In Vivo Pharmacological Testing of Herbal Drugs for Anti-Allergic and Anti-Asthmatic Properties. | J Pharm Bioallied Sci
+- new | 2021 | 34371645 |  | Evaluation of the Antidiabetic Potential of Extracts of Urtica dioica, Apium graveolens, and Zingiber officinale in Mice, Zebrafish, and Pancreatic β-Cell. | Plants (Basel)
+- new | 2020 | 32150783 |  | Immunochemical approaches for detection of aflatoxin B1 in herbal medicines. | Phytochem Anal
+- new | 2020 | 32664385 | Review | Advances in Understanding the Initial Steps of Pruritoceptive Itch: How the Itch Hits the Switch. | Int J Mol Sci
+- new | 2020 | 31805564 |  | Allergic Rhinitis to Weed Pollen in Germany: Dominance by Plantain, Rising Prevalence, and Polysensitization Rates over 20 Years. | Int Arch Allergy Immunol
+- new | 2019 | 30246639 | Review | Phytochemical, Anti-diabetic and Cardiovascular Properties of Urtica dioica L. (Urticaceae): A Review. | Mini Rev Med Chem
+- HELD REF-1330 | 2019 | 31362429 | Review | Therapeutic Perspectives of Molecules from Urtica dioica Extracts for Cancer Treatment. | Molecules
+- new | 2019 | 31930821 |  | Effects of Nettle on Locomotor Activity and Anxiety Behavior in Male Wistar Rats After Pesticide Intoxication. | Pak J Biol Sci
+- new | 2019 | 31304911 |  | Effect of Camellia sinensis, Hypericum perforatum and Urtica dioica on kidney and liver injury induced by carbon tetrachloride in rats. | Cell Mol Biol (Noisy-le-grand)
+- new | 2019 | 31162035 | Letter | Allopurinol, furosemide and a phytotherapeutic agent (Bazoton uno) reverse P-glycoprotein-mediated doxorubicin resistance in human uterine sarcoma MES-SA/Dx5 cells: a novel therape | J Biol Regul Homeost Agents
+- new | 2018 | 29336271 | Review | Anti-Inflammatory Drugs and Herbs with Special Emphasis on Herbal Medicines for Countering Inflammatory Diseases and Disorders - A Review. | Recent Pat Inflamm Allergy Drug Discov
+- new | 2018 | 29852891 | Video-Audio Media | Biogenic Synthesis and Characterization of Silver Nanoparticles Using Some Medical Plants and Evaluation of Their Antibacterial and Toxicity Potential. | J AOAC Int
+- new | 2017 | 28976884 |  | Accumulation of heavy metals from soil in medicinal plants. | Arh Hig Rada Toksikol
+- new | 2017 | 29063683 | Case Reports | Skin contact with a stinging tree requiring intensive care unit admission. | Contact Dermatitis
+- new | 2017 | 28628833 |  | Urtica dioica extract suppresses miR-21 and metastasis-related genes in breast cancer. | Biomed Pharmacother
+- new | 2017 | 29844787 |  | Effects of Stinging Nettle (Urtica Dioica L.,) on Antioxidant Enzyme Activities in Rat Model of Mammary Gland Cancer. | Iran J Pharm Res
+- new | 2017 | 29149858 |  | Famine food of vegetal origin consumed in the Netherlands during World War II. | J Ethnobiol Ethnomed
+- new | 2017 | 28784509 | Comparative Study/Research Support, Non-U.S. Gov't | Urtica spp.: Phenolic composition, safety, antioxidant and anti-inflammatory activities. | Food Res Int
+- new | 2017 | 28975089 | Review | Traditional uses of medicinal plants to prevent and treat diabetes; an updated review of ethnobotanical studies in Iran. | J Nephropathol
+- HELD REF-5611 | 2017 | 28960556 |  | Incidence of Pyrrolizidine Alkaloids in Herbal Medicines from German Retail Markets: Risk Assessments and Implications to Consumers. | Phytother Res
+- new | 2017 | 29043109 |  | Multigene phylogeny of the scyphozoan jellyfish family Pelagiidae reveals that the common U.S. Atlantic sea nettle comprises two distinct species (Chrysaora quinquecirrha and C. ch | PeerJ
+- new | 2016 | 27511359 |  | Intraarticular Ankaferd blood stopper application increases cartilagedegeneration: an experimental study. | Turk J Med Sci
+- new | 2016 | 27788883 | Case Reports | Urtica dioica pollen allergy: Clinical, biological, and allergomics analysis. | Ann Allergy Asthma Immunol
+- new | 2016 | 27501501 |  | The Urtica dioica extract enhances sensitivity of paclitaxel drug to MDA-MB-468 breast cancer cells. | Biomed Pharmacother
+- new | 2016 | 26680326 | Research Support, Non-U.S. Gov't/Validation Study | Study on pharmacokinetics of 3,4-divanillyltetrahydrofuran in rats by ultra-fast liquid chromatography/tandem mass spectrometry. | J Chromatogr B Analyt Technol Biomed Lif
+- new | 2016 | 26853058 | Comparative Study | Evaluation of genotoxic variations in plant model systems in a case of metal stressors. | J Environ Sci Health B
+- new | 2016 | 26352752 |  | Vineyard Colonization by Hyalesthes obsoletus (Hemiptera: Cixiidae) Induced by Stinging Nettle Cut Along Surrounding Ditches. | J Econ Entomol
+- new | 2015 | 26055130 |  | Detection of pyrrolizidine alkaloids in German licensed herbal medicinal teas. | Phytomedicine
+- new | 2015 | 27047060 |  | Can Urtica dioica supplementation attenuate mercury intoxication in Wistar rats? | Vet World
+- new | 2015 | 26463415 |  | Feeding Behaviour on Host Plants May Influence Potential Exposure to Bt Maize Pollen of Aglais Urticae Larvae (Lepidoptera, Nymphalidae). | Insects
+- new | 2015 | 28962451 |  | Hepatoprotective potential of antioxidant potent fraction from Urtica dioica Linn. (whole plant) in CCl(4) challenged rats. | Toxicol Rep
+- new | 2015 | 25473940 | Research Support, Non-U.S. Gov't | Antimutagenic and antioxidant activity of a protein fraction from aerial parts of Urtica dioica. | Pharm Biol
+- new | 2014 | 25165780 | Review | Phytotherapy of benign prostatic hyperplasia. A minireview. | Phytother Res
+- new | 2014 | 25071848 |  | Protective effect of Urtica dioica L against nicotine-induced damage on sperm parameters, testosterone and testis tissue in mice. | Iran J Reprod Med
+- new | 2014 | 25376340 |  | Internet claims on dietary and herbal supplements in advanced nephropathy: truth or myth. | Am J Nephrol
+- new | 2013 | 22700248 | Research Support, Non-U.S. Gov't/Review | Scientific basis of botanical medicine as alternative remedies for rheumatoid arthritis. | Clin Rev Allergy Immunol
+- new | 2013 | 22585933 |  | Protective effect of Urtica dioica on liver damage induced by biliary obstruction in rats. | Toxicol Ind Health
+- new | 2013 | 23862140 |  | Influence of heavy metal stress on antioxidant status and DNA damage in Urtica dioica. | Biomed Res Int
+- new | 2013 | 24324897 |  | Complementary therapies in allergic rhinitis. | ISRN Allergy
+- new | 2013 | 22984944 | Case Reports/Letter | A case of canine poisoning with New Zealand Tree Nettle (Ongaonga, Urtica ferox). | N Z Vet J
+- new | 2013 | 23390904 |  | [In Vitro Effect of Ankaferd Blood Stopper®, a Plant Extract Against Mycobacterium tuberculosis Isolates]. | Mikrobiyol Bul [tur]
+- new | 2012 | 37011125 | Review | Stinging Nettle. | 
+- HELD REF-1334 | 2012 | 22512478 | Review | A review of animal and human studies for management of benign prostatic hyperplasia with natural products: perspective of new pharmacological agents. | Inflamm Allergy Drug Targets
+- new | 2012 | 23009884 | Research Support, Non-U.S. Gov't | Safety evaluation of some wild plants in the New Nordic Diet. | Food Chem Toxicol
+- new | 2012 | 22310841 |  | Chemical composition and in vitro cytotoxic, genotoxic effects of essential oil from Urtica dioica L. | Bull Environ Contam Toxicol
+- new | 2012 | 22353002 | Review | Safety and efficacy of Setarud (IMOD TM ) among people living with HIV/AIDS: a review. | Recent Pat Antiinfect Drug Discov
+- new | 2012 | 21939360 |  | Ameliorative influence of Urtica dioica L against cisplatin-induced toxicity in mice bearing Ehrlich ascites carcinoma. | Drug Chem Toxicol
+- new | 2011 | 21396858 |  | Mechanism of action of stinging nettles. | Wilderness Environ Med
+- new | 2011 | 20677211 | Case Reports/Letter | Upper gastrointestinal bleeding in a patient with defective hemostasis successfully treated with ankaferd blood stopper. | Phytother Res
+- new | 2011 | 20953796 | Case Reports | Urticaria due to Urtica dioica in a neonate. | Eur J Pediatr
+- new | 2010 | 21122482 | Research Support, Non-U.S. Gov't | Effect of Bt-176 maize pollen on first instar larvae of the Peacock butterfly (Inachis io) (Lepidoptera; Nymphalidae). | Environ Biosafety Res
+- new | 2009 | 19140159 | Research Support, Non-U.S. Gov't | Nettle extract (Urtica dioica) affects key receptors and enzymes associated with allergic rhinitis. | Phytother Res
+- new | 2009 | 19441062 | Research Support, Non-U.S. Gov't | Drug interaction potential of the seed extract of Urtica urens L. (dwarf nettle). | Phytother Res
+- new | 2009 | 19071007 |  | The beneficial effects of nettle supplementation and exercise on brain lesion and memory in rat. | J Nutr Biochem
+- new | 2009 | 19762499 | Comment | Out of this nettle, danger, we must pluck this flower, safety. | Blood
+- new | 2008 | 18598778 | Research Support, Non-U.S. Gov't | Safety concerns for the potential use of cyanovirin-N as a microbicidal anti-HIV agent. | Int J Biochem Cell Biol
+- new | 2008 | 22062281 |  | Effects of Urtica dioica and Hibiscus sabdariffa on the quality and safety of sucuk (Turkish dry-fermented sausage). | Meat Sci
+- new | 2008 | 18955212 |  | Maintaining a physiological blood glucose level with 'glucolevel', a combination of four anti-diabetes plants used in the traditional arab herbal medicine. | Evid Based Complement Alternat Med
+- new | 2008 | 18098063 | Research Support, Non-U.S. Gov't | In vivo effects of Urtica urens (dwarf nettle) on the expression of CYP1A in control and 3-methylcholanthrene-exposed rats. | Xenobiotica
+- new | 2008 | 18296676 | Case Reports/Comment/Letter | Nettle reaction in a horse. | Vet Rec
+- new | 2008 | 18751737 |  | Trends in prevalence of allergic rhinitis and correlation with pollen counts in Switzerland. | Int J Biometeorol
+- new | 2008 | 18075897 | Research Support, Non-U.S. Gov't | Biological screening of some Turkish medicinal plant extracts for antimicrobial and toxicity activities. | Nat Prod Res
+- new | 2007 | 19088624 | Editorial | Out of this nettle, danger, we pluck this flower, safety: healthcare vs. aviation and other high-hazard industries. | Simul Healthc
+- new | 2007 | 18264183 | Case Reports | Gynaecomastia in a man and hyperoestrogenism in a woman due to ingestion of nettle (Urtica dioica). | N Z Med J
+- new | 2007 | 17622976 |  | Elevation protective role of Camellia sinensis and Urtica dioica infusion against trichloroacetic acid-exposed in rats. | Phytother Res
+- new | 2006 | 17042140 | Research Support, Non-U.S. Gov't | Allergenic proteins in Urtica dioica, a member of the Urticaceae allergenic family. | Ann Allergy Asthma Immunol
+- new | 2005 | 16018386 |  | [The frequency of pollen allergy at the population of Sarajevo region during the 2002 year]. | Med Arh [bos]
+- new | 2004 | 15130574 | Case Reports | Misuse of a herb: stinging nettle (Urtica urens) induced severe tongue oedema. | Complement Ther Med
+- new | 2004 | 15330011 | Research Support, U.S. Gov't, P.H.S./Review | Complementary and alternative interventions in asthma, allergy, and immunology. | Ann Allergy Asthma Immunol
+- new | 2003 | 14744424 | Review | Stinging nettle dermatitis. | Am J Contact Dermat
+- new | 2003 | 13680830 |  | The role of Urtica dioica and Nigella sativa in the prevention of carbon tetrachloride-induced hepatotoxicity in rats. | Phytother Res
+- new | 2003 | 12834006 | Research Support, Non-U.S. Gov't | Modulatory effect of Urtica dioica L. (Urticaceae) leaf extract on biotransformation enzyme systems, antioxidant enzymes, lactate dehydrogenase and lipid peroxidation in mice. | Phytomedicine
+- HELD REF-1507 | 2002 | 12196065 | Review | Herbs for benign prostatic hyperplasia. | Ann Pharmacother
+- new | 2001 | 11748888 |  | Response of herb processing workers to work-related airborne allergens. | Ann Agric Environ Med
+- new | 2001 | 11525492 |  | The influence of suspended particles on the acute toxicity of 2-chloro-4-nitro-aniline, cadmium, and pentachlorophenol on the valve movement response of the zebra mussel (Dreissena | Arch Environ Contam Toxicol
+- new | 2000 | 11056414 | Review | Natural treatment of perennial allergic rhinitis. | Altern Med Rev
+- new | 1999 | 10068345 | Research Support, Non-U.S. Gov't | Saw palmetto extracts potently and noncompetitively inhibit human alpha1-adrenoceptors in vitro. | Prostate
+- new | 1998 | 9620575 | Comparative Study/Research Support, U.S. Gov't, Non-P.H.S./Research Support, U.S. Gov't, P.H.S. | Toxicity of sea nettle toxin to human hepatocytes and the protective effects of phosphorylating and alkylating agents. | Toxicon
+- new | 1996 | 8843578 |  | Toxicity of sea nettle (Chrysaora quinquecirrha) fishing tentacle nematocyst venom in cultured rat hepatocytes. | Toxicon
+- new | 1996 | 8875742 |  | An investigation of some Turkish herbal medicines in Salmonella typhimurium and in the COMET assay in human lymphocytes. | Teratog Carcinog Mutagen
+- new | 1994 | 8128560 | Case Reports | An unusual manifestation of nettle rash in three horses. | Vet Rec
+- new | 1994 | 8206441 |  | Genotoxicity testing of different types of beverages in the Drosophila wing Somatic Mutation And Recombination Test. | Food Chem Toxicol
+- new | 1993 | 8367088 | Case Reports/Letter | Tree nettle (Urtica ferox) poisoning. | N Z Med J
+- new | 1992 | 1451501 | Case Reports | Immediate and delayed hypersensitivity to the nettle plant. | Contact Dermatitis
+- new | 1991 | 1675499 | Case Reports/Research Support, U.S. Gov't, P.H.S. | Human immunosuppression induced by sea nettle (Chrysaora quinquecirrha) venom. | Toxicon
+- new | 1989 | 2610650 | Case Reports | Grasping the nettle: forensic child psychiatry. | Aust N Z J Psychiatry
+- new | 1985 | 2410372 | Research Support, Non-U.S. Gov't | Allergenic cross-reactivity among pollens of Urticaceae. | Int Arch Allergy Appl Immunol
+- new | 1983 | 6613109 |  | Allergic skin test reactivity to marijuana in the Southwest. | West J Med
+- new | 1980 | 7429413 | Case Reports | [Atropine poisoning from "health tea"]. | Fortschr Med [ger]
+- new | 1974 | 4156124 |  | [Amino acid composition of human milk at different periods of lactation and effect on it of hedge nettle extract administered in the early puerperal]. | Zdravookhr Kirg [rus]
+
+### PubMed OBS - 13 hits, 2 not already listed above, 2 new
+- new | 2026 | 42796956 |  | Functional Reformulation of Shortbread Cookies with Urtica dioica L. Powder and Erythritol: Effects on Sensory Quality, Glycaemic Index and Glycaemic Load. | Nutrients
+- new | 2018 | 29974432 |  | [Terms for the feeling of itching in the Bavarian dialect]. | MMW Fortschr Med [ger]
+
+### PubMed REV - 98 hits, 14 not already listed above, 10 new
+- new | 2025 | 39861633 | Review | Stinging Nettle (Urtica dioica) Roots: The Power Underground-A Review. | Plants (Basel)
+- HELD REF-1328 | 2024 | 38542403 | Review | Chemical Constituents of Stinging Nettle (Urtica dioica L.): A Comprehensive Review on Phenolic and Polyphenolic Compounds and Their Bioactivity. | Int J Mol Sci
+- new | 2023 | 36864904 | Review | Nettle (Urtica dioica) Additive as a Growth Promoter and Immune Stimulator in Fish. | Aquac Nutr
+- new | 2023 | 37268791 | Review | [Complementary methods in the treatment of complex regional pain syndrome]. | Schmerz [ger]
+- new | 2022 | 36014458 | Review | Stinging Nettle (Urtica dioica L.): Nutritional Composition, Bioactive Compounds, and Food Functional Properties. | Molecules
+- HELD REF-1335 | 2022 | 35800714 | Review | Nutritional and pharmacological importance of stinging nettle (Urtica dioica L.): A review. | Heliyon
+- new | 2022 | 35911652 | Review | A review of the effects of Urtica dioica (nettle) in metabolic syndrome. | Iran J Basic Med Sci
+- new | 2022 | 36365189 | Review | Evidence-Based Anti-Diabetic Properties of Plant from the Occitan Valleys of the Piedmont Alps. | Pharmaceutics
+- new | 2021 | 34885733 | Review | Treatment of Benign Prostatic Hyperplasia by Natural Drugs. | Molecules
+- new | 2021 | 34924893 | Review | An Exploratory Review of Potential Adjunct Therapies for the Treatment of Coronavirus Infections. | J Chiropr Med
+- HELD REF-1336 | 2020 | 31163183 | Research Support, Non-U.S. Gov't/Review | Screening of pharmacological uses of Urtica dioica and others benefits. | Prog Biophys Mol Biol
+- new | 2018 | 29632497 | Review | Urtica dioica (Stinging Nettle): A Neglected Plant With Emerging Growth Promoter/Immunostimulant Properties for Farmed Fish. | Front Physiol
+- HELD REF-2820 | 2016 | 26944238 | Review | Wild food plants used in traditional vegetable mixtures in Italy. | J Ethnopharmacol
+- new | 2006 | 30000836 | Review | Stinging Nettle. | 
+
+### ClinicalTrials.gov - 17 registered studies
+- NCT05880602 | COMPLETED | results=False | NA | Nettle and Cranberry Capsules for Prevention of Urinary Tract Infection | conds: Urinary Tract Infection | intr: Nettle and Cranberry complex capsules, Placebo(starch)
+- NCT07951541 | COMPLETED | results=False |  | Pilot Study on the Effects of Snap Supplements Prostate Health Formula on Urinary Symptoms in Men Over 50 | conds: Benign Prostatic Hyperplasia (BPH), Lower Urinary Tract Symptoms (LUTS), Urinary Frequency, Nocturia | intr: Prostate Health Supplement
+- NCT01890070 | UNKNOWN | results=False | NA | Study of the Nutraceutical Properties and Health Benefits of Traditional Components of the Mediterranean Diet | conds: Obesity | intr: Hazelnuts, Chocolate, Red wine, Olive Oil | pubs: ['41470854:DERIVED (new)', '39339676:DERIVED (new)', '36672947:DERIVED (new)', '36203988:DERIVED (new)', '31593559:DERIVED (new)', '30419927:DERIVED (new)', '29147070:DERIVED (new)', '28855976:DERIVED (new)', '28601084:DERIVED (new)', '28537652:DERIVED (new)', '28429343:DERIVED (new)', '27709360:DERIVED (new)', '26347355:DERIVED (new)', '25432492:DERIVED (new)', '24876915:DERIVED (new)']
+- NCT00822575 | COMPLETED | results=False | NA | Study of a Device to Relieve Mosquito Bite Itching. | conds: Mosquito Bites | intr: ZapperClick
+- NCT04474951 | UNKNOWN | results=False | NA | Food Supplements Based on Nettle and Peppermint to Control Signs and Symptoms Induced by Cancer Therapies | conds: Breast Cancer, Gynecologic Cancer | intr: Stinging Nettle, Stinging Nettle, Peppermint
+- NCT07096037 | NOT_YET_RECRUITING | results=False | NA | Safety and Efficacy of Urtica Dioica Cataplasm in the Management of Osgood-Schlatter Disease in Young Athletes | conds: Osgood-Schlatter Disease | intr: Urtica dioica cataplasm, Placebo, Vitamin D, Resting conditions
+- NCT06403306 | COMPLETED | results=False | NA | Evaluation of Pulpotomy Success of Different Methods | conds: Pulpal Bleeding; Staining, Primary Teeth, Pulpotomy | intr: Ferric Sulfate (Viskostat; Ultradent, Utah, USA), Ankaferd Blood Stopper (Ankaferd Blood Stopper, An
+- NCT06174441 | COMPLETED | results=False | NA | The Effect of 24-week Dietary Intake of Food Supplements on Hair | conds: Hair Thinning, Hair Loss | intr: Investigational product 1 (CPMSM), Investigational product 2 (HC+), Placebo
+- NCT04054284 | COMPLETED | results=False | NA | Safety and Efficacy of Herbal Tea in Type 2 Diabetics | conds: Type 2 Diabetes, Herbal Medicine Adverse Reaction | intr: Antidiabetic Herbal Tea, Herbal Tea
+- NCT05700513 | UNKNOWN | results=False | PHASE1,PHASE2 | Dog-rose, Cranberry Leaves, Cranberry Berries, Alfalfa, Fenugreek, Lemon Beebrush, Urtica and Sumac in Diabetes Mellitus | conds: Type 2 Diabetes | intr: Capsules containing the combination products, Placebo capsules
+- NCT06875687 | COMPLETED | results=False | NA | Prostaglandin Analog Eyelash Serum and Ocular Surface Health: A Prospective Study | conds: Dry Eye | intr: Prostaglandin Analog-Based Eyelash Serum
+- NCT02909686 | COMPLETED | results=True | NA | Effects of Botanical Microglia Modulators in Gulf War Illness | conds: Gulf War Illness | intr: Boswellia Serrata, Curcumin, Epimedium, Fisetin | pubs: ['33915962:DERIVED (new)', '33802381:DERIVED (new)', '33802272:DERIVED (new)']
+- NCT05377242 | COMPLETED | results=False | NA | Curcumin, Resveratrol, and Stinging Nettle as Treatments for GWI | conds: Gulf War Illness | intr: Curcumin, Resveratrol, Stinging Nettle
+- NCT00422357 | COMPLETED | results=False | PHASE1 | Effect of Urtica Dioica on Glycemic Control in Patients With Type 2 Diabetes Mellitus | conds: Type 2 Diabetes Mellitus | intr: Urtica Dioica (Tea bag)
+- NCT02892682 | TERMINATED | results=False | NA | The Role of the Coagulation Pathways in Recurrent Angioedema | conds: Chronic Spotaneous Urticaria, Idiopathic Non Histaminergic Angioderma, Hereditary Angioedema With C1 Inhibitor Deficiency | intr: BLOOD TEST
+- NCT06504472 | COMPLETED | results=False | NA | A Randomized Triple-Blind Placebo-Controlled Study to Evaluate the Effects of a Supplement on Lower Urinary Tract Symptoms in Men. | conds: Lower Urinary Tract Symptoms, Benign Prostatic Hyperplasia, Erectile Dysfunction | intr: ProstaThrive™ Supplement, Placebo
+- NCT07214454 | NOT_YET_RECRUITING | results=False | NA | TCDS for the Treatment of Chronic Migraine | conds: Chronic Migraine Headache, Transcranial Direct Current Stimulation | intr: Transcranial direct current stimulation (Nettle device) 2mA stimulation for 20 minutes per day
+
+### OpenAlex no-PMID trial-worded - 2635 hits, 45 without PMID, 45 new
+- new | None | 10.22127/rjp.2026.580832.3194 | review | Effects of Urtica dioica (Nettle) on Glycemic and Lipid Parameters: A Systematic Review and Meta-Analysis of Clinical Trials | Research journal of pharmacognosy
+- new | 2026 | 10.21203/rs.3.rs-8849646/v1 | preprint | Evaluation of safety and efficacy of Urtica dioica cataplasm in the Management of Osgood-Schlatter Disease in Young Athletes: A study protocol for randomized, double-blind, placebo | Research Square
+- new | 2026 | 10.59324/jcpmr.2026.2(4).15 | review | Herbal Remedies for Vaginal Infections: A Systematic Review of Randomized Controlled Trials Evaluating Efficacy, Safety, and Comparative Effectiveness against Conventional Therapie | Journal of Clinical Practice and Medical
+- new | 2026 | 10.22038/ijogi.2026.91182.6551 | article | The Efficacy of Nettle Oral Capsules on Sexual Desire and Satisfaction in Menopausal Women: A Triple-Blind Randomized Clinical Trial | مجله زنان، مامایی و  نازایی ایران
+- new | 2026 | 10.51699/ajbp.v3i7.2469 | article | Antifungal Activity of Urtica dioica Extracts Against Clinical Dermatophyte Isolates from Male Patients | American Journal of Biomedicine and Phar
+- new | 2025 | 10.1007/s12247-025-10073-w | article | Evaluating the Impact of Adding Herbal Medicine into Standard Treatment for Patients with Primary Hypertension in Comparison to a Placebo: A Triple-Blinded Randomized Controlled Tr | Journal of Pharmaceutical Innovation
+- new | 2025 | 10.61882/jgbfnm.22.2.44 | article | Comparing the effects of nettle extract with combined oral contraceptives on improving clinical and paraclinical symptoms of polycystic Ovary Syndrome: A triple-blind randomized co | Journal of Research Development in Nursi
+- new | 2025 | 10.1016/j.hermed.2025.100996 | article | Urtica dioica for benign prostatic hyperplasia | Journal of Herbal Medicine
+- new | 2024 | 10.1016/j.hermed.2024.100964 | article | Comparing Urtica dioica to placebo on vaginal cytology and pH in postmenopausal women: A randomized, controlled trial | Journal of Herbal Medicine
+- new | 2024 | 10.61186/jmp.23.91.75 | article | The effect of a standardized polyherbal formulation for endometriosis-associated pain: A randomized double-blind placebo-controlled clinical trial | Armaghan.
+- new | 2024 | 10.51470/bca.2024.24.1.669 | article | ARTHRITIS ALLEVIATION WITH URTICA DIOICA: UNVEILING THE LATEST FINDINGS FROM PRECLINICAL AND CLINICAL TRIALS | Biochemical and Cellular Archives/Bioche
+- new | 2024 | 10.3892/ijfn.2024.42 | article | Efficacy of Prunus africana, Urtica dioica and Epilobium angustifolium in patients with benign prostatic hyperplasia | International Journal of Functional Nutr
+- new | 2023 | 10.5812/ijp-137563 | article | Urtica dioica (Nettle) in Type 1 Diabetes Mellitus: A Randomized Controlled Trial | Iranian Journal of Pediatrics
+- new | 2023 | 10.34172/ijdrc.2023.e5 | article | The Effects of Urtica dioica (Nettle) and Vaccinium myrtillus (European Blueberry) on Blood Glucose Parameters and Lipid Profile in Patients With Type 2 Diabetes Mellitus: A Double | International Journal of Drug Research i
+- new | 2023 | 10.5812/jcp-138234 | article | Can Nettle Extract Affect Insulin Resistance and Metabolic Parameters in Obese Children? A Paralleled- Randomized Controlled Clinical Trial | Journal of Comprehensive Pediatrics
+- new | 2023 | 10.61186/jmp.22.86.1 | article | Antihyperglycemic efficacy and safety of AKROPOL, a Persian medicine poly-herbal extract mixture, in the treatment of type 2 diabetic patients: a randomized, double-blind and place | Payam Marafat Journal of Social Sciences
+- new | 2023 | 10.1016/j.cdnut.2023.100531 | article | Associations Between Omega-3 Fatty Acid Intakes, Blood Levels, and Quality of Life in a Migraine Population: A Path Analysis of Randomized Trial Data | Current Developments in Nutrition
+- new | 2022 | 10.1016/j.hermed.2022.100556 | article | Therapeutic efficacy of Urtica dioica and evening primrose in patients with rheumatoid arthritis: A randomized double-blind, placebo-controlled clinical trial | Journal of Herbal Medicine
+- new | 2022 | 10.1016/j.hermed.2022.100617 | article | Evaluation of a new herbal formulation (Viabet®) efficacy in patients with type 2 diabetes as an adjuvant to metformin: A randomized, triple-blind, placebo-controlled clinical tria | Journal of Herbal Medicine
+- new | 2022 | 10.22038/ijogi.2022.21057 | article | The effect of Urtica dioica drop on postpartum hemorrhage: A triple-blind randomized clinical trial | مجله زنان، مامایی و  نازایی ایران
+- new | 2022 | 10.1016/j.hermed.2022.100568 | article | The effect of nettle root extract on urinary problems in older men with benign prostatic hyperplasia: A randomized clinical trial | Journal of Herbal Medicine
+- new | 2021 | 10.18502/jnfs.v6i4.7615 | article | The Effect of Urtica Dioica Extract on Blood Lipids Profile in Patients with Type 2 Diabetes: A Randomized Double-blinded Clinical Trial | Journal of Nutrition and Food Security
+- new | 2020 | 10.1016/j.hermed.2020.100356 | article | Effect of Urtica dioica (nettle) on quality of sleep in hemodialysis patients: A randomized clinical trial | Journal of Herbal Medicine
+- new | 2020 | 10.3233/mnm-190367 | article | The effect of Urtica Dioica leaf extract intake on serum TNF-α, stool calprotectin and erythrocyte sedimentation rate in patients with inflammatory bowel disease: A double-blind, p | Mediterranean Journal of Nutrition and M
+- new | 2019 | 10.5812/semj.87301 | article | Rhus coriaria L. (Sumac) in Patients Who Are Overweight or Have Obesity: A Placebo-Controlled Randomized Clinical Trial | Shiraz E-Medical Journal
+- new | 2017 | 10.1016/j.hermed.2017.05.002 | article | Effects of Urtica dioica leaf extract on inflammation, oxidative stress, ESR, blood cell count and quality of life in patients with inflammatory bowel disease | Journal of Herbal Medicine
+- new | 2016 | 10.5812/ircmj.40572 | article | The Effect of Urtica dioica Hydro-Alcoholic Extract on Glycemic Index and AMP-Activated Protein Kinase Levels in Diabetic Patients: A Randomized Single-Blind Clinical Trial | Iranian Red Crescent Medical Journal
+- new | 2016 | 10.1007/s11694-016-9410-4 | article | Stinging nettle (Urtica dioica L.): a reservoir of nutrition and bioactive components with great functional potential | Journal of Food Measurement & Characteri
+- new | 2015 | 10.17795/jjnpp-21517 | article | Preparation of Strong Antidandruff Shampoo Using Medicinal Plant Extracts: A Clinical Trial and Chronic Dandruff Treatment | Jundishapur Journal of Natural Pharmaceu
+- new | 2014 | https://openalex.org/W2251284124 | article | The Effect of Urtica Dioica Extract on Glycemic Control and Insulin Resistance Indices in Patients with Type2 Diabetes: A Randomized, Double-Blind Clinical Trial | Iranian journal of diabetes and obesity
+- new | 2014 | https://openalex.org/W2528947793 | article | Six weeks ingestion of polyphenol-rich Urtica dioica and Sideritis scardica does not influence endothelial function, blood pressure or lipid profile in patients with coronary arter | Український медичний часопис
+- new | 2014 | 10.29079/vol13iss1art270 | article | Antibacterial effect of nettle (Urtica dioica) | Al-Qadisiyah Journal of Veterinary Medic
+- new | 2012 | 10.4999/uhod.10124 | article | A Placebo-Controlled, Randomized, Double-Blinded, Cross-Over Phase-I Clinical Study Indicating the Safety of Topical Ankaferd Hemostat in Healthy Volunteers | International Journal of Hematology and 
+- new | 2012 | 10.34737/8z40y | dissertation | American skullcap (Scutellaria lateriflora L):a study of its effects on mood in healthy volunteers | WestminsterResearch (University of Westm
+- new | 2012 | https://openalex.org/W2120855287 | article | EFFECT OF HYDROALCOHOLIC EXTRACT OF NETTLE (URTICA DIOICA) ON GLYCEMIC INDEX AND INSULIN RESISTANCE INDEX IN TYPE 2 DIABETIC PATIENTS | مجله ی غدد درون‌ریز و متابولیسم ایران، د
+- new | 2012 | 10.3923/ijp.2012.204.208 | article | Effects of the Mixture of Melissa officinalis L., Cinnamomum zeylanicum and Urtica dioica on Hepatic Enzymes Activity in Patients with Nonalcoholic Fatty Liver Disease | International Journal of Pharmacology
+- new | 2012 | https://openalex.org/W3128948046 | article | Effect of Hydroalcholic Nettle (Urtica Dioica)Extract on Some Cardiovascular Risk Factors in Patients With Type 2 Diabetes | The Journal of Men s Studies
+- new | 2011 | 10.3923/jms.2011.138.144 | article | The Effect of Hydroalcholic Nettle (Urtica dioica) Extracts on Some Cardiovascular Risk Factors in Patients With Type 2 Diabetes | Journal of Medical Sciences(Faisalabad)
+- new | 2010 | 10.1177/039156031007700108 | article | Associating Serenoa Repens, Urtica Dioica and Pinus Pinaster. Safety and Efficacy in the Treatment of Lower Urinary Tract Symptoms. Prospective Study on 320 Patients | Urologia Journal
+- new | 2009 | https://openalex.org/W2517255100 | article | Serenoa repens Associated With Urtica dioica (ProstaMEV®) and Curcumin and Quercitin (FlogMEV®) Extracts are Able to Improve the Efficacy of Prulifloxacin in Bacterial Prostatitis  | 
+- new | 2009 | 10.1016/s1569-9056(09)60553-4 | conference-abstract | SERENOA REPENS ASSOCIATED WITH URTICA DIOICA (PROSTAMEV®), CURCUMIN AND QUERCITIN (FLOGMEV®) EXTRACTS ARE ABLE TO IMPROVE EFFICACY OF PRULIFLOXACIN IN BACTERIAL PROSTATITIS PATIENT | European Urology Supplements
+- new | 2008 | 10.1016/j.indcrop.2008.09.005 | article | Fiber yield and quality of fiber nettle (Urtica dioica L.) cultivated in Italy | Industrial Crops and Products
+- new | 2007 | https://openalex.org/W1584702545 | article | Metabolic Effects of Glucose Lowering Substance of Urtica Dioica on Normal and Diabetic Mice, and Patients with Type I Diabetes Mellitus | Journal of Comprehensive Pediatrics
+- new | 2001 | 10.24382/4705 | dissertation | Treatment of musculoskeletal pain with the sting of the stinging nettle: Urtica dioica | PEARL (University of Plymouth)
+- new | 1996 | 10.2307/3546324 | article | Responses of Invertebrate Herbivores to Stinging Trichomes of Urtica dioica and Laportea canadensis | Oikos

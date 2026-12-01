@@ -229,6 +229,22 @@ contraindications:
   - REF-0252
   - REF-0063
   status: verified
+- note: 'Cancer risk in animals: rats fed young coltsfoot flowers for up to 600 days developed liver tumours
+    (haemangioendothelial sarcoma in 8 of 12 at the highest dose and 1 of 10 at a lower dose), attributed
+    to the pyrrolizidine alkaloid senkirkine; coltsfoot root extract supplements formed alkaloid-derived
+    DNA adducts in rat liver (animal studies).'
+  severity: caution
+  reference_ids:
+  - REF-5703
+  - REF-5704
+  status: verified
+- note: 'Product quality: in 20 batches of Chinese coltsfoot flower (Farfarae Flos) pieces, 17-41% was
+    stalk and rhizome material with higher pyrrolizidine alkaloid levels, and at least 80% of samples
+    were judged a safety risk (product analysis).'
+  severity: info
+  reference_ids:
+  - REF-5705
+  status: verified
 references:
 - REF-0910
 - REF-0911
@@ -337,4 +353,12 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   cited (the nearest match is Westendorf''s 1992 chapter ''Pyrrolizidine alkaloids - Tussilago
   farfara'' in Adverse Effects of Herbal Drugs): removed and deleted. The PA constituent now cites the
   coltsfoot review REF-0911 (Chen 2021); the senkirkine/senecionine names and ''regulatory limits''
-  are dropped from it (the cautions cite EMA for the limits).'
+  are dropped from it (the cautions cite EMA for the limits).
+  | 2026-12-01: symptom-source audit research-deepening batch 35 - Searched PubMed (Tussilago
+  farfara / coltsfoot / Farfarae folium or flos tiab: 5 HT - all 1970s marijuana studies that used
+  coltsfoot cigarettes as a placebo, 2 SR, 45 SAFE hits), Europe PMC, ClinicalTrials.gov (2) and
+  OpenAlex. No efficacy trial was found. Added: 1976 rat carcinogenicity study and 2006 DNA-adduct
+  study as a cancer-risk caution; 2022 Farfarae Flos pyrrolizidine/adulteration analysis as an
+  info note. Not added: a 2012 DVT/pulmonary embolism case in a man taking more than ten herbs
+  including kava and blue vervain (cause not separable), tussilagone and Farfarae Flos lab and
+  animal studies, Petasites japonicus (a different plant) carcinogenicity. Settled.'

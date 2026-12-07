@@ -1,0 +1,129 @@
+# Research-deepening campaign: owner review (compiled 2026-12-07)
+
+All 38 batches are done, checked and live:
+- **Plant pages:** all 189 return OK, and all 572 verified cautions appear on them.
+- **Symptom tool:** live scores match the database for all 183 plants with pairs.
+- **Knowledge Finder:** 4,542 citations.
+- **Safety tool:** 131 approved interactions.
+
+This document lists every open decision from the batch reports (`batches/rNN_report.md`), deduplicated and grouped. Decisions already made are left out: all draft interactions from batches 1-15 were approved, and the research-integrity flag was answered "leave as is".
+
+Item IDs (A1, B2, ...) are used when asking.
+
+## A. Draft interactions awaiting sign-off (15; none is live until approved)
+
+| ID | Interaction | Severity | Basis | Batch |
+| --- | --- | --- | --- | --- |
+| A1 | Hibiscus × statins | (draft) | Human crossover: simvastatin AUC fell to 0.65 | 16 |
+| A2 | Hibiscus × anticoagulants | (draft) | Warfarin INR case | 16 |
+| A3 | Devil's claw × anticoagulants | insufficient | Reviews only | 16 |
+| A4 | Flax × anticoagulants-antiplatelets | insufficient | Platelet SR + dabigatran study | 20 |
+| A5 | Noni × anticonvulsants | (draft) | Phenytoin case | 21 |
+| A6 | Bitter melon × chemotherapy agents | (draft) | Pazopanib case | 21 |
+| A7 | Parsley × immunosuppressants | caution | Sirolimus case | 25 |
+| A8 | Psilocybin × serotonergic antidepressants | caution | Trial and case data | 27 |
+| A9 | Japanese knotweed × immunosuppressants | insufficient | Rat methotrexate PK | 27 |
+| A10 | Labrador tea × CYP3A4 substrates | insufficient | Lab data | 28 |
+| A11 | Elder × chemotherapy agents | insufficient | Pazopanib liver case | 30 |
+| A12 | Turkey tail × chemotherapy agents | insufficient ("likely-safe" arguable) | Tegafur PK no change; rat cyclophosphamide AUC +44-50% | 34 |
+| A13 | Fenugreek × anticoagulants-antiplatelets | caution | Warfarin rechallenge case (with boldo) + cirrhosis coagulopathy | 35 |
+| A14 | Fenugreek × chemotherapy agents | insufficient | Ribociclib liver case | 35 |
+| A15 | Cranberry × immunosuppressants | insufficient | Tacrolimus case (low levels) | 36 |
+
+## B. Scoring and evidence policy (each answer settles many items)
+
+- **B1. Should recorded null studies lower computed scores?** Today they are shown but do not reduce the score.
+  - Saw palmetto urinary support stays at 10 and prostate at 9, despite a null 2023 Cochrane review.
+  - The same pattern applies to kava insomnia, blackcurrant soreness and others. (Batch 31)
+- **B2. Conflicting evidence: no pair (current practice) or a "mixed" pair?**
+  - Arnica soreness (4).
+  - Flax hot flushes (20).
+  - Lingzhi blood sugar kept as "mixed 5" (14).
+  - Cacao cholesterol (33).
+  - Red clover blood pressure (35).
+  - Cranberry blood pressure (36).
+  - Fenugreek lactation (35): positive network meta-analysis vs an "uncertain" Cochrane review.
+- **B3. Evidence that conflicts with the plant's own caution (invariant 12d): keep withholding?**
+  - Tea for insomnia, anxiety and liver (6).
+  - Hemp for nausea (7).
+  - Cassia for liver (8).
+  - Coffee for blood pressure (9).
+  - Turmeric for liver (10).
+  - Evening primrose for labour (22).
+  - Anise for breastfeeding (25).
+  - Blackcurrant for infant eczema (28).
+  - Alternatively, review the cautions themselves.
+- **B4. Weight low-certainty or concentrated evidence lower?**
+  - Single network meta-analyses: oregano sinusitis 7 (23).
+  - One-group or one-country clusters:
+    - Sage cholesterol 9 (30).
+    - Lavender fatigue and menopause 9 (19).
+    - Anise, 7 single-trial pairs (25).
+    - Black seed BlaQmax (22).
+    - Hops company studies (17).
+    - Ashwagandha libido 7 (38).
+  - Add-on trials of poor quality: corn silk blood pressure 7 (38).
+  - Self-declared "highly uncertain" meta-analyses: fenugreek menstrual cramps 7 (35).
+- **B5. Compound evidence counted for the whole plant: keep, label only, or exclude?**
+  - L-theanine for tea (6).
+  - Cannabinoid medicines for hemp (7).
+  - Glycyrrhizic acid for licorice (15).
+  - Purified psilocybin (27).
+  - Silymarin for milk thistle (31).
+- **B6. Injected extracts are excluded** (astragalus, andrographolide). An astragalus-polysaccharide infusion trial (REF-3451) is still kept as a no-effect study. Remove it for consistency? (5)
+- **B7. Surrogate-only outcomes (ALT, sperm counts, hormones) do not create pairs.** Applied to ajwain and ginger fatty liver, ashwagandha fertility and chasteberry luteal-phase defect. Confirm.
+
+## C. Severity: "warning" vs "caution"
+
+| ID | Note | Current | Batch |
+| --- | --- | --- | --- |
+| C1 | Chaga kidney (3 oxalate-nephropathy cases) | warning | 18 |
+| C2 | Bay laurel liver (one fatal case) | caution | 19 |
+| C3 | Noni liver (several cases, one transplant) | caution | 21 |
+| C4 | Black seed topical oil (SJS-like reactions) | warning | 22 |
+| C5 | Butterbur liver (transplants), guarana caffeine (VF/AF) | warning | 24 |
+| C6 | Sorrel / comfrey foxglove confusion (fatal) | warning | 29, 32 |
+
+## D. Dangerous Lookalikes entries (need sourced distinguishing features)
+
+- D1. Oleander as a lookalike for bay laurel (19).
+- D2. Foxglove as a lookalike for sorrel (29).
+- D3. Add the fatal foxglove-for-comfrey case to the approved comfrey entry (32).
+
+## E. New vocabulary conditions (schema decisions)
+
+- E1. Thyroid: selfheal in Graves' disease (26).
+- E2. Glaucoma: blackcurrant (28).
+- E3. Bone/osteoporosis, PCOS, OCD: red clover, chasteberry, ashwagandha and valerian evidence exists (35-38).
+
+## F. Individual pairs and records to confirm or change
+
+Grouped by batch; each item is "keep as is?" unless stated.
+
+- F1. Sweet flag headache (nasal-oil RCT, but an internal-use warning on the record): add the pair? (1)
+- F2. Black cohosh: fertility (trial with an Expression of Concern) and depression (conflicts with a meta-analysis) were not added. (1)
+- F3. Horse chestnut: attach REF-5017 (renal bleeding) to the approved anticoagulant interaction? (1)
+- F4. Wormwood depression 5 (vaginal-gel trial) and arnica pain 5 (open-label): keep? (4)
+- F5. Birch wounds rests on a licensed bark-extract medicine. Bacopa memory 10 and cognition 9 are still needs-review. (5)
+- F6. Hemp pain 9 (benefit modest, harms may outweigh). Cassia blood pressure 9 from unnamed-species "cinnamon" trials. (7, 8)
+- F7. Coffee depression and cognitive function 7 rest on observational association. (9)
+- F8. Common hawthorn blood pressure from a genus-level meta-analysis. (10)
+- F9. Echinacea infection 5 -> 9 (ERA-PRIMA pooled products). Cardamom blood pressure 8 (under 1 mmHg). (11)
+- F10. Horsetail hyponatraemia letters and willowherb oenothein species flags need a manual read. (12)
+- F11. Eucalyptus headache and pain 5 (tiny aromatherapy trials). California poppy RCT NCT06795776 awaiting results. (13)
+- F12. Fennel has six unsourced notes, two duplicated. Lingzhi liver withheld. (14)
+- F13. Ginkgo cardiovascular 7 (borderline 2026 meta-analysis vs Cochrane): keep or withhold? Ginkgo libido 8 (postmenopausal only). (15)
+- F14. Ivy: cite the meta-analysis instead of its trials? (16)
+- F15. Hyssop asthma (post-hoc subgroup only, harm signal shown as a caution). (17)
+- F16. Bay laurel stress, anxiety and cholesterol from two pilots in the same 55 people. (19)
+- F17. Chamomile × anticoagulants (approved, one case; two RCTs found little effect): re-grade? (21)
+- F18. Anise COVID-19 trial reports confusing risk ratios; the pair follows the authors' conclusion. (25)
+- F19. Selfheal breast-cancer trial (424 patients, randomisation not shown) excluded. (26)
+- F20. Psilocybin: reword the old "physiologically non-toxic" caution? (27)
+- F21. Rhodiola stress: no pair (no placebo trial). (28)
+- F22. Cacao mood: no pair (single-dose studies). (33)
+- F23. Ajwain indigestion 5 (single borderline RCT). Thyme-oil inhalation RCTs excluded on quality grounds. (34)
+- F24. Red clover mood and libido: no pair. Nettle menopause and libido from single Iranian RCTs. (35)
+- F25. Valerian headache and cognitive function from single RCTs. Valerian withdrawal has no specific source (the case reports have no abstracts). (36)
+- F26. Sweet violet anxiety record (no PMID or DOI; summary only). Vervain anxiety and insomnia still rest on animal data. (37)
+- F27. Ginger cholesterol 8 from meta-analyses that disagree on which lipid falls. Ginger heavy-bleeding pair next to its anticoagulant caution. (38)

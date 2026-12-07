@@ -48,7 +48,7 @@
 
 ## For the owner (queued for the end-of-campaign review)
 
-1. **Ashwagandha low libido scores 7 from three Indian RCTs,** all in healthy volunteers (two other Indian ashwagandha sexual-health trials share an author with one of them).
+1. **Ashwagandha low libido scores 7 from three Indian RCTs,** all in healthy volunteers (the 2025 men's trial shares its senior author with a 2015 women's pilot that was not cited).
 2. **Corn silk blood pressure scores 7 from one meta-analysis** in which corn-silk tea was added to blood-pressure drugs. The meta-analysis's own authors rate the trials as poor quality.
 3. **Ginger cholesterol (8) rests on meta-analyses that disagree on which lipid falls.** Both found lower triglycerides; total cholesterol fell in one and LDL in the other.
 4. **Ginger now has a heavy-bleeding pair alongside its approved anticoagulant caution.** They are not contradictory (one trial found less menstrual blood loss; the caution concerns blood thinners), but you may want to review how they read together.

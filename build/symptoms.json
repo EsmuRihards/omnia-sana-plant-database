@@ -1237,6 +1237,27 @@
      ]
     },
     {
+     "condition": "prostate-support",
+     "label": "Prostate support",
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5710",
+      "REF-3830"
+     ]
+    },
+    {
+     "condition": "memory",
+     "label": "Memory",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5711"
+     ]
+    },
+    {
      "condition": "oral-health",
      "label": "Oral & throat health",
      "evidence": 5,
@@ -16922,11 +16943,32 @@
     {
      "condition": "anxiety",
      "label": "Anxiety",
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-1352",
+      "REF-5728"
+     ]
+    },
+    {
+     "condition": "cognitive-function",
+     "label": "Cognitive function",
      "evidence": 5,
      "status": "verified",
      "inferred": false,
      "references": [
-      "REF-1352"
+      "REF-5727"
+     ]
+    },
+    {
+     "condition": "headache",
+     "label": "Headache",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5726"
      ]
     },
     {

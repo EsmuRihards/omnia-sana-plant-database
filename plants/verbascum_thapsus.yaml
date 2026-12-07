@@ -222,6 +222,12 @@ contraindications:
   - REF-1123
   - REF-0063
   status: verified
+- note: 'Genotoxicity: a methanolic great mullein extract given to mice at up to 500 mg/kg did not damage
+    bone marrow cells in a micronucleus test (animal study).'
+  severity: info
+  reference_ids:
+  - REF-5737
+  status: verified
 references:
 - REF-1123
 - REF-1124
@@ -292,4 +298,12 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   narrative-review) moved to mechanistic where it never names the symptom. Insomnia dropped
   (nothing names sleep). Anthelmintic/relaxant study REF-1125 removed from the expectorant action.
   EU monograph REF-0441 (covers V. thapsus) and Grieve added to cough and respiratory-support. New
-  pair (owner rule): wounds (episiotomy placebo RCT REF-1131).'
+  pair (owner rule): wounds (episiotomy placebo RCT REF-1131).
+  | 2026-12-07: symptom-source audit research-deepening batch 36 - Searched PubMed (Verbascum
+  thapsus / great or common mullein / mullein tiab: 6 HT, 2 SR, 10 SAFE hits), Europe PMC,
+  ClinicalTrials.gov (2) and OpenAlex (re-run by hand). Wounds (5) were not changed. Added: 2011
+  mouse micronucleus study as an info note. Not added: the 2001/2003 naturopathic ear-drop trials
+  for children''s ear pain (Otikon: garlic, mullein, calendula and St John''s wort - combination),
+  a 2021 homoeopathic mullein-oil otitis report, mullein + thyme saline and hyssop + mullein tea
+  (combinations), 1985 and 2017 contact-dermatitis letters (no abstract), feed-additive opinions,
+  Trichomonas lab studies.'

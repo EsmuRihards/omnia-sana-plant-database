@@ -1,0 +1,44 @@
+   vaccinium-macrocarpon HT 373
+   vaccinium-macrocarpon SR 92
+   vaccinium-macrocarpon SAFE 222
+   vaccinium-macrocarpon OBS 47
+   vaccinium-macrocarpon REV 193
+vaccinium-macrocarpon done
+   vaccinium-myrtillus HT 107
+   vaccinium-myrtillus SR 15
+   vaccinium-myrtillus SAFE 114
+   vaccinium-myrtillus OBS 8
+   vaccinium-myrtillus REV 106
+  !! request failed: https://api.openalex.org/works?search=%22Vaccinium+myrtillus%22&per-page=100&filter=title_and_abstract.search%3Arandomiz HTTP Error 429: Too Many Requests
+vaccinium-myrtillus done
+   valeriana-officinalis HT 191
+   valeriana-officinalis SR 57
+   valeriana-officinalis SAFE 247
+   valeriana-officinalis OBS 32
+   valeriana-officinalis REV 162
+valeriana-officinalis done
+   verbascum-densiflorum HT 1
+   verbascum-densiflorum SR 1
+   verbascum-densiflorum SAFE 2
+   verbascum-densiflorum OBS 1
+   verbascum-densiflorum REV 2
+  !! request failed: https://api.openalex.org/works?search=%22Verbascum+densiflorum%22&per-page=100&filter=title_and_abstract.search%3Arandom HTTP Error 429: Too Many Requests
+verbascum-densiflorum done
+   verbascum-thapsus HT 6
+   verbascum-thapsus SR 2
+   verbascum-thapsus SAFE 10
+   verbascum-thapsus OBS 2
+   verbascum-thapsus REV 11
+  !! request failed: https://api.openalex.org/works?search=%22Verbascum+thapsus%22&per-page=100&filter=title_and_abstract.search%3Arandomized HTTP Error 429: Too Many Requests
+verbascum-thapsus done
+
+PUBMED-DONE
+vaccinium-macrocarpon done
+vaccinium-myrtillus done
+valeriana-officinalis done
+  !! request failed: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Verbascum+densiflorum%22+AND+%28TITLE%3Arandomized+OR+T The read operation timed out
+verbascum-densiflorum done
+  !! request failed: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Verbascum+thapsus%22+AND+%28TITLE%3Arandomized+OR+TITLE The read operation timed out
+verbascum-thapsus done
+# Research-deepening batch 36 - Europe PMC
+SEARCH-DONE

@@ -1,0 +1,25 @@
+plant	condition	ref	op
+vaccinium_macrocarpon	prostate-support	REF-5710,REF-3830	newpair
+vaccinium_macrocarpon	memory	REF-5711	newpair
+vaccinium_macrocarpon	memory	REF-5712	nulladd
+vaccinium_myrtillus	high-cholesterol	REF-5723	nulladd
+vaccinium_myrtillus	high-cholesterol	REF-5724	nulladd
+vaccinium_myrtillus	high-cholesterol	-	note
+valeriana_officinalis	headache	REF-5726	newpair
+valeriana_officinalis	cognitive-function	REF-5727	newpair
+valeriana_officinalis	anxiety	REF-5728	add
+valeriana_officinalis	anxiety	-	note
+vaccinium_macrocarpon	dciadd	anticoagulants-antiplatelets	REF-5713,REF-5714,REF-5715,REF-5716,REF-5717
+vaccinium_macrocarpon	cinew	Surgery: a 74-year-old woman had severe 	REF-5716
+vaccinium_macrocarpon	cinew	Platelets: a systematic review of publis	REF-5718
+vaccinium_macrocarpon	dcinew	immunosuppressants	REF-5719
+vaccinium_macrocarpon	ciadd	High in oxalates	REF-5717
+vaccinium_macrocarpon	cinew	Pregnancy: a systematic review found no 	REF-5720,REF-5721
+vaccinium_macrocarpon	cinew	Drug metabolism: in 10 volunteers, cranb	REF-5715,REF-5722
+vaccinium_myrtillus	cinew	Allergy: a 12-year-old girl sensitised t	REF-5725
+valeriana_officinalis	cinew	Drug metabolism: in 12 volunteers, 14 ni	REF-5729,REF-5730,REF-5731
+valeriana_officinalis	cinew	Driving: a single 1,600 mg dose did not 	REF-5732,REF-5733
+valeriana_officinalis	cinew	Overdose: a person who took about 20 tim	REF-5734
+valeriana_officinalis	cinew	Toxicity tests: an aqueous valerian root	REF-5735
+valeriana_officinalis	cinew	Pregnancy: in the Swedish Medical Birth 	REF-5736
+verbascum_thapsus	cinew	Genotoxicity: a methanolic great mullein	REF-5737

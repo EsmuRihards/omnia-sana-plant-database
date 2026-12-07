@@ -65691,6 +65691,30 @@
      "status": "verified",
      "evidence": 5,
      "label": "Oral & throat health"
+    },
+    {
+     "condition": "prostate-support",
+     "note": "A cranberry fruit powder (Flowens) lowered urinary symptom scores (IPSS) more than placebo over 6 months in men over 45 with lower urinary tract symptoms, with a larger effect at the higher dose (2016 RCT); dried cranberry powder also improved symptom scores in men with chronic non-bacterial prostatitis compared with no treatment (2010 controlled trial)",
+     "reference_ids": [
+      "REF-5710",
+      "REF-3830"
+     ],
+     "status": "verified",
+     "evidence": 6,
+     "label": "Prostate support"
+    },
+    {
+     "condition": "memory",
+     "note": "In a 2022 RCT in 60 healthy older adults, freeze-dried cranberry (about one small cup of berries a day) for 12 weeks improved visual episodic memory compared with placebo; a 2005 six-week cranberry juice trial in older adults found no effect once multiple testing was accounted for",
+     "reference_ids": [
+      "REF-5711"
+     ],
+     "status": "verified",
+     "null_result_ids": [
+      "REF-5712"
+     ],
+     "evidence": 5,
+     "label": "Memory"
     }
    ],
    "contraindications": [
@@ -65715,7 +65739,42 @@
      "note": "High in oxalates; people with a history of kidney stones should avoid large or prolonged intake. Many cranberry juices are also high in sugar.",
      "severity": "caution",
      "reference_ids": [
-      "REF-0391"
+      "REF-0391",
+      "REF-5717"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Surgery: a 74-year-old woman had severe bleeding at the start of aortic surgery from an aspirin-like effect of cranberry supplements on her platelets; it stopped once she stopped cranberry and the operation went ahead (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5716"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Platelets: a systematic review of published case reports found definite evidence that cranberry juice can cause a low platelet count (thrombocytopenia) in rare cases (review).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5718"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Pregnancy: a systematic review found no direct evidence of harm, and a survey of 400 pregnant women found no adverse events with regular cranberry; in a pilot RCT, pregnant women took cranberry capsules as reliably as placebo capsules. Safety in breastfeeding is unknown (review and pilot RCT).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5720",
+      "REF-5721"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Drug metabolism: in 10 volunteers, cranberry juice three times a day did not change blood levels of warfarin, tizanidine or midazolam (test drugs for CYP2C9, CYP1A2 and CYP3A4), and cranberry juice did not significantly change absorption of the antibiotics amoxicillin or cefaclor (human studies; systematic review).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5715",
+      "REF-5722"
      ],
      "status": "verified"
     }
@@ -65739,7 +65798,12 @@
      "mechanism": "Regularly drinking large amounts of cranberry juice has been linked to raised INR and bleeding in people taking warfarin, and UK drug-safety authorities advise caution; occasional small amounts are unlikely to matter. If you take a blood thinner, keep cranberry intake modest and steady and tell your clinician.",
      "reference_ids": [
       "REF-2492",
-      "REF-2493"
+      "REF-2493",
+      "REF-5713",
+      "REF-5714",
+      "REF-5715",
+      "REF-5716",
+      "REF-5717"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
@@ -65960,14 +66024,16 @@
     },
     {
      "condition": "high-cholesterol",
-     "note": "Reviews describe benefits on blood lipids, but a 2025 meta-analysis found bilberry lowered triglycerides and HbA1c, not cholesterol",
+     "note": "Reviews describe benefits on blood lipids, but a 2025 meta-analysis found bilberry lowered triglycerides and HbA1c, not cholesterol, and two placebo-controlled trials (bilberry extract in type 2 diabetes; purified bilberry anthocyanins in people with high cholesterol) found no change in LDL or other blood lipids",
      "reference_ids": [
       "REF-0409",
       "REF-0594"
      ],
      "status": "verified",
      "null_result_ids": [
-      "REF-3836"
+      "REF-3836",
+      "REF-5723",
+      "REF-5724"
      ],
      "evidence": 2,
      "label": "High cholesterol"
@@ -66019,6 +66085,14 @@
      "severity": "info",
      "reference_ids": [
       "REF-0408"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Allergy: a 12-year-old girl sensitised to pollen and lipid transfer proteins had anaphylaxis after eating blueberries, which the authors identify as Vaccinium myrtillus; skin tests were also positive to cherry, kiwi and pear (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5725"
      ],
      "status": "verified"
     }
@@ -66304,16 +66378,17 @@
     },
     {
      "condition": "anxiety",
-     "note": "Valerian reduced anxiety in haemodialysis patients in a randomized crossover trial; a Cochrane review found too little evidence to judge it for anxiety disorders",
+     "note": "Valerian reduced anxiety in haemodialysis patients in a randomized crossover trial, and taken before wisdom-tooth surgery it kept patients calmer than placebo in a 2014 randomized trial; a Cochrane review found too little evidence to judge it for anxiety disorders",
      "reference_ids": [
-      "REF-1352"
+      "REF-1352",
+      "REF-5728"
      ],
      "status": "verified",
      "null_result_ids": [
       "REF-3843",
       "REF-1356"
      ],
-     "evidence": 5,
+     "evidence": 6,
      "label": "Anxiety"
     },
     {
@@ -66325,6 +66400,26 @@
      "status": "verified",
      "evidence": 5,
      "label": "Low mood / depression"
+    },
+    {
+     "condition": "headache",
+     "note": "In a 2020 double-blind RCT in people with tension-type headache, valerian capsules for a month reduced headache severity, disability and impact on daily life more than placebo",
+     "reference_ids": [
+      "REF-5726"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Headache"
+    },
+    {
+     "condition": "cognitive-function",
+     "note": "In a 2015 RCT in people having heart bypass (CABG) surgery, valerian root extract lowered the odds of early postoperative cognitive dysfunction compared with placebo",
+     "reference_ids": [
+      "REF-5727"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Cognitive function"
     }
    ],
    "contraindications": [
@@ -66346,6 +66441,49 @@
       "REF-0091",
       "REF-0112",
       "REF-0063"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Drug metabolism: in 12 volunteers, 14 nights of valerian (1,000 mg) did not change CYP2D6 activity and only slightly raised peak alprazolam levels (CYP3A4); a 2014 review of clinical studies judged its interaction potential low, although in rats a valerian extract tripled midazolam exposure by blocking CYP3A in the gut (human study, review, animal study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5729",
+      "REF-5730",
+      "REF-5731"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Driving: a single 1,600 mg dose did not impair simulated driving or field sobriety tests, and single doses did not affect cognitive or psychomotor performance in healthy volunteers, unlike triazolam (RCTs). Effects after higher or repeated doses, or with alcohol, are not covered.",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5732",
+      "REF-5733"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Overdose: a person who took about 20 times the usual dose had only mild symptoms, which resolved within 24 hours (case report).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5734"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Toxicity tests: an aqueous valerian root extract showed no genotoxicity, no toxicity in 90-day rat studies and no birth defects in pregnant rats at high doses (animal studies).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5735"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Pregnancy: in the Swedish Medical Birth Register (1995-2004), use of herbal drugs in early pregnancy (most often iron-rich herbs, ginseng and valerian) was not linked to prematurity, birth weight, Apgar score or malformations (registry study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5736"
      ],
      "status": "verified"
     }
@@ -67026,6 +67164,14 @@
       "REF-0254",
       "REF-1123",
       "REF-0063"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Genotoxicity: a methanolic great mullein extract given to mice at up to 500 mg/kg did not damage bone marrow cells in a micronucleus test (animal study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5737"
      ],
      "status": "verified"
     }

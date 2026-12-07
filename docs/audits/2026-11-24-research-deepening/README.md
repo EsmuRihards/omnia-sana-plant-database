@@ -77,3 +77,4 @@ rebased onto `osdb/main` before each push, because another session edits the mai
 | 33 | clove, feverfew, tansy, dandelion, cacao | REF-5670..5678 (9) | 1,523 -> 1,524 | `batches/r33_report.md` |
 | 34 | wild thyme, thyme, linden, ajwain, turkey tail | REF-5679..5691 (13) | 1,524 -> 1,524 | `batches/r34_report.md` |
 | 35 | red clover, white clover, fenugreek, coltsfoot, stinging nettle | REF-5692..5709 (18) | 1,524 -> 1,528 | `batches/r35_report.md` |
+| 36 | American cranberry, bilberry, valerian, dense-flowered mullein, great mullein | REF-5710..5737 (28) | 1,528 -> 1,532 | `batches/r36_report.md` |

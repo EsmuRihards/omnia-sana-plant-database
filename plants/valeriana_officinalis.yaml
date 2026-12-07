@@ -185,10 +185,12 @@ indications:
   - REF-3842
   status: verified
 - condition: anxiety
-  note: Valerian reduced anxiety in haemodialysis patients in a randomized crossover trial; a Cochrane
+  note: Valerian reduced anxiety in haemodialysis patients in a randomized crossover trial, and taken
+    before wisdom-tooth surgery it kept patients calmer than placebo in a 2014 randomized trial; a Cochrane
     review found too little evidence to judge it for anxiety disorders
   reference_ids:
   - REF-1352
+  - REF-5728
   status: verified
   null_result_ids:
   - REF-3843
@@ -197,6 +199,18 @@ indications:
   note: Valerian reduced depression scores in haemodialysis patients in a randomized crossover trial
   reference_ids:
   - REF-1352
+  status: verified
+- condition: headache
+  note: In a 2020 double-blind RCT in people with tension-type headache, valerian capsules for a month
+    reduced headache severity, disability and impact on daily life more than placebo
+  reference_ids:
+  - REF-5726
+  status: verified
+- condition: cognitive-function
+  note: In a 2015 RCT in people having heart bypass (CABG) surgery, valerian root extract lowered the
+    odds of early postoperative cognitive dysfunction compared with placebo
+  reference_ids:
+  - REF-5727
   status: verified
 contraindications:
 - note: Generally well tolerated for short-to-medium term use. May cause vivid dreams, morning grogginess,
@@ -219,6 +233,43 @@ contraindications:
   - REF-0091
   - REF-0112
   - REF-0063
+  status: verified
+- note: 'Drug metabolism: in 12 volunteers, 14 nights of valerian (1,000 mg) did not change CYP2D6 activity
+    and only slightly raised peak alprazolam levels (CYP3A4); a 2014 review of clinical studies judged
+    its interaction potential low, although in rats a valerian extract tripled midazolam exposure by blocking
+    CYP3A in the gut (human study, review, animal study).'
+  severity: info
+  reference_ids:
+  - REF-5729
+  - REF-5730
+  - REF-5731
+  status: verified
+- note: 'Driving: a single 1,600 mg dose did not impair simulated driving or field sobriety tests, and
+    single doses did not affect cognitive or psychomotor performance in healthy volunteers, unlike triazolam
+    (RCTs). Effects after higher or repeated doses, or with alcohol, are not covered.'
+  severity: info
+  reference_ids:
+  - REF-5732
+  - REF-5733
+  status: verified
+- note: 'Overdose: a person who took about 20 times the usual dose had only mild symptoms, which resolved
+    within 24 hours (case report).'
+  severity: info
+  reference_ids:
+  - REF-5734
+  status: verified
+- note: 'Toxicity tests: an aqueous valerian root extract showed no genotoxicity, no toxicity in 90-day
+    rat studies and no birth defects in pregnant rats at high doses (animal studies).'
+  severity: info
+  reference_ids:
+  - REF-5735
+  status: verified
+- note: 'Pregnancy: in the Swedish Medical Birth Register (1995-2004), use of herbal drugs in early pregnancy
+    (most often iron-rich herbs, ginseng and valerian) was not linked to prematurity, birth weight, Apgar
+    score or malformations (registry study).'
+  severity: info
+  reference_ids:
+  - REF-5736
   status: verified
 references:
 - REF-1348
@@ -336,4 +387,20 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   | 2026-11-19 (monograph-source audit): preparations[0] and constituents[0] cited only REF-0025 (sleep meta-analysis). RE-SOURCED: WHO Radix Valerianae vol. 1 (REF-3987, new; constituents, dosage forms, infusion and tincture doses); REF-0025 kept for what it says (preparations and doses varied). Dropped as unsupported: taken shortly before bedtime, the form most used in research, GABA-A-modulating action.
   | 2026-11-20 locatorless-ref audit (scripts/audit_locatorless_refs.py): REF-0024 (valerian
   anxiolytic mouse study, mis-cited on hop) added to the references; REF-0092 (Garges 1998 JAMA case
-  letter on valerian withdrawal) now has PMID/DOI and is tagged clinical (case report).'
+  letter on valerian withdrawal) now has PMID/DOI and is tagged clinical (case report).
+  | 2026-12-07: symptom-source audit research-deepening batch 36 - Searched PubMed (Valeriana
+  officinalis / valerian / Valerianae radix tiab: 191 HT, 57 SR, 247 SAFE hits), Europe PMC,
+  ClinicalTrials.gov (9) and OpenAlex. Insomnia (10, needs-review because of mixed evidence) and
+  menstrual cramps (8) were not padded (e.g. a 2021 CABG sleep RCT, the 2010 insomnia
+  meta-analysis). Added: NEW headache pair (2020 Iranian tension-type headache RCT; no
+  flagged-group authors); NEW cognitive-function pair (2015 Iranian CABG RCT); 2014 dental-surgery
+  placebo RCT to anxiety; info notes on drug metabolism (2004 human CYP study, 2014 interaction
+  review, 2024 rat midazolam study), driving (2016 driving-simulator RCT, 2003 psychomotor RCT),
+  overdose, animal toxicity and the Swedish pregnancy register. Not added: a 2018 haemodialysis
+  cognition crossover (between-group comparison unclear), 2011 OCD RCT (no vocabulary condition),
+  valerian vs gabapentin (RLS) and vs midazolam (dental sedation) - active comparators,
+  fennel-valerian, Euphytose, Neurexan (homeopathic), Sominex and passionflower/hops/lemon-balm
+  combinations, Valeriana edulis and V. wallichii (other species), valerian acupressure, a
+  complete AV block with a seven-ingredient supplement and a liver injury with a multi-product
+  sleep aid (not separable), a 2016 steroid-responsive hepatitis letter and a 2020
+  withdrawal-delirium case (no abstract; the withdrawal caution and REF-0092 remain as before).'

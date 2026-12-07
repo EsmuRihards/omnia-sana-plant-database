@@ -169,6 +169,24 @@ indications:
   reference_ids:
   - REF-3831
   status: verified
+- condition: prostate-support
+  note: A cranberry fruit powder (Flowens) lowered urinary symptom scores (IPSS) more than placebo over
+    6 months in men over 45 with lower urinary tract symptoms, with a larger effect at the higher dose
+    (2016 RCT); dried cranberry powder also improved symptom scores in men with chronic non-bacterial
+    prostatitis compared with no treatment (2010 controlled trial)
+  reference_ids:
+  - REF-5710
+  - REF-3830
+  status: verified
+- condition: memory
+  note: In a 2022 RCT in 60 healthy older adults, freeze-dried cranberry (about one small cup of berries
+    a day) for 12 weeks improved visual episodic memory compared with placebo; a 2005 six-week cranberry
+    juice trial in older adults found no effect once multiple testing was accounted for
+  reference_ids:
+  - REF-5711
+  status: verified
+  null_result_ids:
+  - REF-5712
 contraindications:
 - note: Best supported for PREVENTION of recurrent UTIs, not for treating an active infection; an established
     UTI needs proper medical assessment and, usually, antibiotics.
@@ -188,6 +206,37 @@ contraindications:
   severity: caution
   reference_ids:
   - REF-0391
+  - REF-5717
+  status: verified
+- note: 'Surgery: a 74-year-old woman had severe bleeding at the start of aortic surgery from an aspirin-like
+    effect of cranberry supplements on her platelets; it stopped once she stopped cranberry and the operation
+    went ahead (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5716
+  status: verified
+- note: 'Platelets: a systematic review of published case reports found definite evidence that cranberry
+    juice can cause a low platelet count (thrombocytopenia) in rare cases (review).'
+  severity: caution
+  reference_ids:
+  - REF-5718
+  status: verified
+- note: 'Pregnancy: a systematic review found no direct evidence of harm, and a survey of 400 pregnant
+    women found no adverse events with regular cranberry; in a pilot RCT, pregnant women took cranberry
+    capsules as reliably as placebo capsules. Safety in breastfeeding is unknown (review and pilot RCT).'
+  severity: info
+  reference_ids:
+  - REF-5720
+  - REF-5721
+  status: verified
+- note: 'Drug metabolism: in 10 volunteers, cranberry juice three times a day did not change blood levels
+    of warfarin, tizanidine or midazolam (test drugs for CYP2C9, CYP1A2 and CYP3A4), and cranberry juice
+    did not significantly change absorption of the antibiotics amoxicillin or cefaclor (human studies;
+    systematic review).'
+  severity: info
+  reference_ids:
+  - REF-5715
+  - REF-5722
   status: verified
 references:
 - REF-1338
@@ -210,9 +259,22 @@ drug_class_interactions:
   reference_ids:
   - REF-2492
   - REF-2493
+  - REF-5713
+  - REF-5714
+  - REF-5715
+  - REF-5716
+  - REF-5717
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-03'
+- drug_class: immunosuppressants
+  severity: insufficient
+  mechanism: A 40-year-old kidney-transplant patient taking cranberry extract capsules for recurrent cystitis
+    had low tacrolimus blood levels that barely rose with a higher dose and returned to the target range
+    after cranberry was stopped (case report).
+  reference_ids:
+  - REF-5719
+  status: draft
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)
@@ -237,4 +299,26 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (sys
   RCT REF-3830 added; OAB RCT REF-3832 (ITT null) no-effect. New pair (owner rule): oral-health
   (gingivitis RCT). REF-0390 retagged narrative-review. Gap: RA juice RCT (within-group change
   only).
-  | 2026-11-19 (monograph-source audit): traditional_uses, preparations[0-1] and dosage[0] cited only REF-0389 (UTI network meta-analysis). RE-SOURCED: WHO Fructus Macrocarponii vol. 4 (REF-3982, new; traditional uses, clinical uses incl. negative paediatric trials, anti-adhesion mechanism, dosage forms, posology); REF-0389 kept for its finding. Dropped as unsupported: Native American folk tradition (PFAF mentions only a branch infusion for pleurisy), unsweetened, standardised PAC extract, 36 mg PAC a day (the only trial in the record using 36 mg, REF-3829, found NO benefit), 240-300 ml a day, A-type PACs named as the active anti-adhesion compounds.'
+  | 2026-11-19 (monograph-source audit): traditional_uses, preparations[0-1] and dosage[0] cited only REF-0389 (UTI network meta-analysis). RE-SOURCED: WHO Fructus Macrocarponii vol. 4 (REF-3982, new; traditional uses, clinical uses incl. negative paediatric trials, anti-adhesion mechanism, dosage forms, posology); REF-0389 kept for its finding. Dropped as unsupported: Native American folk tradition (PFAF mentions only a branch infusion for pleurisy), unsweetened, standardised PAC extract, 36 mg PAC a day (the only trial in the record using 36 mg, REF-3829, found NO benefit), 240-300 ml a day, A-type PACs named as the active anti-adhesion compounds.
+  | 2026-12-07: symptom-source audit research-deepening batch 36 - Searched PubMed (Vaccinium
+  macrocarpon / American cranberry / cranberry juice, extract, capsules, products or supplement(s)
+  tiab, "cranberry/cranberries" in titles: 373 HT (listing capped at 200), 92 SR, 222 SAFE hits)
+  plus direct searches for prostate/LUTS, memory and cardiometabolic meta-analyses, Europe PMC,
+  ClinicalTrials.gov (103) and OpenAlex. UTI (10) and infection (9) were not padded (e.g. JAMA
+  2023 summary, 2020 spinal-cord-injury meta-analysis). Added: NEW prostate-support pair (2016
+  Flowens RCT + the held 2010 trial); NEW memory pair (2022 RCT) with the 2005 juice trial as a
+  NULL; two warfarin trials (INR AUC +30% in a crossover; no clinically important change in a
+  double-blind RCT), the CYP probe study, a surgical-bleeding case and the 2021 USP safety review
+  to the approved anticoagulants interaction (status unchanged); surgical-bleeding and
+  thrombocytopenia cautions; DRAFT immunosuppressants interaction (tacrolimus case, insufficient);
+  USP review on the oxalate caution; pregnancy and drug-metabolism info notes. GAPS:
+  high-blood-pressure - a 2020 meta-analysis found lower systolic pressure but a 2026
+  meta-analysis of 12 RCTs found no significant change (and a letter questioned its methods), so
+  no pair; cholesterol and blood sugar - 2020 and 2024 meta-analyses found no change in total or
+  LDL cholesterol, glucose or HbA1c, so no pair; mood - the 2026 CRANMOOD RCT was null for mood,
+  stress, anxiety and depression (its memory gains were exploratory, not cited). Not added:
+  radiation cystitis trials in prostate cancer (2015 pilot borderline, 2020 phase III worse than
+  placebo), CRP/IL-6 and body-weight/liver-enzyme meta-analyses (surrogates), cranberry +
+  D-mannose, probiotics or other combinations, 2014 atorvastatin case and 2002 juice-poisoning
+  case (no abstract), CYP studies in rodents or in vitro, Vaccinium oxycoccos studies (other
+  species).'

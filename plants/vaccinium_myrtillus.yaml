@@ -161,13 +161,17 @@ indications:
   - REF-0408
 - condition: high-cholesterol
   note: Reviews describe benefits on blood lipids, but a 2025 meta-analysis found bilberry lowered triglycerides
-    and HbA1c, not cholesterol
+    and HbA1c, not cholesterol, and two placebo-controlled trials (bilberry extract in type 2 diabetes;
+    purified bilberry anthocyanins in people with high cholesterol) found no change in LDL or other blood
+    lipids
   reference_ids:
   - REF-0409
   - REF-0594
   status: verified
   null_result_ids:
   - REF-3836
+  - REF-5723
+  - REF-5724
 - condition: inflammation
   note: Bilberries reduced low-grade inflammation in people with features of metabolic syndrome in a randomized
     trial (review of clinical studies)
@@ -201,6 +205,13 @@ contraindications:
   severity: info
   reference_ids:
   - REF-0408
+  status: verified
+- note: 'Allergy: a 12-year-old girl sensitised to pollen and lipid transfer proteins had anaphylaxis
+    after eating blueberries, which the authors identify as Vaccinium myrtillus; skin tests were also
+    positive to cherry, kiwi and pear (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5725
   status: verified
 references:
 - REF-0408
@@ -271,4 +282,18 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Survey of Ophth
   retagged and removed from the venotonic action. Inflammation RCT REF-3835 added; 2025
   cardiometabolic MA REF-3836 (no cholesterol effect) no-effect for high-cholesterol. Four reviews
   retagged narrative-review.
-  | 2026-11-19 (monograph-source audit): botanical_description and habitat cited only REF-0408 (clinical systematic review). RE-SOURCED: WHO Fructus Myrtilli vol. 4 (REF-3969, new) + PFAF REF-3361. Dropped as unsupported: leaves turning red in autumn, berry with a crowned top, red-purple staining flesh, open coniferous woodland, North America generally (WHO says the Rocky Mountains).'
+  | 2026-11-19 (monograph-source audit): botanical_description and habitat cited only REF-0408 (clinical systematic review). RE-SOURCED: WHO Fructus Myrtilli vol. 4 (REF-3969, new) + PFAF REF-3361. Dropped as unsupported: leaves turning red in autumn, berry with a crowned top, red-purple staining flesh, open coniferous woodland, North America generally (WHO says the Rocky Mountains).
+  | 2026-12-07: symptom-source audit research-deepening batch 36 - Searched PubMed (Vaccinium
+  myrtillus / bilberry / bilberries / Myrtilli fructus / European blueberry tiab: 107 HT, 15 SR,
+  114 SAFE hits), Europe PMC, ClinicalTrials.gov (24) and OpenAlex (re-run by hand after a network
+  failure). Eye-strain (6) and cardiovascular support (5) were not changed. Added: 2022
+  purified-anthocyanin RCT (compound evidence) and 2021 type 2 diabetes crossover as NULLS on
+  high-cholesterol; 2023 paediatric anaphylaxis case as an allergy caution. Not added: ulcerative
+  colitis - the 2024 Swiss anthocyanin-extract RCT missed its primary endpoint (50% vs 38%
+  response, p = 0.28) and the 2013 study was an open pilot, so no IBD pair; 2015 gingivitis study
+  (between-group significance not reported), 2018 half-marathon juice RCT (no benefit, possibly
+  harmful), 2017 Mirtoselect dry-eye and 2013 fermented-extract myopia studies (within-group
+  changes only), a 2021 no-PMID VDT eye-fatigue RCT (positive only in a per-eye subgroup),
+  Difrarel myopia study (not randomized), Aronia + Lonicera + bilberry, grape seed + bilberry and
+  Mirtogenol (combinations), uncontrolled lipid studies (2016, 2025), Vaccinium uliginosum (bog
+  bilberry, other species), norovirus outbreaks from frozen berries.'

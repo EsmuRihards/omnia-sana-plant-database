@@ -1,0 +1,1310 @@
+# Research-deepening batch 36 - search
+
+## vaccinium-macrocarpon (Vaccinium macrocarpon) - name clause: "Vaccinium macrocarpon"[tiab] OR "American cranberry"[tiab] OR "cranberry juice"[tiab] OR "cranberry extract"[tiab] OR "cranberry capsule"[tiab] OR "cranberry capsules"[tiab] OR "cranberry products"[tiab] OR "cranberry supplement"[tiab] OR "cranberry supplementation"[tiab] OR "cranberry"[ti] OR "cranberries"[ti]
+
+### PubMed HT - 373 hits, 200 not already listed above, 182 new
+- new | 2026 | 42134099 | Randomized Controlled Trial | Effects of (poly)phenol-rich cranberry on mental health in university students: The CRANMOOD randomised controlled trial. | Clin Nutr
+- new | 2026 | 42133003 | Review | Effectiveness of Non-Antibiotic Therapies in the Management of Recurrent Urinary Tract Infections in Women: A Systematic Review. | Int Urogynecol J
+- new | 2026 | 42536961 | Review | Cranberry products in the prevention of recurrent urinary tract infections in adult women: Efficacy, safety, and place in non-antibiotic prophylaxis - literature review. | Wiad Lek
+- new | 2026 | 42417299 |  | [Microbiological efficacy of the dietary supplement Ciurol N against uropathogens: a pilot study]. | Urologiia [rus]
+- new | 2026 | 42356263 | Systematic Review | The Effect of Polyphenol Supplementation in People with Multiple Sclerosis: A Systematic Review of Clinical Trials. | Nutrients
+- new | 2026 | 42908981 | Randomized Controlled Trial | Efficacy of a standardized cranberry supplement on overactive bladder symptoms and urobiome alterations in young women: a randomized, double-blind, placebo-controlled pilot trial. | Front Cell Infect Microbiol
+- new | 2025 | 39863114 | Randomized Controlled Trial/Multicenter Study/Research Support, Non-U.S. Gov't | Whole cranberry fruit powder supplement reduces the incidence of culture-confirmed urinary tract infections in females with a history of recurrent urinary tract infection: A 6-mont | Am J Clin Nutr
+- new | 2025 | 39288907 | Review | Pharmacokinetic and Pharmacodynamic Interactions between Food or Herbal Products and Oral Anticoagulants: Evidence Review, Practical Recommendations, and Knowledge Gaps. | Semin Thromb Hemost
+- new | 2025 | 40025969 | Systematic Review/Meta-Analysis | Polyphenols for the Prevention or Management of Preeclampsia: A Systematic Review and Meta-Analysis. | BJOG
+- new | 2025 | 40665177 | Review | Optimizing Prevention of Recurrent Urinary Tract Infections in Older Patients with Frailty. | Drugs Aging
+- new | 2025 | 40149089 |  | A Pilot Study on the Impact of Cranberry and Ascorbic Acid Supplementation on the Urinary Microbiome of Healthy Women: A Randomized Controlled Trial. | Antibiotics (Basel)
+- new | 2025 | 39023333 | Randomized Controlled Trial | Effect of tablets containing a paraprobiotic strain and the cranberry extract on caries incidence in preschool children: A randomized controlled trial. | Dent Med Probl
+- new | 2025 | 41054432 | Review | Exploring Non-antibiotic Interventions for Preventing Urinary Tract Infections During Pregnancy: A Systematic Review. | Cureus
+- new | 2025 | 39453602 | Letter | 'Comments on the recently published article "Bansal et al. Comparative evaluation of cranberry extract and sodium fluoride as mouth rinses on S. mutans counts in children: a double | Eur Arch Paediatr Dent
+- new | 2025 | 40417439 |  | Comparative Assessment of Efficacy of Cranberry Extract Mouthwash and Fluoride Mouthwash on Streptococcus mutans Count as an Adjunct to Conventional Caries Management among 6-12-ye | Int J Clin Pediatr Dent
+- new | 2025 | 41490708 | Review | Bioactive Compounds in Natural Remedies and Functional Foods for Managing Recurrent Urinary Tract Infections in Postmenopausal Women. | J Menopausal Med
+- HELD REF-0389 | 2024 | 39030132 | Systematic Review/Network Meta-Analysis | Cranberry Juice, Cranberry Tablets, or Liquid Therapies for Urinary Tract Infection: A Systematic Review and Network Meta-analysis. | Eur Urol Focus
+- HELD REF-1347 | 2024 | 38214795 | Randomized Controlled Trial | Randomized, placebo-controlled, double-blinded study of prophylactic cranberries use in women with recurrent uncomplicated cystitis. | World J Urol
+- new | 2024 | 39349020 | Review | Manipulating the Gut Microbiome in Urinary Tract Infection-Prone Patients. | Urol Clin North Am
+- new | 2024 | 39492618 | Systematic Review/Meta-Analysis | Prophylaxis Options in Children With a History of Recurrent Urinary Tract Infections: A Systematic Review. | Pediatrics
+- new | 2024 | 39668896 | Systematic Review | Preventive effect of cranberries with high dose of proanthocyanidins on urinary tract infections: a meta-analysis and systematic review. | Front Nutr
+- new | 2024 | 39466254 |  | Cranberries for the Prevention of UTIs in Older Women. | JAMA Intern Med
+- new | 2024 | 38700145 | Systematic Review | The impact of systemic administration of polyphenols on periodontitis associated with diabetes mellitus: a systematic review. | Acta Odontol Scand
+- new | 2024 | 38752013 |  | Effects of Cranberry Extract (Vaccinium macrocarpon) Supplementation on Lipid Peroxidation and Inflammation in Patients with Chronic Kidney Disease (Stages 3-4): A Randomized Contr | J Nutr Metab
+- new | 2024 | 37963472 | Meta-Analysis/Systematic Review | The effects of blueberry and cranberry supplementation on blood pressure in patients with cardiovascular diseases: A systematic review and meta-analysis of randomized clinical tria | Phytother Res
+- new | 2024 | 38820218 | Review | Characteristics of Urinary Tract Infections and the Use of Cranberry Products in Patients With Urinary Diversions: A Narrative Review. | J Wound Ostomy Continence Nurs
+- new | 2024 | 39339726 | Randomized Controlled Trial | Polyphenol-Rich Cranberry Beverage Positively Affected Skin Health, Skin Lipids, Skin Microbiome, Inflammation, and Oxidative Stress in Women in a Randomized Controlled Trial. | Nutrients
+- new | 2024 | 39776678 |  | The effect of consumption of cranberry (Vaccinium macrocarpon) on Escherichia coli adherence to feline uroepithelial cells in a blind randomised cross-over trial in cats. | J Vet Res
+- new | 2024 | 38542695 | Meta-Analysis/Systematic Review | The Effects of Cranberry Consumption on Glycemic and Lipid Profiles in Humans: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. | Nutrients
+- new | 2024 | 39225946 | Equivalence Trial/Randomized Controlled Trial | Comparative evaluation of cranberry extract and sodium fluoride as mouth rinses on S. mutans counts in children: a double-blind randomized controlled trial. | Eur Arch Paediatr Dent
+- new | 2024 | 39758261 |  | Beneficial effects of cranberry juice enriched with omega-3 fatty acids in patients with type 2 diabetic and periodontal disease: A randomized pilot clinical trial. | J Adv Periodontol Implant Dent
+- new | 2024 | 38804849 | Comparative Study | Differences in P-Type and Type 1 Uropathogenic Escherichia coli Urinary Anti-Adhesion Activity of Cranberry Fruit Juice Dry Extract Product and D-Mannose Dietary Supplement. | J Diet Suppl
+- new | 2024 | 38999860 | Randomized Controlled Trial | Supplementation with Highly Standardized Cranberry Extract Phytosome Achieved the Modulation of Urinary Tract Infection Episodes in Diabetic Postmenopausal Women Taking SGLT-2 Inhi | Nutrients
+- new | 2024 | 38698274 |  | Multi-nutrients and periodontal disease - a new adjunct to improving treatment outcomes? A randomised placebo-control clinical trial. | Evid Based Dent
+- new | 2024 | 39060726 | Randomized Controlled Trial/Multicenter Study/Research Support, Non-U.S. Gov't | Segmental Acupuncture for Prevention of Recurrent Urinary Tract Infections. A Randomised Clinical Trial. | Int Urogynecol J
+- new | 2024 | 38447214 | Review | Health Care Workers Online YouTube Content Compared to AUA Prevention of Recurrent Urinary Tract Infections in Women Guidelines: An Integrative Review of Quality and Comprehensiven | Urol Pract
+- new | 2024 | 37439597 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of a multinutrient supplement as an adjunct to nonsurgical treatment of periodontitis: A randomized placebo-controlled clinical trial. | J Periodontol
+- HELD REF-1338 | 2023 | 37068952 | Systematic Review | Cranberries for preventing urinary tract infections. | Cochrane Database Syst Rev
+- HELD REF-1338 | 2023 | 37947276 | Systematic Review/Research Support, Non-U.S. Gov't | Cranberries for preventing urinary tract infections. | Cochrane Database Syst Rev
+- new | 2023 | 37033930 | Meta-Analysis/Systematic Review | Efficacy and safety of dietary polyphenols in rheumatoid arthritis: A systematic review and meta-analysis of 47 randomized controlled trials. | Front Immunol
+- new | 2023 | 38096261 | Systematic Review | Cranberries for treating urinary tract infections. | Cochrane Database Syst Rev
+- new | 2023 | 36940841 | Meta-Analysis/Systematic Review | Non-pharmacological interventions in the treatment of rheumatoid arthritis: A systematic review and meta-analysis. | Autoimmun Rev
+- new | 2023 | 36602283 | Randomized Controlled Trial | Cranberry-lingonberry juice affects the gut and urinary microbiome in children - a randomized controlled trial. | APMIS
+- new | 2023 | 37689939 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Unravelling phenolic metabotypes in the frame of the COMBAT study, a randomized, controlled trial with cranberry supplementation. | Food Res Int
+- new | 2023 | 38126412 | Randomized Controlled Trial | Antibiotic versus cranberry in the treatment of uncomplicated urinary infection: a randomized controlled trial. | Rev Assoc Med Bras (1992)
+- new | 2023 | 38348281 | Published Erratum | Correction: Cranberry Supplements for Urinary Tract Infection Prophylaxis in Pregnant Women: A Systematic Review of Clinical Trials and Observational Studies on Efficacy, Acceptabi | Cureus
+- new | 2023 | 34632933 |  | Anthocran® Phytosome®: Prevention of Recurring Urinary Infections and Symptoms after Catheterization. | J Diet Suppl
+- new | 2023 | 38022216 | Review | Cranberry Supplements for Urinary Tract Infection Prophylaxis in Pregnant Women: A Systematic Review of Clinical Trials and Observational Studies on Efficacy, Acceptability, Outcom | Cureus
+- new | 2023 | 37496168 | Review | Literature Review of Ascorbic Acid, Cranberry, and D-mannose for Urinary Tract Infection Prophylaxis in Older People. | Sr Care Pharm
+- new | 2022 | 35101170 | Systematic Review | Original Article Phytotherapy in Adults With Recurrent Uncomplicated Cystitis. | Dtsch Arztebl Int
+- new | 2022 | 36558804 | Review | The Clinical Trial Outcomes of Cranberry, D-Mannose and NSAIDs in the Prevention or Management of Uncomplicated Urinary Tract Infections in Women: A Systematic Review. | Pathogens
+- new | 2022 | 35535150 |  | Cranberry Supplement, D-Mannose, and Other OTC Modalities for Prevention of Recurrent UTI in Women Post-Electrofulguration. | Int J Womens Health
+- new | 2022 | 35571128 | Review | Examination of Complementary Medicine for Treating Urinary Tract Infections Among Pregnant Women and Children. | Front Pharmacol
+- new | 2022 | 35662954 |  | Chronic Consumption of Cranberries (Vaccinium macrocarpon) for 12 Weeks Improves Episodic Memory and Regional Brain Perfusion in Healthy Older Adults: A Randomised, Placebo-Control | Front Nutr
+- new | 2022 | 34670631 | Meta-Analysis/Systematic Review | The effect of cranberry supplementation on Helicobacter pylori eradication in H. pylori positive subjects: a systematic review and meta-analysis of randomised controlled trials. | Br J Nutr
+- new | 2022 | 35322843 | Randomized Controlled Trial | Daily consumption of cranberry improves endothelial function in healthy adults: a double blind randomized controlled trial. | Food Funct
+- new | 2022 | 35282984 | Meta-Analysis/Systematic Review/Research Support, Non-U.S. Gov't | Effects of blueberry and cranberry on type 2 diabetes parameters in individuals with or without diabetes: A systematic review and meta-analysis of randomized clinical trials. | Nutr Metab Cardiovasc Dis
+- new | 2022 | 35272334 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Methenamine Hippurate With Cranberry Capsules Versus Cranberry Alone for Urinary Tract Infection Prevention in a Short-Term Indwelling Foley Catheter Population After Urogynecologi | Female Pelvic Med Reconstr Surg
+- new | 2022 | 35063244 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of cranberry supplementation on toxins produced by the gut microbiota in chronic kidney disease patients: A pilot randomized placebo-controlled trial. | Clin Nutr ESPEN
+- new | 2022 | 36304830 | Randomized Controlled Trial | Short-term effects of sugar-free apricot jam, cocoa powder and dried cranberry cereal bar on glycaemic responses in healthy adults: a randomised clinical trial. | J Nutr Sci
+- new | 2022 | 35453306 | Review | Efficacy of Antioxidant Supplementation to Non-Surgical Periodontal Therapy on Metabolic Control in Type 2 Diabetes Patients: A Network Meta-Analysis. | Antioxidants (Basel)
+- new | 2021 | 34250378 |  | Cranberry (Vaccinium macrocarpon) dietary supplementation and fecal microbiota of Wistar rats. | AIMS Microbiol
+- new | 2021 | 34444706 | Review | Highly Active Cranberry's Polyphenolic Fraction: New Advances in Processing and Clinical Applications. | Nutrients
+- new | 2021 | 32783238 | Randomized Controlled Trial | Suppression of Helicobacter pylori infection by daily cranberry intake: A double-blind, randomized, placebo-controlled trial. | J Gastroenterol Hepatol
+- new | 2021 | 34156540 | Meta-Analysis/Systematic Review | Non-antibiotic interventions for prevention of urinary tract infections in children: a systematic review and meta-analysis of randomized controlled trials. | Eur J Pediatr
+- new | 2021 | 34126630 | Randomized Controlled Trial | Effects of cranberry beverages on oxidative stress and gut microbiota in subjects with Helicobacter pylori infection: a randomized, double-blind, placebo-controlled trial. | Food Funct
+- HELD REF-1343 | 2021 | 33757474 | Comparative Study/Randomized Controlled Trial | High dose versus low dose standardized cranberry proanthocyanidin extract for the prevention of recurrent urinary tract infection in healthy women: a double-blind randomized contro | BMC Urol
+- new | 2021 | 34798892 | Randomized Controlled Trial | Effect of cranberry supplementation on liver enzymes and cardiometabolic risk factors in patients with NAFLD: a randomized clinical trial. | BMC Complement Med Ther
+- new | 2021 | 32535781 | Meta-Analysis/Systematic Review | Effects of chronic consumption of specific fruit (berries, citrus and cherries) on CVD risk factors: a systematic review and meta-analysis of randomised controlled trials. | Eur J Nutr
+- HELD REF-3832 | 2021 | 32945735 | Randomized Controlled Trial | Efficacy of Daily Intake of Dried Cranberry 500 mg in Women with Overactive Bladder: A Randomized, Double-Blind, Placebo Controlled Study. | J Urol
+- new | 2021 | 34444779 | Randomized Controlled Trial | Effects of Cranberry Juice Supplementation on Cardiovascular Disease Risk Factors in Adults with Elevated Blood Pressure: A Randomized Controlled Trial. | Nutrients
+- new | 2020 | 33375566 | Review | Cranberry Extract for Symptoms of Acute, Uncomplicated Urinary Tract Infection: A Systematic Review. | Antibiotics (Basel)
+- new | 2020 | 31283892 | Randomized Controlled Trial | Randomized Controlled Study to Evaluate Microbial Ecological Effects of CPP-ACP and Cranberry on Dental Plaque. | JDR Clin Trans Res
+- new | 2020 | 31227473 | Review | A Review of Nonantibiotic Agents to Prevent Urinary Tract Infections in Older Women. | J Am Med Dir Assoc
+- new | 2020 | 32211986 | Review | From St. John's wort to tomato and from Rhodiola to cranberry : A review of phytotherapy and some examples. | Wien Klin Wochenschr
+- new | 2020 | 32101864 | Letter/Comment | The Results Given in the Paper by Bruyère et al. "Multicenter, Randomized, Placebo-Controlled Study [of] the Efficacy of a Combination of Propolis and Cranberry… (DUAB®) in Prevent | Urol Int
+- new | 2020 | 32392560 | Letter/Comment | The Results Given in the Paper by Bruyère et al. "Multicenter, Randomized, Placebo-Controlled Study [of] the Efficacy of a Combination of Propolis and Cranberry… (DUAB®) in Prevent | Urol Int
+- new | 2020 | 31674202 | Randomized Controlled Trial | Cranberry, D-mannose and anti-inflammatory agents prevent lower urinary tract symptoms in women undergoing prolapse surgery. | Climacteric
+- new | 2020 | 31023488 | Meta-Analysis/Systematic Review | The effects of cranberry on cardiovascular metabolic risk factors: A systematic review and meta-analysis. | Clin Nutr
+- new | 2020 | 32699546 | Review | Urinary tract infections in the elderly: a review of disease characteristics and current treatment options. | Drugs Context
+- new | 2020 | 32311481 | Clinical Trial | Antiadhesive natural products against uropathogenic E. coli: What can we learn from cranberry extract? | J Ethnopharmacol
+- new | 2020 | 32449530 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Cranberries after pelvic floor surgery for urinary tract infection prophylaxis: A randomized controlled trial. | Neurourol Urodyn
+- new | 2020 | 33009152 | Review | Nonantibiotic treatments for urinary cystitis: an update. | Curr Opin Urol
+- new | 2020 | 32237922 | Randomized Controlled Trial | Combined cranberry supplementation and weight loss diet in non-alcoholic fatty liver disease: a double-blind placebo-controlled randomized clinical trial. | Int J Food Sci Nutr
+- new | 2020 | 32133462 | Randomized Controlled Trial | Modifications of the urinary metabolome in young women after cranberry juice consumption were revealed using the UHPLC-Q-orbitrap-HRMS-based metabolomics approach. | Food Funct
+- HELD REF-0804 | 2019 | 31577095 | Review | Nutraceutical treatment and prevention of benign prostatic hyperplasia and prostate cancer. | Arch Ital Urol Androl
+- new | 2019 | 31140512 | Review | Cranberries - potential benefits in patients with chronic kidney disease. | Food Funct
+- new | 2019 | 31408979 |  | Pure Polyphenols and Cranberry Juice High in Anthocyanins Increase Antioxidant Capacity in Animal Organs. | Foods
+- new | 2019 | 30553231 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Cranberry juice decreases disease activity in women with rheumatoid arthritis. | Nutrition
+- new | 2019 | 30784039 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Interventions for primary vesicoureteric reflux. | Cochrane Database Syst Rev
+- new | 2019 | 29345498 | Systematic Review | Effects of blueberry and cranberry consumption on type 2 diabetes glycemic control: A systematic review. | Crit Rev Food Sci Nutr
+- new | 2019 | 31702761 | Randomized Controlled Trial | A randomized, double-blind, placebo-controlled pilot study to assess bacterial anti-adhesive activity in human urine following consumption of a cranberry supplement. | Food Funct
+- new | 2019 | 31117097 | Multicenter Study/Randomized Controlled Trial | A Multicenter, Randomized, Placebo-Controlled Study Evaluating the Efficacy of a Combination of Propolis and Cranberry (Vaccinium macrocarpon) (DUAB®) in Preventing Low Urinary Tra | Urol Int
+- new | 2019 | 31549690 | Published Erratum | Correction: Effects of almond, dried grape and dried cranberry consumption on endurance exercise performance, recovery and psychomotor speed: protocol of a randomised controlled tr | BMJ Open Sport Exerc Med
+- new | 2019 | 31062684 | Randomized Controlled Trial/Research Support, U.S. Gov't, Non-P.H.S. | Glycaemic regulation, appetite and ex vivo oxidative stress in young adults following consumption of high-carbohydrate cereal bars fortified with polyphenol-rich berries. | Br J Nutr
+- new | 2019 | 29476238 | Randomized Controlled Trial | Chronic consumption of a low calorie, high polyphenol cranberry beverage attenuates inflammation and improves glucoregulation and HDL cholesterol in healthy overweight humans: a ra | Eur J Nutr
+- new | 2019 | 30039387 | Randomized Controlled Trial | The influence of dietary supplementation with cranberry tablets on the urinary risk factors for nephrolithiasis. | World J Urol
+- new | 2019 | 31548903 |  | Effects of almond, dried grape and dried cranberry consumption on endurance exercise performance, recovery and psychomotor speed: protocol of a randomised controlled trial. | BMJ Open Sport Exerc Med
+- new | 2019 | 31870413 | Clinical Trial Protocol | Does cranberry extract reduce antibiotic use for symptoms of acute uncomplicated urinary tract infections (CUTI)? Protocol for a feasibility study. | Trials
+- new | 2019 | 31000921 |  | The use of chemotherapeutic agents as prophylaxis for recurrent urinary tract infection in healthy nonpregnant women: A network meta-analysis. | Indian J Urol
+- new | 2018 | 29703387 | Research Support, Non-U.S. Gov't/Review | Food-drug interactions precipitated by fruit juices other than grapefruit juice: An update review. | J Food Drug Anal
+- HELD REF-1339 | 2018 | 30520372 | Review | Cranberry Consumption Against Urinary Tract Infections: Clinical Stateof- the-Art and Future Perspectives. | Curr Pharm Biotechnol
+- new | 2018 | 30197840 |  | Frequency of Infection during Fever Episodes among Long-Term Care Residents. | J Gerontol Geriatr Res
+- new | 2018 | 29653573 | Research Support, Non-U.S. Gov't/Systematic Review | A systematic review of non-antibiotic measures for the prevention of urinary tract infections in pregnancy. | BMC Pregnancy Childbirth
+- new | 2018 | 29474286 |  | Cranberry Supplementation Does Not Reduce Urinary Tract Infections in Patients With Indwelling Catheters After Pelvic Reconstructive Surgery. | Female Pelvic Med Reconstr Surg
+- new | 2018 | 29716563 | Comparative Study/Randomized Controlled Trial | Standardised high dose versus low dose cranberry Proanthocyanidin extracts for the prevention of recurrent urinary tract infection in healthy women [PACCANN]: a double blind random | BMC Urol
+- new | 2018 | 30269035 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S. | Cranberries attenuate animal-based diet-induced changes in microbiota composition and functionality: a randomized crossover controlled feeding trial. | J Nutr Biochem
+- new | 2018 | 29705442 | Randomized Controlled Trial | The effects of training and the use of cranberry capsule in preventing urinary tract infections after urostomy. | Complement Ther Clin Pract
+- new | 2018 | 29696228 |  | Serious adverse events of older adults in nursing home and community intervention trials. | Contemp Clin Trials Commun
+- HELD REF-1340 | 2017 | 29046404 | Meta-Analysis/Systematic Review | Cranberry Reduces the Risk of Urinary Tract Infection Recurrence in Otherwise Healthy Women: A Systematic Review and Meta-Analysis. | J Nutr
+- new | 2017 | 27898456 | Review | The role of nonantibiotic treatment of community-acquired urinary tract infections. | Curr Opin Urol
+- new | 2017 | 28065420 | Review | Effectiveness of dietary supplements in spinal cord injury subjects. | Disabil Health J
+- new | 2017 | 28748974 | Randomized Controlled Trial | Cranberries improve postprandial glucose excursions in type 2 diabetes. | Food Funct
+- new | 2017 | 29072566 |  | Does cranberry have a role in catheter-associated urinary tract infections? | Can Urol Assoc J
+- new | 2017 | 28261001 | Randomized Controlled Trial | Effects of cranberry (Vaccinum macrocarpon) supplementation on iron status and inflammatory markers in rowers. | J Int Soc Sports Nutr
+- new | 2017 | 28884476 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Probiotics for preventing urinary tract infection in people with neuropathic bladder. | Cochrane Database Syst Rev
+- new | 2017 | 28433645 |  | Cranberry Capsules do not Appear to Reduce Bacteriuria and Pyuria in Elderly Women Residing in Nursing Homes. | Explore (NY)
+- new | 2017 | 28024965 | Letter | Efficacy of Cranberry in Preventing Recurrent Urinary Tract Infections: Have We Learned Anything New?: Commentary on: Effect of Cranberry Capsules on Bacteriuria Plus Pyuria Among  | Urology
+- new | 2017 | 28230697 | Comment | Cranberry Capsules Don't Prevent Bacteriuria Plus Pyuria in Older Women. | Am J Nurs
+- new | 2017 | 27421272 | Letter/Comment | Ales Vidlar, Vladimir Student Jr., Jitka Vostalova, Emilie Fromentin, Marc Roller, Vilím Simanek, Vladimir Student: Cranberry fruit powder (Flowens™) improves lower urinary tract s | World J Urol
+- new | 2017 | 29052361 | Letter/Comment | Re: Cranberry capsules to prevent nosocomial urinary tract bacteriuria after pelvic surgery: a randomised controlled trial: Cranberry for prevention of bacteriuria? | BJOG
+- new | 2017 | 28186383 | Randomized Controlled Trial | Cranberry capsules to prevent nosocomial urinary tract bacteriuria after pelvic surgery: a randomised controlled trial. | BJOG
+- new | 2017 | 28935065 |  | No. 250-Recurrent Urinary Tract Infection. | J Obstet Gynaecol Can
+- new | 2017 | 28144131 | Randomized Controlled Trial | Cranberry juice concentrate does not significantly decrease the incidence of acquired bacteriuria in female hip fracture patients receiving urine catheter: a double-blind randomize | Clin Interv Aging
+- new | 2017 | 28765395 | Published Erratum | Erratum for Maki et al. Consumption of a cranberry juice beverage lowered the number of clinical urinary tract infection episodes in women with a recent history of urinary tract in | Am J Clin Nutr
+- new | 2017 | 29052359 | Letter/Comment | Authors' reply re: Cranberry capsules to prevent nosocomial urinary tract bacteriuria after pelvic surgery: a randomised controlled trial. | BJOG
+- new | 2017 | 28165546 | Controlled Clinical Trial | Highly standardized cranberry extract supplementation (Anthocran®) as prophylaxis in young healthy subjects with recurrent urinary tract infections. | Eur Rev Med Pharmacol Sci
+- new | 2017 | 28491861 |  | Enteric-coated and highly standardized cranberry extract reduces antibiotic and nonsteroidal anti-inflammatory drug use for urinary tract infections during radiotherapy for prostat | Res Rep Urol
+- new | 2017 | 28608666 | Multicenter Study/Randomized Controlled Trial | [Evaluation of the effects of a natural dietary supplement with cranberry, Noxamicina® and D-mannose in recurrent urinary infections in perimenopausal women]. | Minerva Ginecol [ita]
+- HELD REF-0841 | 2016 | 27677719 | Review | Botanicals and Their Bioactive Phytochemicals for Women's Health. | Pharmacol Rev
+- HELD REF-1342 | 2016 | 27251185 | Randomized Controlled Trial | Consumption of a cranberry juice beverage lowered the number of clinical urinary tract infection episodes in women with a recent history of urinary tract infection. | Am J Clin Nutr
+- new | 2016 | 27035041 | Review | Common Questions About Recurrent Urinary Tract Infections in Women. | Am Fam Physician
+- new | 2016 | 27866177 | Randomized Controlled Trial | Cranberries for Preventing Recurrent Urinary Tract Infections in Uncircumcised Boys. | Altern Ther Health Med
+- new | 2016 | 27422512 | Review | Impact of Cranberries on Gut Microbiota and Cardiometabolic Health: Proceedings of the Cranberry Health Research Conference 2015. | Adv Nutr
+- new | 2016 | 27799145 | Comment | Cranberry capsules do not reduce urinary tract infections in older women, study finds. | BMJ
+- new | 2016 | 27092529 | Review | Non-Antibiotic Prophylaxis for Urinary Tract Infections. | Pathogens
+- new | 2016 | 27843960 |  | Addition of cranberry to proton pump inhibitor-based triple therapy for Helicobacter pylori eradication. | J Res Pharm Pract
+- new | 2016 | 27833172 | Randomized Controlled Trial | Cranberry intervention in patients with prostate cancer prior to radical prostatectomy. Clinical, pathological and laboratory findings. | Biomed Pap Med Fac Univ Palacky Olomouc 
+- new | 2016 | 27283213 |  | Effectiveness of a Combination of Cranberries, Lactobacillus rhamnosus, and Vitamin C for the Management of Recurrent Urinary Tract Infections in Women: Results of a Pilot Study. | Eur Urol
+- new | 2016 | 27314247 | Randomized Controlled Trial | Effect of oral cranberry extract (standardized proanthocyanidin-A) in patients with recurrent UTI by pathogenic E. coli: a randomized placebo-controlled clinical research study. | Int Urol Nephrol
+- new | 2016 | 27085566 | Randomized Controlled Trial | Prevention of Urinary Tract Infection with Oximacro, A Cranberry Extract with a High Content of A-Type Proanthocyanidins: A Pre-Clinical Double-Blind Controlled Study. | Urol J
+- new | 2015 | 26400007 | Review | Cranberry Products for the Prophylaxis of Urinary Tract Infections in Pediatric Patients. | Ann Pharmacother
+- new | 2015 | 26101109 | Comment | BPH: Go with the Flowens(™)--cranberry powder improves male LUTS in double-blind, placebo-controlled trial. | Nat Rev Urol
+- new | 2015 | 26221993 | Research Support, Non-U.S. Gov't/Systematic Review | Interventions for preventing recurrent urinary tract infection during pregnancy. | Cochrane Database Syst Rev
+- new | 2015 | 25523664 | Editorial/Comment | Re: Effectiveness of cranberry capsules to prevent urinary tract infections in vulnerable older persons: a double-blind randomized placebo-controlled trial in long-term care facili | J Urol
+- new | 2015 | 25723356 | Randomized Controlled Trial | A randomized, double-blind, placebo-controlled trial to assess the bacterial anti-adhesion effects of cranberry extract beverages. | Food Funct
+- new | 2015 | 25523665 | Editorial/Comment | Re: Cost-effectiveness of cranberry capsules to prevent urinary tract infection in long-term care facilities: economic evaluation with a randomized controlled trial. | J Urol
+- new | 2015 | 25300782 | Clinical Trial, Phase III/Randomized Controlled Trial | [Efficacy and safety profile of cranberry in infants and children with recurrent urinary tract infection]. | An Pediatr (Barc) [spa]
+- new | 2015 | 25635978 | Clinical Trial | Cranberry supplementation in the prevention of non-severe lower urinary tract infections: a pilot study. | Eur Rev Med Pharmacol Sci
+- new | 2015 | 26140267 |  | Recurrent urinary tract infections in children: Preventive interventions other than prophylactic antibiotics. | World J Methodol
+- new | 2015 | 25882919 | Randomized Controlled Trial/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Cranberry juice capsules and urinary tract infection after surgery: results of a randomized trial. | Am J Obstet Gynecol
+- new | 2015 | 26695595 | Meta-Analysis/Systematic Review | Probiotics for preventing urinary tract infections in adults and children. | Cochrane Database Syst Rev
+- new | 2015 | 26126759 | Comment | Cranberry capsules (2 taken twice daily for an average 38 days) reduce the risk of postoperative urinary tract infection in women undergoing benign gynaecological surgery involving | Evid Based Med
+- new | 2015 | 26268913 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Are High Proanthocyanidins Key to Cranberry Efficacy in the Prevention of Recurrent Urinary Tract Infection? | Phytother Res
+- new | 2015 | 26330108 | Clinical Trial/Research Support, Non-U.S. Gov't | In Vivo Consumption of Cranberry Exerts ex Vivo Antiadhesive Activity against FimH-Dominated Uropathogenic Escherichia coli: A Combined in Vivo, ex Vivo, and in Vitro Study of an E | J Agric Food Chem
+- new | 2014 | 24669389 | Systematic Review | Recurrent uncomplicated cystitis in women: allowing patients to self-initiate antibiotic therapy. | Prescrire Int
+- new | 2013 | 23958198 | Review | Cranberry juice ingestion and clinical drug-drug interaction potentials; review of case studies and perspectives. | J Pharm Pharm Sci
+- new | 2013 | 23890348 | Research Support, Non-U.S. Gov't/Review | Current clinical status on the preventive effects of cranberry consumption against urinary tract infections. | Nutr Res
+- new | 2013 | 23654070 | Review | Preventing urinary tract infections in early childhood. | Adv Exp Med Biol
+- new | 2012 | 23152271 | Research Support, Non-U.S. Gov't/Systematic Review | Interventions for preventing recurrent urinary tract infection during pregnancy. | Cochrane Database Syst Rev
+- new | 2012 | 22690994 | Letter/Multicenter Study/Randomized Controlled Trial/Research Support, N.I.H., Extramural | Pilot randomized controlled dosing study of cranberry capsules for reduction of bacteriuria plus pyuria in female nursing home residents. | J Am Geriatr Soc
+- new | 2012 | 22777630 | Meta-Analysis/Systematic Review | Cranberry-containing products for prevention of urinary tract infections in susceptible populations: a systematic review and meta-analysis of randomized controlled trials. | Arch Intern Med
+- new | 2011 | 21521858 | Review | Efficacy of agents to prevent and treat enteral feeding tube clogs. | Ann Pharmacother
+- new | 2011 | 20717876 | Clinical Trial/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Isolation and identification of intestinal CYP3A inhibitors from cranberry (Vaccinium macrocarpon) using human intestinal microsomes. | Planta Med
+- new | 2011 | 21788543 | Comment | Cranberries as antibiotics?: Comment on "Cranberries vs antibiotics to prevent urinary tract infections: a randomized double-blind noninferiority trial in premenopausal women". | Arch Intern Med
+- new | 2011 | 21788542 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Cranberries vs antibiotics to prevent urinary tract infections: a randomized double-blind noninferiority trial in premenopausal women. | Arch Intern Med
+- new | 2010 | 20399311 | Review | Cranberry juice and warfarin: when bad publicity trumps science. | Am J Med
+- new | 2010 | 21176321 | Practice Guideline | Recurrent urinary tract infection. | J Obstet Gynaecol Can [eng,fre]
+- new | 2010 | 19935757 | Review | Cranberry is not effective for the prevention or treatment of urinary tract infections in individuals with spinal cord injury. | Spinal Cord
+- HELD REF-3830 | 2010 | 20804630 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effectiveness of dried cranberries ( Vaccinium macrocarpon) in men with lower urinary tract symptoms. | Br J Nutr
+- new | 2010 | 20367451 |  | Effectiveness of a cranberry (Vaccinium macrocarpon) preparation in reducing asymptomatic bacteriuria in patients with an ileal enterocystoplasty. | Scand J Urol Nephrol
+- new | 2010 | 21535498 | Clinical Trial/Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Glycemic responses to sweetened dried and raw cranberries in humans with type 2 diabetes. | J Food Sci
+- HELD REF-1344 | 2009 | 19751320 | Review | Vaccinium macrocarpon: an interesting option for women with recurrent urinary tract infections and other health benefits. | J Obstet Gynaecol Res
+- new | 2009 | 19636526 | Systematic Review | [Myth or truth. Cranberry juice for prophylaxis and treatment of recurrent urinary tract infection]. | Urologe A [ger]
+- new | 2009 | 19438835 |  | Can cranberry juice be a substitute for cefaclor prophylaxis in children with vesicoureteral reflux? | Pediatr Int
+- new | 2009 | 19364448 | Review | Dipsticks and diagnostic algorithms in urinary tract infection: development and validation, randomised trial, economic analysis, observational cohort and qualitative study. | Health Technol Assess
+- new | 2008 | 19445741 | Systematic Review | Recurrent cystitis in non-pregnant women. | BMJ Clin Evid
+- HELD REF-1338 | 2008 | 18253990 | Meta-Analysis/Systematic Review | Cranberries for preventing urinary tract infections. | Cochrane Database Syst Rev
+- new | 2008 | 18583486 | Comment | Review: cranberry products may prevent urinary tract infection in women with recurrent infections. | Evid Based Nurs
+- new | 2008 | 18667664 | Comment | Review: cranberry products may prevent urinary tract infection in women with recurrent infections. | Evid Based Med
+- new | 2008 | 18558697 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Cranberries and cranberry products: powerful in vitro, ex vivo, and in vivo sources of antioxidants. | J Agric Food Chem
+- new | 2008 | 18361737 | Randomized Controlled Trial/Research Support, N.I.H., Extramural/Research Support, U.S. Gov't, Non-P.H.S. | Human glycemic response and phenolic content of unsweetened cranberry juice. | J Med Food
+- new | 2007 | 17492798 | Research Support, Non-U.S. Gov't/Systematic Review | A systematic review of the evidence for cranberries and blueberries in UTI prevention. | Mol Nutr Food Res
+- new | 2007 | 17381122 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Biosafety, antioxidant status, and metabolites in urine after consumption of dried cranberry juice in healthy women: a pilot double-blind placebo-controlled trial. | J Agric Food Chem
+- new | 2006 | 16824004 | Review | Urinary tract infections in extended care facilities: preventive management strategies. | Consult Pharm
+- new | 2006 | 16789368 | Review | Cranberry and prevention of urinary tract infections in children. | J Chemother
+- new | 2006 | 16513449 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Pomelo juice, but not cranberry juice, affects the pharmacokinetics of cyclosporine in humans. | Clin Pharmacol Ther
+- new | 2006 | 17126638 | Randomized Controlled Trial | Cranberry does not affect prothrombin time in male subjects on warfarin. | J Am Diet Assoc
+- new | 2005 | 16194582 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Cranberry juice and bacterial colonization in children--a placebo-controlled randomized trial. | Clin Nutr
+- new | 2005 | 15810945 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Efficacy of cranberry juice on Helicobacter pylori infection: a double-blind, randomized placebo-controlled trial. | Helicobacter
+- HELD REF-1338 | 2004 | 15106157 | Meta-Analysis/Systematic Review | Cranberries for preventing urinary tract infections. | Cochrane Database Syst Rev
+- HELD REF-1338 | 2004 | 14973968 | Meta-Analysis/Systematic Review | Cranberries for preventing urinary tract infections. | Cochrane Database Syst Rev
+- new | 2003 | 14688663 | Review | The role of cranberry juice in the treatment of urinary tract infections. | Br J Community Nurs
+- new | 2003 | 12941742 | Clinical Trial/Comparative Study/Letter/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Can cranberry supplementation benefit adults with type 2 diabetes? | Diabetes Care
+- HELD REF-1338 | 2001 | 11686987 | Systematic Review | Cranberries for preventing urinary tract infections. | Cochrane Database Syst Rev
+- new | 2000 | 10796775 | Systematic Review | Cranberries for treating urinary tract infections. | Cochrane Database Syst Rev
+- HELD REF-1338 | 2000 | 10796774 | Systematic Review | Cranberries for preventing urinary tract infections. | Cochrane Database Syst Rev
+- new | 1997 | 9267377 | Clinical Trial/Letter/Randomized Controlled Trial | Cranberry concentrate: UTI prophylaxis. | J Fam Pract
+- new | 1994 | 8093138 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | Reduction of bacteriuria and pyuria after ingestion of cranberry juice. | JAMA
+- new | 1994 | 7546109 | Clinical Trial | Cranberry juice and its impact on peri-stomal skin conditions for urostomy patients. | Ostomy Wound Manage
+
+### PubMed SR - 92 hits, 42 not already listed above, 39 new
+- new | 2026 | 42101298 | Letter | Methodological Concerns Regarding the Meta-Analysis of Cranberry Consumption and Blood Pressure. | Clin Cardiol
+- new | 2026 | 41704730 | Review | The Effect of Cranberry Consumption on C-Reactive Protein and Interleukin-6: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. | Food Sci Nutr
+- new | 2026 | 42003421 | Systematic Review/Meta-Analysis | The Effect of Cranberry Consumption on Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. | Clin Cardiol
+- new | 2026 | 42137440 | Review | The Effect of Cranberry Consumption on Body Weight and Liver Enzymes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. | Food Sci Nutr
+- new | 2026 | 42103158 |  | Analytical Determination of Proanthocyanidin Content and its Association with Label-Declared Proanthocyanidin Amounts and Cranberry Material in Dietary Supplements: A Multilaborato | J Nutr
+- new | 2026 | 41676867 | Systematic Review | Effectiveness of Cranberry Supplementation for Prevention and Treatment of Infectious Urinary Tract Disease in Dogs and Cats: A Systematic Review. | J Vet Pharmacol Ther
+- new | 2026 | 43089173 |  | Cranberry Proanthocyanidins and the Prevention of Urinary Tract Infections: A Meta-Research Analysis of ClinicalTrials.gov Registrations. | Healthcare (Basel)
+- new | 2026 | 42132404 | Scoping Review | Preventive strategies for recurrent urinary tract infections in premenopausal women: A scoping review. | Eur J Gen Pract
+- new | 2025 | 40078413 | Systematic Review | Cranberry-derived bioactives for the prevention and treatment of urinary tract infections: antimicrobial mechanisms and global research trends in nutraceutical applications. | Front Nutr
+- new | 2025 | 39875574 |  | [Cranberry juice, cranberry tablets, or increased fluid intake for urinary tract infections: a systematic literature search and network meta-analysis]. | Urologie [ger]
+- new | 2025 | 40458577 | Review | Systematic review of pharmacological, complementary, and alternative therapies for the prevention of calcium oxalate stones. | Asian J Urol
+- new | 2025 | 39341717 | Letter | Re: Christian Moro, Charlotte Phelps, Vineesha Veer, et al. Cranberry Juice, Cranberry Tablets, or Liquid Therapies for Urinary Tract Infection: A Systematic Review and Network Met | Eur Urol Focus
+- new | 2025 | 39366884 | Letter | Reply to Arun Joshi, Lazaros Tzelves, Zafer Tandogdu, Patrick Juliebø-Jones, and Bhaskar Somani's Letter to the Editor re: Christian Moro, Charlotte Phelps, Vineesha Veer, et al. C | Eur Urol Focus
+- new | 2025 | 41096972 | Systematic Review | Cranberry Research Progress: A Systematic Review of Chemical Composition, Pharmacological Mechanisms, Clinical Applications, and Nutritional Significance. | Int J Mol Sci
+- new | 2025 | 40693510 | Systematic Review/Meta-Analysis | Perioperative interventions in pelvic organ prolapse surgery. | Cochrane Database Syst Rev
+- new | 2024 | 38165220 | Systematic Review | Effects of Vaccinium berries (blueberries, cranberries and bilberries) on oxidative stress, inflammation, exercise performance, and recovery - a systematic review. | Food Funct
+- new | 2024 | 39579122 | Systematic Review/Network Meta-Analysis/Research Support, Non-U.S. Gov't | Effects of cross-linking agents on hydroxyproline release and root caries lesion size: Systematic review and network meta-analysis of in vitro studies. | Eur J Oral Sci
+- new | 2024 | 38840232 | Systematic Review/Research Support, Non-U.S. Gov't | Effect of flavonoids from grape seed and cranberry extracts on the microbiological activity of Streptococcus mutans: a systematic review of in vitro studies. | BMC Oral Health
+- new | 2024 | 38334389 | Meta-Analysis/Systematic Review/Research Support, Non-U.S. Gov't | Do dietary interventions exert clinically important effects on the bioavailability of β-lactam antibiotics? A systematic review with meta-analyses. | J Antimicrob Chemother
+- new | 2023 | 34989280 | Systematic Review | Use of food and food-derived products in the treatment of gastritis: A systematic review. | Crit Rev Food Sci Nutr
+- new | 2023 | 37133890 | Meta-Analysis | Updated Meta-analysis: Cranberry Products Reduced UTI Risk. | JAMA
+- new | 2022 | 35815191 | Review | Systematic review of the effect of D-mannose with or without other drugs in the treatment of symptoms of urinary tract infections/cystitis (Review). | Biomed Rep
+- new | 2022 | 36345487 | Review | Effectiveness of herbal medicines to prevent and control symptoms of urinary tract infections and to reduce antibiotic use: A literature review. | Integr Med Res
+- HELD REF-1341 | 2021 | 34473789 | Meta-Analysis/Systematic Review | Consumption of cranberry as adjuvant therapy for urinary tract infections in susceptible populations: A systematic review and meta-analysis with trial sequential analysis. | PLoS One
+- new | 2021 | 34439554 | Review | Effects of Antioxidant in Adjunct with Periodontal Therapy in Patients with Type 2 Diabetes: A Systematic Review and Meta-Analysis. | Antioxidants (Basel)
+- new | 2021 | 33187773 | Research Support, Non-U.S. Gov't/Systematic Review | Exploring the effects of phenolic compounds to reduce intestinal damage and improve the intestinal barrier integrity: A systematic review of in vivo animal studies. | Clin Nutr
+- new | 2020 | 33194008 | Meta-Analysis/Systematic Review | Cranberry for Bacteriuria in Individuals with Spinal Cord Injury: A Systematic Review and Meta-Analysis. | Oxid Med Cell Longev
+- new | 2020 | 32525478 | Review | The role of fluid intake in the prevention of kidney stone disease: A systematic review over the last two decades. | Turk J Urol
+- new | 2019 | 30932202 | Systematic Review | Therapeutic potential of medicinal plants for the management of urinary tract infection: A systematic review. | Clin Exp Pharmacol Physiol
+- new | 2019 | 31350663 | Systematic Review | Prevention and treatment of uncomplicated lower urinary tract infections in the era of increasing antimicrobial resistance-non-antibiotic approaches: a systemic review. | Arch Gynecol Obstet
+- new | 2017 | 28288837 | Meta-Analysis/Systematic Review | Can Cranberries Contribute to Reduce the Incidence of Urinary Tract Infections? A Systematic Review with Meta-Analysis and Trial Sequential Analysis of Clinical Trials. | J Urol
+- new | 2016 | 27184277 | Systematic Review | Cranberries and Urinary Tract Infections: How Can the Same Evidence Lead to Conflicting Advice? | Adv Nutr
+- new | 2016 | 26887532 | Meta-Analysis/Systematic Review | A Critical Approach to Evaluating Clinical Efficacy, Adverse Events and Drug Interactions of Herbal Remedies. | Phytother Res
+- new | 2015 | 26834707 | Review | Natural Antimicrobials and Oral Microorganisms: A Systematic Review on Herbal Interventions for the Eradication of Multispecies Oral Biofilms. | Front Microbiol
+- new | 2013 | 23604365 | Comment | Updated systematic review suggests that cranberry juice is not effective at preventing urinary tract infection. | Evid Based Nurs
+- new | 2013 | 24000900 | Research Support, Non-U.S. Gov't/Systematic Review | Chemical- and radiation-induced haemorrhagic cystitis: current treatments and challenges. | BJU Int
+- HELD REF-1338 | 2013 | 24310806 | Comment | Cranberries for preventing urinary tract infections. | Sao Paulo Med J
+- HELD REF-1338 | 2012 | 23076891 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Cranberries for preventing urinary tract infections. | Cochrane Database Syst Rev
+- new | 2012 | 21997863 |  | [Prophylaxis of urinary tract infections in subjects with spinal cord injury and bladder function disorders - current clinical practice]. | Aktuelle Urol [ger]
+- new | 2010 | 20495471 | Review | Overview on cranberry and urinary tract infections in females. | J Clin Gastroenterol
+- new | 2009 | 19441868 | Review | Cranberry and urinary tract infections. | Drugs
+- new | 2006 | 16857334 | Historical Article/Systematic Review | [Use of cranberry in chronic urinary tract infections]. | Med Mal Infect [fre]
+
+### PubMed SAFE - 222 hits, 132 not already listed above, 131 new
+- new | 2026 | 42489330 |  | CYP3A4-mediated Effects of Cranberry and Pomegranate Juices on Alprazolam Pharmacodynamics. | Drug Metab Bioanal
+- new | 2026 | 41972204 |  | Safety and efficacy of a feed additive consisting of a proanthocyanidin-rich dry extract from the fruit of Vaccinium macrocarpon Aiton (cranberry extract) for dogs and cats (ACEL p | EFSA J
+- new | 2026 | 42243226 |  | Investigating the knowledge, attitude, and practice of cranberry extract supplements among registered pharmacists in Jordan. | Sci Rep
+- new | 2026 | 42012018 | Review | Urinary track health benefits and phytochemical characterization based on a narrative review on cranberry and its innovative formulation in phospholipids. | Food Funct
+- new | 2026 | 41683403 |  | New Insights into Cranberry Bioactivity: Polyphenol Composition, Adhesive Effects Against Food Spoilage Yeasts, and Influence on Intestinal Cells. | Molecules
+- new | 2026 | 42730009 | Case Reports/Clinical Trial | Comparative Evaluation of Three Cranberry Formulations in Women with Recurrent Urinary Tract Infections: An Observational Study. | Res Rep Urol
+- new | 2026 | 41521860 | Observational Study | Effects of a Cranberry, Probiotic, and Vitamin C Supplement on Recurrent Urinary Tract Infections in Children-A Cohort Study. | J Diet Suppl
+- new | 2025 | 40507996 | Review | Hazardous Interactions Between Food, Herbs, and Drugs in the First Stage of Biotransformation: Case Reports of Adverse Drug Interactions in Humans. | Int J Mol Sci
+- new | 2025 | 41025766 | Review | [Pharmacological prevention of recurrent urinary tract infections]. | Ugeskr Laeger [dan]
+- new | 2025 | 39759588 | Case Reports | Dissolution of struvite stones with ascorbic acid. | Urol Case Rep
+- new | 2025 | 41069616 |  | Evaluation of cytotoxic effects of fruit extracts on oral cancer cell lines: An in vitro experimental study. | J Oral Maxillofac Pathol
+- new | 2025 | 41011985 |  | The Impact of Elevated Soil pH Levels on Cranberry Growth, Physiology, and Metabolites. | Plants (Basel)
+- new | 2025 | 41175137 | Review | Effective risk reduction strategies and pharmacological treatment for uncomplicated recurrent urinary tract infections. | Expert Opin Pharmacother
+- new | 2024 | 38686602 | Review/Research Support, Non-U.S. Gov't | The Diagnosis, Treatment, and Prevention of Recurrent Urinary Tract Infection. | Dtsch Arztebl Int
+- new | 2024 | 38393801 |  | Acute Uncomplicated UTIs in Adults: Rapid Evidence Review. | Am Fam Physician
+- new | 2024 | 39061275 | Review | The Molecular Mechanisms and Therapeutic Potential of Cranberry, D-Mannose, and Flavonoids against Infectious Diseases: The Example of Urinary Tract Infections. | Antibiotics (Basel)
+- new | 2024 | 39346324 | Case Reports | A Case Study Based on a Complementary and Alternative Medicine Approach on an Oligoasthenoteratozoospermic Patient and its Effect on Assisted Reproductive Technology Outcome. | J Pharm Bioallied Sci
+- new | 2024 | 38529450 | Case Reports | Potential of Cranberry Jelly to Prevent Urinary Stone Formation After Cutaneous Ureterostomy: A Case Report. | Cureus
+- new | 2024 | 39408218 | Randomized Controlled Trial | A Multiomics Evaluation of the Countermeasure Influence of 4-Week Cranberry Beverage Supplementation on Exercise-Induced Changes in Innate Immunity. | Nutrients
+- new | 2024 | 38972453 | Review/Research Support, Non-U.S. Gov't | Current state and novel outlook on prevention and treatment of rising antibiotic resistance in urinary tract infections. | Pharmacol Ther
+- new | 2024 | 39111550 | Research Support, N.I.H., Extramural | Intergenerational transmission of sucralose and acesulfame-potassium from mothers to their infants via human milk: a pharmacokinetic study. | Am J Clin Nutr
+- new | 2023 | 37128328 |  | Blueberry and cranberry extracts mitigate CCL4-induced liver damage, suppressing liver fibrosis, inflammation and oxidative stress. | Heliyon
+- new | 2023 | 36688345 | Review | Fruits and their phytochemicals in mitigating the ill effects of ionizing radiation: review on the existing scientific evidence and way forward. | Food Funct
+- new | 2023 | 37370499 |  | Determining the Effects of Pelleted Cranberry Vine Grains on the Ewe and Offspring during Pregnancy and Lactation. | Animals (Basel)
+- new | 2023 | 37113289 |  | Effects of cranberry powder on the diversity of microbial communities and quality characteristics of fermented sausage. | Front Nutr
+- new | 2022 | 35631155 |  | Neuroprotective Effects of Cranberry Juice Treatment in a Rat Model of Parkinson's Disease. | Nutrients
+- new | 2022 | 36144507 |  | Cranberry Ingestion Modulated Drug Transporters and Metabolizing Enzymes: Gefitinib Used as a Probe Substrate in Rats. | Molecules
+- new | 2022 | 35230114 |  | Inhibitory Effects of Cranberry Juice and Its Components on Intestinal OATP1A2 and OATP2B1: Identification of Avicularin as a Novel Inhibitor. | J Agric Food Chem
+- new | 2022 | 35098843 |  | Design and optimization of cranberry extract loaded bile salt augmented liposomes for targeting of MCP-1/STAT3/VEGF signaling pathway in DMN-intoxicated liver in rats. | Drug Deliv
+- new | 2021 | 33805023 |  | Can Cranberry Juice Protect against Rotenone-Induced Toxicity in Rats? | Nutrients
+- new | 2021 | 34015833 | Review | Safety of Cranberry: Evaluation of Evidence of Kidney Stone Formation and Botanical Drug-Interactions. | Planta Med
+- new | 2021 | 34451488 |  | Cranberry (Vaccinium macrocarpon) Extract Impairs Nairovirus Infection by Inhibiting the Attachment to Target Cells. | Pathogens
+- new | 2021 | 34257695 |  | Pycnogenol® Supplementation Prevents Recurrent Urinary Tract Infections/Inflammation and Interstitial Cystitis. | Evid Based Complement Alternat Med
+- new | 2021 | 34579096 |  | Bidirectional Influences of Cranberry on the Pharmacokinetics and Pharmacodynamics of Warfarin with Mechanism Elucidation. | Nutrients
+- new | 2021 | 32954992 |  | Efficacy of an orally administered combination of Lactobacillus paracasei LC11, cranberry and D-mannose for the prevention of uncomplicated, recurrent urinary tract infections in w | Urologia
+- new | 2021 | 34812123 | Research Support, Non-U.S. Gov't | The postnatal window is critical for the development of sex-specific metabolic and gut microbiota outcomes in offspring. | Gut Microbes
+- new | 2020 | 32847029 |  | Antimicrobial Effect of Natural Berry Juices on Common Oral Pathogenic Bacteria. | Antibiotics (Basel)
+- new | 2020 | 32541184 | Case Reports | [Curd Formation Resulting from a Reaction between Cranberry Juice and Enteral Formula]. | Gan To Kagaku Ryoho [jpn]
+- new | 2020 | 32143616 |  | Cranberry extract initiates intrinsic apoptosis in HL-60 cells by increasing BAD activity through inhibition of AKT phosphorylation. | BMC Complement Med Ther
+- new | 2020 | 33054740 |  | Current uses and knowledge of medicinal plants in the Autonomous Community of Madrid (Spain): a descriptive cross-sectional study. | BMC Complement Med Ther
+- new | 2020 | 33456234 |  | Anticancer and antiproliferative efficacy of a standardized extract of Vaccinium macrocarpon on the highly differentiating oral cancer KB cell line athwart the cytotoxicity evaluat | J Oral Maxillofac Pathol
+- new | 2020 | 32398461 | Case Reports | Cranberry supplementation as a cause of major intraoperative bleeding during vascular surgery due to aspirin-like platelet inhibition. | Blood Coagul Fibrinolysis
+- new | 2020 | 32390426 |  | Bioactive Components of Polyphenol-Rich and Non-Polyphenol-Rich Cranberry Fruit Extracts and Their Chemopreventive Effects on Colitis-Associated Colon Cancer. | J Agric Food Chem
+- new | 2020 | 32982332 |  | Effects of Concurrent Omega-3 and Cranberry Juice Consumption Along with Standard Antibiotic Therapy on the Eradication of Helicobacter pylori, Gastrointestinal Symptoms, Some Seru | Infect Drug Resist
+- new | 2020 | 33000849 |  | Discovery of anthocyanins from cranberry extract as pancreatic lipase inhibitors using a combined approach of ultrafiltration, molecular simulation and spectroscopy. | Food Funct
+- new | 2020 | 32185816 | Research Support, Non-U.S. Gov't | The synergistic effect of cell wall extracted from probiotic biomass containing Lactobacillus acidophilus CL1285, L. casei LBC80R, and L. rhamnosus CLR2 on the anticancer activity  | J Food Biochem
+- new | 2020 | 32674860 | Observational Study | Vaccination Against Urinary Tract Infection After Renal Transplantation. | Transplant Proc
+- new | 2018 | 30068438 | Review | A Review of Cranberry Use for Preventing Urinary Tract Infections in Older Adults. | Consult Pharm
+- new | 2018 | 30316308 | Review | Continuous Antibiotic Prophylaxis in Pediatric Urology. | Urol Clin North Am
+- new | 2018 | 29906338 | Randomized Controlled Trial, Veterinary | A nutraceutical diet based on Lespedeza spp., Vaccinium macrocarpon and Taraxacum officinale improves spontaneous feline chronic kidney disease. | Physiol Rep
+- new | 2018 | 29184939 |  | Consumption of plant food supplements in the Netherlands. | Food Funct
+- new | 2017 | 27572082 | Review | Cranberry for Urinary Tract Infection: From Bench to Bedside. | Curr Top Med Chem
+- new | 2017 | 28190352 |  | Polyphenol Interactions Mitigate the Immunogenicity and Allergenicity of Gliadins. | J Agric Food Chem
+- new | 2017 | 27921450 |  | Oral pharmacokinetic interaction of ester rich fruit juices and pharmaceutical excipients with tenofovir disoproxil fumarate in male Wistar rats. | Xenobiotica
+- new | 2017 | 28525344 |  | Morphometric abnormalities in spleen and kidney of the progeny of mice fed American cranberry extract (Vaccinium macrocarpon) during pregnancy and lactation. | Pol J Vet Sci
+- new | 2017 | 32625483 |  | Safety of cranberry extract powder as a novel food ingredient pursuant to Regulation (EC) No 258/97. | EFSA J
+- new | 2017 | 29263551 |  | Red Eccrine Chromhidrosis with Review of Literature. | Indian J Dermatol
+- new | 2017 | 29203101 |  | Efficient hepatoprotective activity of cranberry extract against CCl(4)-induced hepatotoxicity in Wistar albino rat model: Down-regulation of liver enzymes and strong antioxidant a | Asian Pac J Trop Med
+- new | 2017 | 27889156 |  | Survival of hepatitis A virus and Aichi virus in cranberry-based juices at refrigeration (4 °C). | Food Microbiol
+- new | 2017 | 28294257 |  | Protein-bound Vaccinium fruit polyphenols decrease IgE binding to peanut allergens and RBL-2H3 mast cell degranulation in vitro. | Food Funct
+- new | 2016 | 29242685 | Review | Inhibitory effect of cranberry extract on periodontopathogenic biofilm: An integrative review. | J Indian Soc Periodontol
+- new | 2016 | 27473960 |  | Cranberry extract supplementation exerts preventive effects through alleviating Aβ toxicity in Caenorhabditis elegans model of Alzheimer's disease. | Chin J Nat Med
+- new | 2016 | 27335715 | Case Reports | Suspected Interaction of Cranberry Juice Extracts and Tacrolimus Serum Levels: A Case Report. | Cureus
+- new | 2016 | 27092527 |  | Toxicity of Insecticides on Various Life Stages of Two Tortricid Pests of Cranberries and on a Non-Target Predator. | Insects
+- new | 2016 | 26049866 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Cranberry fruit powder (Flowens™) improves lower urinary tract symptoms in men: a double-blind, randomized, placebo-controlled study. | World J Urol
+- new | 2016 | 26405062 | Research Support, Non-U.S. Gov't/Research Support, N.I.H., Intramural | Cranberry Extract Standardized for Proanthocyanidins Alleviates β-Amyloid Peptide Toxicity by Improving Proteostasis Through HSF-1 in Caenorhabditis elegans Model of Alzheimer's Di | J Gerontol A Biol Sci Med Sci
+- new | 2015 | 25172705 | Research Support, U.S. Gov't, Non-P.H.S. | Flavonoids and phenolic acids from cranberry juice are bioavailable and bioactive in healthy older adults. | Food Chem
+- new | 2015 | 25149009 | Research Support, Non-U.S. Gov't | Preventive effects of cranberry products on experimental colitis induced by dextran sulphate sodium in mice. | Food Chem
+- new | 2015 | 25962994 | Research Support, Non-U.S. Gov't | Cranberry flavonoids prevent toxic rat liver mitochondrial damage in vivo and scavenge free radicals in vitro. | Cell Biochem Funct
+- new | 2015 | 26535612 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Pilot Study to Evaluate Compliance and Tolerability of Cranberry Capsules in Pregnancy for the Prevention of Asymptomatic Bacteriuria. | J Altern Complement Med
+- new | 2015 | 24993395 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Standardized cranberry capsules for radiation cystitis in prostate cancer patients in New Zealand: a randomized double blinded, placebo controlled pilot study. | Support Care Cancer
+- new | 2014 | 23396043 | Research Support, Non-U.S. Gov't | The effects of cranberries on preventing urinary tract infections. | Clin Nurs Res
+- new | 2014 | 24851484 | Case Reports | Cranberry juice, atorvastatin and back pain. | J Med Assoc Ga
+- new | 2014 | 24499122 | Review | Cranberry and recurrent cystitis: more than marketing? | Crit Rev Food Sci Nutr
+- new | 2014 | 25237750 | Research Support, Non-U.S. Gov't | Effect of standardized cranberry extract on the activity and expression of selected biotransformation enzymes in rat liver and intestine. | Molecules
+- new | 2013 | 23597204 | Review | Mechanisms of herb-induced nephrotoxicity. | Curr Med Chem
+- new | 2013 | 23538307 | Review | Prevention of recurrent urinary tract infections. | Minerva Urol Nefrol
+- new | 2013 | 23622254 | Research Support, Non-U.S. Gov't | In vitro and in vivo antibacterial activities of cranberry press cake extracts alone or in combination with β-lactams against Staphylococcus aureus. | BMC Complement Altern Med
+- new | 2013 | 23673492 |  | Is pomegranate juice a potential perpetrator of clinical drug-drug interactions? Review of the in vitro, preclinical and clinical evidence. | Eur J Drug Metab Pharmacokinet
+- new | 2012 | 36745729 | Review | Cranberry. | 
+- new | 2012 | 22231999 | Case Reports/Review | Cranberry and warfarin interaction: a case report and review of the literature. | Consult Pharm
+- new | 2012 | 22136339 |  | Recurrent uncomplicated urinary tract infections in women: a review. | J Womens Health (Larchmt)
+- new | 2012 | 27366135 |  | Effect of cranberry dietary supplements with different brands on human CYP3A4 enzyme. | EXCLI J
+- new | 2012 | 22504784 | Research Support, Non-U.S. Gov't | An innovative approach to the safety evaluation of natural products: cranberry (Vaccinium macrocarpon Aiton) leaf aqueous extract as a case study. | Food Chem Toxicol
+- new | 2012 | 22588833 | Review | Phenotyping studies to assess the effects of phytopharmaceuticals on in vivo activity of main human cytochrome p450 enzymes. | Planta Med
+- new | 2012 | 21703829 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A randomised double-blind placebo-controlled trial to determine the effect of cranberry juice on decreasing the incidence of urinary symptoms and urinary tract infections in patien | Clin Oncol (R Coll Radiol)
+- new | 2012 | 22977312 |  | Enteric-coated, highly standardized cranberry extract reduces risk of UTIs and urinary symptoms during radiotherapy for prostate carcinoma. | Cancer Manag Res
+- new | 2012 | 22305026 | Randomized Controlled Trial/Research Support, N.I.H., Extramural | Recurrent urinary tract infection and urinary Escherichia coli in women ingesting cranberry juice daily: a randomized controlled trial. | Mayo Clin Proc
+- new | 2011 | 21364039 | Case Reports | Warfarin-cranberry juice interaction. | Ann Pharmacother
+- new | 2011 | 21161819 | Research Support, Non-U.S. Gov't | North American cranberry (Vaccinium macrocarpon) stimulates apoptotic pathways in DU145 human prostate cancer cells in vitro. | Nutr Cancer
+- new | 2011 | 21355945 |  | Preventing infection in elders with long-term indwelling urinary catheters. | J Am Acad Nurse Pract
+- new | 2011 | 21351105 | Research Support, Non-U.S. Gov't | Ursolic acid and its esters: occurrence in cranberries and other Vaccinium fruit and effects on matrix metalloproteinase activity in DU145 prostate tumor cells. | J Sci Food Agric
+- new | 2011 | 21301274 | Case Reports | Case report: Cranberry juice and warfarin. | Home Healthc Nurse
+- new | 2011 | 21634376 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Determination of cranberry phenolic metabolites in rats by liquid chromatography-tandem mass spectrometry. | J Agric Food Chem
+- new | 2011 | 21042827 |  | Do Escherichia coli extract and cranberry exert preventive effects on chronic bacterial prostatitis? Pilot study using an animal model. | J Infect Chemother
+- new | 2010 | 20865058 |  | The warfarin-cranberry juice interaction revisited: A systematic in vitro-in vivo evaluation. | J Exp Pharmacol
+- new | 2010 | 21139236 | Research Support, Non-U.S. Gov't | Effects of mace and nutmeg on human cytochrome P450 3A4 and 2C9 activity. | Biol Pharm Bull
+- new | 2010 | 20058864 | Research Support, N.I.H., Extramural | Long-term effects of three commercial cranberry products on the antioxidative status in rats: a pilot study. | J Agric Food Chem
+- new | 2010 | 20525061 | Research Support, Non-U.S. Gov't | Thrombocytopenia as an adverse effect of complementary and alternative medicines, herbal remedies, nutritional supplements, foods, and beverages. | Eur J Haematol
+- new | 2009 | 19398645 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Effects of cranberry juice on pharmacokinetics of beta-lactam antibiotics following oral administration. | Antimicrob Agents Chemother
+- new | 2009 | 19219097 | Review | [Cranberries for prevention of recurrent urinary tract infections]. | Tidsskr Nor Laegeforen [nor]
+- new | 2009 | 19157436 | Comment/Letter | Re: Daily cranberry juice for the prevention of asymptomatic bacteriuria in pregnancy: a randomized, controlled pilot study: D. A. Wing, P. J. Rumney, C. W. Preslicka and J. H. Chu | J Urol
+- new | 2009 | 19553405 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | The absence of an interaction between warfarin and cranberry juice: a randomized, double-blind trial. | J Clin Pharmacol
+- new | 2009 | 19694738 |  | Cranberry juice suppressed the diclofenac metabolism by human liver microsomes, but not in healthy human subjects. | Br J Clin Pharmacol
+- new | 2009 | 19114462 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Identification of a cranberry juice product that inhibits enteric CYP3A-mediated first-pass metabolism in humans. | Drug Metab Dispos
+- new | 2009 | 19277973 | Evaluation Study/Research Support, Non-U.S. Gov't | Cytoprotective effect of proanthocyanidin-rich cranberry fraction against bacterial cell wall-mediated toxicity in macrophages and epithelial cells. | Phytother Res
+- new | 2008 | 18204103 | Review | Safety and efficacy of cranberry (vaccinium macrocarpon) during pregnancy and lactation. | Can J Clin Pharmacol
+- new | 2008 | 17906915 | Review | Dietary supplements, herbs and oral anticoagulants: the nature of the evidence. | J Thromb Thrombolysis
+- new | 2008 | 19058474 | Case Reports | Fatal haemopericardium and gastrointestinal haemorrhage due to possible interaction of cranberry juice with warfarin. | J R Soc Promot Health
+- new | 2008 | 18497966 | Research Support, N.I.H., Extramural | Effect of cranberry juice concentrate on chemically-induced urinary bladder cancers. | Oncol Rep
+- new | 2008 | 18504707 | Research Support, Non-U.S. Gov't/Review | Anticancer activities of cranberry phytochemicals: an update. | Mol Nutr Food Res
+- new | 2008 | 18516070 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Pharmacodynamic interaction of warfarin with cranberry but not with garlic in healthy subjects. | Br J Pharmacol
+- new | 2007 | 17487930 | Review | Bioactive compounds in cranberries and their role in prevention of urinary tract infections. | Mol Nutr Food Res
+- new | 2007 | 17694340 | Review | The cranberry and the urinary tract. | Eur J Clin Microbiol Infect Dis
+- new | 2007 | 17296290 | Clinical Trial | Can a concentrated cranberry extract prevent recurrent urinary tract infections in women? A pilot study. | Phytomedicine
+- new | 2007 | 17392729 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effects of daily ingestion of cranberry juice on the pharmacokinetics of warfarin, tizanidine, and midazolam--probes of CYP2C9, CYP1A2, and CYP3A4. | Clin Pharmacol Ther
+- HELD REF-2493 | 2007 | 17919554 | Case Reports | Interaction between warfarin and cranberry juice. | Clin Ther
+- new | 2007 | 17322161 | Case Reports/Review | Interaction potential between cranberry juice and warfarin. | Am J Health Syst Pharm
+- new | 2006 | 16872553 | Research Support, Non-U.S. Gov't | Effects of cranberry juice on nifedipine pharmacokinetics in rats. | J Pharm Pharmacol
+- new | 2006 | 16772772 | Case Reports | Warfarin-cranberry juice interaction resulting in profound hypoprothrombinemia and bleeding. | Am J Ther
+- new | 2006 | 16413247 | Randomized Controlled Trial/Research Support, N.I.H., Extramural | Interaction of flurbiprofen with cranberry juice, grape juice, tea, and fluconazole: in vitro and clinical studies. | Clin Pharmacol Ther
+- new | 2006 | 16989032 |  | Cranberry and urinary tract infections: slightly fewer episodes in young women, but watch out for interactions. | Prescrire Int
+- new | 2005 | 16296921 |  | Consumption of sweetened dried cranberries versus unsweetened raisins for inhibition of uropathogenic Escherichia coli adhesion in human urine: a pilot study. | J Altern Complement Med
+- new | 2005 | 16026192 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | Cranberry use among pediatric nephrology patients. | Ambul Pediatr
+- new | 2004 | 15606066 | Review | Cranberry for prevention of urinary tract infections. | Am Fam Physician
+- new | 2004 | 14765835 | Case Reports | Warfarin and cranberry juice: an interaction? | J Heart Valve Dis
+- new | 2003 | 14684645 | Case Reports | Possible interaction between warfarin and cranberry juice. | BMJ
+- new | 2002 | 12009117 | Research Support, U.S. Gov't, Non-P.H.S. | Cloning, expression, and biological activity of recombinant alpha-cinnamomin: toxicity to cranberry and other plant species. | J Nat Toxins
+- new | 2002 | 11792252 | Case Reports/Letter | [Severe cranberry juice poisoning]. | An Esp Pediatr [spa]
+- new | 2002 | 12568464 |  | Acute toxicity of drainage ditch water from a Washington State cranberry-growing region to Daphnia pulex in laboratory bioassays. | Ecotoxicol Environ Saf
+- new | 1983 | 6423507 |  | Urinary acidifiers in phencyclidine detoxification. | Hillside J Clin Psychiatry
+- new | 1966 | 5900988 | Case Reports | Cranberry juice in the treatment of urinary tract infections. | Southwest Med
+
+### PubMed OBS - 47 hits, 23 not already listed above, 23 new
+- new | 2025 | 40135030 |  | A Novel Approach of Administering Cranberry Extract Into 3D-Printed Denture Bases for the Prevention of Denture-Induced Stomatitis: An Observational Study. | Cureus
+- new | 2025 | 40450748 |  | Urinary tract infections are common and have an impact on performance in elite wheelchair athletes: a cross-sectional study of self-reported data. | Swiss Med Wkly
+- new | 2025 | 40284746 |  | Potential Use of Selected Natural Anti-Microbials to Control Listeria monocytogenes in Vacuum Packed Beef Burgers and Their Impact on Quality Attributes. | Microorganisms
+- new | 2023 | 37670465 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Recurrent urinary tract infection management and prevention techniques among a population-based cohort of women. | Neurourol Urodyn
+- new | 2023 | 37243324 |  | Reducing urinary tract infection in female pelvic surgery: A retrospective cohort study. | Int J Gynaecol Obstet
+- new | 2021 | 33970921 | Research Support, Non-U.S. Gov't | Current and next-year cranberry yields predicted from local features and carryover effects. | PLoS One
+- new | 2021 | 33636418 |  | Beneficial effects of fish oil and cranberry juice on disease activity and inflammatory biomarkers in people with rheumatoid arthritis. | Nutrition
+- new | 2020 | 32413530 | Clinical Trial, Phase III/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Cranberry capsules are not superior to placebo capsules in managing acute non-haemorrhagic radiation cystitis in prostate cancer patients: A phase III double blinded randomised pla | Radiother Oncol
+- new | 2020 | 33100948 |  | Prevention and treatment of cystitis during menopause: efficacy of a nutraceutical containing D-mannose, inulin, cranberry, bearberry, Olea europaea, Orthosiphon and Lactobacillus  | Prz Menopauzalny
+- new | 2015 | 25530012 | Research Support, Non-U.S. Gov't | Adult consumers of cranberry juice cocktail have lower C-reactive protein levels compared with nonconsumers. | Nutr Res
+- new | 2014 | 25291140 | Clinical Trial/Research Support, Non-U.S. Gov't | Effectiveness of an association of a cranberry dry extract, D-mannose, and the two microorganisms Lactobacillus plantarum LP01 and Lactobacillus paracasei LPC09 in women affected b | J Clin Gastroenterol
+- new | 2013 | 23738867 | Observational Study/Research Support, Non-U.S. Gov't | Cysticlean® a highly pac standardized content in the prevention of recurrent urinary tract infections: an observational, prospective cohort study. | BMC Urol
+- new | 2013 | 24314317 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Pregnancy outcome after use of cranberry in pregnancy--the Norwegian Mother and Child Cohort Study. | BMC Complement Altern Med
+- new | 2013 | 24139545 | Observational Study/Research Support, Non-U.S. Gov't | Consumption of sweetened, dried cranberries may reduce urinary tract infection incidence in susceptible women--a modified observational study. | Nutr J
+- new | 2013 | 24228191 | Research Support, Non-U.S. Gov't/Review | Cranberries and their bioactive constituents in human health. | Adv Nutr
+- new | 2012 | 22811926 |  | Urinary tract infection prophylaxis in children with neurogenic bladder with cranberry capsules: randomized controlled trial. | ISRN Pediatr
+- new | 2011 | 21148516 | Randomized Controlled Trial/Research Support, N.I.H., Extramural | Cranberry juice fails to prevent recurrent urinary tract infection: results from a randomized placebo-controlled trial. | Clin Infect Dis
+- new | 2009 | 19921981 | Comparative Study/Randomized Controlled Trial | Cranberry juice for the prevention of recurrent urinary tract infections: a randomized controlled trial in children. | Scand J Urol Nephrol
+- new | 2009 | 21246795 | Controlled Clinical Trial | [Effect of cranberry extract capsules taken during the perioperative period upon the post-surgical urinary infection in gynecology]. | Ceska Gynekol [cze]
+- new | 2008 | 18707726 | Comparative Study/Randomized Controlled Trial/Research Support, N.I.H., Extramural | Daily cranberry juice for the prevention of asymptomatic bacteriuria in pregnancy: a randomized, controlled pilot study. | J Urol
+- new | 2004 | 15629728 | Research Support, U.S. Gov't, Non-P.H.S./Research Support, U.S. Gov't, P.H.S. | Predictors of urinary tract infection after menopause: a prospective study. | Am J Med
+- new | 2004 | 15041994 | Research Support, Non-U.S. Gov't | Risk factors for recurrent vulvovaginal candidiasis in women receiving maintenance antifungal therapy: results of a prospective cohort study. | Am J Obstet Gynecol
+- new | 1996 | 8806382 | Research Support, Non-U.S. Gov't | Cancer risk and residential proximity to cranberry cultivation in Massachusetts. | Am J Public Health
+
+### PubMed REV - 193 hits, 10 not already listed above, 8 new
+- new | 2023 | 37375955 | Review | The Protective Role of Cranberries and Blueberries in Oral Cancer. | Plants (Basel)
+- new | 2022 | 36304597 | Review | Dietary supplements and bleeding. | Proc (Bayl Univ Med Cent)
+- HELD REF-1345 | 2022 | 35268605 | Review | Cranberry: Chemical Composition, Antioxidant Activity and Impact on Human Health: Overview. | Molecules
+- HELD REF-0390 | 2020 | 32752183 | Review | Cranberry Polyphenols and Prevention against Urinary Tract Infections: Relevant Considerations. | Molecules
+- new | 2020 | 32719668 | Review | Alternative Therapeutic Options to Antibiotics for the Treatment of Urinary Tract Infections. | Front Microbiol
+- new | 2018 | 30361493 | Review | Nonantibiotic prevention and management of recurrent urinary tract infection. | Nat Rev Urol
+- new | 2016 | 27717948 | Review | [Erectile dysfunction - treatment with substances of natural origin]. | Wiad Lek [pol]
+- new | 2011 | 22593931 | Review | Cranberry. | 
+- new | 2009 | 20443158 | Review | Phytochemicals of cranberries and cranberry products: characterization, potential health effects, and processing stability. | Crit Rev Food Sci Nutr
+- new | 2006 | 30000897 | Review | Cranberry. | 
+
+### ClinicalTrials.gov - 103 registered studies
+- NCT00280592 | COMPLETED | results=False | PHASE3 | Cranberry for Prevention of Urinary Tract Infections in Multiple Sclerosis Patients | conds: Multiple Sclerosis, Urinary Tract Infections, Bladder Dysfunction | intr: Cranberry, Placebo | pubs: ['37947276:DERIVED (new)', '37068952:DERIVED (new)', '24402038:DERIVED (HELD REF-3829)']
+- NCT02341924 | COMPLETED | results=False | NA | Validating the "Foods for Health" Portfolio of Functional Food Products | conds: Hypercholesterolemia | intr: Portfolio of functional foods, Control foods | pubs: ['35079806:DERIVED (new)']
+- NCT05880602 | COMPLETED | results=False | NA | Nettle and Cranberry Capsules for Prevention of Urinary Tract Infection | conds: Urinary Tract Infection | intr: Nettle and Cranberry complex capsules, Placebo(starch)
+- NCT03510221 | COMPLETED | results=False | NA | Effect of Antioxidant Supplementation on the Autonomic Balance | conds: Hypertension, Oxidative Stress, Autonomic Imbalance, Insulin Resistance | intr: Antioxidants capsules
+- NCT02996981 | COMPLETED | results=True |  | Cranberry Effect on Urinary Tract Infections | conds: Urinary Tract Infections | intr:  | pubs: ['29474286:DERIVED (new)']
+- NCT01225107 | WITHDRAWN | results=False | NA | Effect of Cranberry Extract on Infections in Burn Patients | conds: Burn | intr: Cranberry Extract, Inert Placebo Capsule
+- NCT05008549 | COMPLETED | results=False | NA | A Study to Assess the Synergistic Effects of a Cranberry Beverage on Cognitive Function | conds: Attention, Mood | intr: Cranberry Juice Product | pubs: ['30999017:RESULT (new)', '33782647:RESULT (new)', '25360512:RESULT (new)', '12062586:RESULT (new)', '15272110:RESULT (new)', '31287117:RESULT (new)', '9566605:RESULT (new)', '31758301:RESULT (new)']
+- NCT05109455 | COMPLETED | results=False | PHASE4 | Effects of a Food Supplement in the Prevention of Urinary Tract Infections in Kidney Transplant Patients. | conds: Kidney Transplant Infection | intr: MANOSAR®, Proanthocyanidins
+- NCT00631306 | COMPLETED | results=False |  | Effects of Cranberry Juice on Risk Factors for Cardiovascular Disease | conds: Atherosclerosis | intr:  | pubs: ['22382203:DERIVED (new)']
+- NCT02860468 | COMPLETED | results=False | NA | To Determine the Metabolomics and Microbiome Changes After Cranberry Juice Consumption Among Young Women | conds: Healthy | intr: Cranberry juice, Placebo juice
+- NCT07453537 | RECRUITING | results=False | NA | Cranberry Polyphenols and Stress Resilience During Multitasking in Healthy Adults | conds: Stress Response, Mental Stress, Multitasking Behavior and Multitasking Ability, Physiological Stress | intr: Cranberry juice, Placebo juice
+- NCT04496726 | TERMINATED | results=False | PHASE2 | Cranberry and Quillaja on Symptoms of Uncomplicated UTI | conds: Urinary Tract Infections, UTI, UTI - Lower Urinary Tract Infection | intr: Pacran and Sapnov P quillaja
+- NCT01398150 | COMPLETED | results=False | NA | Cranberry Enhances Human Immune Function and Reduces Illness | conds: Healthy Humans | intr: Beverage made to look like the cranberry beverage, Beverage made from cranberry compounds | pubs: ['24330619:DERIVED (new)']
+- NCT01713829 | COMPLETED | results=False | NA | Cranberry Consumption Improves γδ T Cell Function | conds: Healthy | intr: Cranberry Beverage, Placebo Beverage
+- NCT05528575 | COMPLETED | results=False | NA | Polyphenols, Prebiotics, the Gut Microbiome and Stress | conds: Stress, Psychological, Gut Bacteria | intr: Blueberry, cranberry, green tea extract, cocoa, GOS, Inulin, RS2, prebiotics and polyphenols, Maltod
+- NCT00596635 | COMPLETED | results=True | NA | Cranberry for UTI Prevention in Residents of Long Term Care Facilities | conds: Urinary Tract Infection | intr: Once Daily Cranberry Capsule, Twice Daily Cranberry Capsules | pubs: ['20929476:RESULT (new)', '37947276:DERIVED (new)', '37068952:DERIVED (new)']
+- NCT02087735 | COMPLETED | results=False | PHASE1 | Measurement of Urinary Catabolites of PACs as Biomarkers of Consumption of Cranberry Extracts | conds: Urinary Tract Infections | intr: Cranberry extract
+- NCT02556749 | COMPLETED | results=False | NA | Effects of Cranberry Juice on Cardiovascular Risk Factors | conds: Cardiovascular Disease Risk Factors | intr: Cranberry Juice Beverage, Placebo Beverage
+- NCT06788132 | COMPLETED | results=False | NA | Cranberry, Hibiscus, and Vitamin C Extracts Versus Placebo in Latency of Premature Rupture of Membranes. | conds: Premature Rupture of Membranes, Fetal Complications | intr: Cranberry products, Placebo
+- NCT00778648 | COMPLETED | results=True | NA | Encapsulated Juice Powder Concentrate for Preventing Common Cold Symptoms | conds: Common Cold | intr: Juice Plus, Placebo
+- NCT00506025 | COMPLETED | results=True | NA | Effectiveness of Cranberry Ingestion on Bacterial Adhesion: An Adjunct Study | conds: Asymptomatic Bacteriuria | intr: Cranberry Juice, De-Activated Cranberry juice
+- NCT07114341 | COMPLETED | results=False | NA | Effect of Lyophilized Cornelian Cherry on Anaerobic Performance in Young Football Players | conds: Sport Nutrition, Sports Performance in Children, Ergogenic Athletic Performance, Ergogenic Support | intr: Cranberry Intervention
+- NCT00093938 | COMPLETED | results=False | PHASE1 | Cranberry Juice for Preventing Bacteria in Urine During Pregnancy | conds: Urinary Tract Infection, Bacteriuria | intr: Cranberry juice | pubs: ['37947276:DERIVED (new)', '37068952:DERIVED (new)', '19562652:DERIVED (new)', '18707726:DERIVED (new)']
+- NCT05510999 | COMPLETED | results=False | PHASE2 | The Efficacy of Graminex® Flower Pollen Extracts in Healthy Women With Urinary Incontinence | conds: Urinary Incontinence | intr: Placebo, Water soluble pollen extract fraction, Lipid soluble pollen extract fraction + water solubl
+- NCT01687114 | COMPLETED | results=True | NA | Urinary Proanthocyanidin-A2 as a Biomarker of Compliance to Intake of Cranberry Products | conds: Urinary Tract Infection | intr: cranberry juice
+- NCT02016118 | UNKNOWN | results=False |  | Retrospective Analysis of Ialuril vs. Standard of Care in Recurrent Urinary Tract Infections | conds: Recurrent Urinary Tract Infections | intr: Ialuril | pubs: ['27033958:DERIVED (new)']
+- NCT05260346 | COMPLETED | results=False | NA | Modulation of the Gut-brain Axis by Cranberries: Impact on University Students' Mental Wellbeing | conds: Healthy | intr: Cranberry juice, Placebo | pubs: ['42134099:DERIVED (new)']
+- NCT03042273 | COMPLETED | results=False | PHASE2 | High Strength Cranberry Supplementation for Prevention of Recurrent Urinary Tract Infection | conds: Urinary Tract Infection | intr: High Strength Cranberry, Placebo | pubs: ['39863114:DERIVED (new)']
+- NCT02050165 | COMPLETED | results=False | NA | Snacking, Satiety &Weight: A Randomized, Controlled Trial | conds: Obesity | intr: KIND Bars, Typical American Snack
+- NCT02705495 | COMPLETED | results=False | NA | Acupuncture for Prevention of Recurrent Urinary Tract Infections. | conds: Recurrent Urinary Tract Infection | intr: acupuncture, Cranberry products
+- NCT03017170 | COMPLETED | results=False | PHASE1 | Evaluation of the Effect of Dried Cranberry Powder in Women With Dry OAB | conds: Overactive Bladder | intr: Dried Cranberry, Placebo Oral Capsule
+- NCT00695526 | COMPLETED | results=False | PHASE3 | Effects of Cranberry Extractive on the Lipid Profiles in Subjects With Type 2 Diabetes | conds: Type 2 Diabetes | intr: cranberry
+- NCT03522961 | ACTIVE_NOT_RECRUITING | results=False | NA | Cranberry Tablets Versus Nitrofurantoin Prophylaxis for Urinary Tract Infection Prevention After Urogynecologic Surgery | conds: Urinary Tract Infections, Pelvic Organ Prolapse, Urinary Incontinence | intr: Nitrofurantoin Prophylaxis/Placebo, Cranberry capsules
+- NCT04575493 | COMPLETED | results=False | NA | Clinical Efficacy of Crano-cure inTreatment of Urinary Tract Infection | conds: Urinary Tract Infections | intr: Crano-cure, Ciprofloxacin 500 mg | pubs: ['39110045:DERIVED (new)']
+- NCT05873933 | WITHDRAWN | results=False | NA | An Investigation of a Multi-Function Skincare Product to Improve Aging, Eczema, and Acne Outcomes | conds: Acne, Eczema, Skin Aging | intr: Hemptress Oil
+- NCT06244186 | COMPLETED | results=False | NA | The Effect of Lactobacillus Delbrueckii Subsp. Bulgaricus on Human's Weight Reduction | conds: Overweight and Obesity | intr: Probiotics, Placebo
+- NCT07571629 | COMPLETED | results=False | NA | A 56-Day Exploratory Study of NatureU® Mind Care BeautyU Caps on Skin Aging Parameters | conds: Skin Aging | intr: NatureU® Mind Care BeautyU Caps
+- NCT04146103 | COMPLETED | results=False | NA | A Pumpkin Seed, Isoflavonoid and Cranberry Mix in LUTS/BPH | conds: Benign Prostatic Hyperplasia | intr: Novex | pubs: ['26049866:RESULT (new)']
+- NCT06192966 | TERMINATED | results=False | NA | Effect of Probiotics on Recurrent Urinary Tract Infections | conds: Urinary Tract Infections | intr: Food supplement, Placebo
+- NCT07460856 | RECRUITING | results=False | NA | Effects of Cranberry on Gut and Metabolic Health | conds: Overweight/Obesity, Metabolic Syndrome, Insulin Resistance, Microbiota | intr: Cranberry beverage, Placebo beverage
+- NCT04443608 | TERMINATED | results=False | PHASE4 | Patiromer Utility as an Adjunct Treatment in Patients Needing Urgent Hyperkalemia Management | conds: Hyperkalemia | intr: Patiromer Powder for Oral Suspension [Veltassa], Placebo | pubs: ['41730555:DERIVED (new)', '37308268:DERIVED (new)']
+- NCT01818180 | TERMINATED | results=False | NA | Urell and Pregnancy | conds: Urinary Tract Infection (UTI) | intr: URELL, Placebo
+- NCT07456683 | COMPLETED | results=False | NA | The Effect of Water With Anti-Inflammatory Capabilities on the Inflammatory Response to Heavy Resistance Exercise | conds: Systemic Inflammation, Hydration, Resting Metabolism | intr: We made a water with berry essence volatiles (cranberry, blackberry, and blueberry). This was consum
+- NCT02485158 | COMPLETED | results=True | NA | Individual Differences in the Response to Drugs | conds: Healthy | intr: THC, AMP, ALC, Placebo capsules | pubs: ['26513587:DERIVED (new)']
+- NCT00093054 | COMPLETED | results=False | PHASE2,PHASE3 | Cranberry Juice for Treatment of Urinary Tract Infections | conds: Urinary Tract Infections | intr: Cranberry juice, Placebo cranberry juice
+- NCT03986398 | TERMINATED | results=False | NA | Nosocomial Infections During Total Prostatic Cystectomies (TPC) With Replacement Enterocystoplasty: Prophylactic Role of Urell®, Cranberry F | conds: Bladder Cancer | intr: Infection prophylaxis
+- NCT02907190 | COMPLETED | results=False | NA | Glycemic and Insulinemic Impact of Selected Canadian Beans | conds: Impaired Glucose Tolerance | intr: Bean Type, Starchy Foods
+- NCT01034124 | COMPLETED | results=False | NA | Mechanisms Underlying Drug-Diet Interactions | conds: Pharmacokinetics | intr: warfarin, vitamin K, midazolam | pubs: ['19114462:RESULT (new)']
+- NCT02763020 | COMPLETED | results=False | NA | Postprandial Glycemic Response to Polyphenol-fortified Snack Bars | conds: Blood Sugar Response | intr: Fruit extracts high in polyphenols, placebo
+- NCT00087828 | COMPLETED | results=False | NA | Identification of the Cranberry Juice Compounds That Prevent Urinary Tract Infections | conds: Urinary Tract Infections | intr: Cranberry juice cocktail
+- NCT05136664 | COMPLETED | results=False | PHASE3 | Trial Evaluating the Efficacy and Safety of Patiromer in Chinese Subjects | conds: Hyperkalemia, Renal Insufficiency, Chronic | intr: Patiromer Powder for Oral Suspension (Part A), Placebo (Part B), Patiromer Powder for Orals Suspensi
+- NCT01691430 | COMPLETED | results=True | PHASE3 | A Trial of Cranberry Capsules for Urinary Tract Infection Prevention in Nursing Home Residents | conds: Bacteriuria | intr: 2 cranberry capsules, Placebo | pubs: ['37947276:DERIVED (new)', '37068952:DERIVED (new)', '29696228:DERIVED (new)', '27787564:DERIVED (new)']
+- NCT05931237 | COMPLETED | results=False | NA | Cranberry Flavan-3-ols Consumption and Gut Microbiota in Healthy Adults | conds: Healthy | intr: Cranberry extract capsules | pubs: ['38350729:DERIVED (new)']
+- NCT00296595 | COMPLETED | results=False | PHASE2,PHASE3 | Effects of n-3 Polyunsaturated Fatty Acids and Antioxidants on Postprandial Hyperlipidemia and Vascular Function in Men | conds: Cardiovascular Diseases, Vasodilation | intr: Nutrition
+- NCT03019874 | COMPLETED | results=False |  | Observational Study With Mode of Action-Analysis of Cystorenal Cranberry Extract in Patients With Recurrent Urinary Tract Infections | conds: Urinary Tract Infections | intr: Cranberry Extract
+- NCT07856550 | ACTIVE_NOT_RECRUITING | results=False | NA | Evaluating the Efficacy of the Flush Advanced+ Dietary Supplement Drink Mix Compared to a Placebo in Women Ages 18-75 With a History of Recu | conds: Urinary Tract | intr: Flush Advanced+ Dietary Drink Mix, Placebo Dietary Drink Mix
+- NCT07233460 | COMPLETED | results=False | NA | Effect of Using Bitter Melon, Blueberries and Cranberries on HbA1c and Diabetes Symptom Levels | conds: Type 2 Diabetes Mellitus, Symptoms and Signs, Patient | intr: Bitter Melon Group, Blueberry Group, Cranberry Group
+- NCT04107688 | COMPLETED | results=False | NA | Taste Perception, Salivary Proteins & the Oral Microbiome | conds: Saliva Altered, Taste, Altered | intr: Control, CPE
+- NCT03638869 | COMPLETED | results=False | PHASE1 | Safety, Tolerability, and Pharmacokinetics of Multiple Ascending Doses of REL-1017 (d-Methadone) | conds: Neuropathic Pain | intr: REL-1017, Placebo
+- NCT01861353 | COMPLETED | results=False | NA | Cranberry-lingonberry Juice Started During Acute Infection in Prevention of Urinary Tract Infections in Children | conds: Urinary Tract Infection, Pyelonephritis, Cystitis | intr: Cranberry-lingonberry juice, Placebo juice | pubs: ['38096261:DERIVED (new)', '37947276:DERIVED (new)', '37068952:DERIVED (new)']
+- NCT00200759 | COMPLETED | results=False | PHASE1 | Drug Interactions and Bioavailability of Cranberry | conds: Healthy, Drug Interactions | intr: Cranberry juice and capsules
+- NCT07170462 | COMPLETED | results=False | EARLY_PHASE1 | Cranberry and Gut Health in Crohn's Disease | conds: Crohn Disease (CD), Crohn Disease | intr: Cranberry powder, Placebo
+- NCT04987164 | COMPLETED | results=False |  | Incidence of Cystitis in Women Consuming a Mixture of Cranberry, Cinnamon, Probiotics | conds: Cystitis, Urinary Tract Infections | intr: Feminabiane CBU | pubs: ['39791583:DERIVED (new)']
+- NCT04680325 | COMPLETED | results=False | NA | Impact of Cranberry Juice Consumption on Gut and Vaginal Microbiota in Post-menopausal Women | conds: Urinary Tract Infections | intr: Juice daily consumption
+- NCT01346774 | COMPLETED | results=True | PHASE2 | Preventing Urinary Tract Infection Post-Surgery | conds: Urinary Tract Infection | intr: Cranberry powder capsules, Placebo powder capsules | pubs: ['25882919:RESULT (new)', '37947276:DERIVED (new)', '37068952:DERIVED (new)', '31540834:DERIVED (new)']
+- NCT05197218 | COMPLETED | results=False | NA | Prebiotic Properties of Phenolic Compounds | conds: Healthy | intr: Prebiotic
+- NCT02747537 | WITHDRAWN | results=False | PHASE2 | Treating Relapsed/Recurrent/Refractory Pediatric Solid Tumors With Sorafenib in Combination With Irinotecan | conds: Pediatric Solid Tumors | intr: Sorafenib, Irinotecan
+- NCT03930446 | COMPLETED | results=True | EARLY_PHASE1 | Alcohol, Behavior, and Brain Imaging | conds: Alcohol Drinking, Binge Drinking, Drinking Behavior, Substance-Related Disorders | intr: Ethanol, Placebo | pubs: ['33201577:DERIVED (new)']
+- NCT03637361 | COMPLETED | results=False | PHASE1 | Safety, Tolerability and Pharmacokinetics of Single Ascending Doses of REL-1017 (d-Methadone) | conds: Neuropathic Pain | intr: REL-1017, Placebo
+- NCT05572268 | UNKNOWN | results=False | PHASE3 | EFFICACY OF ANSA (Experimental Drug) & CRAN MAX (Control Drug) SACHET | conds: Treatment Compliance | intr: to evaluate the safety and efficacy of Ansa for the treatment of UTi and control of Ecoli infection
+- NCT05900024 | COMPLETED | results=False | NA | A Study to Evaluate the Effect of Funk It Cycle Bites on PMS | conds: Premenstrual Syndrome | intr: Funk It Cycle Bites
+- NCT03597152 | UNKNOWN | results=False | NA | Nutritional Supplementation for Recurrent Urinary Tract Infections in Women | conds: Recurrent Urinary Tract Infection | intr: WelTract, Placebo | pubs: ['37947276:DERIVED (new)', '37068952:DERIVED (new)', '36041061:DERIVED (new)']
+- NCT06825117 | ENROLLING_BY_INVITATION | results=False | NA | PRObiotics for KIdney Transplantation | conds: Urinary Tract Infections, Kidney Transplant Rejection, Kidney Transplant Infection, Dysbiosis | intr: OMNi-BiOTiC® 41167, Placebo
+- NCT02517775 | COMPLETED | results=False | NA | Effects of Cranberry Consumption in Vascular Function in Healthy Individuals | conds: Healthy Men | intr: Cranberry 320, Cranberry 640, Cranberry 960, Cranberry 1280 | pubs: ['34750642:DERIVED (new)']
+- NCT01776021 | COMPLETED | results=False | NA | Effects of a Cranberry Beverage on Women With Recent History of Urinary Tract Infections | conds: Urinary Tract Infections, Infection, Urologic Diseases | intr: cranberry juice, placebo beverage | pubs: ['37947276:DERIVED (new)', '37068952:DERIVED (new)', '33596852:DERIVED (new)', '27251185:DERIVED (new)']
+- NCT05291104 | COMPLETED | results=False | NA | Dietary Allowance of Methyl Donor Nutrients to Minimize Risks of Non-alcoholic Fatty Liver Progression | conds: Non-alcoholic Fatty Liver Disease | intr: Folic acid, choline chloride
+- NCT05065008 | COMPLETED | results=False | NA | The Roles of Gut Microbiome in UTI Susceptible Women | conds: Healthy | intr: Cranberry juice, Apple juice
+- NCT05819073 | COMPLETED | results=False | NA | Astringency and Oral Health | conds: Saliva Altered, Taste, Altered | intr: Plain water, CPE
+- NCT03754504 | COMPLETED | results=False | NA | Effects of Cranberry Powder Supplements on Gut Microbiota Diversity and Metabolic Syndrome | conds: Overweight, Insulin Resistance, Microbiota, Endotoxemia | intr: Cranberry powder, Placebo
+- NCT01295684 | COMPLETED | results=False | NA | Cranberry Juice and Cardiovascular Disease | conds: Cardiovascular Disease | intr: Cranberry juice, Placebo | pubs: ['25904733:DERIVED (new)']
+- NCT01114347 | COMPLETED | results=False | PHASE2 | Prevention of Nosocomial E. Coli Infections After Placement of an Indwelling Catheter During Pelvic Surgery: an Evaluation of Cranberry Gel  | conds: Cross Infection, Bacteriuria | intr: cranberry type A pro anthocyandines, Placebo | pubs: ['28186383:RESULT (new)', '37947276:DERIVED (new)', '37068952:DERIVED (new)']
+- NCT05062954 | COMPLETED | results=False | NA | Effects of a Polyphenol-rich Cranberry Extract on Cardiometabolic and Neurocognitive Health | conds: Abdominal Obesity | intr: Polyphenol-rich cranberry extract supplement standardized in proanthocyanidins, Placebo supplement
+- NCT04857554 | COMPLETED | results=False | NA | Effects of Sugar-free Products With Added Sweeteners on Glycemic Responses | conds: Potential Abnormality of Glucose Tolerance, Appetitive Behavior | intr: Glucose as reference food, White bread as reference food, White bread with apricot jam, Cereal bar w
+- NCT00305071 | UNKNOWN | results=False | PHASE2 | Effect of Adjuvant Treatment With Compound Cranberry Extract Tablets in Acute Bacterial Cystitis. | conds: Pyuria, Urinary Tract Infections | intr: compound cranberry extract tablet | pubs: ['38096261:DERIVED (new)']
+- NCT02858401 | COMPLETED | results=True | PHASE1 | Safety and Biological Activity of Vesatolimod in HIV-1 Infected, Virologically Suppressed Adults | conds: HIV-1 Infection | intr: Vesatolimod, Placebo, ARV regimen | pubs: [':RESULT (-)', '33043969:DERIVED (new)']
+- NCT01779193 | UNKNOWN | results=False | PHASE4 | Probiotics Capsule as Supplemental Therapy for Group B Streptococci Infection and Vaginitis During Pregnancy | conds: Pregnancy | intr: lactic acid bacteria, cranberry, placebo
+- NCT01487135 | COMPLETED | results=False | PHASE1 | Phase 1 Study to Assess the Effects of EVP-6124 on the QT/QTc Interval in Healthy Subjects | conds: Healthy Subjects, Cardiac Repolarization | intr: EVP-6124, Placebo, Moxifloxacin
+- NCT06475391 | UNKNOWN | results=False | NA | The Effects of L-arginine Supplementation on Anaerobic Exercise Performance | conds: Skeletal Muscle, Human Performance | intr: L-arginine, Placebo
+- NCT02764749 | COMPLETED | results=False | NA | Cranberry (Poly)Phenol Consumption on Vascular Function | conds: Healthy Young | intr: cranberry (poly)phenol containing supplement, Placebo comparator: cranberry (poly)phenol deprived su | pubs: ['35322843:DERIVED (new)', '34750642:DERIVED (new)']
+- NCT03593980 | TERMINATED | results=False | NA | Gastric Emptying Following an Oral Carbohydrate Load in Women Admitted for Elective Cesarean Delivery | conds: Pregnancy, Respiratory Aspiration of Gastric Contents | intr: Cranberry juice
+- NCT02400450 | WITHDRAWN | results=False | NA | Designer Functional Foods on Parameters of Metabolic and Vascular in Prediabetes | conds: Pre-Diabetes | intr: Functional Ingredient Group, Control Ingredient Group
+- NCT01427426 | COMPLETED | results=False | PHASE4 | Does a Nutritional Supplement Increase Vitality, Energy and Perceived Well Being? | conds: Healthy | intr: All Greens, Control Formulation
+- NCT02454309 | UNKNOWN | results=False | PHASE4 | Cranberry for the Prevention of Urinary Tract Infections | conds: Urinary Tract Infection | intr: Cranberry concentrate, Placebo
+- NCT00128128 | COMPLETED | results=False | PHASE2 | Cranberry Juice for the Prevention of Recurrent Urinary Tract Infections | conds: Urinary Tract Infections | intr: Cranberry juice cocktail | pubs: ['22305026:RESULT (new)', '37947276:DERIVED (new)', '37068952:DERIVED (new)']
+- NCT07393126 | RECRUITING | results=False | NA | Effects of the Consumption of Test Product on Urination in Healthy Japanese Adults | conds: Healthy Japanese | intr: Cranberry Phospholipids, Placebo
+- NCT03679533 | COMPLETED | results=False | NA | The Impact of Cranberries On the Microbiome and the Brain in Healthy Ageing sTudy (COMBAT) | conds: Aging, Cognitive Decline | intr: Freeze-Dried Cranberry Powder, Placebo | pubs: ['35662954:DERIVED (new)']
+- NCT01033383 | COMPLETED | results=True | PHASE1 | Dosing Study of Cranberry Capsules for the Prevention of Bacteriuria in Nursing Home Residents | conds: Bacteriuria | intr: Placebo, Cranberry Capsule | pubs: ['22690994:RESULT (new)', '37947276:DERIVED (new)', '37068952:DERIVED (new)']
+- NCT04183920 | COMPLETED | results=False | NA | To Determine the Activity and Mechanisms of Cranberries to Attenuate Skin Photoaging and Improve Skin Health in Women | conds: Skin Health | intr: Cranberry juice, Placebo juice
+- NCT06458946 | COMPLETED | results=False | NA | Monitoring Postprandial Blood Glucose and Insulin in Fruit Snacks | conds: Blood Glucose, Blood Insulin | intr: Fruit snack 1, Fruit snack 2, Fruit snack 3, Fruit snack 4
+- NCT05700513 | UNKNOWN | results=False | PHASE1,PHASE2 | Dog-rose, Cranberry Leaves, Cranberry Berries, Alfalfa, Fenugreek, Lemon Beebrush, Urtica and Sumac in Diabetes Mellitus | conds: Type 2 Diabetes | intr: Capsules containing the combination products, Placebo capsules
+- NCT04341961 | COMPLETED | results=False | NA | Effect of Pomegranate Juice Consumption on the Health of Mothers and Infants During Breastfeeding | conds: Breastfeeding | intr: Pomegranate Juice
+- NCT03032003 | UNKNOWN | results=False | NA | Prophylactic Use of Cranberries in Recurrent Bacterial Cystitis in Women | conds: Recurrent Urinary Tract Infections in Women | intr: Cysticlean, Placebo | pubs: ['38214795:DERIVED (SEEN)']
+- NCT03088891 | COMPLETED | results=False | NA | Effect of an Antioxidant-rich Diet During Moderate Altitude Training | conds: Oxidative Stress, Adaptation Reaction, Inflammation | intr: Antioxidant-rich snacks, Control snacks | pubs: ['33345095:DERIVED (new)']
+
+### OpenAlex no-PMID trial-worded - 1305 hits, 35 without PMID, 35 new
+- new | 2026 | 10.1139/cjas-2026-0031 | article | Cranberry pomace fed to laying hens Egg production and quality in post peak hens fed varying levels of American cranberry (Vaccinium macrocarpon) pomace | Canadian Journal of Animal Science
+- new | 2026 | https://openalex.org/W7221280432 | article | Effect of Fertilizer Rate and Nitrogen Supplementation on Growth, Yield, and Fruit Quality of American Cranberry (Vaccinium macrocarpon Ait. 'Pilgrim') in Soilless High Tunnel Cult | Helda - University of Helsinki Instituti
+- new | 2025 | 10.71000/cwnywk82 | article | EFFICACY OF CRANBERRY EXTRACT IN PREVENTING RECURRENT UTIS IN WOMEN: A RANDOMIZED CONTROLLED TRIAL | Insights-Journal of Health and Rehabilit
+- new | 2025 | 10.51847/queylurr3u | article | Cranberry Supplementation Modulates Liver Cardiometabolic and Enzymes Profiles in NAFLD: Evidence from a Randomized Trial | Journal of Medical Sciences and Interdis
+- new | 2025 | 10.1681/asn.20257gktr33m | article | Gut Microbial Networks Respond to Cranberry Extract (Vaccinium macrocarpon) Supplementation in Nondialysis-Dependent Patients with CKD | Journal of the American Society of Nephr
+- new | 2025 | 10.3390/uro5020007 | article | Efficacy of a Food Supplement Based on Collagen and Magnesium Combined with Pelvic Floor Muscle Training Exercises in Women with Urinary Incontinence: A Double-Blind, Randomized, P | Uro
+- new | 2023 | 10.34172/ijdrc.2023.e15 | article | Does Cranberry Supplementation Decrease Noninvasive Fibrosis Scores in NAFLD Patients? A Randomized Clinical Trial | International Journal of Drug Research i
+- new | 2022 | 10.31274/td-20240329-595 | dissertation | Prebiotic effects of a cranberry beverage in a randomized, placebo-controlled, crossover clinical trial | 
+- new | 2022 | 10.1093/cdn/nzac053.013 | article | Effect of Cranberry Juice Supplementation on the Gut Microbiome and Inflammatory Markers: A Randomized, Double-Blind, Placebo-Controlled Study in Overweight Individuals. | Current Developments in Nutrition
+- new | 2022 | 10.5593/sgem2022/3.1/s13.33 | conference-paper | NITROGEN AND PHOSPHORUS EFFECT ON AMERICAN CRANBERRY GROWTH, YIELD AND MINERAL ELEMENT COMPOSITION | International Multidisciplinary Scientif
+- new | 2022 | 10.71318/apom.2022.76.1.2 | article | Rutgers Cranberry Breeding Program | Journal of the American Pomological Soci
+- new | 2021 | 10.9734/jpri/2021/v33i41a32326 | article | Comparative Efficacy of Four Fruit Extract Mouthrinses on Gingivitis in Orthodontic Patients : A Randomised Clinical Trial | Journal of Pharmaceutical Research Inter
+- new | 2021 | 10.26452/ijrps.v12i1.3906 | article | Antimicrobial Efficacy of Vaccinium macrocarpon mouthwash against Steptococcus mutans in dental plaque of caries active children – A randomized controlled trial | International Journal of Research in Pha
+- new | 2020 | 10.1007/978-3-030-44930-8_4 | book-chapter | American Cranberry (Vaccinium macrocarpon Ait.) and the Maintenance of Urinary Tract Health | Medicinal and aromatic plants of the wor
+- new | 2020 | 10.1016/j.jff.2020.103912 | review | Effect of dietary anthocyanins on biomarkers of oxidative stress and antioxidative capacity: A systematic review and meta-analysis of randomized controlled trials | Journal of Functional Foods
+- new | 2017 | 10.36290/uro.2017.017 | article | Cranberry in the prophylaxis of urinary tract infections in patients with multiple sclerosis and intermittent catheterization. A pilot placebo-controlled trial | Urologie pro praxi
+- new | 2017 | https://openalex.org/W2792547916 | article | Are cranberry capsules effective and safe in preventing urinary tract infections in kidney transplantation? A randomized pilot clinical trial | Portuguese Journal of Nephrology & Hyper
+- new | 2016 | 10.12692/ijb/9.6.440-445 | article | Evaluation of direct in-vitro effect of Vaccinium macrocarpon against E. coli in urinary tract infection patients | International Journal of Biosciences (IJ
+- new | 2015 | 10.1097/ogx.0000000000000267 | article | Cranberry Juice Capsules and Urinary Tract Infection After Surgery: Results of a Randomized Trial | Obstetrical & Gynecological Survey
+- new | 2014 | 10.1096/fasebj.28.1_supplement.639.4 | conference-abstract | A randomized, double‐blind, placebo‐controlled clinical trial to investigate the efficacy of cranberry fruit powder (Pacran®) in the prevention of recurrent urinary tract infection | The FASEB Journal
+- new | 2014 | 10.17660/actahortic.2014.1017.44 | conference-paper | AMERICAN CRANBERRY PRODUCTS: PROANTHOCYANIDIN PURIFICATION AND CONCENTRATIONS | Acta Horticulturae
+- new | 2014 | 10.1016/j.acuro.2014.07.003 | article | Valor preventivo adyuvante del arándano rojo americano (proantocianidinas 120mg) en las infecciones del tracto urinario tras la colocación de catéter ureteral | Actas Urológicas Españolas
+- new | 2012 | https://openalex.org/W2744846772 | article | Current drug information: Cranberry juice does not reduce urinary-tract infections | AJP: The Australian Journal of Pharmacy
+- new | 2011 | 10.2174/157340711795163820 | article | A Randomized, Double Blind, Controlled, Dose Dependent Clinical Trial to Evaluate the Efficacy of a Proanthocyanidin Standardized Whole Cranberry (Vaccinium macrocarpon) Powder on  | Current Bioactive Compounds
+- new | 2010 | 10.1016/j.juro.2010.02.1820 | article | A CRANBERRY PREPARATION (VACCINIUM MACROCARPON) IS EFFECTIVE TO REDUCE ASYMPTOMATIC BACTERIURIA IN PATIENT WITH AN ILEAL ENTEROCYTOSPLASTY | The Journal of Urology
+- new | 2002 | 10.21273/jashs.127.4.677 | article | Development of SCAR Markers for DNA Fingerprinting and Germplasm Analysis of American Cranberry | Journal of the American Society for Hort
+- new | 1999 | https://openalex.org/W2306393085 | article | Cranberry (Vaccinium macrocarpon) | 
+- new | 1997 | 10.21273/hortsci.32.3.492c | article | Master Gardener–Water Stewards: Advanced Training to Enhance Community Volunteerism | HortScience
+- new | 1996 | 10.1046/j.1420-9101.1996.9020153.x | article | Assessing population genetic structure and variability with RAPD data: Application to Vaccinium macrocarpon (American Cranberry) | Journal of Evolutionary Biology
+- new | 1996 | 10.21273/jashs.121.2.210 | article | Identifying Genotypic Heterogeneity in `McFarlin' Cranberry: A Randomly-amplified Polymorphic DNA (RAPD) and Phenotypic Analysis | Journal of the American Society for Hort
+- new | 1995 | 10.21273/hortsci.30.4.902d | article | Student Teaching and Research Initiative through Volunteer Employment | HortScience
+- new | 1990 | 10.21273/hortsci.25.9.1156 | article | ON FARM TRIALS WORK | HortScience
+- new | 1985 | 10.17660/actahortic.1985.165.43 | conference-paper | INFORMATION ABOUT CRANBERRY GROWING IN POLAND | Acta Horticulturae
+- new | 1985 | 10.17660/actahortic.1985.165.0 | conference-paper | FOREWORD | Acta Horticulturae
+- new | 1977 | 10.17660/actahortic.1977.61.27 | conference-paper | CRANBERRY SEED STORAGE TRIALS | Acta Horticulturae
+
+## vaccinium-myrtillus (Vaccinium myrtillus) - name clause: "Vaccinium myrtillus"[tiab] OR "bilberry"[tiab] OR "bilberries"[tiab] OR "Myrtilli fructus"[tiab] OR "European blueberry"[tiab]
+
+### PubMed HT - 107 hits, 107 not already listed above, 99 new
+- new | 2026 | 41901190 | Randomized Controlled Trial | Standardized Berry Extract Improves Selected Visual Function Outcomes in Presbyopia: A Randomized, Double-Blind, Placebo-Controlled Crossover Trial with Exploratory Biomarker Analy | Nutrients
+- new | 2026 | 42884731 | Systematic Review | The Therapeutic Potential of Berry-Derived and Berry-Based Interventions in Inflammatory Bowel Disease: A Comprehensive Systematic Review of Preclinical and Clinical Evidence. | Nutrients
+- new | 2026 | 42978316 | Review | Activation of Nrf2 by the supplementation of polyphenols in humans: A systematic review and meta-analysis. | Nutr Health
+- new | 2026 | 42929905 |  | HEC-Based Emulgels as Vehicles for NaDES Extracts: Safety, Efficacy, and Sensory Evaluation. | Gels
+- new | 2026 | 43047158 | Review | Impact of Oral Herbal Supplementation on Human Skin Aging: A Systematic Review of Clinical Trials. | J Cosmet Dermatol
+- HELD REF-3836 | 2025 | 40751398 | Meta-Analysis/Systematic Review | Investigating the Effects of Vaccinium myrtillus Supplementation on Cardiometabolic Indices: A Systematic Review and Meta-Analysis. | Phytother Res
+- new | 2025 | 41280204 | Review | Nutraceuticals and neuroprotection for glaucoma-introducing the NP-10 System. | Ther Adv Ophthalmol
+- new | 2025 | 40823035 |  | In vitro mechanistic studies and potential health benefits of a standardized bilberry extract in low mood and cognitive enhancement. | Front Nutr
+- new | 2025 | 40278347 |  | Short-Term Supplementation with 100% Bilberry Products and Its Effects on Body Composition and Lipid Profile in Overweight/Obese Women. | Metabolites
+- new | 2024 | 39683589 | Randomized Controlled Trial/Multicenter Study | Efficacy and Safety of Anthocyanin-Rich Extract in Patients with Ulcerative Colitis: A Randomized Controlled Trial. | Nutrients
+- new | 2024 | 39692418 |  | Healing of Peyronie's disease after multimodal antioxidant treatment. A case series. | Arch Ital Urol Androl
+- new | 2024 | 39064646 | Randomized Controlled Trial | Antiaging, Brightening, and Antioxidant Efficacy of Fermented Bilberry Extract (Vaccinium myrtillus): A Randomized, Double-Blind, Placebo-Controlled Trial. | Nutrients
+- new | 2024 | 38612968 | Randomized Controlled Trial | Extract from Aronia melanocarpa, Lonicera caerulea, and Vaccinium myrtillus Improves near Visual Acuity in People with Presbyopia. | Nutrients
+- new | 2024 | 39099809 |  | Natural product-based treatment potential for type 2 diabetes mellitus and cardiovascular disease. | World J Diabetes
+- new | 2024 | 39597764 |  | Anthocyanin-Rich Extract Mitigates the Contribution of the Pathobiont Genus Haemophilus in Mild-to-Moderate Ulcerative Colitis Patients. | Microorganisms
+- new | 2023 | 37351191 |  | A grape seed and bilberry extract reduces blood pressure in individuals at risk of developing type 2 diabetes: the PRECISE study, a double-blind placebo-controlled cross-over inter | Front Nutr
+- new | 2023 | 36742436 |  | Bilberry-containing supplements on severe dry eye disease in young and middle-aged adults: A 3-month pilot analysis. | Front Nutr
+- new | 2023 | 37179697 |  | A nationwide study of compliance of venoactive drugs in chronic venous disease patients. | Ann Surg Treat Res
+- new | 2022 | 36507393 |  | Plant defense under Arctic light conditions: Can plants withstand invading pests? | Front Plant Sci
+- new | 2022 | 35684063 | Systematic Review | The Effects of Berry Polyphenols on the Gut Microbiota and Blood Pressure: A Systematic Review of Randomized Clinical Trials in Humans. | Nutrients
+- new | 2022 | 36459038 |  | Administration of Samital® in children with oral mucositis: a feasibility study. | Eur Rev Med Pharmacol Sci
+- new | 2022 | 35385209 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | No Effect of Isolated Anthocyanins from Bilberry Fruit and Black Rice on LDL Cholesterol or other Biomarkers of Cardiovascular Disease in Adults with Elevated Cholesterol: A Random | Mol Nutr Food Res
+- new | 2022 | 35883834 |  | Influence of Plasma-Isolated Anthocyanins and Their Metabolites on Cancer Cell Migration (HT-29 and Caco-2) In Vitro: Results of the ATTACH Study. | Antioxidants (Basel)
+- new | 2022 | 36547113 | Case Reports | Disappearance of Plaque Following Treatment with Antioxidants in Peyronie's Disease Patients-A Report of 3 Cases. | Clin Pract
+- new | 2022 | 35028688 | Comparative Study/Randomized Controlled Trial | Comparison of chemometric strategies for potential exposure marker discovery and false-positive reduction in untargeted metabolomics: application to the serum analysis by LC-HRMS a | Anal Bioanal Chem
+- new | 2021 | 33157235 | Review | Resveratrol: Mechanistic and therapeutic perspectives in pulmonary arterial hypertension. | Pharmacol Res
+- new | 2021 | 33180005 | Clinical Trial | An Open-Label Pilot Study on Macumax Supplementation for Dry-Type Age-Related Macular Degeneration. | J Med Food
+- new | 2021 | 34970145 |  | Evaluation of the Efficacy and Safety of a Compound of Micronized Flavonoids in Combination With Vitamin C and Extracts of Centella asiatica, Vaccinium myrtillus, and Vitis vinifer | Front Pharmacol
+- new | 2021 | 33971938 | Clinical Trial Protocol | Effects of Bilberry and Oat intake on lipids, inflammation and exercise capacity after Acute Myocardial Infarction (BIOAMI): study protocol for a randomized, double-blind, placebo- | Trials
+- new | 2021 | 33599340 | Randomized Controlled Trial | Impact of short-term bilberry supplementation on glycemic control, cardiovascular disease risk factors, and antioxidant status in Chinese patients with type 2 diabetes. | Phytother Res
+- new | 2021 | 34802467 |  | Bilberry/red grape juice decreases plasma biomarkers of inflammation and tissue damage in aged men with subjective memory impairment -a randomized clinical trial. | BMC Nutr
+- new | 2021 | 33668205 |  | Antimicrobial Photodynamic Treatment with Mother Juices and Their Single Compounds as Photosensitizers. | Nutrients
+- new | 2020 | 31634878 |  | Assessment of in vitro Effects of Anthocyanins on Platelet Function. | Altern Ther Health Med
+- new | 2020 | 32932235 |  | Postexercise Inflammasome Activation and IL-1β Production Mitigated by Flavonoid Supplementation in Cyclists. | Int J Sport Nutr Exerc Metab
+- HELD REF-3834 | 2020 | 32106548 | Comparative Study/Randomized Controlled Trial | A 12-Week-Long Intake of Bilberry Extract (Vaccinium myrtillus L.) Improved Objective Findings of Ciliary Muscle Contraction of the Eye: A Randomized, Double-Blind, Placebo-Control | Nutrients
+- new | 2020 | 32514500 |  | Consumption of anthocyanin-rich beverages affects Nrf2 and Nrf2-dependent gene transcription in peripheral lymphocytes and DNA integrity of healthy volunteers. | BMC Chem
+- new | 2020 | 31754080 |  | Mixed Flavonoid Supplementation Attenuates Postexercise Plasma Levels of 4-Hydroxynonenal and Protein Carbonyls in Endurance Athletes. | Int J Sport Nutr Exerc Metab
+- new | 2020 | 32846041 | Pragmatic Clinical Trial/Research Support, Non-U.S. Gov't | Bilberry Supplementation after Myocardial Infarction Decreases Microvesicles in Blood and Affects Endothelial Vesiculation. | Mol Nutr Food Res
+- new | 2019 | 31694152 | Randomized Controlled Trial | Acute Ingestion of a Mixed Flavonoid and Caffeine Supplement Increases Energy Expenditure and Fat Oxidation in Adult Women: A Randomized, Crossover Clinical Trial. | Nutrients
+- HELD REF-1593 | 2019 | 30803503 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Freeze-dried bilberry (Vaccinium myrtillus) dietary supplement improves walking distance and lipids after myocardial infarction: an open-label randomized clinical trial. | Nutr Res
+- new | 2019 | 31243641 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effects of Macuprev(®) Supplementation in Age-Related Macular Degeneration: A Double-Blind Randomized Morpho-Functional Study Along 6 Months of Follow-Up. | Adv Ther
+- new | 2018 | 29329847 | Clinical Trial | Encapsulation of anthocyanins from bilberries - Effects on bioavailability and intestinal accessibility in humans. | Food Chem
+- new | 2018 | 29486772 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Probiotic fruit beverages with different polyphenol profiles attenuated early insulin response. | Nutr J
+- new | 2018 | 30587903 |  | Effect of bilberry extract on slowing high-myopia progression in children: 2-year follow-up study. | Clin Ophthalmol
+- new | 2018 | 29743826 | Randomized Controlled Trial | Effect of bilberry juice on indices of muscle damage and inflammation in runners completing a half-marathon: a randomised, placebo-controlled trial. | J Int Soc Sports Nutr
+- new | 2017 | 28450007 |  | Human intervention study to investigate the intestinal accessibility and bioavailability of anthocyanins from bilberries. | Food Chem
+- new | 2017 | 28617532 |  | The effect of a natural, standardized bilberry extract (Mirtoselect®) in dry eye: a randomized, double blinded, placebo-controlled trial. | Eur Rev Med Pharmacol Sci
+- new | 2017 | 28331586 |  | How to induce defense responses in wild plant populations? Using bilberry (Vaccinium myrtillus) as example. | Ecol Evol
+- new | 2017 | 28556578 | Randomized Controlled Trial | Fasting serum hippuric acid is elevated after bilberry (Vaccinium myrtillus) consumption and associates with improvement of fasting glucose levels and insulin secretion in persons  | Mol Nutr Food Res
+- new | 2017 | 29131240 |  | Mirtogenol® supplementation in association with dorzolamide-timolol or latanoprost improves the retinal microcirculation in asymptomatic patients with increased ocular pressure. | Eur Rev Med Pharmacol Sci
+- new | 2017 | 26476633 |  | Inhibition of pancreatic cancer cell migration by plasma anthocyanins isolated from healthy volunteers receiving an anthocyanin-rich berry juice. | Eur J Nutr
+- new | 2017 | 28631923 | Randomized Controlled Trial | Influence of Ingesting a Flavonoid-Rich Supplement on the Metabolome and Concentration of Urine Phenolics in Overweight/Obese Women. | J Proteome Res
+- new | 2016 | 27993193 | Controlled Clinical Trial | Intake of bilberries (Vaccinium myrtillus L.) reduced risk factors for cardiovascular disease by inducing favorable changes in lipoprotein profiles. | Nutr Res
+- new | 2016 | 27916833 | Review | Blueberries' Impact on Insulin Resistance and Glucose Intolerance. | Antioxidants (Basel)
+- new | 2016 | 26059745 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A combination of isolated phytochemicals and botanical extracts lowers diastolic blood pressure in a randomized controlled trial of hypertensive subjects. | Eur J Clin Nutr
+- new | 2016 | 27152519 | Research Support, Non-U.S. Gov't | Bilberry-Derived Anthocyanins Modulate Cytokine Expression in the Intestine of Patients with Ulcerative Colitis. | PLoS One
+- new | 2015 | 26345230 | Review | Effects of Vaccinium Berries on Serum Lipids: A Meta-Analysis of Randomized Controlled Trials. | Evid Based Complement Alternat Med
+- new | 2015 | 25527657 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Nontargeted metabolite profiling discriminates diet-specific biomarkers for consumption of whole grains, fatty fish, and bilberries in a randomized controlled trial. | J Nutr
+- new | 2015 | 25757575 | Research Support, Non-U.S. Gov't | Bilberry extract (Antho 50) selectively induces redox-sensitive caspase 3-related apoptosis in chronic lymphocytic leukemia cells by targeting the Bcl-2/Bad pathway. | Sci Rep
+- HELD REF-3833 | 2015 | 25923485 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Bilberry extract supplementation for preventing eye fatigue in video display terminal workers. | J Nutr Health Aging
+- new | 2015 | 25997043 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A CONSORT-compliant, randomized, double-blind, placebo-controlled pilot trial of purified anthocyanin in patients with nonalcoholic fatty liver disease. | Medicine (Baltimore)
+- new | 2015 | 27163964 | Randomized Controlled Trial | Comparison of the postprandial effects of purple-fleshed and yellow-fleshed potatoes in healthy males with chemical characterization of the potato meals. | Int J Food Sci Nutr
+- new | 2015 | 26310005 |  | [Results of the use of antioxidant and angioprotective agents in type 2 diabetes patients with diabetic retinopathy and age-related macular degeneration]. | Vestn Oftalmol [rus]
+- new | 2015 | 25970751 | Controlled Clinical Trial/Research Support, Non-U.S. Gov't | Consumption of bilberries controls gingival inflammation. | Int J Mol Sci
+- new | 2015 | 26227795 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Polyphenol-rich juices reduce blood pressure measures in a randomised controlled trial in high normal and hypertensive volunteers. | Br J Nutr
+- new | 2015 | 24814382 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Role of a prudent breakfast in improving cardiometabolic risk factors in subjects with hypercholesterolemia: a randomized controlled trial. | Clin Nutr
+- new | 2014 | 24587337 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effects of whole grain, fish and bilberries on serum metabolic profile and lipid transfer protein activities: a randomized trial (Sysdimet). | PLoS One
+- new | 2014 | 25273141 | Clinical Trial/Research Support, Non-U.S. Gov't | Practical application of flavonoid-poor menu meals to the study of the bioavailability of bilberry anthocyanins in human subjects. | Biosci Biotechnol Biochem
+- new | 2014 | 25580400 |  | Vaccinium uliginosum L. Improves Amyloid β Protein-Induced Learning and Memory Impairment in Alzheimer's Disease in Mice. | Prev Nutr Food Sci
+- new | 2014 | 25419153 |  | A cosmeceutical formulation based on boswellic acids for the treatment of erythematous eczema and psoriasis. | Clin Cosmet Investig Dermatol
+- new | 2013 | 23349102 | Controlled Clinical Trial/Research Support, Non-U.S. Gov't | Modulation of Nrf2-dependent gene transcription by bilberry anthocyanins in vivo. | Mol Nutr Food Res
+- new | 2013 | 25191571 |  | A single supplement of a standardised bilberry (Vaccinium myrtillus L.) extract (36 % wet weight anthocyanins) modifies glycaemic response in individuals with type 2 diabetes contr | J Nutr Sci
+- new | 2013 | 23365108 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Berries reduce postprandial insulin responses to wheat and rye breads in healthy women. | J Nutr
+- new | 2013 | 24171723 | Research Support, Non-U.S. Gov't | The co-use of conventional drugs and herbs among patients in Norwegian general practice: a cross-sectional study. | BMC Complement Altern Med
+- new | 2013 | 23945716 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effects of sea buckthorn and bilberry on serum metabolites differ according to baseline metabolic profiles in overweight women: a randomized crossover trial. | Am J Clin Nutr
+- new | 2013 | 23113643 | Randomized Controlled Trial | Effect of fermented bilberry extracts on visual outcomes in eyes with myopia: a prospective, randomized, placebo-controlled study. | J Ocul Pharmacol Ther
+- new | 2013 | 23569394 |  | Outcomes in patients with nonerosive reflux disease treated with a proton pump inhibitor and alginic acid ± glycyrrhetinic acid and anthocyanosides. | Clin Exp Gastroenterol
+- new | 2013 | 22883440 | Clinical Trial/Research Support, Non-U.S. Gov't | Bilberry ingestion improves disease activity in mild to moderate ulcerative colitis - an open pilot study. | J Crohns Colitis
+- HELD REF-3835 | 2012 | 22961907 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Bilberries reduce low-grade inflammation in individuals with features of metabolic syndrome. | Mol Nutr Food Res
+- new | 2012 | 22870951 | Comparative Study/Research Support, Non-U.S. Gov't | Ginkgo biloba extract and bilberry anthocyanins improve visual function in patients with normal tension glaucoma. | J Med Food
+- new | 2012 | 21929838 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Postprandial glucose, insulin and glucagon-like peptide 1 responses to sucrose ingested with berries in healthy subjects. | Br J Nutr
+- new | 2012 | 23148620 |  | Management of gastrointestinal mucositis due to cancer therapies in pediatric patients: results of a case series with SAMITAL(®). | Future Oncol
+- new | 2012 | 22953845 | Research Support, Non-U.S. Gov't | Children's hedonic response to berry products: Effect of chemical composition of berries and hTAS2R38 genotype on liking. | Food Chem
+- new | 2012 | 22248708 | Research Support, Non-U.S. Gov't | Liking of anthocyanin-rich juices by children and adolescents. | Appetite
+- new | 2011 | 21150028 |  | Alternative therapy in glaucoma management: is there any role? | Indian J Ophthalmol
+- new | 2011 | 21901116 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Whole grain products, fish and bilberries alter glucose and lipid metabolism in a randomized, controlled trial: the Sysdimet study. | PLoS One
+- new | 2011 | 21870174 | Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A diet high in fatty fish, bilberries and wholegrain products improves markers of endothelial function and inflammation in individuals with impaired glucose metabolism in a randomi | Diabetologia
+- new | 2011 | 21224867 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Different berries and berry fractions have various but slightly positive effects on the associated variables of metabolic diseases on overweight and obese women. | Eur J Clin Nutr
+- new | 2011 | 20812200 | Research Support, Non-U.S. Gov't | Determination of anthocyanins in the urine of patients with colorectal liver metastases after administration of bilberry extract. | Biomed Chromatogr
+- new | 2011 | 22199129 | Randomized Controlled Trial | Effects of dietary supplementation with a combination of fish oil, bilberry extract, and lutein on subjective symptoms of asthenopia in humans. | Biomed Res
+- new | 2010 | 20073463 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Bioavailability of various polyphenols from a diet containing moderate amounts of berries. | J Agric Food Chem
+- SEEN | 2010 | 20954962 | Clinical Trial | Effects of two natural medicine formulations on irritable bowel syndrome symptoms: a pilot study. | J Altern Complement Med
+- new | 2010 | 19930765 | Research Support, Non-U.S. Gov't | Berries modify the postprandial plasma glucose response to sucrose in healthy subjects. | Br J Nutr
+- new | 2010 | 20119859 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Bilberry juice modulates plasma concentration of NF-kappaB related inflammatory markers in subjects at increased risk of CVD. | Eur J Nutr
+- new | 2009 | 19584076 | Research Support, Non-U.S. Gov't | Pilot study of oral anthocyanins for colorectal cancer chemoprevention. | Cancer Prev Res (Phila)
+- new | 2008 | 19509461 | Research Support, Non-U.S. Gov't | Bilberry extract reduces UVA-induced oxidative stress in HaCaT keratinocytes: a pilot study. | Biofactors
+- new | 2008 | 18271780 |  | Reported effects of non-traditional treatments and complementary and alternative medicine by retinitis pigmentosa patients. | Clin Exp Optom
+- new | 2007 | 17634269 | Controlled Clinical Trial/Research Support, Non-U.S. Gov't | Anthocyanins inhibit nuclear factor-kappaB activation in monocytes and reduce plasma concentrations of pro-inflammatory mediators in healthy adults. | J Nutr
+- new | 2006 | 16800769 | Comparative Study/Research Support, Non-U.S. Gov't/Review | Bioavailability of quercetin from berries and the diet. | Nutr Cancer
+- HELD REF-0408 | 2004 | 14711439 | Systematic Review | Anthocyanosides of Vaccinium myrtillus (bilberry) for night vision--a systematic review of placebo-controlled trials. | Surv Ophthalmol
+- HELD REF-0408 | 2004 | 15530951 | Comment/Letter | Anthocyanosides of Vaccinium myrtillus (bilberry) for night vision--a systematic review of placebo-controlled trials. | Surv Ophthalmol
+- new | 2004 | 15666575 | Review | What do herbalists suggest to diabetic patients in order to improve glycemic control? Evaluation of scientific evidence and potential risks. | Acta Diabetol
+- new | 2003 | 12548295 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Consumption of black currants, lingonberries and bilberries increases serum quercetin concentrations. | Eur J Clin Nutr
+- new | 2000 | 11302008 | Clinical Trial/Randomized Controlled Trial | Partial resistance of low density lipoprotein to oxidation in vivo after increased intake of berries. | Nutr Metab Cardiovasc Dis
+- new | 2000 | 10767671 | Clinical Trial/Controlled Clinical Trial | The effect of bilberry nutritional supplementation on night visual acuity and contrast sensitivity. | Altern Med Rev
+- new | 1990 | 2134327 | Clinical Trial/Randomized Controlled Trial | A natural flavonoid, IdB 1027, increases gastric luminal release of prostaglandin E2 in healthy subjects. | Ital J Gastroenterol
+- new | 1965 | 5320417 | Clinical Trial | [Study concerning the action of anthocyanoside extracts of Vaccinium Myrtillus on night vision]. | Ann Ocul (Paris) [fre]
+
+### PubMed SR - 15 hits, 7 not already listed above, 6 new
+- new | 2024 | 38165220 | Systematic Review | Effects of Vaccinium berries (blueberries, cranberries and bilberries) on oxidative stress, inflammation, exercise performance, and recovery - a systematic review. | Food Funct
+- new | 2022 | 36678645 | Review | An Updated Systematic Review of Vaccinium myrtillus Leaves: Phytochemistry and Pharmacology. | Pharmaceutics
+- new | 2022 | 36676944 | Review | Blueberry Consumption and Changes in Obesity and Diabetes Mellitus Outcomes: A Systematic Review. | Metabolites
+- new | 2021 | 34073356 | Review | Anticancer Effects of Lingonberry and Bilberry on Digestive Tract Cancers. | Antioxidants (Basel)
+- new | 2021 | 34067538 | Systematic Review | Efficacy of Bilberry and Grape Seed Extract Supplement Interventions to Improve Glucose and Cholesterol Metabolism and Blood Pressure in Different Populations-A Systematic Review o | Nutrients
+- new | 2013 | 23777875 |  | A systematic review of anti-obesity medicinal plants - an update. | J Diabetes Metab Disord
+- HELD REF-1592 | 2009 | 22435415 | Systematic Review | An evidence-based systematic review of bilberry (Vaccinium myrtillus) by the Natural Standard Research Collaboration. | J Diet Suppl
+
+### PubMed SAFE - 114 hits, 91 not already listed above, 88 new
+- new | 2026 | 39835553 | Review | Hepatoprotective Potential of Indian Medicinal Plants. | Comb Chem High Throughput Screen
+- new | 2026 | 42588053 |  | FGF21 as a Potential Mediator of Ultra-Processed Food-Associated Metabolic Dysfunction-Associated Steatotic Liver Disease and the Protective Effect of Bilberry Extract. | Nutrients
+- new | 2026 | 41461266 | Research Support, Non-U.S. Gov't | Bilberry (Vaccinium myrtillus L.) Peel-Enriched Pomace as Natural Anticancer Agents: Preclinical Evidence from Breast Carcinoma Models Supporting Preventive and Personalized Treatm | J Nutr
+- new | 2026 | 43115135 |  | Differential responses of primary canine mammary cultures to a bilberry pomace hexane extract: cell-cycle redistribution and apoptosis-associated changes in a sensitive tumor-deriv | Front Vet Sci
+- new | 2025 | 40530243 |  | Multi-step pathway engineering in probiotic Saccharomyces boulardii for abscisic acid production in the gut. | Metab Eng Commun
+- new | 2025 | 40255688 |  | Antibiofilm potential of plant extracts: inhibiting oral microorganisms and Streptococcus mutans. | Front Dent Med
+- new | 2025 | 40941810 |  | The Bog Bilberry Enigma: A Phytochemical and Ethnopharmacological Analysis of Vaccinium uliginosum L. Fruits in Regard to Their Alleged Toxicity. | Plants (Basel)
+- new | 2025 | 40867513 | Research Support, Non-U.S. Gov't | The Impact of Hybrid Bionanomaterials Based on Gold Nanoparticles on Liver Injury in an Experimental Model of Thioacetamide-Induced Hepatopathy. | Biomolecules
+- new | 2024 | 39742273 | Research Support, Non-U.S. Gov't | The phytohormone abscisic acid enhances remyelination in mouse models of multiple sclerosis. | Front Immunol
+- new | 2024 | 38391567 |  | Specific Antimicrobial Activities Revealed by Comparative Evaluation of Selected Gemmotherapy Extracts. | Antibiotics (Basel)
+- new | 2024 | 38357417 | Review | Vaccinium uliginosum L. (bog bilberry) and the search for its alleged toxicity: a review. | Front Toxicol
+- new | 2024 | 39210717 |  | Potential ameliorative effects of bilberry (Vaccinium myrtillus L.) fruit extract on cisplatin-induced reproductive damage in adult male albino rats. | Clin Exp Reprod Med
+- new | 2024 | 39061915 |  | Anthocyanin-Rich Berry Extracts Affect SN-38-Induced Response: A Comparison of Non-Tumorigenic HCEC-1CT and HCT116 Colon Carcinoma Cells. | Antioxidants (Basel)
+- new | 2024 | 37517384 | Research Support, Non-U.S. Gov't | Protective Effect of Vaccinium myrtillus Extract on X-Ray Irradiation-Induced Retinal Toxicity via eNOS and 8-OHdG expression. | Cells Tissues Organs
+- new | 2024 | 38927256 |  | Influence of Bilberry Extract on Neuronal Cell Toxicity. | Biology (Basel)
+- new | 2024 | 39339737 |  | Phytochemical Characterization of Bilberries and Their Potential as a Functional Ingredient to Mitigate Ochratoxin A Toxicity in Cereal-Based Products. | Nutrients
+- new | 2023 | 36469549 |  | Evidence for Complementary and Alternative Therapies to Treat Glaucoma. | Semin Ophthalmol
+- new | 2023 | 38067418 |  | In Vitro Inhibitory Potential of Different Anthocyanin-Rich Berry Extracts in Murine CT26 Colon Cancer Cells. | Molecules
+- new | 2023 | 38022748 | Case Reports | Blueberry (Vaccinium myrtillus) Induced Anaphylaxis in a Chinese Child with Lipid Transfer Protein Sensitization. | J Asthma Allergy
+- new | 2023 | 37383595 | Review | Effect of resveratrol in gestational diabetes mellitus and its complications. | World J Diabetes
+- new | 2023 | 37022281 | Review | Recent insights into the hepatoprotective potential of medicinal plants and plant-derived compounds. | Phytother Res
+- new | 2023 | 37101000 |  | Monitoring genotoxic, biochemical and morphotoxic potential of penoxsulam and the protective role of European blueberry (Vaccinium myrtillus L.) extract. | Sci Rep
+- new | 2023 | 37553312 | Research Support, Non-U.S. Gov't | The Action Mechanisms, Anti-Cancer and Antibiotic-Modulation Potential of Vaccinium myrtillus L. Extract. | Discov Med
+- new | 2023 | 37111777 |  | In Vivo Acute Toxicity and Immunomodulation Assessment of a Novel Nutraceutical in Mice. | Pharmaceutics
+- new | 2023 | 36670458 |  | Dietary supplementation of bilberry anthocyanin on growth performance, intestinal mucosal barrier and cecal microbes of chickens challenged with Salmonella Typhimurium. | J Anim Sci Biotechnol
+- new | 2022 | 35029052 |  | Vaccinium myrtillus L. extract associated with octocrylene, bisoctrizole, and titanium dioxide: in vitro and in vivo tests to evaluate safety and efficacy. | J Cosmet Dermatol
+- new | 2022 | 36232316 |  | Dried Bilberry (Vaccinium myrtillus L.) Alleviates the Inflammation and Adverse Metabolic Effects Caused by a High-Fat Diet in a Mouse Model of Obesity. | Int J Mol Sci
+- new | 2022 | 36466284 | Review | Ericoid mycorrhizal fungi as biostimulants for improving propagation and production of ericaceous plants. | Front Plant Sci
+- new | 2022 | 36556444 |  | Caucasian Blueberry: Comparative Study of Phenolic Compounds and Neuroprotective and Antioxidant Potential of Vaccinium myrtillus and Vaccinium arctostaphylos Leaves. | Life (Basel)
+- new | 2021 | 34451903 | Review | Pharmaceutical Drugs and Natural Therapeutic Products for the Treatment of Type 2 Diabetes Mellitus. | Pharmaceuticals (Basel)
+- HELD REF-1599 | 2021 | 32707367 |  | Development of new bilberry (Vaccinium myrtillus L.) based snacks: Nutritional, chemical and bioactive features. | Food Chem
+- new | 2021 | 34439567 |  | Bilberry (Vaccinium myrtillus L.) Powder Has Anticarcinogenic Effects on Oral Carcinoma In Vitro and In Vivo. | Antioxidants (Basel)
+- new | 2021 | 33442531 |  | Chemo-informatics guided study of natural inhibitors targeting rho GTPase: a lead for treatment of glaucoma. | In Silico Pharmacol
+- new | 2021 | 35077571 | Case Reports | The neurobiology of nutraceuticals combined with light exposure, a case report in the course of retinal degeneration. | Arch Ital Biol
+- new | 2021 | 33496898 |  | The influence of heavy metals on biological soil quality assessments in the Vaccinium myrtillus L. rhizosphere under different field conditions. | Ecotoxicology
+- new | 2020 | 32607093 | Review | Herbal Medicines in Glaucoma Treatment. | Yale J Biol Med
+- new | 2020 | 31745808 |  | Protective effects of anthocyanin-rich bilberry (Vaccinium myrtillus L.) extract against copper(II) chloride toxicity. | Environ Sci Pollut Res Int
+- new | 2020 | 32450572 |  | Wild Strawberry, Blackberry, and Blueberry Leaf Extracts Alleviate Starch-Induced Hyperglycemia in Prediabetic and Diabetic Mice. | Planta Med
+- new | 2020 | 31259639 |  | Administration of a Nutraceutical Mixture Composed by Aloe arborescens, Annona muricata, Morinda citrifolia, Beta rubra, Scutellaria baicalensis, and Vaccinium myrtillus Reduces Do | Nutr Cancer
+- new | 2020 | 32892290 |  | Plant cell cultures as food-aspects of sustainability and safety. | Plant Cell Rep
+- new | 2020 | 32383713 |  | INFLUENCE OF PHYTOCOMPOSITIONS ON DYNAMICS OF CHANGES IN BASAL GLYCEMIA AND GLYCEMIA IN ORAL GLUCOSE TOLERANCE TEST IN RATS WITH STREPTOZOTOCIN-NICOTINAMIDE-INDUCED DIABETES MELLIT | Georgian Med News
+- new | 2020 | 32575145 | Case Reports | Nutraceuticals for dry age-related macular degeneration: a case report based on novel pathogenic and morphological insights. | Arch Ital Biol
+- HELD REF-1598 | 2019 | 31059744 |  | Effect of bilberry extract (Vaccinium myrtillus L.) on drug-metabolizing enzymes in rats. | Food Chem Toxicol
+- HELD REF-1594 | 2019 | 31244392 |  | Extracts of bilberry (Vaccinium myrtillus L.) fruits improve liver steatosis and injury in mice by preventing lipid accumulation and cell death. | Biosci Biotechnol Biochem
+- new | 2019 | 30575836 |  | Bilberry anthocyanin extract promotes intestinal barrier function and inhibits digestive enzyme activity by regulating the gut microbiota in aging rats. | Food Funct
+- new | 2019 | 31692658 |  | Staining of RNA and DNA on electrophoretic gels and in cytology with juice of Vaccinium myrtillus berries. | Heliyon
+- new | 2019 | 31590249 |  | Anthocyanins Protect Hepatocytes against CCl(4)-Induced Acute Liver Injury in Rats by Inhibiting Pro-inflammatory mediators, Polyamine Catabolism, Lipocalin-2, and Excessive Prolif | Antioxidants (Basel)
+- new | 2018 | 29336271 | Review | Anti-Inflammatory Drugs and Herbs with Special Emphasis on Herbal Medicines for Countering Inflammatory Diseases and Disorders - A Review. | Recent Pat Inflamm Allergy Drug Discov
+- new | 2017 | 28494451 |  | Anthocyanins Prevent Colorectal Cancer Development in a Mouse Model. | Digestion
+- new | 2017 | 28918484 | Review | Drug-Herb Interactions in the Elderly Patient with IBD: a Growing Concern. | Curr Treat Options Gastroenterol
+- new | 2017 | 28791261 |  | Rationale of combination therapy with antioxidants in medical management of Peyronie's disease: results of clinical application. | Res Rep Urol
+- new | 2017 | 27838575 |  | Inclusion of bilberry pomace in rabbit diets: Effects on carcass characteristics and meat quality. | Meat Sci
+- new | 2017 | 28499643 |  | Pharmacokinetic profile of bilberry anthocyanins in rats and the role of glucose transporters: LC-MS/MS and computational studies. | J Pharm Biomed Anal
+- new | 2017 | 28202351 | Comparative Study/Research Support, U.S. Gov't, Non-P.H.S./Research Support, Non-U.S. Gov't | Exosomal formulation of anthocyanidins against multiple cancer types. | Cancer Lett
+- new | 2017 | 27714928 |  | Bilberry: Chemical Profiling, in Vitro and in Vivo Antioxidant Activity and Nephroprotective Effect against Gentamicin Toxicity in Rats. | Phytother Res
+- new | 2016 | 26828024 |  | Inhibition by blueberries (bilberries) and extract from milk thistle of rat forestomach hyperplasia induced by oral smokeless tobacco (Swedish snus). | Regul Toxicol Pharmacol
+- new | 2016 | 27312419 |  | Antioxidant and proapoptotic effects of anthocyanins from bilberry extract in rats exposed to hepatotoxic effects of carbon tetrachloride. | Life Sci
+- new | 2016 | 26998559 |  | Protective activity of an anthocyanin-rich extract from bilberries and blackcurrants on acute acetaminophen-induced hepatotoxicity in rats. | Nat Prod Res
+- new | 2016 | 27338070 |  | Bilberry extracts are not created equal: the role of non anthocyanin fraction. Discovering the "dark side of the force" in a preliminary study. | Eur Rev Med Pharmacol Sci
+- new | 2016 | 27030099 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Prevention of hormonal breast cancer by dietary jamun. | Mol Nutr Food Res
+- new | 2016 | 26304685 | Research Support, Non-U.S. Gov't | Anthocyanin suppresses the toxicity of Aβ deposits through diversion of molecular forms in in vitro and in vivo models of Alzheimer's disease. | Nutr Neurosci
+- new | 2015 | 26407710 |  | Anti-genotoxic ability of α-tocopherol and Anthocyanin to counteract fish DNA damage induced by musk xylene. | Ecotoxicology
+- new | 2015 | 26417697 | Research Support, Non-U.S. Gov't | Plasma bioavailability and regional brain distribution of polyphenols from apple/grape seed and bilberry extracts in a young swine model. | Mol Nutr Food Res
+- new | 2014 | 24577051 |  | Protective effect of Vaccinium myrtillus extract against UVA- and UVB-induced damage in a human keratinocyte cell line (HaCaT cells). | J Photochem Photobiol B
+- new | 2014 | 24548119 | Research Support, Non-U.S. Gov't | Anti-inflammatory effects of anthocyanins-rich extract from bilberry (Vaccinium myrtillus L.) on croton oil-induced ear edema and Propionibacterium acnes plus LPS-induced liver dam | Int J Food Sci Nutr
+- new | 2014 | 24997313 | Research Support, Non-U.S. Gov't | Evaluation of the in vitro/in vivo potential of five berries (bilberry, blueberry, cranberry, elderberry, and raspberry ketones) commonly used as herbal supplements to inhibit urid | Food Chem Toxicol
+- new | 2014 | 24316426 |  | Metabolite profiling of polyphenols in Vaccinium berries and determination of their chemopreventive properties. | J Pharm Biomed Anal
+- new | 2014 | 25501421 | Research Support, Non-U.S. Gov't | Wild blueberries (Vaccinium myrtillus) alleviate inflammation and hypertension associated with developing obesity in mice fed with a high-fat diet. | PLoS One
+- new | 2013 | 23472485 | Research Support, Non-U.S. Gov't/Review | Adverse effects of herbal medicines: an overview of systematic reviews. | Clin Med (Lond)
+- new | 2013 | 22628017 | Research Support, Non-U.S. Gov't | Direct effects of Vaccinium myrtillus L. fruit extracts on rat heart mitochondrial functions. | Phytother Res
+- new | 2012 | 31643574 | Review | Bilberry. | 
+- new | 2012 | 23442633 | Research Support, Non-U.S. Gov't | Bilberry and blueberry anthocyanins act as powerful intracellular antioxidants in mammalian cells. | Food Chem
+- new | 2012 | 22130976 | Research Support, Non-U.S. Gov't | Element interactions and soil properties affecting the soil-to-plant transfer of six elements relevant to radioactive waste in boreal forest. | Radiat Environ Biophys
+- new | 2011 | 22022165 |  | Anthocyanins from bilberry (Vaccinium myrtillus L.) alleviate pruritus in a mouse model of chronic allergic contact dermatitis. | Pharmacognosy Res
+- new | 2011 | 21190719 | Research Support, Non-U.S. Gov't | Transfer of elements relevant to radioactive waste from soil to five boreal plant species. | Chemosphere
+- new | 2011 | 21957076 | Research Support, Non-U.S. Gov't | Bilberries and their anthocyanins ameliorate experimental colitis. | Mol Nutr Food Res
+- new | 2009 | 19336973 | Research Support, Non-U.S. Gov't | Enhancement of lung carcinogenesis initiated with 4-(N-hydroxymethylnitrosamino)-1-(3-pyridyl)-1-butanone by Ogg1 gene deficiency in female, but not male, mice. | J Toxicol Sci
+- new | 2009 | 19323506 | Research Support, Non-U.S. Gov't | Suppression of the kinase activity of receptor tyrosine kinases by anthocyanin-rich mixtures extracted from bilberries and grapes. | J Agric Food Chem
+- new | 2008 | 18296318 | Research Support, Non-U.S. Gov't/Review | Berries as chemopreventive dietary constituents--a mechanistic approach with the ApcMin/+ mouse. | Asia Pac J Clin Nutr
+- new | 2007 | 17885012 | Research Support, Non-U.S. Gov't | Three Nordic berries inhibit intestinal tumorigenesis in multiple intestinal neoplasia/+ mice by modulating beta-catenin signaling in the tumor and transcription in the mucosa. | J Nutr
+- new | 2007 | 16956663 | Research Support, Non-U.S. Gov't | Protective activities of Vaccinium antioxidants with potential relevance to mitochondrial dysfunction and neurotoxicity. | Neurotoxicology
+- new | 2006 | 16800776 | Research Support, Non-U.S. Gov't | Anthocyanin-rich extracts inhibit multiple biomarkers of colon cancer in rats. | Nutr Cancer
+- new | 2006 | 16823841 | Research Support, Non-U.S. Gov't | Effect of cyanidin-3-glucoside and an anthocyanin mixture from bilberry on adenoma development in the ApcMin mouse model of intestinal carcinogenesis--relationship with tissue anth | Int J Cancer
+- new | 2006 | 16328973 |  | Safety and whole-body antioxidant potential of a novel anthocyanin-rich formulation of edible berries. | Mol Cell Biochem
+- new | 2005 | 15745429 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | Anthocyanins protect against A2E photooxidation and membrane permeabilization in retinal pigment epithelial cells. | Photochem Photobiol
+- new | 2004 | 14972022 | Review | Anti-angiogenic, antioxidant, and anti-carcinogenic properties of a novel anthocyanin-rich berry extract formula. | Biochemistry (Mosc)
+- new | 2002 | 12472978 | Review | Herbal medication: potential for adverse interactions with analgesic drugs. | J Clin Pharm Ther
+- new | 2002 | 12467156 | Case Reports | [Fever, large eyes and confusion; the anticholinergic syndrome]. | Ned Tijdschr Geneeskd [dut]
+- new | 2000 | 10944889 | Case Reports | Lessons to be learned: a case study approach. Unseasonal severe poisoning of two adults by deadly nightside (Atropa belladonna). | J R Soc Promot Health
+- new | 1991 | 2043174 |  | Vaccinium myrtillus anthocyanosides pharmacokinetics in rats. | Arzneimittelforschung
+- new | 1976 | 989354 |  | Studies on Vaccinium myrtillus anthocyanosides. II. Aspects of anthocyanins pharmacokinetics in the rat. | Arzneimittelforschung
+
+### PubMed OBS - 8 hits, 4 not already listed above, 4 new
+- new | 2026 | 41401583 |  | European bilberry extract improved dietary advanced glycation end products-induced muscle damage. | Phytomedicine
+- new | 2024 | 38466479 |  | Norovirus GII.17 Caused Five Outbreaks Linked to Frozen Domestic Bilberries in Finland, 2019. | Food Environ Virol
+- new | 2024 | 38571810 |  | Verified hypotheses on the "nurse" and "burial" effects on introduced Quercus rubra regeneration in a mesic Scots pine forest. | Ecol Evol
+- new | 2013 | 24283381 | Research Support, N.I.H., Extramural | The use of dietary supplements and their association with blood pressure in a large Midwestern cohort. | BMC Complement Altern Med
+
+### PubMed REV - 106 hits, 16 not already listed above, 15 new
+- new | 2024 | 38645751 | Review | Mitigating digestive disorders: Action mechanisms of Mediterranean herbal active compounds. | Open Life Sci
+- new | 2024 | 39765886 | Review | Berries and Their Active Compounds in Prevention of Age-Related Macular Degeneration. | Antioxidants (Basel)
+- new | 2023 | 38004456 | Review | Potential Chemopreventive Effects of Dietary Combination of Phytochemicals against Cancer Development. | Pharmaceuticals (Basel)
+- new | 2022 | 36304597 | Review | Dietary supplements and bleeding. | Proc (Bayl Univ Med Cent)
+- HELD REF-2571 | 2022 | 35847049 | Review | Bilberries: Curative and Miraculous - A Review on Bioactive Constituents and Clinical Research. | Front Pharmacol
+- new | 2022 | 36365189 | Review | Evidence-Based Anti-Diabetic Properties of Plant from the Occitan Valleys of the Piedmont Alps. | Pharmaceutics
+- new | 2022 | 36225983 | Review | Review of Evidence for the Usage of Antioxidants for Eye Aging. | Biomed Res Int
+- new | 2022 | 36194371 | Review | Resveratrol in breast cancer treatment: from cellular effects to molecular mechanisms of action. | Cell Mol Life Sci
+- new | 2020 | 32594032 | Review | Medicinal plants and natural products as neuroprotective agents in age-related macular degeneration. | Neural Regen Res
+- new | 2019 | 31004207 | Review | The impacts of Schizosaccharomyces on winemaking. | Appl Microbiol Biotechnol
+- new | 2015 | 25601607 | Research Support, Non-U.S. Gov't/Review | The role of dietary polyphenols in the management of inflammatory bowel disease. | Curr Pharm Biotechnol
+- new | 2013 | 24156331 | Research Support, Non-U.S. Gov't/Review | SAMITAL®: a new botanical drug for the treatment of mucositis induced by oncological therapies. | Future Oncol
+- new | 2010 | 20175810 | Research Support, Non-U.S. Gov't/Review | Phytotherapeutics: an evaluation of the potential of 1000 plants. | J Clin Pharm Ther
+- new | 2007 | 17998043 | Review | Is there more to glaucoma treatment than lowering IOP? | Surv Ophthalmol
+- new | 2006 | 30000885 | Review | Bilberry. | 
+- new | 2005 | 16498212 | Research Support, Non-U.S. Gov't/Review | The action of berry phenolics against human intestinal pathogens. | Biofactors
+
+### ClinicalTrials.gov - 24 registered studies
+- NCT00972972 | UNKNOWN | results=False | EARLY_PHASE1 | Effect of Bilberry (European Blueberries) and Grape Polyphenols on Cognition and Blood Parameters | conds: Memory, Gene Expression | intr: bilberry (European blueberries) and red grape juice, placebo juice | pubs: ['34802467:DERIVED (new)']
+- NCT07475299 | NOT_YET_RECRUITING | results=False | NA | Synbiotic Supplement With Botanical Extracts for Gut Microbiota Balance in Irritable Bowel Syndrome | conds: Irritable Bowel Syndrome (IBS) | intr: Synbiotic supplement containing probiotic strains, botanical extracts, magnesium, vitamin B1, and L-
+- NCT01958034 | COMPLETED | results=False | PHASE4 | Bilberry as a Dietary Supplement After Myocardial Infarction (The BEAR SMART Trial) | conds: Myocardial Infarction | intr: Bilberry extract | pubs: ['30803503:DERIVED (new)']
+- NCT01245270 | COMPLETED | results=True | NA | A Single Supplement of a Standardised Bilberry Extract Modifies Glycaemic Response | conds: Type 2 Diabetes | intr: Bilberry capsule first, then control cap, Control capsule first then bilberry cap | pubs: ['25191571:RESULT (new)']
+- NCT06309914 | COMPLETED | results=False | NA | The Effects of Mirtoselect®, Virtiva®, and Enovita® on Cognitive Performance and Mood States | conds: Mental Processes, Cognitive Change, Mood Change | intr: Placebo, Enovita Grape Seed Extract, Mirtoselect Bilberry Extract, Virtiva Plus Ginko Biloba Extract
+- NCT03620266 | ACTIVE_NOT_RECRUITING | results=False | NA | Effects of Bilberry and Oat Intake After Type 2 Diabetes and/or MI | conds: Myocardial Infarction | intr: Bilberry, Placebo, Bioprocessed oat bran, Combination bilberry/oats | pubs: ['33971938:DERIVED (new)']
+- NCT01674374 | WITHDRAWN | results=False | PHASE2 | Botanical Therapy in Treating Mucositis in Patients With Head and Neck Cancer Who Have Undergone Chemoradiation Therapy | conds: Mucositis, Recurrent Squamous Cell Carcinoma of the Hypopharynx, Recurrent Squamous Cell Carcinoma of the Larynx, Recurrent Squamous Cell Carcinoma of the Lip and Oral Cavity | intr: placebo, quality-of-life assessment, questionnaire administration, Vaccinium myrtillus/Macleaya cord
+- NCT03316612 | UNKNOWN | results=False | NA | The Effect of Vaccinium Myrtillus L. Extract Intake on Human Metabolism | conds: Healthy | intr: Vaccinium Myrtillus L. extract, Placebo
+- NCT01860547 | COMPLETED | results=False | NA | Effects of Berries and Berry Fractions on Metabolic Diseases | conds: Type 2 Diabetes, Atherosclerosis | intr: Bilberries, Sea buckthorn berry, Sea buckthorn phenolic extract, Sea buckthorn oil | pubs: ['21224867:RESULT (new)', '23945716:DERIVED (new)']
+- NCT06004570 | COMPLETED | results=False | NA | Effects of a Combination of Polyphenol-rich Extracts on the Protection of Retinal Cells Against Blue Light in the Prevention of Ocular Disea | conds: Eye Abnormalities | intr: Complex product, Polyphenol-rich extracts, Placebo
+- NCT01414647 | COMPLETED | results=False | NA | The Health Effect of Diet Rich in Nordic Berries | conds: Metabolic Syndrome, Impaired Glucose Tolerance, Low-grade Inflammation, Dyslipidemia | intr: 300 g of strawberry, raspberry and cloudberry, 400 g of bilberry, Control diet | pubs: ['23934737:DERIVED (new)', '22961907:DERIVED (HELD REF-3835)']
+- NCT04054284 | COMPLETED | results=False | NA | Safety and Efficacy of Herbal Tea in Type 2 Diabetics | conds: Type 2 Diabetes, Herbal Medicine Adverse Reaction | intr: Antidiabetic Herbal Tea, Herbal Tea
+- NCT03159065 | COMPLETED | results=False | NA | Postprandial Efficacy of Probiotic Fruit Beverages on Glucose Tolerance and Insulin Resistance | conds: Postprandial Hyperglycemia | intr: Bilberry, Blackcurrant, Mango, Beetroot | pubs: ['29486772:DERIVED (new)']
+- NCT07957859 | COMPLETED | results=False | NA | Oxxynea Supplementation for Gut Comfort in GLP-1-Based Therapy Users | conds: Overweight and Obesity, Fruit and Vegetable Intake, Nutritional Deficiencies, GLP-1 | intr: Oxxynea, Placebo
+- NCT05737108 | COMPLETED | results=False | NA | Bilberry-containing Capsules for Dry Eye Mitigation | conds: Dry Eye | intr: Bilberry capsule product, Placebo(starch)
+- NCT07382882 | COMPLETED | results=False | NA | The Effect of Orally Administered Extracts of Chokeberry, Kamchatka Berry and Blueberry on the Condition of the Eye. | conds: Presbyopia | intr: AKB, Placebo
+- NCT03185676 | COMPLETED | results=False | NA | Efficacy of a Bilberry-based Probiotic Product on Glucose Tolerance and Insulin Resistance | conds: Insulin Resistance | intr: Bilberry, beverage without bilberries or probiotics
+- NCT02404701 | COMPLETED | results=False | NA | Effect of Over-the-counter Dietary Supplements on Kidney Stone Risk | conds: Hyperoxaluria | intr: Aloe vera with cactus, Cranberry, Green tea extract, Bilberry
+- NCT04380025 | UNKNOWN | results=False | NA | Mirtogenol and Bimatoprost on IOP in Hispanics With Open-Angle Glaucoma | conds: Glaucoma | intr: Experimental: Oral Mirtogenol, Placebo of oral Dietary supplement | pubs: ['16488940:RESULT (new)', '12751655:RESULT (new)', '23316132:RESULT (new)', '18618008:RESULT (new)']
+- NCT06698601 | RECRUITING | results=False | NA | Wild Blueberries in Colitis | conds: Ulcerative Colitis (UC), Crohn Disease (CD) | intr: blueberry-rich diet, Control diet
+- NCT03415503 | COMPLETED | results=False | PHASE3 | Dietary Anthocyanins Improve Lipid Metabolism in a Dose - Dependent Manner | conds: Dyslipidemias | intr: Medox® Anthocyanin capsules | pubs: ['33131908:DERIVED (new)']
+- NCT04063644 | COMPLETED | results=False | NA | Quality of Life and Visual Acuity of Visglyc Eye Drops on Dry Eye Patients | conds: Dry Eye Syndromes, Cataract | intr: Vis Glyc Neo, Physiological saline solution
+- NCT07513597 | COMPLETED | results=False | NA | Assessment of the Effects of a Daily Supplement 4Life Transfer Factor Vista Containing AREDS2 Formula on Skin Carotenoid Levels Using a Non- | conds: Skin Carotenoids | intr: Dietary Supplement
+- NCT02317211 | COMPLETED | results=False | EARLY_PHASE1 | Purified Anthocyanins Supplementation in Type 2 Diabetes Mellitus | conds: Diabetes Mellitus，Type 2 | intr: Anthocyanin, placebo | pubs: ['25833778:DERIVED (new)']
+
+### OpenAlex no-PMID trial-worded - ? hits, 0 without PMID, 0 new
+
+## valeriana-officinalis (Valeriana officinalis) - name clause: "Valeriana officinalis"[tiab] OR "valerian"[tiab] OR "Valerianae radix"[tiab]
+
+### PubMed HT - 191 hits, 191 not already listed above, 169 new
+- HELD REF-3837 | 2026 | 40965071 | Systematic Review/Meta-Analysis | Effect of Valeriana officinalis on Primary Dysmenorrhea: A Systematic Review and Meta-Analysis. | Rev Recent Clin Trials
+- new | 2026 | 41317165 | Randomized Controlled Trial/Comparative Study | Comparison of the Effects of a Melissa officinalis L. and Valerian Combination With Clonidine on Anxiety, Hemodynamic Changes, and Shivering in Knee Replacement Surgery: A Randomiz | J Perianesth Nurs
+- new | 2026 | 42739461 | Review | Neuroprotective and Neuromodulatory Potential of Valeriana officinalis, Passiflora incarnata, and Ginkgo biloba: Efficacy, Safety, and Regulatory Aspects. | Plants (Basel)
+- new | 2026 | 42738789 | Review | Safety and Efficacy of Natural and Conventional Psychiatric Treatments: A Comparative Review of Mushroom-Derived Compounds and Medicinal Plants in the Management of Mental Disorder | Molecules
+- new | 2026 | 42738676 |  | Thermoluminescence-Based Detection of Irradiation in Valerian Root (Valeriana officinalis) Dietary Supplements: A Pilot Study on Undeclared Treatment and Labelling Compliance. | Molecules
+- new | 2026 | 42439713 | Review | Chemotypic diversity and neuroactive potential of Valeriana jatamansi Jones: a systematic review on phytochemistry, pharmacology and standardisation challenges. | Nat Prod Res
+- new | 2026 | 43077169 | Review | Valerian, chamomile, and lavender for insomnia and sleep disturbance: a narrative review of mechanisms, clinical efficacy, and safety. | Sleep Breath
+- new | 2026 | 42527887 |  | Rational Use of Herbal Products in Pediatric Patients Treated With Anticancer Drugs in the European Union. | Pediatr Blood Cancer
+- new | 2025 | 40768551 | Review | Herbal Medicines in Autism Spectrum Disorder: Therapeutic Potential, Plant Components, and Dosage Guidelines. | Altern Ther Health Med
+- new | 2025 | 41121435 |  | Natural relief for premenstrual syndrome (PMS): a double-blind clinical trial on the efficacy and safety of PMSoff. | J Pharm Health Care Sci
+- new | 2025 | 40054227 | Scoping Review/Research Support, Non-U.S. Gov't | Over-the-counter products for insomnia in adults: A scoping review of randomised controlled trials. | Sleep Med
+- new | 2025 | 40462685 | Randomized Controlled Trial | Effects of a Valerian-Hops Extract Combination (Ze 91019) on Sleep Duration and Daytime Cognitive and Psychological Parameters in Occasional Insomnia: A Randomized Controlled Feasi | Brain Behav
+- new | 2025 | 41311605 |  | Compare the Effect of Aromatherapy with Lavender and Valerian Essential Oil on Headache Caused by Nitroglycerin Infusion, Vital Signs, and Narcotic Use in Patients with Coronary Ar | Iran J Nurs Midwifery Res
+- new | 2025 | 40271501 |  | The effect of Valeriana officinalis tea on sympathovagal tone and cardiac function in healthy volunteers: A semi-experimental study. | Avicenna J Phytomed
+- HELD REF-1348 | 2024 | 37899385 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Standardized Extract of Valeriana officinalis Improves Overall Sleep Quality in Human Subjects with Sleep Complaints: A Randomized, Double-Blind, Placebo-Controlled, Clinical Study | Adv Ther
+- new | 2024 | 38743126 | Randomized Controlled Trial | Effects of Passiflora incarnata and Valeriana officinalis in the control of anxiety due to tooth extraction: a randomized controlled clinical trial. | Oral Maxillofac Surg
+- new | 2024 | 38580720 | Randomized Controlled Trial | Effect of a nutraceutical combination on sleep quality among people with impaired sleep: a randomised, placebo-controlled trial. | Sci Rep
+- HELD REF-3839 | 2024 | 38359657 | Research Support, Non-U.S. Gov't/Systematic Review | Does valerian work for insomnia? An umbrella review of the evidence. | Eur Neuropsychopharmacol
+- new | 2024 | 39064758 | Systematic Review | Effects of Dietary Supplementation in Patients with Restless Legs Syndrome: A Systematic Review. | Nutrients
+- new | 2024 | 38612264 |  | Is It Possible to Mitigate Fear of Fireworks in Dogs? A Study on the Behavioural and Physiological Effects of a Psychoactive Supplement. | Animals (Basel)
+- new | 2024 | 39536211 |  | Use of herbal medicinal products among patients in primary health care in a Brazilian southeastern city: evidence from the Prover project. | Einstein (Sao Paulo)
+- new | 2023 | 37663386 | Review | Herbal medicines in the treatment of children and adolescents with attention-deficit/hyperactivity disorder (ADHD): An updated systematic review of clinical trials. | Avicenna J Phytomed
+- new | 2023 | 37686820 | Randomized Controlled Trial | A Randomized, Double-Blind, Placebo-Controlled Decentralized Trial to Assess Sleep, Health Outcomes, and Overall Well-Being in Healthy Adults Reporting Disturbed Sleep, Taking a Me | Nutrients
+- new | 2023 | 37039703 | Randomized Controlled Trial | Comparison the effect of valerian and gabapentin on RLS and sleep quality in hemodialysis patients: A randomized clinical trial. | Ther Apher Dial
+- new | 2023 | 36912030 |  | Differences in Neurotransmitters Level as Biomarker on Sleep Effects in Dementia Patients with Insomnia after Essential Oils Treatment. | Biomol Ther (Seoul)
+- new | 2023 | 37160299 |  | Effect of Fennel-Valerian Extract on Hot Flashes and Sleep Disorders in Postmenopausal Women: A Randomized Trial. | J Menopausal Med
+- new | 2023 | 37527850 | Systematic Review | Complementary and alternative treatments for insomnia disorder: a systematic umbrella review. | J Sleep Res
+- HELD REF-2546 | 2022 | 35378276 | Systematic Review/Research Support, Non-U.S. Gov't/Network Meta-Analysis | Medicinal herbs for the treatment of anxiety: A systematic review and network meta-analysis. | Pharmacol Res
+- new | 2022 | 36176875 | Review | The Impact of Complementary and Alternative Medicine on Insomnia: A Systematic Review. | Cureus
+- new | 2022 | 35640263 |  | Valerian and postoperative sleep: a retrospective cohort analysis of gynecological, urologic, and general surgical patients. | Sleep
+- new | 2022 | 35592415 | Systematic Review | Phytotherapy for Attention Deficit Hyperactivity Disorder (ADHD): A Systematic Review and Meta-analysis. | Front Pharmacol
+- new | 2022 | 35875924 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The chronic effects of a combination of herbal extracts (Euphytose(®)) on psychological mood state and response to a laboratory stressor: A randomised, placebo-controlled, double b | J Psychopharmacol
+- new | 2022 | 35713134 | Review/Research Support, Non-U.S. Gov't | Clinical Evidence for the Effectiveness of Herbal Medicines in the Treatment of an Obsessive- Compulsive Disorder: A Review Study. | Curr Drug Discov Technol
+- new | 2021 | 34370563 | Systematic Review | Dietary Supplement Ingredients for Optimizing Cognitive Performance Among Healthy Adults: A Systematic Review. | J Altern Complement Med
+- new | 2021 | 33495257 | Systematic Review | Effectiveness and safety of oral sedation in adult patients undergoing dental procedures: a systematic review. | BMJ Open
+- new | 2021 | 34316173 |  | Addition of Valerian and Lemon Balm Extract to Quetiapine Reduces Agitation in Critically Ill Patients with Delirium: A Pilot Randomized Clinical Trial. | Indian J Crit Care Med
+- HELD REF-1352 | 2021 | 33936782 |  | The Effects of Valerian on Sleep Quality, Depression, and State Anxiety in Hemodialysis Patients: A Randomized, Double-blind, Crossover Clinical Trial. | Oman Med J
+- new | 2021 | 33420602 | Randomized Controlled Trial | Efficacy of Valerian Extract on Sleep Quality after Coronary Artery bypass Graft Surgery: A Triple-Blind Randomized Controlled Trial. | Chin J Integr Med
+- new | 2020 | 32009310 |  | Ginseng for Improving Semen Quality Parameters: A Systematic Review. | World J Mens Health
+- new | 2020 | 32523884 |  | Effects of Valeriana officinalis (Valerian) on tension-type headache: A randomized, placebo-controlled, double-blind clinical trial. | Avicenna J Phytomed
+- new | 2020 | 32014427 | Letter/Comment | Letter to the Editor Regarding: "Assessment of Valeriana officinalis (Valerian) for Conscious Sedation of Patients During the Extraction of Impacted Mandibular Third Molars: A Rand | J Oral Maxillofac Surg
+- new | 2020 | 31838549 | Systematic Review | Efficacy and safety of non-benzodiazepine and non-Z-drug hypnotic medication for insomnia in older people: a systematic literature review. | Eur J Clin Pharmacol
+- new | 2020 | 32382286 | Review | Plant Extracts for Sleep Disturbances: A Systematic Review. | Evid Based Complement Alternat Med
+- HELD REF-2459 | 2020 | 31985131 |  | Effect of the fixed combination of valerian, lemon balm, passionflower, and butterbur extracts (Ze 185) on the prescription pattern of benzodiazepines in hospitalized psychiatric p | Phytother Res
+- new | 2019 | 30632220 | Randomized Controlled Trial | Valerian extract alters functional brain connectivity: A randomized double-blind placebo-controlled trial. | Phytother Res
+- new | 2019 | 31158346 | Randomized Controlled Trial | Assessment of Valeriana officinalis l. (Valerian) for Conscious Sedation of Patients During the Extraction of Impacted Mandibular Third Molars: A Randomized, Split-Mouth, Double-Bl | J Oral Maxillofac Surg
+- new | 2019 | 31329185 |  | [Efficiency of the differentiated use of physiobalneotherapy for borderline mental disorders in mothers of children with cerebral palsy]. | Vopr Kurortol Fizioter Lech Fiz Kult [rus]
+- new | 2018 | 30058034 | Review | Insomnia in Elderly Patients: Recommendations for Pharmacological Management. | Drugs Aging
+- new | 2018 | 29632841 | Review | The effectiveness and safety of Iranian herbal medicines for treatment of premenstrual syndrome: A systematic review. | Avicenna J Phytomed
+- new | 2018 | 28918314 | Review | Empirical research evaluating the effects of non-traditional approaches to enhancing sleep in typical and clinical children and young people. | Sleep Med Rev
+- new | 2018 | 29433687 | Randomized Controlled Trial | Effects of a fixed herbal drug combination (Ze 185) to an experimental acute stress setting in healthy men - An explorative randomized placebo-controlled double-blind study. | Phytomedicine
+- new | 2018 | 30202758 |  | A Systematic Review and Meta-analysis on the Effect of Herbal Medicine to Manage Sleep Dysfunction in Peri- and Postmenopause. | J Menopausal Med
+- HELD REF-3842 | 2018 | 28278010 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effect of Valerian on the severity and frequency of hot flashes: A triple-blind randomized clinical trial. | Women Health
+- new | 2018 | 30591031 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of valerian on cognitive disorders and electroencephalography in hemodialysis patients: a randomized, cross over, double-blind clinical trial. | BMC Nephrol
+- new | 2017 | 27998379 | Practice Guideline | Clinical Practice Guideline for the Pharmacologic Treatment of Chronic Insomnia in Adults: An American Academy of Sleep Medicine Clinical Practice Guideline. | J Clin Sleep Med
+- new | 2017 | 28137522 | Systematic Review | Herbal medicines in children with attention deficit hyperactivity disorder (ADHD): A systematic review. | Complement Ther Med
+- HELD REF-1355 | 2017 | 29035887 | Randomized Controlled Trial | Valeriana officinalis Root Extract Modulates Cortical Excitatory Circuits in Humans. | Neuropsychobiology
+- new | 2017 | 28478716 | Randomized Controlled Trial | Effect of Valerian in Preventing Neuropsychiatric Adverse Effects of Efavirenz in HIV-Positive Patients: A Pilot Randomized, Placebo-Controlled Clinical Trial. | Ann Pharmacother
+- new | 2017 | 28410055 | Research Support, Non-U.S. Gov't | Olfactory Recognition Based on EEG Gamma-Band Activity. | Neural Comput
+- new | 2017 | 28603433 |  | Evaluation of effectiveness and safety of a herbal compound in primary insomnia symptoms and sleep disturbances not related to medical or psychiatric causes. | Nat Sci Sleep
+- new | 2017 | 28951674 |  | Prevalence of self-medication practice with herbal products among non-psychotic psychiatric patients from southeastern Serbia: A cross-sectional study. | Saudi Pharm J
+- HELD REF-0841 | 2016 | 27677719 | Review | Botanicals and Their Bioactive Phytochemicals for Women's Health. | Pharmacol Rev
+- new | 2016 | 27751669 | Review | Review of Safety and Efficacy of Sleep Medicines in Older Adults. | Clin Ther
+- HELD REF-2586 | 2016 | 27000311 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Dietary supplements for dysmenorrhoea. | Cochrane Database Syst Rev
+- new | 2016 | 27294213 | Review | The efficacy of Iranian herbal medicines in alleviating hot flashes: A systematic review. | Int J Reprod Biomed
+- new | 2016 | 27419099 |  | The effect of Valerian root extract on the severity of pre menstrual syndrome symptoms. | J Tradit Complement Med
+- new | 2016 | 26847981 | Review | Alternative treatment of restless legs syndrome: an overview of the evidence for mind-body interventions, lifestyle interventions, and neutraceuticals. | Sleep Med
+- new | 2016 | 27110643 | Randomized Controlled Trial | Effects of valerian on subjective sedation, field sobriety testing and driving simulator performance. | Accid Anal Prev
+- new | 2015 | 26439374 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Non-pharmacological interventions for sleep promotion in the intensive care unit. | Cochrane Database Syst Rev
+- HELD REF-5586 | 2015 | 25644982 | Meta-Analysis/Systematic Review | Herbal medicine for insomnia: A systematic review and meta-analysis. | Sleep Med Rev
+- new | 2015 | 26465629 | Clinical Trial/Multicenter Study | Valerian Root and Lemon Balm Extracts: A Phytomedicine Compound Improves Symptoms of Hyperactivity, Attention Deficits, and Impulsivity in Children. | Holist Nurs Pract
+- new | 2015 | 26587395 |  | Effect of acupressure with valerian oil 2.5% on the quality and quantity of sleep in patients with acute coronary syndrome in a cardiac intensive care unit. | J Tradit Complement Med
+- new | 2015 | 27057416 |  | Over-the-Counter Agents for the Treatment of Occasional Disturbed Sleep or Transient Insomnia: A Systematic Review of Efficacy and Safety. | Prim Care Companion CNS Disord
+- new | 2015 | 25173770 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Can Valeriana officinalis root extract prevent early postoperative cognitive dysfunction after CABG surgery? A randomized, double-blind, placebo-controlled trial. | Psychopharmacology (Berl)
+- new | 2014 | 24947278 | Review | Clinical applications of herbal medicines for anxiety and insomnia; targeting patients with bipolar disorder. | Aust N Z J Psychiatry
+- new | 2014 | 24741279 |  | Valeriana officinalis L. for conscious sedation of patients submitted to impacted lower third molar surgery: A randomized, double-blind, placebo-controlled split-mouth study. | J Pharm Bioallied Sci
+- new | 2014 | 24837472 | Multicenter Study | Hyperactivity, concentration difficulties and impulsiveness improve during seven weeks' treatment with valerian root and lemon balm extracts in primary school children. | Phytomedicine
+- new | 2013 | 23813259 | Review | Dietary supplement interactions with medications used commonly in dentistry. | J Am Dent Assoc
+- new | 2013 | 23179673 | Clinical Trial/Multicenter Study/Research Support, Non-U.S. Gov't | Herbal triplet in treatment of nervous agitation in children. | Wien Med Wochenschr
+- new | 2013 | 24199972 | Randomized Controlled Trial | Valerian/lemon balm use for sleep disorders during menopause. | Complement Ther Clin Pract
+- new | 2013 | 24250592 |  | The effects of valerian root on hot flashes in menopausal women. | Iran J Pharm Res
+- HELD REF-4203 | 2013 | 23543804 | Comparative Study/Randomized Controlled Trial | Efficacy and safety of a polyherbal sedative-hypnotic formulation NSF-3 in primary insomnia in comparison to zolpidem: a randomized controlled trial. | Indian J Pharmacol
+- new | 2013 | 23539202 |  | Teratogenic risk perception and confidence in use of medicines in pairs of pregnant women and general practitioners based on patient information leaflets. | Drug Saf
+- new | 2013 | 23065196 | Research Support, Non-U.S. Gov't/Systematic Review | Internet-based randomized controlled trials: a systematic review. | J Am Med Inform Assoc
+- new | 2012 | 23304742 | Review |  | 
+- new | 2012 | 21822441 |  | Complementary and Alternative Drugs Use among Preoperative Patients: A Cross-Sectional Study in Italy. | Evid Based Complement Alternat Med
+- new | 2012 | 22391336 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The effectiveness of valerian acupressure on the sleep of ICU patients: a randomized clinical trial. | Int J Nurs Stud
+- new | 2012 | 22690252 |  | Alternative methods for the treatment of post-menopausal troubles. | GMS Health Technol Assess
+- new | 2011 | 21810233 | Randomized Controlled Trial | Early effect of NEURAPAS® balance on current source density (CSD) of human EEG. | BMC Psychiatry
+- HELD REF-1351 | 2011 | 22863505 | Review | [Use of valerian in anxiety and sleep disorders: what is the best evidence?]. | Acta Med Port [por]
+- new | 2011 | 22718671 | Randomized Controlled Trial | Extract of valerian root (Valeriana officinalis L.) vs. placebo in treatment of obsessive-compulsive disorder: a randomized double-blind study. | J Complement Integr Med
+- HELD REF-3841 | 2011 | 21775910 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of valerian on sleep quality in postmenopausal women: a randomized placebo-controlled clinical trial. | Menopause
+- HELD REF-3840 | 2011 | 21399726 | Clinical Trial, Phase III/Randomized Controlled Trial/Research Support, N.I.H., Extramural | The use of Valeriana officinalis (Valerian) in improving sleep in patients who are undergoing treatment for cancer: a phase III randomized, placebo-controlled, double-blind study ( | J Support Oncol
+- new | 2011 | 20965131 | Research Support, Non-U.S. Gov't/Systematic Review | A systematic review of insomnia and complementary medicine. | Sleep Med Rev
+- HELD REF-3838 | 2011 | 21959068 | Randomized Controlled Trial | Effects of valerian on the severity and systemic manifestations of dysmenorrhea. | Int J Gynaecol Obstet
+- new | 2010 | 20493333 | Review | Complementary and alternative medicine usage for behavioral health indications. | Prim Care
+- new | 2010 | 20347389 | Meta-Analysis | Effectiveness of Valerian on insomnia: a meta-analysis of randomized placebo-controlled trials. | Sleep Med
+- new | 2010 | 20628685 | Review | Treating primary insomnia - the efficacy of valerian and hops. | Aust Fam Physician
+- new | 2010 | 28876752 | Review |  | 
+- new | 2010 | 21308265 | Meta-Analysis/Review | [Medicinal plants for the treatment of generalized anxiety disorder: a review of controlled clinical studies]. | Braz J Psychiatry [por]
+- new | 2010 | 20878691 | Research Support, N.I.H., Extramural | Pharmacokinetics of valerenic acid after single and multiple doses of valerian in older women. | Phytother Res
+- new | 2010 | 20872924 |  | Use of herbal products among 392 Italian pregnant women: focus on pregnancy outcome. | Pharmacoepidemiol Drug Saf
+- new | 2010 | 20438325 | Randomized Controlled Trial/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Effects of a tart cherry juice beverage on the sleep of older adults with insomnia: a pilot study. | J Med Food
+- new | 2009 | 18482867 | Clinical Trial, Phase II/Randomized Controlled Trial/Research Support, N.I.H., Extramural | A randomized clinical trial of valerian fails to improve self-reported, polysomnographic, and actigraphic sleep in older women with insomnia. | Sleep Med
+- new | 2009 | 19274698 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Fixed herbal drug combination with and without butterbur (Ze 185) for the treatment of patients with somatoform disorders: randomized, placebo-controlled pharmaco-clinical trial. | Phytother Res
+- new | 2009 | 19506825 | Meta-Analysis | [Insomnias. II. Pharmacological and psychotherapeutic treatment options]. | Nervenarzt [ger]
+- new | 2009 | 19284179 | Randomized Controlled Trial | Does valerian improve sleepiness and symptom severity in people with restless legs syndrome? | Altern Ther Health Med
+- new | 2009 | 19114414 | Randomized Controlled Trial | A feasibility study of valerian extract for sleep disturbance in person with arthritis. | Biol Res Nurs
+- new | 2009 | 19705035 | Controlled Clinical Trial/Research Support, Non-U.S. Gov't | Effectiveness of the homeopathic preparation Neurexan compared with that of commonly used valerian-based preparations for the treatment of nervousness/restlessness - an observation | ScientificWorldJournal
+- new | 2008 | 18559301 | Randomized Controlled Trial | Sleep improving effects of a single dose administration of a valerian/hops fluid extract - a double blind, randomized, placebo-controlled sleep-EEG study in a parallel design using | Eur J Med Res
+- new | 2008 | 18454251 | Controlled Clinical Trial | The homeopathic preparation Neurexan vs. valerian for the treatment of insomnia: an observational study. | ScientificWorldJournal
+- new | 2008 | 19536941 |  | Sleep complaints: Whenever possible, avoid the use of sleeping pills. | Prescrire Int
+- new | 2007 | 17194961 | Research Support, N.I.H., Extramural/Review | Botanical and dietary supplements for mood and anxiety in menopausal women. | Menopause
+- new | 2007 | 17557457 | Review | Treating the health, quality of life, and functional impairments in insomnia. | J Clin Sleep Med
+- new | 2007 | 17517355 | Research Support, N.I.H., Extramural/Systematic Review | A systematic review of valerian as a sleep aid: safe but not effective. | Sleep Med Rev
+- new | 2007 | 17940604 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A televised, web-based randomised trial of an herbal remedy (valerian) for insomnia. | PLoS One
+- HELD REF-2451 | 2007 | 17486686 | Randomized Controlled Trial | A randomized, double blind, placebo-controlled, prospective clinical study to demonstrate clinical efficacy of a fixed valerian hops extract combination (Ze 91019) in patients suff | Phytother Res
+- HELD REF-0025 | 2006 | 17145239 | Meta-Analysis/Research Support, N.I.H., Extramural/Systematic Review | Valerian for sleep: a systematic review and meta-analysis. | Am J Med
+- HELD REF-3843 | 2006 | 17054208 | Research Support, Non-U.S. Gov't/Systematic Review | Valerian for anxiety disorders. | Cochrane Database Syst Rev
+- new | 2006 | 16444660 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Anxiolytic effects of a combination of Melissa officinalis and Valeriana officinalis during laboratory induced stress. | Phytother Res
+- new | 2006 | 16487692 | Clinical Trial/Multicenter Study | A combination of valerian and lemon balm is effective in the treatment of restlessness and dyssomnia in children. | Phytomedicine
+- new | 2006 | 16329162 | Research Support, Non-U.S. Gov't | Herbal products: behaviors and beliefs among Italian women. | Pharmacoepidemiol Drug Saf
+- new | 2005 | 17561634 | Review | Oral nonprescription treatment for insomnia: an evaluation of products with limited evidence. | J Clin Sleep Med
+- new | 2005 | 15984105 | Comparative Study | Management of insomnia: a place for traditional herbal remedies. | Prescrire Int
+- HELD REF-1356 | 2005 | 16010204 | Clinical Trial/Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | An internet-based randomized, placebo-controlled trial of kava and valerian for anxiety and insomnia. | Medicine (Baltimore)
+- new | 2005 | 16335333 | Multicenter Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Valerian-hops combination and diphenhydramine for treating insomnia: a randomized placebo-controlled clinical trial. | Sleep
+- new | 2005 | 15982998 | Review | Medicinal plants for insomnia: a review of their pharmacology, efficacy and tolerability. | J Psychopharmacol
+- new | 2005 | 16220575 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | Pharmacokinetics of valerenic acid after administration of valerian in healthy subjects. | Phytother Res
+- new | 2005 | 16076055 |  | [Preoperative psychopharmacological correction in women with focal breast diseases]. | Anesteziol Reanimatol [rus]
+- new | 2005 | 16008115 | Clinical Trial/Clinical Trial, Phase I/Randomized Controlled Trial | A phase I clinical study of Andrographis paniculata fixed combination Kan Jang versus ginseng and valerian on the semen quality of healthy male subjects. | Phytomedicine
+- HELD REF-2503 | 2005 | 15900287 | Clinical Trial/Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | In vivo effects of goldenseal, kava kava, black cohosh, and valerian on human cytochrome P450 1A2, 2D6, 2E1, and 3A4/5 phenotypes. | Clin Pharmacol Ther
+- new | 2005 | 16329453 |  | [Natural remedies and hormone preparations--potential risk for breast cancer patients. A study surveys the use of agents which possibly counteract with the treatment]. | Lakartidningen [swe]
+- new | 2005 | 16457481 | Comparative Study/Controlled Clinical Trial | Health effects of exposure to herb dust in valerian growing farmers. | Ann Agric Environ Med
+- new | 2005 | 16252352 | News | Kava, valerian no more effective than placebo. | Health News
+- new | 2004 | 15551388 | Clinical Trial/Randomized Controlled Trial | A double-blind, placebo-controlled investigation of the effects of two doses of a valerian preparation on the sleep, cognitive and psychomotor function of sleep-disturbed older adu | Phytother Res
+- new | 2004 | 15328251 | Clinical Trial/Research Support, U.S. Gov't, P.H.S. | Multiple night-time doses of valerian (Valeriana officinalis) had minimal effects on CYP3A4 activity and no effect on CYP2D6 activity in healthy volunteers. | Drug Metab Dispos
+- new | 2004 | 15159134 | Clinical Trial/Comparative Study/Randomized Controlled Trial | Assessing subjective and psychomotor effects of the herbal medication valerian in healthy volunteers. | Pharmacol Biochem Behav
+- new | 2004 | 15254851 | Clinical Trial/Randomized Controlled Trial | The fixed combination of valerian and hops (Ze91019) acts via a central adenosine mechanism. | Planta Med
+- new | 2004 | 15056410 | Research Support, Non-U.S. Gov't | [Consumption of medicinal herbs in patients attending a gastroenterology outpatient clinic]. | Gastroenterol Hepatol [spa]
+- new | 2004 | 15500490 |  | Herbal medicine use by children presenting for ambulatory anesthesia and surgery. | Paediatr Anaesth
+- new | 2003 | 12748451 | Review | Herbs commonly used by women: an evidence-based review. | Am J Obstet Gynecol
+- new | 2003 | 12807339 | Clinical Trial/Multicenter Study | Treating depression comorbid with anxiety--results of an open, practice-oriented study with St John's wort WS 5572 and valerian extract in high doses. | Phytomedicine
+- new | 2003 | 12826988 | Clinical Trial/Comparative Study/Randomized Controlled Trial | Acute pharmacological effects of temazepam, diphenhydramine, and valerian in healthy elderly subjects. | J Clin Psychopharmacol
+- new | 2003 | 15022653 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Valerian does not appear to reduce symptoms for patients with chronic insomnia in general practice using a series of randomised n-of-1 trials. | Complement Ther Med
+- new | 2003 | 14696021 | Clinical Trial/Comparative Study/Randomized Controlled Trial | Comparative cognitive and psychomotor effects of single doses of Valeriana officianalis and triazolam in healthy volunteers. | Hum Psychopharmacol
+- new | 2003 | 12816628 | Research Support, Non-U.S. Gov't | Morning/evening menopausal formula relieves menopausal symptoms: a pilot study. | J Altern Complement Med
+- new | 2003 | 12943139 |  | Use of complementary and alternative therapies to promote sleep in critically ill patients. | Crit Care Nurs Clin North Am
+- new | 2003 | 12544679 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, P.H.S. | Botanical dietary supplement use in peri- and postmenopausal women. | Menopause
+- new | 2002 | 11999905 | Clinical Trial/Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Can valerian improve the sleep of insomniacs after benzodiazepine withdrawal? | Prog Neuropsychopharmacol Biol Psychiatr
+- new | 2002 | 12410546 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of valepotriates (valerian extract) in generalized anxiety disorder: a randomized placebo-controlled pilot study. | Phytother Res
+- new | 2002 | 12562054 | Review | Herbs commonly used by women: an evidence-based review. | Dis Mon
+- HELD REF-0091 | 2002 | 12120807 | Case Reports/Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of valerian, Valeriana edulis, on sleep difficulties in children with intellectual deficits: randomised trial. | Phytomedicine
+- new | 2002 | 12568976 | Clinical Trial/Comparative Study/Randomized Controlled Trial | Efficacy and tolerability of valerian extract LI 156 compared with oxazepam in the treatment of non-organic insomnia--a randomized, double-blind, comparative clinical study. | Eur J Med Res
+- new | 2002 | 12587700 | Research Support, U.S. Gov't, P.H.S. | A preliminary RAPD-PCR analysis of Cimicifuga species and other botanicals used for women's health. | Phytomedicine
+- new | 2002 | 11807960 | Clinical Trial | Effect of kava and valerian on human physiological and psychological responses to mental stress assessed under laboratory conditions. | Phytother Res
+- new | 2002 | 12486337 |  | [Effects of sedative odorant inhalation on patients with atopic dermatitis]. | Arerugi [jpn]
+- new | 2001 | 11547487 | Review | [The safety of herbal medicines in the psychiatric practice]. | Harefuah [heb]
+- new | 2001 | 11536390 | Clinical Trial | Kava and valerian in the treatment of stress-induced insomnia. | Phytother Res
+- new | 2001 | 12404572 |  | Stress-induced insomnia treated with kava and valerian: singly and in combination. | Hum Psychopharmacol
+- new | 2001 | 15334039 |  | The use of valerian in neuropsychiatry. | CNS Spectr
+- new | 2001 | 11731907 | Clinical Trial/Randomized Controlled Trial | Polysomnographic evaluation of the hypnotic effect of Valeriana edulis standardized extract in patients suffering from insomnia. | Planta Med
+- new | 2000 | 10970915 | Review | A review of herbal medicines for psychiatric disorders. | Psychiatr Serv
+- new | 2000 | 10767649 |  | Valerian for insomnia: a systematic review of randomized clinical trials. | Sleep Med
+- new | 2000 | 11003973 |  | Effect of a fixed valerian-Hop extract combination (Ze 91019) on sleep polygraphy in patients with non-organic insomnia: a pilot study. | Eur J Med Res
+- new | 2000 | 10799347 | Clinical Trial/Controlled Clinical Trial | Pharmacodynamic effects of valerian and hops extract combination (Ze 91019) on the quantitative-topographical EEG in healthy volunteers. | Eur J Med Res
+- new | 2000 | 10725566 |  | Anterior electroencephalographic asymmetry changes in elderly women in response to a pleasant and an unpleasant odor. | Biol Psychol
+- new | 2000 | 10899744 | Clinical Trial/Comparative Study/Randomized Controlled Trial | [Efficacy and tolerability of Baldrian versus oxazepam in non-organic and non-psychiatric insomniacs: a randomised, double-blind, clinical, comparative study]. | Forsch Komplementarmed Klass Naturheilkd [ger]
+- new | 2000 | 10975170 | Clinical Trial | Valerian as a hypnotic for Hispanic patients. | Cultur Divers Ethnic Minor Psychol
+- new | 2000 | 10761819 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Critical evaluation of the effect of valerian extract on sleep structure and sleep quality. | Pharmacopsychiatry
+- new | 1999 | 10394673 | Research Support, Non-U.S. Gov't/Review | Assessing the risks and benefits of herbal medicine: an overview of scientific evidence. | Altern Ther Health Med
+- new | 1999 | 10711131 | Review | Dietary supplements used in the treatment of depression, anxiety, and sleep disorders. | Lippincotts Prim Care Pract
+- new | 1999 | 10511018 | Review | Dietary supplements and natural products as psychotherapeutic agents. | Psychosom Med
+- new | 1999 | 10599933 | Clinical Trial/Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The influence of valerian treatment on "reaction time, alertness and concentration" in volunteers. | Pharmacopsychiatry
+- new | 1999 | 10352370 | Clinical Trial/Comparative Study/Randomized Controlled Trial | [Medicinal baths for treatment of generalized fibromyalgia]. | Forsch Komplementarmed [ger]
+- new | 1998 | 23196028 |  | The quantitative EEG as a screening instrument to identify sedative effects of single doses of plant extracts in comparison with diazepam. | Phytomedicine
+- new | 1998 | 9757514 | Clinical Trial/Comparative Study/Randomized Controlled Trial | [Comparative study for assessing quality of life of patients with exogenous sleep disorders (temporary sleep onset and sleep interruption disorders) treated with a hops-valarian pr | Wien Med Wochenschr [ger]
+- new | 1997 | 23195591 |  | Clinical trials with Phyto-Psychopharmacological agents. | Phytomedicine
+- new | 1996 | 8657986 | Clinical Trial/Randomized Controlled Trial | [Vigilance-decreasing effects of 2 plant-derived sedatives]. | Praxis (Bern 1994) [ger]
+- new | 1994 | 7866003 | Clinical Trial/Controlled Clinical Trial | [Clinical studies on the treatment of coronary heart disease with Valeriana officinalis var latifolia]. | Zhongguo Zhong Xi Yi Jie He Za Zhi [chi]
+- new | 1994 | 7972346 | Clinical Trial/Randomized Controlled Trial | The effect of valerian extract on sleep polygraphy in poor sleepers: a pilot study. | Pharmacopsychiatry
+- new | 1991 | 1815310 | Clinical Trial/Comparative Study/Controlled Clinical Trial/Randomized Controlled Trial | [Acute sedative effect of a herbal relaxation tablet as compared to that of bromazepam]. | Schweiz Rundsch Med Prax [ger]
+- new | 1989 | 2678162 | Clinical Trial/Controlled Clinical Trial | Double blind study of a valerian preparation. | Pharmacol Biochem Behav
+- new | 1988 | 3244789 | Clinical Trial/Randomized Controlled Trial | The effects of valerian, propranolol, and their combination on activation, performance, and mood of healthy volunteers under social stress conditions. | Pharmacopsychiatry
+- new | 1985 | 3936097 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of valerian on human sleep. | Psychopharmacology (Berl)
+- new | 1984 | 6426931 | Clinical Trial/Randomized Controlled Trial | [Studies on the effect of Harmonicum Much on sleep using polygraphic EEG recordings]. | EEG EMG Z Elektroenzephalogr Elektromyog [ger]
+- new | 1982 | 7122669 | Clinical Trial/Randomized Controlled Trial | Aqueous extract of valerian root (Valeriana officinalis L.) improves sleep quality in man. | Pharmacol Biochem Behav
+- new | 1977 | 196167 | Clinical Trial/Controlled Clinical Trial | [Experimental studies of the effects of Seda-Kneipp on the sleep of sleep disturbed subjects; implications for the treatment of different sleep disturbances (author's transl)]. | Med Klin [ger]
+- new | 1965 | 14345866 |  | [COMPARATIVE STUDY OF A PLACEBO, A CLASSIC SEDATIVE AND 2 TRANQUILIZERS, USING THE DOUBLE-BLIND METHOD]. | Ann Med Psychol (Paris) [fre]
+- new | 1961 | 13687894 |  | [Results of treatment of so-called "problem children"]. | Hippokrates [ger]
+- new | 1860 | 35826515 |  | Ethereal Tinct: Valerian in Convulsions in Children. | Atlanta Med Surg J
+- new | 1860 | 35826374 |  | Ethereal Tincture of Valerian in Convulsions of Children. | Atlanta Med Surg J
+
+### PubMed SR - 57 hits, 17 not already listed above, 16 new
+- new | 2025 | 39324694 | Practice Guideline/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline. | J Clin Sleep Med
+- new | 2025 | 39350596 | Scoping Review | What over the counter (OTC) products have been evaluated for anxiety in adults aged 18-60? A scoping review. | J Ment Health
+- new | 2024 | 38549676 | Published Erratum | Corrigendum: Phytotherapy for attention deficit hyperactivity disorder (ADHD): a systematic review and meta-analysis. | Front Pharmacol
+- new | 2024 | 37561965 | Research Support, Non-U.S. Gov't/Scoping Review | The Role of Dietary Ingredients in Mental Energy - A Scoping Review of Randomized Controlled Trials. | J Am Nutr Assoc
+- new | 2023 | 37397764 | Research Support, Non-U.S. Gov't/Systematic Review | Identifying complementary and alternative medicine recommendations for insomnia treatment and care: a systematic review and critical assessment of comprehensive clinical practice g | Front Public Health
+- new | 2021 | 33561990 | Systematic Review | Herbal Remedies and Their Possible Effect on the GABAergic System and Sleep. | Nutrients
+- new | 2021 | 33509331 | Systematic Review | A Systematic Review of the Efficacy and Safety of Over-the-Counter Medications Used in Older People for the Treatment of Primary insomnia. | Sr Care Pharm
+- HELD REF-1349 | 2020 | 33086877 | Meta-Analysis/Systematic Review | Valerian Root in Treating Sleep Problems and Associated Disorders-A Systematic Review and Meta-Analysis. | J Evid Based Integr Med
+- new | 2020 | 32984100 | Review | Investigation of the role of herbal medicine, acupressure, and acupuncture in the menopausal symptoms: An evidence-based systematic review study. | J Family Med Prim Care
+- new | 2018 | 29168225 | Systematic Review | GABA-modulating phytomedicines for anxiety: A systematic review of preclinical and clinical evidence. | Phytother Res
+- new | 2018 | 29356580 | Systematic Review | Natural Products from Single Plants as Sleep Aids: A Systematic Review. | J Med Food
+- new | 2018 | 30422422 | Systematic Review | [Which alternative to benzodiazepines, Z-pills and other hypnotics for aged people ? Melatonin, valerian, or clomethiazole]. | Rev Med Suisse [fre]
+- new | 2015 | 26403118 | Meta-Analysis | Relationship between concentrations of microbiological agents in the air of agricultural settings and occurrence of work-related symptoms in exposed persons. | Ann Agric Environ Med
+- new | 2012 | 22472025 | Review | Nutraceuticals in psychiatric practice. | Recent Pat CNS Drug Discov
+- new | 2001 | 11122556 | Research Support, Non-U.S. Gov't/Systematic Review | Herbal-drug therapy interactions: a focus on dementia. | Curr Opin Clin Nutr Metab Care
+- new | 1999 | 10030529 | Meta-Analysis | Unsafe and potentially safe herbal therapies. | Am J Health Syst Pharm
+- new | 1999 | 10641953 | Meta-Analysis | Herbal medications for common ailments in the elderly. | Drugs Aging
+
+### PubMed SAFE - 247 hits, 129 not already listed above, 120 new
+- new | 2026 | 41995686 | Review | Valeriana species and insomnia: multi-organ mechanisms and translational perspectives. | Pharm Biol
+- new | 2026 | 41750223 | Review | Medicinal Plants for Major Depressive Disorder. | Brain Sci
+- new | 2026 | 42984230 |  | [Phytotherapy in the management of insomnia and depressive disorders]. | Rev Med Suisse [fre]
+- new | 2025 | 40378590 |  | Valtrate alleviates inflammation by targeting USP9X to enhance NLRP3 degradation. | Phytomedicine
+- new | 2025 | 40959308 |  | Extraction of secondary metabolites and computational prediction of their anti-inflammatory potential. | RSC Adv
+- new | 2025 | 39647468 |  | Isobicyclogermacrenal ameliorates hippocampal ferroptosis involvement in neurochemical disruptions and neuroinflammation induced by sleep deprivation in rats. | Phytomedicine
+- new | 2025 | 42152921 | Case Reports | Instrument-Assisted Spinal Manipulation, Soft Tissue Mobilization, and Dietary Supplements for the Management of Pain in a Woman With Fibromyalgia: A Case Report. | J Chiropr Med
+- new | 2024 | 39086164 |  | Herbal and Natural Supplements for Improving Sleep: A Literature Review. | Psychiatry Investig
+- new | 2024 | 38592867 |  | Potential of Plant-Based Extracts to Alleviate Sorbitol-Induced Osmotic Stress in Cabbage Seedlings. | Plants (Basel)
+- new | 2024 | 38941032 | Review | Herbal and Non-Herbal Dietary Supplements for Psychiatric Indications: Considerations in Liver Transplantation. | Curr Psychiatry Rep
+- new | 2024 | 39128798 |  | Safety evaluation of aqueous extract from Valeriana officinalis L. roots: Genotoxicity, acute, subchronic and teratology toxicity. | J Ethnopharmacol
+- new | 2024 | 39013429 |  | Evaluation of the Effects of Extracts Containing Valeriana officinalis and Piper methysticum on the Activities of Cytochrome P450 3A and P-Glycoprotein. | Planta Med
+- new | 2024 | 39082147 |  | Synthetic cannabinoid identification in cases associated with blue lotus and valerian root vaping products. | J Anal Toxicol
+- new | 2023 | 37733962 | Case Reports | Transient Complete Atrioventricular Block Associated With Herbal Supplement Use. | S D Med
+- new | 2023 | 37316493 | Research Support, Non-U.S. Gov't | Immunological evaluation of herbal extracts commonly used for treatment of mental diseases during pregnancy. | Sci Rep
+- new | 2023 | 38136041 | Case Reports | Antiplatelet Effect of Melatonin through Breastfeeding: A Pediatric Case Report. | Children (Basel)
+- new | 2023 | 37051281 |  | An Evaluation of Tertiary Drug Resources' Consistency Regarding Drug-Drug Interactions Between Tricyclic Antidepressants and Herbal Supplements. | J Pharm Technol
+- new | 2023 | 37623137 | Research Support, Non-U.S. Gov't | Safety Concerns Related to the Simultaneous Use of Prescription or Over-the-Counter Medications and Herbal Medicinal Products: Survey Results among Latvian Citizens. | Int J Environ Res Public Health
+- new | 2022 | 36144755 | Review | Medicinal Plants Used for Anxiety, Depression, or Stress Treatment: An Update. | Molecules
+- new | 2022 | 35072541 | Research Support, Non-U.S. Gov't/Research Support, N.I.H., Extramural | Redox Pioneer: Professor Valerian Kagan. | Antioxid Redox Signal
+- new | 2022 | 34370637 | Review | Herb-drug Interactions in Neuropsychiatric Pharmacotherapy - A Review of Clinically Relevant Findings. | Curr Neuropharmacol
+- new | 2022 | 35814220 |  | Advanced in Vitro Safety Assessment of Herbal Medicines for the Treatment of Non-Psychotic Mental Disorders in Pregnancy. | Front Pharmacol
+- new | 2022 | 35319401 |  | Powerful Stress Relieving Medicinal Plants for Anger, Anxiety, Depression, and Stress During Global Pandemic. | Recent Pat Biotechnol
+- new | 2022 | 34624906 |  | Medicinal Plants for the Treatment of Mental Diseases in Pregnancy: An In Vitro Safety Assessment. | Planta Med
+- new | 2022 | 35643816 |  | Biosynthesis of valerenic acid by engineered Saccharomyces cerevisiae. | Biotechnol Lett
+- new | 2022 | 35883828 |  | Valeriana pilosa Roots Essential Oil: Chemical Composition, Antioxidant Activities, and Molecular Docking Studies on Enzymes Involved in Redox Biological Processes. | Antioxidants (Basel)
+- new | 2022 | 36340064 |  | Neuroprotective Effects of Natural Antioxidants Against Branched-Chain Fatty Acid-Induced Oxidative Stress in Cerebral Cortex and Cerebellum Regions of the Rat Brain. | ACS Omega
+- HELD REF-0840 | 2021 | 34946512 | Review | Herbal Products Used in Menopause and for Gynecological Disorders. | Molecules
+- new | 2021 | 33164294 | Review | Is it safe to consume traditional medicinal plants during pregnancy? | Phytother Res
+- new | 2021 | 33579656 | Case Reports | Acute Liver Injury After Long-Term Herbal "Liver Cleansing" and "Sleep Aid" Supplement Use. | J Emerg Med
+- new | 2021 | 34690768 |  | Use of Herbal Medicines for the Treatment of Mild Mental Disorders and/or Symptoms During Pregnancy: A Cross-Sectional Survey. | Front Pharmacol
+- new | 2021 | 33861446 | Review | Use of Plant-Derived Natural Products in Sleep Disturbances. | Adv Exp Med Biol
+- new | 2020 | 32595273 |  | Identifying Herbal Adverse Events From Spontaneous Reporting Systems Using Taxonomic Name Resolution Approach. | Bioinform Biol Insights
+- new | 2020 | 32576405 | Case Reports | Delirium After Withdrawal From Valerian Root: A Case Report. | Psychosomatics
+- new | 2020 | 32589938 | Case Reports/Review | Popescu Technique Revisited: Review of the Literature and Case Series. | J Oral Maxillofac Surg
+- new | 2020 | 33054740 |  | Current uses and knowledge of medicinal plants in the Autonomous Community of Madrid (Spain): a descriptive cross-sectional study. | BMC Complement Med Ther
+- new | 2020 | 30979692 |  | Metabolomics and proteomics profiles of some medicinal plants and correlation with BDNF activity. | Phytomedicine
+- new | 2020 | 32719085 |  | Application of Cryopreserved Human Intestinal Mucosa and Cryopreserved Human Enterocytes in the Evaluation of Herb-Drug Interactions: Evaluation of CYP3A Inhibitory Potential of Gr | Drug Metab Dispos
+- new | 2020 | 31877546 |  | Contact toxicity and repellent efficacy of Valerianaceae spp. to three stored-product insects and synergistic interactions between two major compounds camphene and bornyl acetate. | Ecotoxicol Environ Saf
+- new | 2019 | 31803641 | Review | Supportive therapy for dysmenorrhea: Time to look beyond mefenamic acid in primary care. | J Family Med Prim Care
+- new | 2019 | 31834888 | Research Support, Non-U.S. Gov't | Assessing insomnia management in community pharmacy setting in Jordan: A simulated patient approach. | PLoS One
+- new | 2019 | 31113761 |  | Analysis of spontaneous adverse drug reactions to echinacea, valerian, black cohosh and ginkgo in Australia from 2000 to 2015. | J Integr Med
+- new | 2018 | 30249608 |  | Prevalence of drug-herb and drug-supplement interactions in older adults: a cross-sectional survey. | Br J Gen Pract
+- new | 2018 | 29476434 |  | Complementary medicines in pregnancy: recommendations and information sources of healthcare professionals in Australia. | Int J Clin Pharm
+- new | 2018 | 29086684 | Review | Herb-Drug Interactions in Neurological Disorders: A Critical Appraisal. | Curr Drug Metab
+- new | 2018 | 29668446 |  | Antidepressant Effect and Recognition Memory Improvement of Two Novel Plant Extract Combinations - Antistress I and Anti-stress II on Rats Subjected to a Model of Mild Chronic Stre | Folia Med (Plovdiv)
+- new | 2018 | 29736389 |  | Skeletal muscle relaxant effect of a standardized extract of Valeriana officinalis L. after acute administration in mice. | J Tradit Complement Med
+- new | 2018 | 31975894 |  | Popular Herbal and Natural Remedies Used in Psychiatry. | Focus (Am Psychiatr Publ)
+- new | 2017 | 28762712 | Review | Common Herbal Dietary Supplement-Drug Interactions. | Am Fam Physician
+- new | 2017 | 28293192 |  | Indole Alkaloids from Plants as Potential Leads for Antidepressant Drugs: A Mini Review. | Front Pharmacol
+- new | 2017 | 29611658 |  | Antimicrobial activity of some plant extracts against bacterial pathogens isolated from faeces of red deer (Cervus elaphus). | Pol J Vet Sci
+- new | 2017 | 28970454 |  | Community Pharmacists' Knowledge Regarding Donepezil Averse Effects and Self-Care Recommendations for Insomnia for Persons with AD. | Pharmacy (Basel)
+- new | 2017 | 29169731 |  | A composition of medicinal plants with an enhanced ability to suppress microsomal lipid peroxidation and a protective activity against carbon tetrachloride-induced hepatotoxicity. | Biomed Pharmacother
+- new | 2017 | 28454189 | Comparative Study/Evaluation Study | Assessment of the Authenticity of Herbal Dietary Supplements: Comparison of Chemical and DNA Barcoding Methods. | Planta Med
+- new | 2016 | 26948409 | Multicenter Study | Adverse Effects of Plant Food Supplements and Plants Consumed as Food: Results from the Poisons Centres-Based PlantLIBRA Study. | Phytother Res
+- new | 2016 | 26920719 | Research Support, Non-U.S. Gov't | Regulation of sesquiterpenoid metabolism in recombinant and elicited Valeriana officinalis hairy roots. | Phytochemistry
+- new | 2016 | 26813905 | Case Reports/Letter | A case of steroid-responsive valerian-associated hepatitis. | Intern Med J
+- new | 2015 | 25349958 | Review | Treatment of chronic insomnia disorder in menopause: evaluation of literature. | Menopause
+- new | 2015 | 26949700 |  | Commonly Used Dietary Supplements on Coagulation Function during Surgery. | Medicines (Basel)
+- new | 2015 | 25818661 | Research Support, Non-U.S. Gov't/Review | A Review Study on the Effect of Iranian Herbal Medicines on Opioid Withdrawal Syndrome. | J Evid Based Complementary Altern Med
+- new | 2015 | 26390643 | Research Support, Non-U.S. Gov't/Review | [Development and research advances of iridoids from Valeriana jatamansi and their bioactivity]. | Zhongguo Zhong Yao Za Zhi [chi]
+- HELD REF-5359 | 2015 | 26325431 | Observational Study | "Natural" relief of pregnancy-related symptoms and neonatal outcomes: above all do no harm. | J Ethnopharmacol
+- new | 2015 | 27149780 | Comparative Study/Historical Article | [Transition of Psychotropic Drugs in Japanese Pharmacopoeia (JP) (Part 16). Transitions in the Standards and Test Methods of Bromovalerylurea in JP V (1932) and JP X VI (2011), and | Yakushigaku Zasshi [jpn]
+- new | 2014 | 25233954 | Case Reports | Pink urine. | Clin Toxicol (Phila)
+- new | 2014 | 24837473 | Review | Assessment of genotoxicity of herbal medicinal products: application of the "bracketing and matrixing" concept using the example of Valerianae radix (valerian root). | Phytomedicine
+- new | 2014 | 25093031 | Review | Valerian: no evidence for clinically relevant interactions. | Evid Based Complement Alternat Med
+- new | 2014 | 25153870 | Research Support, Non-U.S. Gov't | Fumigant toxicity of Oriental sweetgum (Liquidambar orientalis) and valerian (Valeriana wallichii) essential oils and their components, including their acetylcholinesterase inhibit | Molecules
+- new | 2014 | 24392691 | Research Support, Non-U.S. Gov't | The effect of complementary and alternative medicines on CYP3A4-mediated metabolism of three different substrates: 7-benzyloxy-4-trifluoromethyl-coumarin, midazolam and docetaxel. | J Pharm Pharmacol
+- new | 2013 | 23472485 | Research Support, Non-U.S. Gov't/Review | Adverse effects of herbal medicines: an overview of systematic reviews. | Clin Med (Lond)
+- new | 2013 | 23639798 | Research Support, Non-U.S. Gov't | Valeriana officinalis attenuates the rotenone-induced toxicity in Drosophila melanogaster. | Neurotoxicology
+- new | 2013 | 24330413 | Multicenter Study/Research Support, Non-U.S. Gov't | Herbal medicine use in pregnancy: results of a multinational study. | BMC Complement Altern Med
+- new | 2013 | 24171278 |  | Phytotherapy against insomnia: extravagant claims or an alternative medicine? | Pak J Biol Sci
+- new | 2013 | 23470874 |  | [Effect of three herbal extracts on cytochrome P450 and possibility of interaction with drugs]. | Shokuhin Eiseigaku Zasshi [jpn]
+- new | 2012 | 31643579 | Review | Valerian. | 
+- new | 2012 | 22236736 | Review | Interactions between herbs and conventional drugs: overview of the clinical data. | Med Princ Pract
+- new | 2012 | 22588833 | Review | Phenotyping studies to assess the effects of phytopharmaceuticals on in vivo activity of main human cytochrome p450 enzymes. | Planta Med
+- new | 2012 | 22411722 |  | Pharmacokinetics of valerenic acid in rats after intravenous and oral administrations. | Planta Med
+- new | 2011 | 22062945 | Review | Herbs in epilepsy: evidence for efficacy, toxicity, and interactions. | Semin Pediatr Neurol
+- new | 2011 | 21049395 | Review | Effects of herbal supplements on drug glucuronidation. Review of clinical, animal, and in vitro studies. | Planta Med
+- new | 2011 | 22136095 | Review | Relaxation drinks and their use in adolescents. | J Child Adolesc Psychopharmacol
+- new | 2011 | 21281847 | Review | Herbal medicines in pediatric neuropsychiatry. | Pediatr Clin North Am
+- new | 2011 | 21184395 |  | [Herbal drug-drug interaction and adverse drug reactions]. | Ther Umsch [ger]
+- new | 2010 | 21170698 | Comparative Study/Review | [Pharmacokinetic drug interactions by herbal drugs: Critical evaluation and clinical relevance]. | Wien Med Wochenschr [ger]
+- new | 2010 | 20399862 | Review | Herbal interactions on absorption of drugs: Mechanisms of action and clinical risk assessment. | Pharmacol Res
+- new | 2010 | 21218728 |  | Community pharmacists' knowledge, attitudes and practices towards herbal remedies in Riyadh, Saudi Arabia. | East Mediterr Health J
+- new | 2010 | 20615178 | Review | Patterns of self-medication with medicinal plants and related adverse events--a South American survey. | Curr Drug Saf
+- new | 2009 | 19178774 |  | Relaxing effects of Valeriana officinalis extracts on isolated human non-pregnant uterine muscle. | J Pharm Pharmacol
+- HELD REF-5558 | 2009 | 19441067 | Case Reports | Interactions of Valeriana officinalis L. and Passiflora incarnata L. in a patient treated with lorazepam. | Phytother Res
+- new | 2008 | 18035234 | Review | Pharmacotherapy for insomnia. | Clin Geriatr Med
+- new | 2008 | 17992658 |  | Use of herbal drugs during early pregnancy in relation to maternal characteristics and pregnancy outcome. | Pharmacoepidemiol Drug Saf
+- HELD REF-5018 | 2008 | 18331390 | Research Support, Non-U.S. Gov't | In vitro inhibition of CYP3A4 metabolism and P-glycoprotein-mediated transport by trade herbal products. | Basic Clin Pharmacol Toxicol
+- new | 2008 | 18474410 | Research Support, Non-U.S. Gov't | Potentially adverse interactions between haloperidol and valerian. | Food Chem Toxicol
+- new | 2007 | 17498609 | Research Support, Non-U.S. Gov't/Research Support, U.S. Gov't, Non-P.H.S./Review | Do herbal agents have a place in the treatment of sleep problems in long-term care? | J Am Med Dir Assoc
+- new | 2007 | 17898965 | Review | [Herbal medications. Possible importance for anaesthesia and intensive care medicine]. | Anaesthesist [ger]
+- HELD REF-5019 | 2007 | 17214607 |  | The induction of CYP1A2, CYP2D6 and CYP3A4 by six trade herbal products in cultured primary human hepatocytes. | Basic Clin Pharmacol Toxicol
+- new | 2006 | 30000874 | Review | Valerian. | 
+- new | 2006 | 16449696 | Review | Complementary medicines in psychiatry: review of effectiveness and safety. | Br J Psychiatry
+- new | 2006 | 17134311 | Case Reports | [Epstein-Barr virus infection and acute cholestatic hepatitis]. | An Med Interna [spa]
+- new | 2005 | 15998927 |  | Dietary supplement-related adverse events reported to the California Poison Control System. | Am J Health Syst Pharm
+- new | 2005 | 16005256 |  | Genotoxicity and anti-genotoxicity of some traditional medicinal herbs. | Mutat Res
+- new | 2004 | 15230575 | Case Reports/Editorial | Sleepless in Sydney--is valerian an effective alternative to benzodiazepines in the treatment of insomnia? | ACP J Club
+- HELD REF-2460 | 2004 | 15165499 | Review | Safety and efficacy of herbal sedatives in cancer care. | Integr Cancer Ther
+- new | 2003 | 12725454 | Review | Valerian. | Am Fam Physician
+- new | 2003 | 12668120 | Research Support, Non-U.S. Gov't | In vitro study on the genotoxicity of dichloromethane extracts of valerian (DEV) in human endothelial ECV304 cells and the effect of vitamins E and C in attenuating the DEV-induced | Toxicol Appl Pharmacol
+- new | 2003 | 12704968 | Review | An overview of herbal supplement utilization with particular emphasis on possible interactions with dental drugs and oral manifestations. | J Dent Hyg
+- new | 2002 | 12569707 | Comparative Study/Review | [Valerian as a sleeping aid?]. | Tidsskr Nor Laegeforen [nor]
+- new | 2002 | 12190754 | Review | The peri-operative implications of herbal medicines. | Anaesthesia
+- new | 2002 | 12472978 | Review | Herbal medication: potential for adverse interactions with analgesic drugs. | J Clin Pharm Ther
+- new | 2002 | 12298422 | Research Support, U.S. Gov't, P.H.S./Review | An evaluation of selected herbal reference texts and comparison to published reports of adverse herbal events. | Adverse Drug React Toxicol Rev
+- new | 2002 | 11991792 | Review | The importance of pharmacological synergy in psychoactive herbal medicines. | Altern Med Rev
+- new | 2002 | 12428996 | Research Support, Non-U.S. Gov't | Potential interactions between herbal medicines and conventional drug therapies used by older adults attending a memory clinic. | Drugs Aging
+- new | 2002 | 11876586 | Case Reports/Letter | Mental status changes in an alcohol abuser taking valerian and gingko biloba. | Am J Addict
+- HELD REF-2457 | 2001 | 11448284 | Research Support, Non-U.S. Gov't/Review | Herbal medicines and perioperative care. | JAMA
+- new | 2001 | 11347971 | Review | A1 adenosine receptors and their ligands: overview and recent developments. | Farmaco
+- new | 2001 | 12609386 |  | Herbal Medicines and Epilepsy: The Potential for Benefit and Adverse Effects. | Epilepsy Behav
+- new | 2001 | 11233487 | Review | [Drug for the treatment of sleep disorders--review]. | Z Arztl Fortbild Qualitatssich [ger]
+- new | 2001 | 11675976 | Case Reports | [Mania during the use of a combination preparation with St. John's wort (Hypericum perforatum)]. | Ned Tijdschr Geneeskd [dut]
+- new | 2000 | 12531167 |  | Efficacy and safety of herbal stimulants and sedatives in sleep disorders. | Sleep Med Rev
+- new | 1999 | 10533351 | Review | Management of insomnia. | J Am Pharm Assoc (Wash)
+- new | 1999 | 11107559 |  | [Achievements, disappointments and hopes in neurological therapy in the 20th century]. | Neurol Neurochir Pol [pol]
+- new | 1998 | 9640488 | Review | Beyond benzodiazepines: alternative pharmacologic agents for the treatment of insomnia. | Ann Pharmacother
+- new | 1998 | 9818800 | Review | Herbal medicinals: selected clinical considerations focusing on known or potential drug-herb interactions. | Arch Intern Med
+- HELD REF-5425 | 1998 | 9778767 | Case Reports | The case of the salad shooters: intravenous injection of wild lettuce extract. | Vet Hum Toxicol
+- HELD REF-0092 | 1998 | 9820254 | Case Reports/Letter | Cardiac complications and delirium associated with valerian root withdrawal. | JAMA
+- new | 1998 | 9609974 |  | Over-the-counter psychotropics: a review of melatonin, St John's wort, valerian, and kava-kava. | J Am Coll Health
+- new | 1995 | 8540231 | Case Reports | Valerian overdose: a case report. | Vet Hum Toxicol
+- new | 1995 | 7784284 |  | Poisoning due to an over-the-counter hypnotic, Sleep-Qik (hyoscine, cyproheptadine, valerian). | Postgrad Med J
+- new | 1991 | 1757878 |  | [Valeriana officinalis and Crataegus oxyacantha: toxicity from repeated administration and pharmacologic investigations]. | J Pharm Belg [fre]
+- new | 1924 | 20892097 |  | Chronic Intoxication with Valerian: Nervous and Mental Manifestations Following. | J Natl Med Assoc
+
+### PubMed OBS - 32 hits, 8 not already listed above, 8 new
+- new | 2025 | 41053422 |  | Combined antibacterial effect of essential oils from three Indian medicinal plants and antibiotic tetracycline on MRSA using simplex centroid mixture design. | Sci Rep
+- new | 2023 | 37933755 | Research Support, Non-U.S. Gov't | Pharmaceutical Agents as Potential Drivers in the Development of Early-Onset Colorectal Cancer: Case-Control Study. | JMIR Public Health Surveill
+- new | 2020 | 32257874 |  | A combination of Eschscholtzia californica Cham. and Valeriana officinalis L. extracts for adjustment insomnia: A prospective observational study. | J Tradit Complement Med
+- new | 2013 | 23957710 | Research Support, Non-U.S. Gov't | Drug-induced acute pancreatitis: results from the hospital-based Berlin case-control surveillance study of 102 cases. | Aliment Pharmacol Ther
+- new | 2009 | 19575271 | Comparative Study | Herbal supplement use and blood lead levels of United States adults. | J Gen Intern Med
+- new | 2008 | 18481869 | Research Support, Non-U.S. Gov't | Selection of bioavailability markers for herbal extracts based on in silico descriptors and their correlation to in vitro permeability. | Mol Pharm
+- new | 2008 | 18328304 |  | Potential for interactions between dietary supplements and prescription medications. | Am J Med
+- new | 2002 | 12490346 | Review | Over-the-counter sleeping pills: a survey of use in Hong Kong and a review of their constituents. | Gen Hosp Psychiatry
+
+### PubMed REV - 162 hits, 8 not already listed above, 6 new
+- new | 2026 | 40418260 | Review | Dietary Protocols to Promote and Improve Restful Sleep: A Narrative Review. | Nutr Rev
+- new | 2025 | 39554957 | Review | Nutritional Supplements for Healthy Aging: A Critical Analysis Review. | Am J Lifestyle Med
+- HELD REF-1787 | 2022 | 33480339 | Review | Anti-anxiety Properties of Selected Medicinal Plants. | Curr Pharm Biotechnol
+- new | 2022 | 35620220 | Review | Anaesthesia of decapod crustaceans. | Vet Anim Sci
+- HELD REF-1350 | 2021 | 34116572 | Review | Medicinal Plants for Insomnia Related to Anxiety: An Updated Review. | Planta Med
+- new | 2014 | 24791913 | Review | Sleep in elite athletes and nutritional interventions to enhance sleep. | Sports Med
+- new | 2008 | 19029875 | Review | Herbal drug treatment. | Neuro Endocrinol Lett
+- new | 2000 | 10714969 | Review | Valerian: Valeriana officinalis. | Am J Health Syst Pharm
+
+### ClinicalTrials.gov - 9 registered studies
+- NCT01100645 | UNKNOWN | results=False | PHASE3 | Efficacy and Safety of the Herbal Medicine Sominex ® (Passiflora Incarnata L., Valeriana Officinalis L. and Crataegus Oxyacantha L.), Manufa | conds: Insomnia | intr: Sominex, Placebo
+- NCT00794456 | COMPLETED | results=False | PHASE3 | Association of Passiflora Incarnata L; Crataegus Oxyacantha L and Salix Alba L. on Mild and Moderate Anxiety | conds: Anxiety Disorder | intr: Passiflora ; Crataegus and Salix, Valeriana
+- NCT07515612 | COMPLETED | results=False | NA | The Impact of Valerian and Chamomile on Children's Anxiety in the Dental Clinic | conds: Anxiety, Dental | intr: Valerian extract, Chamomile extract, Water (Placebo)
+- NCT03909906 | COMPLETED | results=False | NA | Chronic Effects of Euphytose® on Psychological and Physiological Measures of Stress | conds: Mood | intr: Euphytose®, Placebo Oral Tablet | pubs: ['35875924:DERIVED (new)']
+- NCT00075842 | COMPLETED | results=False | PHASE3 | (Valerian) for Improving Sleep in Patients With Cancer Receiving Adjuvant Therapy | conds: Fatigue, Sleep Disorders, Unspecified Adult Solid Tumor, Protocol Specific | intr: Valeriana officinalis extract, placebo | pubs: ['21399726:RESULT (HELD REF-3840)']
+- NCT00483964 | COMPLETED | results=False | PHASE2 | A Safety and Efficacy Study of Bacopa Monnieri and Nardostachys Jatamansi to Treat Schizophrenia | conds: Schizophrenia | intr: Bacopa monnieri, Nardostachys jatamansi, Olanzapine
+- NCT07200167 | COMPLETED | results=False | NA | Study of the Efficacy of Dietary Supplementation in Targeting Sleep Quality (NutriSom-01B) | conds: Sleep Onset Latency, Sleep Quality | intr: 21 days of intervention with Placebo Product (PP), 21 days of intervention with Active Control (AC),
+- NCT01178632 | UNKNOWN | results=False | PHASE3 | Therapeutic Effect of an Herbal Medicine on Anxiety | conds: Anxiety Disorders | intr: Passiflora, Valeriana officinalis
+- NCT01612130 | COMPLETED | results=False | NA | Valerian for Conscious Sedation in Patients Submitted to Impacted Lower Third Molars Surgery | conds: Dental Anxiety, Blood Pressure, Heart Rate | intr: 100 mg of Valeriana officinalis L, Placebo 100mg
+
+### OpenAlex no-PMID trial-worded - 1416 hits, 43 without PMID, 43 new
+- new | 2026 | 10.1016/j.sleepe.2026.100138 | article | Efficacy of combined Eschscholtzia californica Cham. and Valeriana officinalis L. extracts in alleviating insomnia associated with anxiety: A randomized, double-blind, placebo-cont | Sleep Epidemiology
+- new | 2026 | 10.5281/zenodo.23404438 | article | Valerian (Valeriana officinalis): Sleep Trials, TGA Label | Zenodo (CERN European Organization for N
+- new | 2026 | 10.5281/zenodo.20510942 | article | What is the effect of valerian compared to placebo on sleeping disorders in family medicine practice? | Zenodo (CERN European Organization for N
+- new | 2025 | 10.22038/ijogi.2025.83629.6243 | article | The effect of Valeriana officinalis capsule on the severity of postpartum pain: A randomized clinical trial | مجله زنان، مامایی و  نازایی ایران
+- new | 2025 | 10.5281/zenodo.17839659 | other | NeuroStress Complex (TrueMedicalCare, Romania) for generalized anxiety symptoms: a randomized, double-blind, placebo-controlled trial | Zenodo (CERN European Organization for N
+- new | 2024 | 10.31031/acam.2024.08.000688 | article | Single Dose Administration of Valeriana officinalis Extract Improves Actual Sleep Time: A Randomized, Double-Blind, Placebo- Controlled Study | Advances in Complementary & Alternative 
+- new | 2024 | 10.1016/j.cdnut.2024.103282 | article | Acute Effects of Valeriana officinalis Extract on Actual Sleep Time: A Randomized, Double-Blind, Placebo-Controlled Study | Current Developments in Nutrition
+- new | 2024 | 10.18203/2319-2003.ijbcp20241646 | article | A randomized, double-blind, parallel and placebo-controlled clinical study to evaluate the efficacy and safety of KaraCalm™: a dietary supplement to support sleep and manage stress | International Journal of Basic & Clinica
+- new | 2023 | 10.1007/s40675-023-00259-4 | review | Valerian for Insomnia on Subjective and Objective Sleep Parameters: a Meta-analysis of Randomized Controlled Trials | Current Sleep Medicine Reports
+- new | 2023 | 10.56083/rcv3n7-106 | article | ANXIOLYTIC EFFECT OF A COMBINATION OF VALERIANA OFFICINALIS L. AND HUMULUS LUPULUS L. IN PATIENTS UNDERGOING IMPACTED THIRD MOLAR EXTRACTION | Revista Contemporânea
+- new | 2023 | 10.1201/9781003413004-42 | book-chapter | Valeriana officinalis | CRC Press eBooks
+- new | 2022 | 10.18502/tim.v7i2.9928 | article | Herbal Medications to Manage Insomnia: An Overview of Clinical Trials Using Herbal Treatment for Insomnia | Traditional and Integrative Medicine
+- new | 2021 | 10.5209/mbot.70280 | article | Updating the biological interest of 'Valeriana officinalis' | Mediterranean Botany
+- new | 2020 | https://openalex.org/W7220343757 | review | Valerian for Insomnia: A Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Trials | The American Journal of Natural Medicine
+- new | 2019 | 10.3746/jkfn.2019.48.9.922 | article | Effect of 12 Weeks Supplementation of Grape Seed Extract Complex on Improving Menopausal Symptoms of Postmenopausal Women: A Randomized Placebo-Controlled Trial | Journal of the Korean Society of Food Sc
+- new | 2019 | 10.1016/j.jveb.2019.10.001 | article | A double-blind, placebo-controlled trial investigating the value of Pet Remedy in ameliorating fear of handling of companion rabbits | Journal of Veterinary Behavior
+- new | 2018 | 10.15296/ijwhr.2020.15 | article | The Effect of Valerian and Ginger on Dysmenorrhea: A Randomized Clinical Trial | International Journal of Women s Health 
+- new | 2018 | 10.4103/jphi.jphi_43_18 | article | The effectiveness of Valeriana officinalis on sleep disturbance in patients with chronic heart failure | International Journal of Pharmaceutical 
+- new | 2016 | 10.17650/2222-8721-2016-6-2-41-46 | article | Comparative randomized open-label trial on efficacy and safety of Persen® and Persen® Night herbal extracts in patients with short-term insomnia | Neuromuscular Diseases
+- new | 2016 | https://openalex.org/W2341383881 | article | Effect of Valerian on Anxiety of Nurses Working in the ICUs: A randomized controlled trial | Preventive Care In Nursing and Midwifery
+- new | 2016 | https://openalex.org/W2992601139 | article | The comparison of the impact of lavender and Valerian aromatherapy on reduction of the active phase among Nulliparous women: A double blind randomized controlled trial | International Journal of Medical Researc
+- new | 2016 | https://openalex.org/W2563425072 | article | The comparative effect of Valeriana officinalis versus Diazepam on the state of anxiety before operation in female patients admitted in Kashani hospital | DOAJ (DOAJ: Directory of Open Access Jou
+- new | 2015 | https://openalex.org/W2228811844 | article | Effect of valerian capsules in patients with migraine attacks treated with sodium valproate: a randomized clinical trial | Journal of Shahrekord University of Medi
+- new | 2015 | 10.1016/s0924-9338(15)31376-6 | conference-abstract | Effect of Valerian and Lemon Balm Combined Capsules, On Postmenopausal Sleep Disorder, a Triple Blind Randomized Placebo Control Clinical Trial | European Psychiatry
+- new | 2015 | 10.21010/ajtcam.v13i1.6 | article | COMPARING THE INFLUENCE OF RELAXATION TRAINING AND CONSUMPTION OF VALERIAN ON INSOMNIA OF MENOPAUSEWOMEN: A RANDOMIZED CLINICAL TRIAL | African Journal of Traditional Complemen
+- new | 2013 | https://openalex.org/W2155370871 | article | Comparison of Ginger and Valerian on the Severity of Primary Dysmenorrhea: a Randomized Triple Blind Clinical Trial | Complementary Medicine Journal
+- new | 2012 | 10.1186/isrctn72748991 | study-registration | A televised, web-based randomised trial of an herbal remedy (valerian) for insomnia | 
+- new | 2012 | 10.1016/s0378-5122(12)70341-9 | conference-abstract | EFFECT OF VALERIAN ON UNCOMFORTABLE BREATHING, COUGHING AND SNORING DURING USUAL SLEEP HABIT IN MENOPAUSAL WOMEN: RANDOMIZED CONTROLLED TRIAL | Maturitas
+- new | 2012 | https://openalex.org/W2558631999 | article | Evidence-based or placebo effect - does it matter if it eases the pain? | Health Voices
+- new | 2012 | 10.4102/hsag.v17i1.603 | article | A pilot study on the efficacy of Valeriana officinalis mother tincture and Valeriana officinalis 3X in the treatment of attention deficit hyperactivity disorder | Health SA Gesondheid
+- new | 2011 | https://openalex.org/W2184136946 | review | PHARMACOLOGICAL PROPERTIES OF VALERIANA OFFICINALIS- A REVIEW | 
+- new | 2010 | https://openalex.org/W2244206285 | article | Effects of Valeriana Officinalis on the Severity of Dysmenorrheal Symptoms | Journal of Reproduction & Infertility
+- new | 2009 | 10.1211/fact.14.3.0007 | article | Valeriana officinalis (valerian) may help patients with restless legs syndrome | Focus on Alternative and Complementary T
+- new | 2009 | https://openalex.org/W1605920837 | article | A Review on Medicinal Plants Used in Animal Models and Clinical Trials concerning Drug Addiction | Journal of Medicinal Plants
+- new | 2008 | 10.1055/s-2008-1047853 | article | Sleep improving effects of a single dose administration of a valerian/hops fluid extract. A double blind, randomized, placebo-controlled sleep-EEG study in a parallel design using  | Zeitschrift für Phytotherapie
+- new | 2008 | 10.1007/s11738-008-0169-z | article | Nano silver: a novel nanomaterial for removal of bacterial contaminants in valerian (Valeriana officinalis L.) tissue culture | Acta Physiologiae Plantarum
+- new | 2007 | 10.1055/s-2007-987280 | article | Effects of Neurapas® balance on sleep EEG, cognitive performance and mood: A double blind randomised cross-over study in healthy volunteers | Planta Medica
+- new | 2006 | 10.1055/s-2006-954909 | article | Effects of Neurapas® balance on sleep EEG, cognitive performance and mood: A double blind randomised crossover study in healthy volunteers | Zeitschrift für Phytotherapie
+- new | 2006 | 10.1016/s0924-977x(06)70345-5 | conference-abstract | P.2.c.011 Effects of a phytopharmacal triple combination of St. John's wort, valerian and passion flower on sleep EEG, cognitive performance and mood: a double-blind randomised cro | European Neuropsychopharmacology
+- new | 2005 | 10.1055/s-2005-918691 | article | Effects of Neurapas® balance on sleep EEG, cognitive performance and mood: A double-blind randomised cross-over study in healthy volunteers | Pharmacopsychiatry
+- new | 2002 | 10.1097/00000542-200209002-00284 | article | Characterization of the Psychomotor Impairing and Subjective Effects of Valerian in Healthy Volunteers | Anesthesiology
+- new | 1999 | 10.1016/s0367-326x(99)00018-0 | article | Tolerability and efficacy of valerian/lemon balm in healthy volunteers (a double-blind, placebo-controlled, multicentre study) | Fitoterapia
+- new | 1999 | https://openalex.org/W2532926387 | article | Valerian (Valeriana officinalis) | 
+
+## verbascum-densiflorum (Verbascum densiflorum) - name clause: "Verbascum densiflorum"[tiab] OR "Verbascum thapsiforme"[tiab] OR "dense-flowered mullein"[tiab] OR "Verbasci flos"[tiab]
+
+### PubMed HT - 1 hits, 1 not already listed above, 0 new
+- HELD REF-0332 | 2008 | 18037151 | Review | Risks and benefits of commonly used herbal medicines in Mexico. | Toxicol Appl Pharmacol
+
+### PubMed SR - 1 hits, 0 not already listed above, 0 new
+
+### PubMed SAFE - 2 hits, 1 not already listed above, 0 new
+- HELD REF-1386 | 2006 | 17026698 | Case Reports | Occupational airborne dermatitis from gordolobo (Verbascum densiflorum). | Contact Dermatitis
+
+### PubMed OBS - 1 hits, 1 not already listed above, 1 new
+- new | 2026 | 41847131 |  | Physician attitudes toward natural syrup formulations for cough and sore throat: a multinational cross-sectional survey of 398 healthcare professionals across 13 countries. | Front Pharmacol
+
+### PubMed REV - 2 hits, 1 not already listed above, 1 new
+- new | 1996 | 9415207 | Review | The substances of plant origin that inhibit protein biosynthesis. | Acta Pol Pharm
+
+### ClinicalTrials.gov - 0 registered studies
+
+### OpenAlex no-PMID trial-worded - ? hits, 0 without PMID, 0 new
+
+## verbascum-thapsus (Verbascum thapsus) - name clause: "Verbascum thapsus"[tiab] OR "great mullein"[tiab] OR "common mullein"[tiab] OR "mullein"[tiab]
+
+### PubMed HT - 6 hits, 6 not already listed above, 4 new
+- new | 2026 | 40735997 | Randomized Controlled Trial | Impact of Lifestyle Modification Counselling by the Tajik Method on Hormonal Profiles and Pregnancy Rates in Women with POI: A Randomized Controlled Trial at Fatemieh Hospital, Ham | Rev Recent Clin Trials
+- new | 2023 | 36983904 |  | Dietary Supplementation with Boswellia serrata, Verbascum thapsus, and Curcuma longa in Show Jumping Horses: Effects on Serum Proteome, Antioxidant Status, and Anti-Inflammatory Ge | Life (Basel)
+- HELD REF-1131 | 2021 | 34103042 | Randomized Controlled Trial | The effect of the Verbascum Thapsus on episiotomy wound healing in nulliparous women: a randomized controlled trial. | BMC Complement Med Ther
+- HELD REF-0332 | 2008 | 18037151 | Review | Risks and benefits of commonly used herbal medicines in Mexico. | Toxicol Appl Pharmacol
+- new | 2003 | 12728112 | Clinical Trial/Comparative Study/Multicenter Study/Randomized Controlled Trial | Naturopathic treatment for ear pain in children. | Pediatrics
+- new | 2001 | 11434846 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Efficacy of naturopathic extracts in the management of ear pain associated with acute otitis media. | Arch Pediatr Adolesc Med
+
+### PubMed SR - 2 hits, 1 not already listed above, 1 new
+- new | 2024 | 38256796 | Review | Alternative Crops for the European Tobacco Industry: A Systematic Review. | Plants (Basel)
+
+### PubMed SAFE - 10 hits, 7 not already listed above, 5 new
+- new | 2026 | 40601286 |  | Assessment of Trace and Macro Elements in Medicinal Plants: Implications for Safety and Phytoremediation. | Biol Trace Elem Res
+- HELD REF-1129 | 2021 | 34335922 |  | Safety of a feed additive consisting of a tincture derived from Verbascum thapsus L. (great mullein tincture) for use in all animal species (MANGHEBATI SAS). | EFSA J
+- new | 2019 | 32626200 |  | Safety and efficacy of a tincture derived from Verbascum thapsus L. when used as a sensory additive in feed for all animal species. | EFSA J
+- new | 2017 | 28386973 | Case Reports | Simultaneous contact dermatitis caused by Asteraceae and Verbascum thapsus. | Contact Dermatitis
+- HELD REF-1127 | 2015 | 26239850 | Research Support, Non-U.S. Gov't | Effect of Verbascum thapsus ethanol extract on induction of apoptosis in Trichomonas vaginalis in vitro. | Infect Disord Drug Targets
+- new | 2011 | 21834240 | Research Support, Non-U.S. Gov't | Genotoxic evaluation of a methanolic extract of Verbascum thapsus using micronucleus test in mouse bone marrow. | Nat Prod Commun
+- new | 1985 | 3158474 | Case Reports | Occupational dermatitis from Gordolobo (Mullein). | Contact Dermatitis
+
+### PubMed OBS - 2 hits, 1 not already listed above, 1 new
+- new | 2025 | 39849418 |  | Assessment of the impact of HIV infection on the hypothalamic-pituitary-ovarian axis and pubertal development among adolescent girls at a tertiary centre in Zimbabwe: a cross-secti | BMC Endocr Disord
+
+### PubMed REV - 11 hits, 9 not already listed above, 6 new
+- new | 2025 | 40549319 | Review | Acteoside as a multifunctional natural glycoside: therapeutic potential across various diseases. | Inflammopharmacology
+- new | 2025 | 41157739 | Review | A Review and Survey of Local Eastern Kentucky Medicinal Plants and Their Pharmacological Benefits. | Plants (Basel)
+- new | 2025 | 41508199 | Review | [Research progress on chemical constituents, pharmacological effects, and clinical application of classic Taohong Siwu Decoction and predictive analysis of quality markers]. | Zhongguo Zhong Yao Za Zhi [chi]
+- HELD REF-1124 | 2022 | 35088467 | Review | Health-promoting and disease-mitigating potential of Verbascum thapsus L. (common mullein): A review. | Phytother Res
+- HELD REF-1130 | 2021 | 34356473 | Review | Searching for Scientific Explanations for the Uses of Spanish Folk Medicine: A Review on the Case of Mullein (Verbascum, Scrophulariaceae). | Biology (Basel)
+- new | 2019 | 30772483 | Review | Do recent research studies validate the medicinal plants used in British Columbia, Canada for pet diseases and wild animals taken into temporary care? | J Ethnopharmacol
+- new | 2017 | 28178618 | Review | Medicinal plants and their isolated compounds showing anti-Trichomonas vaginalis- activity. | Biomed Pharmacother
+- new | 2014 | 25048704 | Research Support, Non-U.S. Gov't/Review | Verbascoside--a review of its occurrence, (bio)synthesis and pharmacological significance. | Biotechnol Adv
+- HELD REF-1123 | 2005 | 16222647 | Review | Common mullein (Verbascum thapsus L.): recent advances in research. | Phytother Res
+
+### ClinicalTrials.gov - 2 registered studies
+- NCT04764552 | COMPLETED | results=False | NA | Yeahhh Baby! Ointment on Hip and/or Knee Pain in Men and Women | conds: Joint Pain | intr: Yeahhh Baby Ointment, Coconut oil ointment
+- NCT07586410 | NOT_YET_RECRUITING | results=False | NA | Study on the Effectiveness and Safety of Two Olive Extract- Based (Olea Europea L. Folium) Supplements, Alone or Combined With a Mullein Ext | conds: Cognition Disorders in Old Age | intr: ACTIVE TREATMENT 1 - OLI-COGNITIVE FOOD SUPPLEMENT, ACTIVE TREATMENT 2 - OLI-VERB-COGNITIVE FOOD SUP
+
+### OpenAlex no-PMID trial-worded - ? hits, 0 without PMID, 0 new

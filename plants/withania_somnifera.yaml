@@ -228,6 +228,28 @@ indications:
   reference_ids:
   - REF-3863
   status: verified
+- condition: low-libido
+  note: In placebo-controlled RCTs, 8 weeks of ashwagandha root extract improved sexual desire and overall
+    sexual function in healthy men (2025, 2026) and healthy women (2022); all three trials were conducted
+    in India
+  reference_ids:
+  - REF-5749
+  - REF-5750
+  - REF-5751
+  status: verified
+- condition: menopause
+  note: In 2025 and 2026 placebo-controlled RCTs in menopausal and postmenopausal women, ashwagandha root
+    extract reduced menopausal symptom scores more than placebo
+  reference_ids:
+  - REF-5752
+  - REF-5753
+  status: verified
+- condition: hot-flashes
+  note: In a 2025 placebo-controlled RCT in women with menopausal symptoms, ashwagandha root extract reduced
+    hot-flash episodes and Menopause Rating Scale scores more than placebo
+  reference_ids:
+  - REF-5752
+  status: verified
 contraindications:
 - note: Ashwagandha may be safe short term (up to 3 months); its long-term safety is unknown. It can cause
     drowsiness, stomach upset, diarrhoea and vomiting (NCCIH). Avoid it in pregnancy and while breastfeeding
@@ -259,6 +281,13 @@ contraindications:
   severity: caution
   reference_ids:
   - REF-3864
+  status: verified
+- note: 'Safety: in a 2026 RCT in 1,002 adults with stress and anxiety, 8 weeks of ashwagandha root extract
+    (600 mg a day) caused no serious adverse events, and fewer adverse events were reported than with
+    placebo (5.6% vs 9.2%) (RCT). This does not remove the caution about rare liver injury.'
+  severity: info
+  reference_ids:
+  - REF-5754
   status: verified
 references:
 - REF-2245
@@ -361,4 +390,16 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   medical supervision"; "contraindicated due to potential abortifacient effects" replaced by
   NCCIH''s "avoid in pregnancy" plus the SR finding that abortifacient evidence is inconclusive.
   Status needs-review -> verified.
-  | 2026-11-19 (monograph-source audit): dosage[0] cited only REF-2245 (sleep meta-analysis) for ''300-600 mg in divided doses''. RE-SOURCED: WHO Radix Withaniae vol. 4 (REF-3990, new); REF-2245 kept for what it found (stronger at >=600 mg/day and >=8 weeks). Dropped: 300-600 mg in divided doses.'
+  | 2026-11-19 (monograph-source audit): dosage[0] cited only REF-2245 (sleep meta-analysis) for ''300-600 mg in divided doses''. RE-SOURCED: WHO Radix Withaniae vol. 4 (REF-3990, new); REF-2245 kept for what it found (stronger at >=600 mg/day and >=8 weeks). Dropped: 300-600 mg in divided doses.
+  | 2026-12-07: symptom-source audit research-deepening batch 38 - Searched PubMed (Withania
+  somnifera / ashwagandha / KSM-66 / Sensoril / Shoden tiab: 230 HT (listing capped at 200), 80
+  SR, 561 SAFE hits) plus direct searches for sexual function, fertility and fatigue, Europe PMC,
+  ClinicalTrials.gov (89) and OpenAlex. Anxiety and stress (9), cognitive function and memory (8)
+  were not padded. Added: NEW low-libido pair (2025 and 2026 men''s RCTs and the 2022 women''s RCT
+  - desire improved in each; the 2015 women''s pilot did not report a desire effect and was not
+  added); NEW menopause pair (2025 and 2026 RCTs) and hot-flashes pair (2025 RCT); 2026
+  1,002-person safety RCT as an info note. Not added: fertility - the 2018 meta-analysis rests on
+  one RCT and uncontrolled before-after studies of sperm counts (surrogates); fatigue - a 2026 RCT
+  reported mental-fatigue gains only from baseline and the Ashwa.30 RCT found no between-group
+  difference beyond stress; testosterone and hormone meta-analyses (surrogates); reishi +
+  ashwagandha and other combinations; Parkinson''s registration; veterinary trials.'

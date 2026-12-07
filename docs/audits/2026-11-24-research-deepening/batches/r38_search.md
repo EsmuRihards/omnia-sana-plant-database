@@ -1,0 +1,1491 @@
+# Research-deepening batch 38 - search
+
+## vitex-agnus-castus (Vitex agnus-castus) - name clause: "Vitex agnus-castus"[tiab] OR "Vitex agnus castus"[tiab] OR "chasteberry"[tiab] OR "chaste tree"[tiab] OR "chaste berry"[tiab] OR "Agni casti fructus"[tiab] OR "Ze 440"[tiab] OR "BNO 1095"[tiab]
+
+### PubMed HT - 88 hits, 88 not already listed above, 69 new
+- new | 2026 | 41428718 | Randomized Controlled Trial | The Effect of Vitex Agnus - Castus Plant on Some Markers of Oxidative Stress, Lipid Profile and Insulin Resistance in Women with Polycystic Ovary Syndrome: A Randomized, Double-Bli | JBRA Assist Reprod
+- new | 2026 | 42163905 |  | The effects of Vitex agnus-castus supplementation on inflammatory markers in women with PCOS: a randomized, double-blind, placebocontrolled trial. | Res Pharm Sci
+- new | 2026 | 42639569 |  | Symptoms of Premenstrual Syndrome in Women Receiving Seed Cycling Capsules With Chasteberry: A Single-Arm Clinical Trial Over Two Cycles. | Cureus
+- new | 2026 | 43094148 | Systematic Review | [Soy isoflavones and Vitex agnus-castus extract in the nutritional support of women's health during the perimenopausal period (a systematic literature review)]. | Vopr Pitan [rus]
+- new | 2026 | 42083350 |  | Beyond Conventional Therapy: A Comprehensive Review of Herbal, Traditional, and Emerging Interventions for Polycystic Ovary Syndrome. | Curr Mol Med
+- new | 2025 | 39993780 |  | Kampo Prescriptions for Premenstrual Syndrome and Premenstrual Dysphoric Disorder: A Secondary Analysis of Nationwide Survey by JSOG Women's Health Care Committee. | Tohoku J Exp Med
+- new | 2024 | 38213037 | Randomized Controlled Trial | Effects of the PREMEN-CALM® in the Management of the Premenstrual Syndrome: A Randomized, Double-Blind, Placebo-Controlled Pilot Study. | J Diet Suppl
+- HELD REF-1610 | 2024 | 38393671 | Research Support, Non-U.S. Gov't | Use of Vitex agnus-castus in patients with menstrual cycle disorders: a single-center retrospective longitudinal cohort study. | Arch Gynecol Obstet
+- HELD REF-0435 | 2023 | 38075075 | Review | Vitex agnus castus effects on hyperprolactinaemia. | Front Endocrinol (Lausanne)
+- new | 2023 | 37849864 |  | Vitagnus an estrogen-riched herbal remedy used in sexual dysfunction: A randomized clinical trial. | J Educ Health Promot
+- new | 2023 | 37494965 |  | Phyto-progestins for the treatment of abnormal uterine bleeding without organic cause in women at high risk for breast cancer and breast cancer survivors: a prospective, pilot stud | Gynecol Endocrinol
+- new | 2023 | 36959959 |  | Herbal supplement use among reproductive-aged women in an academic infertility practice. | F S Rep
+- new | 2023 | 37664371 |  | Efficacy and Tolerability Evaluation of a Nutraceutical Composition Containing Vitex agnus-castus Extract (EVX40™), Pyridoxine, and Magnesium in Premenstrual Syndrome: A Real-World | Cureus
+- SEEN | 2022 | 33331798 | Randomized Controlled Trial | Efficacy and Safety of Nutraceutical on Menopausal Symptoms in Post-Menopausal Women: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial. | J Diet Suppl
+- new | 2022 | 34260808 | Randomized Controlled Trial | Effects of a combination of botanical actives on skin health and antioxidant status in post-menopausal women: A randomized, double-blind, placebo-controlled clinical trial. | J Cosmet Dermatol
+- new | 2021 | 34602412 | Randomized Controlled Trial | Analysis of Unani coded formulation on the hormonal parameters of patients with polycystic ovarian syndrome. | Pak J Pharm Sci
+- new | 2021 | 34667794 |  | The 4-month effect of Vitex agnus-castus plant on sexual function of women of reproductive age: A clinical trial. | J Educ Health Promot
+- HELD REF-1609 | 2020 | 31464546 | Meta-Analysis/Systematic Review | Vitex Agnus-Castus for the Treatment of Cyclic Mastalgia: A Systematic Review and Meta-Analysis. | J Womens Health (Larchmt)
+- new | 2020 | 32893515 |  | Effect of Combined Herbal Capsule Menohelp on Hot Flashes and Night Sweats in Postmenopausal Women: A Single-Blind Randomized Controlled Trial. | J Menopausal Med
+- new | 2020 | 30370852 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Efficacy of a Herbal Formulation Based on Foeniculum Vulgare in Oligo/Amenorrhea: A Randomized Clinical Trial. | Curr Drug Discov Technol
+- HELD REF-1607 | 2019 | 31780016 | Meta-Analysis/Review | Vitex agnus-castus in premenstrual syndrome: A meta-analysis of double-blind randomised controlled trials. | Complement Ther Med
+- new | 2019 | 31741280 | Review | A comprehensive review of clinical studies with herbal medicine on polycystic ovary syndrome (PCOS). | Daru
+- new | 2019 | 31067851 |  | Comparison of Vitex agnus-castus Extracts with Placebo in Reducing Menopausal Symptoms: A Randomized Double-Blind Study. | Korean J Fam Med
+- HELD REF-3115 | 2019 | 31369395 | Meta-Analysis/Systematic Review | The effects of Vitex agnus-castus on menstrual bleeding: A systematic review and meta-analysis. | J Complement Integr Med
+- new | 2019 | 30129806 | Randomized Controlled Trial | Effects of a combination of Nigella sativa and Vitex agnus-castus with citalopram on healthy menopausal women with hot flashes: results from a subpopulation analysis. | Gynecol Endocrinol
+- new | 2019 | 31798745 | Editorial | A Patented Blend Consisting of a Combination of Vitex agnus-castus Extract, Lepidium meyenii (Maca) Extract and Active Folate, a Nutritional Supplement for Improving Fertility in W | Maedica (Bucur)
+- new | 2019 | 34466481 |  | Effect of Aslagh Capsule, a Traditional Compound Herbal Product on Oligomenorrhea in Patients with Polycystic Ovary Syndrome: A Three-Arm, Open-label, Randomized, Controlled Trial. | Galen Med J
+- new | 2018 | 29464801 | Systematic Review | Herbal medicine for depression and anxiety: A systematic review with assessment of potential psycho-oncologic relevance. | Phytother Res
+- HELD REF-1611 | 2017 | 29063202 | Systematic Review | Vitex agnus castus for premenstrual syndrome and premenstrual dysphoric disorder: a systematic review. | Arch Womens Ment Health
+- HELD REF-1608 | 2017 | 28237870 | Meta-Analysis/Systematic Review | The treatment of premenstrual syndrome with preparations of Vitex agnus castus: a systematic review and meta-analysis. | Am J Obstet Gynecol
+- new | 2016 | 27462550 | Review | Effects of flaxseed and Hypericum perforatum on hot flash, vaginal atrophy and estrogen-dependent cancers in menopausal women: a systematic review and meta-analysis. | Avicenna J Phytomed
+- HELD REF-0841 | 2016 | 27677719 | Review | Botanicals and Their Bioactive Phytochemicals for Women's Health. | Pharmacol Rev
+- new | 2015 | 26277178 | Case Reports | [Vitex Agnus Castus in the treatment of hyperprolactinemia and menstrual disorders - a case report]. | Pol Merkur Lekarski [pol]
+- new | 2014 | 25931888 |  | Comparison of fructus agni casti and flurbiprofen in the treatment of cyclic mastalgia in premenopausal women. | Ulus Cerrahi Derg
+- new | 2014 | 25524718 | Review | Herbal medicine for the management of polycystic ovary syndrome (PCOS) and associated oligo/amenorrhoea and hyperandrogenism; a review of the laboratory evidence for effects with c | BMC Complement Altern Med
+- new | 2014 | 24604699 | Clinical Trial, Phase III/Multicenter Study | Efficacy and safety of Vitex agnus-castus extract for treatment of premenstrual syndrome in Japanese patients: a prospective, open-label study. | Adv Ther
+- new | 2014 | 24867852 |  | Complementary and alternative medicine (CAM) use in an Italian cohort of pediatric headache patients: the tip of the iceberg. | Neurol Sci
+- new | 2014 | 24672557 |  | Effects of "vitex agnus castus" extract and magnesium supplementation, alone and in combination, on osteogenic and angiogenic factors and fracture healing in women with long bone f | J Res Med Sci
+- new | 2014 | 24410911 | Systematic Review | Effects and treatment methods of acupuncture and herbal medicine for premenstrual syndrome/premenstrual dysphoric disorder: systematic review. | BMC Complement Altern Med
+- HELD REF-0433 | 2013 | 23136064 | Systematic Review | Vitex agnus-castus extracts for female reproductive disorders: a systematic review of clinical trials. | Planta Med
+- new | 2013 | 24161307 | Review | Treatment of premenstrual dysphoric disorder. | Womens Health (Lond)
+- new | 2013 | 24019954 | Research Support, Non-U.S. Gov't | Low potency homeopathic remedies and allopathic herbal medicines: is there an overlap? | PLoS One
+- new | 2013 | 22791378 | Clinical Trial | Use of Vitex agnus-castus in migrainous women with premenstrual syndrome: an open-label clinical observation. | Acta Neurol Belg
+- new | 2013 | 25276733 |  | Comparing the effect of mefenamic Acid and vitex agnus on intrauterine device induced bleeding. | J Caring Sci
+- new | 2012 | 23843810 |  | An update on plant derived anti-androgens. | Int J Endocrinol Metab
+- HELD REF-3117 | 2012 | 22359078 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Therapeutic effect of Vitex agnus castus in patients with premenstrual syndrome. | Acta Med Iran
+- new | 2012 | 22385322 | Systematic Review | Efficacy of Cimicifuga racemosa, Hypericum perforatum and Agnus castus in the treatment of climacteric complaints: a systematic review. | Gynecol Endocrinol
+- HELD REF-3859 | 2012 | 23022391 | Multicenter Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Dose-dependent efficacy of the Vitex agnus castus extract Ze 440 in patients suffering from premenstrual syndrome. | Phytomedicine
+- new | 2011 | 21171936 | Systematic Review | Herbal treatments for alleviating premenstrual symptoms: a systematic review. | J Psychosom Obstet Gynaecol
+- new | 2011 | 21654609 | Randomized Controlled Trial | [Psychic aspects of the premenstrual dysphoric disorders. New therapeutic strategies: our experience with Vitex agnus castus]. | Minerva Ginecol [ita]
+- new | 2011 | 20920542 |  | Computational analysis for hepatic safety signals of constituents present in botanical extracts widely used by women in the United States for treatment of menopausal symptoms. | Regul Toxicol Pharmacol
+- HELD REF-5742 | 2011 | 21213356 | Research Support, Non-U.S. Gov't | The effects of commercial preparations of herbal supplements commonly used by women on the biotransformation of fluorogenic substrates by human cytochromes P450. | Phytother Res
+- HELD REF-3857 | 2010 | 20334585 | Randomized Controlled Trial | Treatment of moderate to severe premenstrual syndrome with Vitex agnus castus (BNO 1095) in Chinese women. | Gynecol Endocrinol
+- new | 2010 | 20522079 | Randomized Controlled Trial | Evaluating therapeutic effect in symptoms of moderate-to-severe premenstrual syndrome with Vitex agnus castus (BNO 1095) in Chinese women. | Aust N Z J Obstet Gynaecol
+- new | 2010 | 20687778 | Research Support, Non-U.S. Gov't/Review | Therapeutic management of premenstrual syndrome. | Expert Opin Pharmacother
+- new | 2010 | 20722793 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Medicinal plants as alternative treatments for female sexual dysfunction: utopian vision or possible treatment in climacteric women? | J Sex Med
+- HELD REF-1612 | 2009 | 19678775 | Review | Vitex agnus-castus (Chaste-Tree/Berry) in the treatment of menopause-related complaints. | J Altern Complement Med
+- new | 2009 | 19923637 | Research Support, Non-U.S. Gov't/Systematic Review | Herbs, vitamins and minerals in the treatment of premenstrual syndrome: a systematic review. | Can J Clin Pharmacol
+- HELD REF-3858 | 2009 | 19269753 | Multicenter Study/Randomized Controlled Trial | Treatment for premenstrual syndrome with Vitex agnus castus: A prospective, randomized, multi-center placebo controlled study in China. | Maturitas
+- new | 2009 | 19757982 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effects of a combination of Hypericum perforatum and Vitex agnus-castus on PMS-like symptoms in late-perimenopausal women: findings from a subpopulation analysis. | J Altern Complement Med
+- new | 2009 | 19469189 | Review | [The premenstrual syndrome: effectiveness of Vitex agnus castus]. | Med Monatsschr Pharm [ger]
+- new | 2009 | 18791483 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Hypericum perforatum with Vitex agnus-castus in menopausal symptoms: a randomized, controlled trial. | Menopause
+- new | 2008 | 19434890 |  | Reprint of The Herbal Alternatives for Menopause (HALT) Study: background and study design. | Maturitas
+- new | 2008 | 18830450 |  | Can Vitex Agnus Castus be Used for the Treatment of Mastalgia? What is the Current Evidence? | Evid Based Complement Alternat Med
+- new | 2007 | 17454163 | Randomized Controlled Trial | Phyto-Female Complex for the relief of hot flushes, night sweats and quality of sleep: randomized, controlled, double-blind pilot study. | Gynecol Endocrinol
+- new | 2006 | 17081929 | Review | The use of herbs and dietary supplements in gynecology: an evidence-based review. | J Midwifery Womens Health
+- new | 2006 | 17211965 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Double-blind, placebo-controlled study of Fertilityblend: a nutritional supplement for improving fertility in women. | Clin Exp Obstet Gynecol
+- new | 2006 | 17111709 | Review | [Herbal medicine in womens' life cycle]. | Harefuah [heb]
+- new | 2005 | 16186076 | Randomized Controlled Trial/Research Support, N.I.H., Extramural/Research Support, U.S. Gov't, P.H.S. | The Herbal Alternatives for Menopause (HALT) Study: background and study design. | Maturitas
+- new | 2004 | 15134155 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A nutritional supplement for improving fertility in women: a pilot study. | J Reprod Med
+- HELD REF-1613 | 2003 | 12809367 | Research Support, Non-U.S. Gov't/Review | Chaste tree (Vitex agnus-castus)--pharmacology and clinical indications. | Phytomedicine
+- new | 2003 | 12642146 | Research Support, U.S. Gov't, P.H.S./Review | Complementary and alternative medicine (CAM) in reproductive-age women: a review of randomized controlled trials. | Reprod Toxicol
+- new | 2003 | 12852933 | Clinical Trial | Vitex agnus castus essential oil and menopausal balance: a research update [Complementary Therapies in Nursing and Midwifery 8 (2003) 148-154]. | Complement Ther Nurs Midwifery
+- new | 2003 | 12748451 | Review | Herbs commonly used by women: an evidence-based review. | Am J Obstet Gynecol
+- HELD REF-3116 | 2003 | 12672170 | Clinical Trial/Comparative Study/Randomized Controlled Trial | Fluoxetine versus Vitex agnus castus extract in the treatment of premenstrual dysphoric disorder. | Hum Psychopharmacol
+- new | 2002 | 12385490 | Review | Phytoestrogens: a viable option? | Am J Med Sci
+- new | 2002 | 12587700 | Research Support, U.S. Gov't, P.H.S. | A preliminary RAPD-PCR analysis of Cimicifuga species and other botanicals used for women's health. | Phytomedicine
+- new | 2002 | 12562054 | Review | Herbs commonly used by women: an evidence-based review. | Dis Mon
+- new | 2002 | 12244880 |  | [Effectiveness of Vitex agnus-castus preparations]. | Wien Med Wochenschr [ger]
+- HELD REF-3856 | 2001 | 11159568 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Treatment for the premenstrual syndrome with agnus castus fruit extract: prospective, randomised, placebo controlled study. | BMJ
+- new | 2000 | 10730024 | Review | Herbs of special interest to women. | J Am Pharm Assoc (Wash)
+- new | 2000 | 11001647 |  | [Treatment of cyclical mastalgia with a solution containing a Vitex agnus castus extract: Results of a placebo-controlled double-blind study. Breast 1999;8:175-181]. | Forsch Komplementarmed Klass Naturheilkd [ger]
+- new | 2000 | 10787228 | Clinical Trial/Multicenter Study | Treatment of premenstrual syndrome with a phytopharmaceutical formulation containing Vitex agnus castus. | J Womens Health Gend Based Med
+- new | 2000 | 11129515 | Clinical Trial/Multicenter Study | Efficacy of Vitex agnus castus L. extract Ze 440 in patients with pre-menstrual syndrome (PMS). | Arch Gynecol Obstet
+- new | 1999 | 14731436 | Clinical Trial/Randomized Controlled Trial | Treatment of cyclical mastalgia with a solution containing a Vitex agnus castus extract: results of a placebo-controlled double-blind study. | Breast
+- new | 1998 | 9818496 | Clinical Trial/Randomized Controlled Trial | [Treatment of cyclical mastodynia using an extract of Vitex agnus castus: results of a double-blind comparison with a placebo]. | Ceska Gynekol [cze]
+- new | 1997 | 23195474 |  | Treatment of premenstrual tension syndrome with Vitex agnus castus controlled, double-blind study versus pyridoxine. | Phytomedicine
+- new | 1993 | 8369008 | Clinical Trial/Randomized Controlled Trial | [Vitex agnus castus extract in the treatment of luteal phase defects due to latent hyperprolactinemia. Results of a randomized placebo-controlled double-blind study]. | Arzneimittelforschung [ger]
+
+### PubMed SR - 25 hits, 11 not already listed above, 7 new
+- new | 2024 | 38337934 | Review | Vitex Genus as a Source of Antimicrobial Agents. | Plants (Basel)
+- new | 2023 | 35916457 | Systematic Review | Polycystic ovaries and herbal remedies: A systematic review. | JBRA Assist Reprod
+- new | 2023 | 37631050 |  | Analysis of Safety Concerns on Herbal Products with Assumed Phytoestrogenic Activity. | Pharmaceuticals (Basel)
+- new | 2023 | 35974667 |  | The pharmacotherapeutic management of premenstrual dysphoric disorder. | Expert Opin Pharmacother
+- SEEN | 2022 | 36446563 | Systematic Review/Meta-Analysis | The Effectiveness of Herbal Medicines on Cyclic Mastalgia: A Systematic Review on Meta-analysis. | Rev Bras Ginecol Obstet
+- new | 2022 | 35490427 | Systematic Review | Native Iranian Medicinal Plants with Anti-Vaginal Infection Properties: A Systematic Review. | Infect Disord Drug Targets
+- new | 2018 | 29744355 | Systematic Review | Herbal Medicine for Oligomenorrhea and Amenorrhea: A Systematic Review of Ancient and Conventional Medicine. | Biomed Res Int
+- SEEN | 2017 | 28243425 | Review | Systematic Review of Premenstrual, Postmenstrual and Infertility Disorders of Vitex Agnus Castus. | Electron Physician
+- new | 2016 | 26887532 | Meta-Analysis/Systematic Review | A Critical Approach to Evaluating Clinical Efficacy, Adverse Events and Drug Interactions of Herbal Remedies. | Phytother Res
+- HELD REF-3118 | 2008 | 18204102 | Systematic Review | Safety and efficacy of chastetree (Vitex agnus-castus) during pregnancy and lactation. | Can J Clin Pharmacol
+- HELD REF-0434 | 2005 | 15783241 | Systematic Review | Vitex agnus castus: a systematic review of adverse events. | Drug Saf
+
+### PubMed SAFE - 97 hits, 49 not already listed above, 47 new
+- new | 2026 | 41630367 | Review | Vitex agnus-castus in Menopause: Phytochemistry, Mechanistic Insights, Clinical Applications, and Safety Perspectives. | Phytother Res
+- new | 2026 | 41819044 | Comparative Study | Comparative effects of Vitex agnus-castus and estradiol on bone tissue and osteoblasts under estrogen-deficient and oxidative stress conditions. | Tissue Cell
+- new | 2026 | 40873362 | Review | Efficacy of Herbal Remedies in Menopause: Bridging Traditional Medicine and Modern Therapeutics. | Curr Drug Res Rev
+- new | 2026 | 42424191 | Case Reports | Case Series: Real-Life Experience with Vitex Agnus-Castus Extract Ze 440 Medication in Adolescents. | Complement Med Res
+- new | 2026 | 43122946 | Case Reports | Case Series: Real-Life Experience with Vitex Agnus-Castus Extract Ze 440 Medication in Adolescents. | Complement Med Res
+- new | 2026 | 42358323 |  | Clinical evaluation of the efficacy of Vitex agnus-castus compared with cabergoline for the treatment of pseudopregnancy in the bitch. | Front Vet Sci
+- new | 2025 | 40238977 |  | Premenstrual Syndrome and Premenstrual Dysphoric Disorder: Common Questions and Answers. | Am Fam Physician
+- new | 2025 | 40283899 |  | Comprehensive Phytochemical, Antioxidant, and Antibacterial Analysis of Vitex agnus-castus L. Essential Oil (VACEO): Insights from ADMET and Molecular Docking Studies. | Pharmaceuticals (Basel)
+- new | 2024 | 40156786 |  | Hematopoietic alteration in carbon tetrachloride-induced liver injury and amelioration by Vitex agnus castus extract. | Niger J Physiol Sci
+- new | 2024 | 39305394 |  | Investigation of the biological activity and toxicity of bioactive silver nanoparticles synthesized via Vitex agnus-castus seed extract on honey bees. | Vet Res Commun
+- new | 2024 | 39257772 | Preprint | CYP76BK1 orthologs catalyze furan and lactone ring formation in clerodane diterpenoids across the mint family. | bioRxiv
+- new | 2024 | 39276373 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | CYP76BK1 orthologs catalyze furan and lactone ring formation in clerodane diterpenoids across the mint family. | Plant J
+- new | 2024 | 37795557 | Review | BEVA primary care clinical guidelines: Diagnosis and management of equine pituitary pars intermedia dysfunction. | Equine Vet J
+- new | 2023 | 37446759 |  | Wild Vitex agnus-castus L.: Phytochemical Characterization, Acute Toxicity, and Bioactive Properties. | Molecules
+- new | 2023 | 37159686 | Review | A comprehensive review on clinically proven natural products in the management of nerve pain, with mechanistic insights. | Heliyon
+- new | 2023 | 38152275 |  | Evaluation of the therapeutic efficacy of Vitex agnus-castus extract on cisplatin-induced hematotoxicity in female Wistar rats. | Vet World
+- new | 2023 | 37324461 |  | Suspected cutaneous adverse drug reactions reported with traditional medicines: analysis of data for United Nations Asia region from WHO VigiBase. | Front Pharmacol
+- HELD REF-3119 | 2022 | 36342880 | Review | The mechanisms underlying the role of Vitex agnus-castus in mastalgia. | Bratisl Lek Listy
+- new | 2022 | 35837144 |  | Does Vitex Agnus-Castus L. Have Deleterious Effect on Fertility and Pregnancy Outcome? An Experimental Study on Rats for Prediction of Its Safety. | J Pharmacopuncture
+- new | 2022 | 36452468 |  | Green Synthesis of Silver Nanoparticles Using the Plant Extracts of Vitex Agnus Castus L: An Ecofriendly Approach to Overcome Antibiotic Resistance. | Int J Prev Med
+- new | 2022 | 35298643 | Research Support, Non-U.S. Gov't | Phylogeny-Aware Chemoinformatic Analysis of Chemical Diversity in Lamiaceae Enables Iridoid Pathway Assembly and Discovery of Aucubin Synthase. | Mol Biol Evol
+- new | 2022 | 36210666 | Case Reports | Colonic Obstruction Secondary to Phytobezoar Caused by Vitex Agnus-Castus Seeds: A Case Report. | J Coll Physicians Surg Pak
+- HELD REF-0840 | 2021 | 34946512 | Review | Herbal Products Used in Menopause and for Gynecological Disorders. | Molecules
+- new | 2021 | 33033927 |  | Buckwheat, rooibos, and vitex extracts can mitigate adverse effects of xylene on ovarian cells in vitro. | Environ Sci Pollut Res Int
+- new | 2019 | 31353538 | Research Support, Non-U.S. Gov't | Vitex agnus-castus safeguards the lung against lipopolysaccharide-induced toxicity in mice. | J Food Biochem
+- new | 2019 | 31673442 | Review | Effective Medicinal Plants in the Treatment of the Cyclic Mastalgia (Breast Pain): A Review. | J Pharmacopuncture
+- new | 2019 | 30136281 | Research Support, Non-U.S. Gov't | Is there a role for Western herbal medicine in treating cyclic perimenstrual pain and discomfort? | Aust N Z J Obstet Gynaecol
+- new | 2019 | 32549844 | Case Reports | Hormonal Regulation In Pcos Using Acupuncture And Herbal Supplements: A Case Report And Review Of The Literature. | Integr Med (Encinitas)
+- new | 2018 | 29315936 | Research Support, Non-U.S. Gov't | Biosynthesis of bioactive diterpenoids in the medicinal plant Vitex agnus-castus. | Plant J
+- new | 2017 | 29403626 | Review | A review of effective herbal medicines in controlling menopausal symptoms. | Electron Physician
+- new | 2017 | 29019913 |  | Toxic Elements in Different Medicinal Plants and the Impact on Human Health. | Int J Environ Res Public Health
+- new | 2016 | 27018507 | Validation Study | Plasma pharmacokinetics, bioavailability and tissue distribution of agnuside following peroral and intravenous administration in mice using liquid chromatography tandem mass spectr | J Pharm Biomed Anal
+- new | 2015 | 25878948 |  | A molecular docking study of phytochemical estrogen mimics from dietary herbal supplements. | In Silico Pharmacol
+- new | 2015 | 26904176 |  | Vitex Agnus Castus Extract Improves Learning and Memory and Increases the Transcription of Estrogen Receptor α in Hippocampus of Ovariectomized Rats. | Basic Clin Neurosci
+- new | 2015 | 25887967 | Research Support, Non-U.S. Gov't | A survey of the availability in Canadian pharmacy chains of over-the-counter natural health products for menopause symptoms. | BMC Complement Altern Med
+- new | 2015 | 26101755 |  | Antinociceptive effects, acute toxicity and chemical composition of Vitex agnus-castus essential oil. | Avicenna J Phytomed
+- new | 2015 | 26611404 |  | Study on chemical analysis, antioxidant and in vitro antifungal activities of essential oil from wild Vitex agnus-castus L. seeds growing in area of Argan Tree of Morocco against c | J Mycol Med
+- new | 2015 | 26788874 |  | [Evaluation of the efficacy of a new nutraceutical product in the treatment of postmenopausal symptoms]. | Minerva Ginecol [ita]
+- new | 2014 | 24142288 |  | Evaluation of biological and chemical insect repellents and their potential adverse effects. | Parasitol Res
+- new | 2013 | 23472485 | Research Support, Non-U.S. Gov't/Review | Adverse effects of herbal medicines: an overview of systematic reviews. | Clin Med (Lond)
+- new | 2013 | 24050585 |  | The value of complementary and alternative medicine in the treatment of climacteric symptoms: results of a survey among German gynecologists. | Complement Ther Med
+- new | 2012 | 36745730 | Review | Chaste Tree. | 
+- new | 2012 | 22771867 | Research Support, Non-U.S. Gov't | Trypanocidal and cytotoxic activities of essential oils from medicinal plants of Northeast of Brazil. | Exp Parasitol
+- new | 2011 | 22452062 |  | [Our experience with management of inherited thrombophilia during pregnancy. Preliminary report]. | Akush Ginekol (Sofiia) [bul]
+- new | 2007 | 17602822 | Case Reports/Letter | Vitex agnus castus might enrich the pharmacological armamentarium for medical treatment of prolactinoma. | Eur J Obstet Gynecol Reprod Biol
+- new | 2006 | 30000866 | Review | Chasteberry. | 
+- new | 2005 | 16156340 | Review | Chasteberry. | Am Fam Physician
+- new | 2005 | 15833280 |  | Human gastric signet ring carcinoma (KATO-III) cell apoptosis induced by Vitex agnus-castus fruit extract through intracellular oxidative stress. | Int J Biochem Cell Biol
+- new | 1994 | 7989506 | Case Reports | Multiple follicular development associated with herbal medicine. | Hum Reprod
+
+### PubMed OBS - 6 hits, 2 not already listed above, 2 new
+- new | 2026 | 41967977 | Observational Study | Social Media and Supplements for Menopausal Symptoms: A Content Analysis. | BJOG
+- new | 2025 | 40677428 |  | Effectiveness of Multisymptom Support for Better Relief and Alleviation of Common Effects in Perimenopause (EMBRACE PERIMENOPAUSE). | Cureus
+
+### PubMed REV - 54 hits, 7 not already listed above, 7 new
+- new | 2025 | 39853839 | Review | Effects, Mechanisms of Action and Application of Vitex agnus-castus for Improvement of Health and Female Reproduction. | Phytother Res
+- new | 2022 | 35584503 | Review | Narrative review of Vitex agnus-castus in symptoms in Gynecology. | Rev Assoc Med Bras (1992)
+- new | 2019 | 31078196 | Review | Premenstrual Dysphoric Disorder. | Med Clin North Am
+- new | 2017 | 28477648 | Review | Premenstrual Dysphoric Disorder. | Psychiatr Clin North Am
+- new | 2015 | 26351143 | Research Support, Non-U.S. Gov't/Review | Premenstrual syndrome: A mini review. | Maturitas
+- new | 2012 | 22611223 | Review | Psychotropic medications and other non-hormonal treatments for premenstrual disorders. | Menopause Int
+- new | 2002 | 12391713 | Review | Gynecology: select topics. | Prim Care
+
+### ClinicalTrials.gov - 8 registered studies
+- NCT04498013 | UNKNOWN | results=False | PHASE4 | Study of the Effects of Cyclodynon on Reducing the Cumulative Risk of Breast Cancer Development in a Female Aged 40-52 | conds: Mammographic Breast Density | intr: Cyclodynon, Lifestyl modification
+- NCT01870687 | TERMINATED | results=False | PHASE3 | Efficacy and Safety of 20 mg (2 Tablets of 10mg)VAC BNO 1095 FCT on Cyclic Mastodynia and PMS | conds: Premenstrual Syndrome, Mastodynia | intr: 20mg VAC BNO 1095 FCT, Placebo
+- NCT00672607 | COMPLETED | results=False | PHASE2 | a Clinical Trial to Evaluate the Efficacy and Safety of Agnucaston Tablets in the Treatment of Premenstrual Syndrome (PMS) | conds: Premenstrual Syndrome | intr: extracts of Vitex agnus castus tablets, Placebo
+- NCT05717894 | COMPLETED | results=False | PHASE4 | Possibilities of Phytomedicine in Monotherapy of Benign Breast Diseases | conds: Fibrocystic Breast Disease | intr: Vitex Agnus Castus Extract
+- NCT06211049 | COMPLETED | results=False | PHASE3 | Efficacy of Vitex Agnus-castus BNO 1095 (20 mg) in Women With Primary Dysmenorrhea | conds: Primary Dysmenorrhea | intr: Vitex agnus-castus BNO 1095 (20 mg), Placebo
+- NCT05518006 | WITHDRAWN | results=False | NA | An Investigation of Premama Balance and Its Effects on Hormonal Imbalances | conds: PMS, Menstrual Discomfort, Hormone Disturbance, Menstrual Pain | intr: PreMama Balance, Placebo Drink
+- NCT04980469 | COMPLETED | results=False | NA | A Study to Explore the Effect of Vitex Negundo and Zingiber Officinale on Non-specific Chronic Low Back Pain Due to Sedentary Lifestyle | conds: Low Back Pain | intr: Vitex negundo + Zingiber officinale, Placebo (MCC)
+- NCT07570043 | COMPLETED | results=False | NA | A Study to Evaluate the Efficacy of a Postbiotic Supplement on Menopausal Symptoms in Premenopausal Women | conds: Perimenopause, Menopausal Symptoms, Menopause-Related Quality of Life | intr: Supplement, Placebo
+
+### OpenAlex no-PMID trial-worded - 1046 hits, 48 without PMID, 43 new
+- new | 2026 | 10.1055/s-0045-1815382 | conference-paper | Pharmacokinetics of casticin 3’-glucuronide in a phase I trial in healthy volunteers after administration of different dosages of Vitex agnus-castus BNO 1095 | Planta Medica
+- new | 2026 | 10.5530/ijper.20260003 | article | Herbal Medicine in Gynecological and Obstetric Care: A Comprehensive Review of Clinical Trials | Indian Journal of Pharmaceutical Educati
+- new | 2026 | 10.5281/zenodo.24760529 | article | Chaste Tree (Vitex agnus-castus): PMS, PCOS and the Evidence | Zenodo (CERN European Organization for N
+- new | 2023 | 10.18370/2309-4117.2023.67.47-54 | article | Possibilities of multi-parameter ultrasonography in diagnostic and evaluation of Vitex agnus-castus treatment of patients with mastodynia and mastopathy | Reproductive Endocrinology
+- new | 2022 | 10.22038/ijogi.2022.21059 | article | The effect of Vitex Agnus-Castus pill on follicles number and size in infertile women with polycystic ovary syndrome: A triple-blind placebo randomized clinical trial | مجله زنان، مامایی و  نازایی ایران
+- new | 2022 | 10.15296/ijwhr.2023.26 | article | Effect of Vitex agnus-castus and Salvia officinalis Extracts on Serum Lipids in Postmenopausal Women: An Randomized Clinical Trial | International Journal of Women s Health 
+- new | 2022 | 10.21608/bfsa.2022.239367 | article | COMPARISON OF THE EFFECT OF SALVIA OFFICINALIS EXTRACT AND VITEX AGNUS-CASTUS EXTRACT ON ANXIETY IN POSTMENOPAUSAL WOMEN: A RANDOMIZED, TRIPLE-BLIND, PLACEBO-CONTROLLED TRIAL | Bulletin of Pharmaceutical Sciences Assi
+- new | 2022 | 10.22141/2224-0721.18.1.2022.1141 | article | Effectiveness of vitex agnus castus extract in the treatment of primary dysmenorrhea | INTERNATIONAL JOURNAL OF ENDOCRINOLOGY (
+- new | 2022 | 10.33235/ajhnm.34.4.148-154 | article | Effect of Vitex Agnus-Castus extract on hot flushes, night sweats, sleep disorders and some other symptoms in postmenopausal women: a clinical trial study | Australian Journal of Herbal and Naturop
+- new | 2022 | 10.7324/japs.2022.120304 | article | Vitex agnus-castus: Botanical features and area, chemical composition of fruit, pharmacological properties, and medicinal uses | Journal of Applied Pharmaceutical Scienc
+- new | 2021 | 10.5812/semj.103381 | article | Effect of Vitex agnus-castus on Depression of Postmenopausal Women: A Randomized Clinical Trial | Shiraz E-Medical Journal
+- new | 2021 | 10.21608/bfsa.2021.207155 | article | COMPARISON OF THE EFFECT OF VITEX AGNUS AND SALVIA OFFICINALIS EXTRACT AT CALCIUM, PHOSPHORUS AND VITAMIN D LEVELS IN POSTMENOPAUSAL WOMEN REFERRING TO BONE MINERAL DENSITOMETRY CE | Bulletin of Pharmaceutical Sciences Assi
+- HELD REF-1609 | 2021 | 10.30841/2708-8731.3.2021.234230 | article | Vitex Agnus-castus for the treatment of cyclic mastalgia: a systematic review and meta-analysis | Reproductive health of woman
+- new | 2021 | 10.22038/ijogi.2021.19389 | article | The Effect of Vitex and Salvia Officinalis Extract on Some Osteogenic Factors in Postmenopausal Women: A triple-blind randomized clinical trial | مجله زنان، مامایی و  نازایی ایران
+- HELD REF-3859 | 2020 | 10.34883/pi.2020.10.4.002 | article | Dose-Dependent Efficacy of the Vitex Agnus Castus Extract ZE 440 in Patients Suffering from Premenstrual Syndrome | Репродуктивное здоровье Восточная Европа
+- new | 2020 | https://openalex.org/W3048720842 | article | Biological control trials against aphid vector species using phytosyme, Pistacia lentiscus and Vitex agnus-castus oils | 
+- new | 2020 | 10.22038/ijogi.2020.16291 | article | Effect of Vitex agnus-castus plant on sexual function in women of reproductive age | DOAJ (DOAJ: Directory of Open Access Jou
+- new | 2020 | https://openalex.org/W3184163446 | article | Promising Effects of Vitex Agnus-Castus on Quality of Life and Sexual Function in Premenopausal Relapsing Remitting Multiple Sclerosis Patients | Advanced herbal medicine
+- HELD REF-1609 | 2019 | 10.18370/2309-4117.2019.50.76-88 | review | Vitex agnus-castus for the treatment of cyclic mastalgia: a systematic review and meta-analysis | Reproductive Endocrinology
+- HELD REF-1612 | 2019 | 10.18370/2309-4117.2019.49.102-110 | article | Vitex agnus-castus (Chaste tree berry) in the treatment of menopause-related complaints | Reproductive Endocrinology
+- new | 2018 | 10.1002/14651858.cd004632.pub2 | article | Vitex agnus castus for premenstrual syndrome | Cochrane Database of Systematic Reviews
+- new | 2017 | https://openalex.org/W2978380011 | article | Efficacy of Herbal Tea Containing Vitex agnus-castus (chasteberry) in Healthy Females with Premenstrual Discomfort : A randomized, placebo-controlled, double-blind study | 先端医療と健康美容
+- new | 2017 | 10.1016/j.hermed.2017.10.003 | article | Effects of Vitex agnus-castus extract on the secretory function of pituitary-gonadal axis and pregnancy rate in patients with premature ovarian aging (POA) | Journal of Herbal Medicine
+- new | 2017 | 10.1016/j.eurpsy.2017.01.1863 | conference-abstract | The treatment of premenstrual syndrome with preparations of Vitex Agnus Castus (Chaste-berry): A systematic review and meta-analysis | European Psychiatry
+- new | 2016 | 10.4328/jcam.3297 | article | Ethinyl estradiol-drospirenon versus vitex agnus-castus extract in efficacy of the treatment of premenstrual syndrome | Journal of Clinical and Analytical Medic
+- new | 2013 | 10.22100/jkh.v9i2.408 | article | THE EFFECTS OF VITEX AGNUS CASTUS AND VITAMIN E ON ANXIETY IN WOMEN WITH MASTALGIA: A RANDOMIZED CLINICAL TRIAL | 
+- new | 2013 | 10.22122/cdj.v1i2.53 | article | Comparison the efficacy of Hypericum perforatum and vitex agnus- castus in hot flushes: A double-blinded randomized controlled trial | Chronic Diseases Journal
+- new | 2013 | https://openalex.org/W159050608 | article | The comparision of Vitex Agnus Castus and Evening Primrose oil on women’s depression: a clinical trial. | یافته
+- new | 2013 | 10.18370/2309-4117.2013.12.30-34 | article | Premenstrual syndrome: clinical management of patients in the outpatient practice | Reproductive Endocrinology
+- new | 2013 | https://openalex.org/W3119474580 | article | Vitex agnus castus L. preparatı ile retrospektif bir çalışma | SDÜ Tıp Fakültesi Dergisi
+- new | 2011 | 10.9734/bjmmr/2011/163 | article | Effect of Vitex agnus-castus on Menopausal Early Symptoms in Postmenopausal Women: A Randomized, Double Blind, Placebo –Controlled Study | Journal of Advances in Medicine and Medi
+- new | 2011 | 10.1016/j.foodchem.2011.04.007 | article | Chemical composition and antimicrobial activity of Vitex agnus-castus L. fruits and leaves essential oils | Food Chemistry
+- new | 2009 | https://openalex.org/W2216334628 | article | The effect of vitex agnus-castus on mastalgia in women | Iranian South Medical Journal
+- new | 2009 | 10.1007/s10304-008-0285-2 | article | Vitex agnus castus: Klinische Anwendung | Gynäkologische Endokrinologie
+- new | 2009 | https://openalex.org/W2240882159 | article | Assessment of Vitex agnus- castus L. Extract Effect on Treatment of Premenstrual Syndrome | Journal of Medicinal Plants
+- new | 2008 | https://openalex.org/W7224719239 | article | Only specific instruments for measuring quality of life in patients with Menière's disease are suitable | VUBIR (Vrije Universiteit Brussel)
+- HELD REF-3405 | 2007 | 10.1097/01.ogx.0000259156.08271.b4 | article | Treatment of Vasomotor Symptoms of Menopause With Black Cohosh, Multibotanicals, Soy, Hormone Therapy, or Placebo: A Randomized Trial | Obstetrical & Gynecological Survey
+- new | 2006 | 10.1016/j.maturitas.2006.06.017 | article | Vitex agnus castus: Successful treatment of moderate to severe premenstrual syndrome | Maturitas
+- new | 2006 | https://openalex.org/W126381280 | article | Vitex agnus castus: chasteberry | RMIT Research Repository (RMIT Universit
+- new | 2006 | https://openalex.org/W1882803823 | article | THE STUDY OF THE EFFECT OF VITEX AGNUS-CASTUS ON THE EARLY MENOPAUSAL COMPLICATIONS IN MENOPAUSED WOMEN | DOAJ (DOAJ: Directory of Open Access Jou
+- new | 2003 | 10.1002/14651858.cd004632 | article | Vitex agnus castus for premenstrual syndrome | Cochrane Database of Systematic Reviews
+- new | 2003 | 10.1016/s0962-4562(03)00114-0 | article | Vitex agnus castus essential oil and menopausal balance: a research update | International Journal of Aromatherapy
+- new | 2002 | https://openalex.org/W2264539563 | article | A double-blind placebo-controlled evaluation of Vitex agnus castus in premenstrual syndrome | Journal of Medicinal Plants
+- new | 2001 | 10.1016/s0849-5831(16)30401-3 | article | Effects of a Herbal Formulation on Premenstrual Symptoms: A Randomized Controlled Trial | Journal SOGC
+- new | 1999 | https://openalex.org/W2299052034 | article | TREATMENT OF CYCLICAL ASTALGIA WITH A SOLUTION CONTAINING A VITEX AGNUS CASTUS EXTRACT: RESULTS OF A PLACEBO- CONTROLLED DOUBLE-BLIND STUDY | 
+- new | 1998 | 10.1021/bk-1998-0691.ch021 | conference-paper | Vitex agnus-castus (Chaste Tree): Pharmacological and Clinical Data | ACS symposium series
+- new | 1995 | 10.1007/978-3-642-85434-7_6 | book-chapter | Dopaminergic Compounds in Vitex Agnus Castus | Steinkopff eBooks
+- new | 1993 | 10.1016/0965-2299(93)90096-v | article | A double-blind clinical trial on a herbal remedy for premenstrual syndrome: a case study | Complementary Therapies in Medicine
+
+## withania-somnifera (Withania somnifera) - name clause: "Withania somnifera"[tiab] OR "ashwagandha"[tiab] OR "KSM-66"[tiab] OR "Sensoril"[tiab] OR "Shoden"[tiab]
+
+### PubMed HT - 230 hits, 200 not already listed above, 188 new
+- new | 2026 | 41725116 | Randomized Controlled Trial | Ashwagandha ( Withania somnifera ) Root Extract Improves General Health in Elderly Men and Women: A Prospective, Randomized, Double-Blind, Placebo-Controlled, Efficacy and Safety S | Phytother Res
+- new | 2026 | 41740946 | Systematic Review/Meta-Analysis | Hormonal Modulation with Withania somnifera: Systematic Review and Meta-Analysis of Randomized-controlled Trials. | Planta Med
+- new | 2026 | 42464773 |  | Withania somnifera (Ashwagandha) as an Adjunctive Treatment to Antipsychotic Medications for Patients With Schizophrenia. | J Clin Psychopharmacol
+- new | 2026 | 42253745 | Clinical Trial | Safety and tolerability of Ashwagandha (Withania somnifera) root extract in healthy adults: a prospective, non-comparative study. | Front Nutr
+- new | 2026 | 42029558 |  | Comparative Evaluation of Ashwagandha (Withania somnifera) Root Extract and Melatonin for Improving Sleep Quality in Adults: A Prospective, Randomized, Double-Blind, Placebo-Contro | Clocks Sleep
+- new | 2026 | 42641800 | Systematic Review/Meta-Analysis | The effects of Ashwagandha (Withania somnifera) supplementation on fasting blood glucose and HbA1c: a systematic review and dose-response meta-analysis of randomized controlled tri | Diabetes Res Clin Pract
+- new | 2026 | 41766918 | Clinical Trial | Efficacy and safety of ashwagandha root extract on sexual health in healthy Men: a prospective, randomized, double-blind, placebo-controlled study. | Front Reprod Health
+- new | 2026 | 42742071 |  | Effects of Withania somnifera root extract on sleep quality, body composition, and menopausal symptoms in postmenopausal women: a randomized, double-blind, placebo-controlled trial | Menopause
+- new | 2026 | 42593642 | Randomized Controlled Trial | An Examination into the Anti-stress and Anti-fatigue Effects of an Ashwagandha Extract (Ashwa.30™) in Stressed Adults: A Randomised, Double-Blind, Placebo-controlled Trial. | Adv Ther
+- new | 2026 | 41770039 | Randomized Controlled Trial | A Prospective, Randomized, Double-Blind, Placebo-Controlled Clinical Study of Efficacy and Safety of Ashwagandha Root Extract Capsule on Skin and Hair Health in Healthy Adults. | Phytother Res
+- new | 2026 | 41815853 | Randomized Controlled Trial | A proprietary herbal extract of ashwagandha root for stress and anxiety in healthy adults: a randomized, double-blind, three-arm, placebo-controlled efficacy and safety study. | J Med Life
+- new | 2026 | 41710148 |  | Effects of Shatavari (Asparagus racemosus) Root Extract on Sexual Wellness in Women: Findings from a Prospective, Randomized, Double-Blind, Three-Arm, Parallel-Group, Placebo-Contr | Int J Womens Health
+- new | 2026 | 42170977 |  | Combined effect of Withania somnifera and Syzygium cumini on hyperlipidemic patients. | Pak J Pharm Sci
+- new | 2026 | 42858054 | Systematic Review/Video-Audio Media | Efficacy and Safety of Saffron and Ashwagandha for Stress-Related Mental Health Outcomes: A Systematic Review of Randomized Controlled Trials. | J Vis Exp
+- new | 2026 | 41694897 | Review | Withania somnifera in Women's Hormonal Modulation: A Narrative Review With Implications for Polycystic Ovary Syndrome and Premenstrual Syndrome. | Cureus
+- new | 2026 | 42183570 | Review | Alternative and Complementary Therapies: A Review Exploring the Role of Yoga and Ayurveda-based Herbal Medicines in Alleviating Hypothyroidism and Its Neuropsychiatric Manifestatio | Ann Neurosci
+- new | 2026 | 42356302 | Systematic Review/Meta-Analysis | Effects of Withania somnifera (Ashwagandha) Supplementation on Exercise Performance: A Systematic Review and Three-Level Meta-Analysis. | Nutrients
+- new | 2026 | 41599843 | Randomized Controlled Trial | Ashwagandha Root Extract Stabilises Physiological Stress Responses in Male and Female Team Sports Athletes During Pre-Season Training. | Nutrients
+- new | 2026 | 41889719 | Clinical Trial | A clinical assessment of the therapeutic effects of Ashwagandha root extract on cognitive performance, sleep, and fatigue in children aged 6-12 years. | Front Nutr
+- new | 2026 | 42738987 | Systematic Review/Meta-Analysis | Adjunctive Ashwagandha (Withania somnifera) Supplementation and Resistance-Training Adaptations in Healthy Adults: A Systematic Review and Random-Effects Meta-Analysis of Muscular  | Nutrients
+- new | 2026 | 41901106 | Review | System-Level, Molecular and Cellular Mechanisms of Selected Plant Adaptogens-A Review. | Nutrients
+- new | 2026 | 41607420 |  | The effect of a multi-herbal product, C. autumnale, W. somnifera, and P. lentiscus, on knee osteoarthritis: a triple-blind randomized clinical trial. | Res Pharm Sci
+- new | 2026 | 42694770 | Clinical Trial | Safe prolonged prophylactic use and tolerability of Ashwagandha following COVISHIELD™ vaccination over 24 weeks: a multicentre randomized double-blind placebo-controlled trial. | Front Med (Lausanne)
+- new | 2026 | 42198398 | Review | Back to the Roots: Safety and Tolerability of Standardised Ashwagandha (Withania somnifera) Root Extract in Healthy Adults-A Systematic Review of Biomarkers and Adverse Events. | Pharmaceuticals (Basel)
+- new | 2026 | 41943502 | Randomized Controlled Trial/Multicenter Study | Safety of 8-Week Administration With Ashwagandha (Withania somnifera) Root Extract in Adults With Stress and Anxiety: Findings From a Prospective, Randomized, Multi-Center, Double- | Phytother Res
+- new | 2026 | 42817139 |  | Plant-derived Bioactive Compounds in Schizophrenia: Pharmacological Mechanisms and Emerging Drug Targets. | Curr Drug Targets
+- new | 2026 | 42953409 | Case Reports/Clinical Trial | Evaluation of the Efficacy and Safety of Ashwagandha Caplet in Patients Suffering from Mild to Moderate Stress and Anxiety Disorders: A Multicentric, Double-Blind, Randomized, Plac | Neuropsychiatr Dis Treat
+- new | 2026 | 43013144 | Randomized Controlled Trial | Effects on Sleep Quality and Bioelectrical Parameters of Cellular Health After Administration of a Plant Protein Supplement Combined with Ashwagandha and Rhodiola: A Randomized Con | Plant Foods Hum Nutr
+- new | 2026 | 41846233 | Randomized Controlled Trial | Efficacy and Safety of Low-Dose Ashwagandha Supplementation on Exercise Endurance: A Randomized, Placebo-Controlled, Double-Blind, Clinical Trial. | Phytother Res
+- new | 2026 | 42865185 |  | Medicinal Plants in the Management of Anxiety Disorders: Clinical Evidence, Mechanisms, and Safety Considerations. | Curr Pharm Des
+- new | 2026 | 41906501 | Systematic Review | Clinical evidence for the adaptogenic effects of Withania somnifera and Rhodiola rosea - A systematic review with molecular interpretation of psychometric outcomes. | Ann Agric Environ Med
+- new | 2026 | 43016493 | Review | Testosterone-Modulating Medicinal Plants Used in the Management of Male Infertility in Uganda: A Mechanistic and Evidence-Based Narrative Review. | J Exp Pharmacol
+- new | 2026 | 43127897 | Review | A GRADE-Assessed Dose-Response Meta-Analysis on the Effects of Ashwagandha and Withanolides on Thyroid Hormones, Morning Serum Cortisol, and Morning Salivary Cortisol Levels. | J Diet Suppl
+- new | 2026 | 43056250 | Review | Train hard, recover smart: the supplement framework to enhance exercise recovery in recreational and elite-level athletes. | J Int Soc Sports Nutr
+- new | 2026 | 42602386 | Randomized Controlled Trial | Efficacy and safety of ashwagandha root extract in children and adolescents with mild attention-deficit/hyperactivity disorder: a randomized, double-blind, placebo-controlled trial | J Med Life
+- new | 2026 | 41950501 | Clinical Trial Protocol/Research Support, Non-U.S. Gov't | Effectiveness of Ayurvedic Nutritional Supplements and Yoga Protocol in Reducing the Incidence and Severity of Acute Mountain Sickness (AYAMS Study): Study Protocol for an Open-Lab | JMIR Res Protoc
+- new | 2026 | 43047014 |  | Ashwagandha Root Extract and Its Potential Modulation of CCN1-Associated Pathways in Sensitive-Skin Aging. | J Cosmet Dermatol
+- new | 2026 | 42829807 | Randomized Controlled Trial | Modulating stress and sleep through a multi-compound dietary supplement: a randomized, double-blind, placebo-controlled trial. | J Int Soc Sports Nutr
+- new | 2026 | 42973544 | Review | Plant-derived nutrition and perimenopausal emotional health: current evidence and research priorities. | Front Nutr
+- new | 2026 | 42105298 | Randomized Controlled Trial/Clinical Trial, Phase III | Safety and efficacy of ashwagen (a standardized withania somnifera extract) in stress and anxiety with hypertension and associated cardiometabolic risk factors: a randomized, place | Stress
+- new | 2026 | 42104950 | Systematic Review/Network Meta-Analysis | Efficacy of pharmacological and nutritional interventions for glucose dysfunction in schizophrenia-A systematic review and network meta-analysis. | J Psychopharmacol
+- new | 2026 | 41656269 | Randomized Controlled Trial | Effects of multi-herb and ashwagandha root formulas on stress modulation: a randomized, double-blind, placebo-controlled clinical study. | Trials
+- new | 2026 | 39498904 | Randomized Controlled Trial | Safety and Efficacy of Ashwagandha Root Extract on Cognition, Energy and Mood Problems in Adults: Prospective, Randomized, Placebo-Controlled Study. | J Psychoactive Drugs
+- new | 2026 | 41767760 | Clinical Trial | Efficacy and safety of Ashwagandha (Withania somnifera) root extract in pregnant women: a prospective, randomized, comparative, open-label, 12-week study. | Front Glob Womens Health
+- HELD REF-3863 | 2026 | 41644067 | Systematic Review/Meta-Analysis | Effects of ashwagandha (Withania somnifera) on mental health in adults: A systematic review and dose-response meta-analysis of randomized controlled trials. | Complement Ther Med
+- new | 2025 | 41561822 | Clinical Trial | A prospective, randomized, double-blind, placebo-controlled study on efficacy and safety of Ashwagandha root extract (Withania somnifera) for managing menopausal symptoms in women. | Front Reprod Health
+- new | 2025 | 41204297 |  | Impact of ashwagandha (Withania somnifera L.) supplementation on serum lipid concentrations and anthropometric parameters in adults with overweight and obesity: a double-blind, pla | Nutr Metab (Lond)
+- new | 2025 | 39954269 | Randomized Controlled Trial | Effects of Root Extract of Ashwagandha (Withania somnifera) on Perception of Recovery and Muscle Strength in Female Athletes. | Eur J Sport Sci
+- new | 2025 | 40771449 | Review | Herbal Remedies for Hair Loss: A Review of Efficacy and Safety. | Skin Appendage Disord
+- new | 2025 | 41164621 |  | Immunity and Ayurvedic Rasayana Drugs in Children: A Comprehensive Review. | J Pharm Bioallied Sci
+- new | 2025 | 40347163 |  | Ashwagandha and Shatavari Extracts Dose-Dependently Reduce Menopause Symptoms, Vascular Dysfunction, and Bone Resorption in Postmenopausal Women: A Randomized, Double-Blind, Placeb | J Menopausal Med
+- new | 2025 | 40875185 | Randomized Controlled Trial | A New Ashwagandha Formulation (Zenroot™) Alleviates Stress and Anxiety Symptoms While Improving Mood and Sleep Quality: A Randomized, Double-Blind, Placebo-Controlled Clinical Stud | Adv Ther
+- new | 2025 | 40748423 | Randomized Controlled Trial/Comparative Study | Superior Bioavailability of a Novel 1.5% Ashwagandha Formulation (Zenroot™): A Randomized, Double-Blind, Single-Dose, Comparative, Oral Bioavailability Study in Healthy Adults. | Adv Ther
+- new | 2025 | 41156498 | Randomized Controlled Trial | Ashwagandha Does Not Enhance the Effect of High-Intensity Interval Training on Selected Energy Metabolism Parameters in Young Healthy Men. | Nutrients
+- new | 2025 | 41126953 | Systematic Review | Efficacy of botanical extracts for knee osteoarthritis: a network meta-analysis of randomized controlled trials. | Front Pharmacol
+- new | 2025 | 40845216 | Randomized Controlled Trial | Effects of Ashwagandha ( Withania somnifera ) Supplementation on Special Endurance and Response Time of Elite Wrestlers. | J Strength Cond Res
+- new | 2025 | 40099725 | Randomized Controlled Trial | Effect of ashwagandha (Withania somnifera) extract with Sominone (Somin-On™) to improve memory in adults with mild cognitive impairment: A randomized, double-blind, placebo-control | J Psychopharmacol
+- new | 2025 | 40883125 | Randomized Controlled Trial | Lowering plasma S-Adenosylhomocysteine (SAH) in healthy adults with elevated SAH and normal homocysteine using nutritional supplementation. | Nutr Metab Cardiovasc Dis
+- new | 2025 | 40482293 |  | Ashwagandha, Withania somnifera (L.) Dunal, for the prophylaxis against SARS-CoV-2 infection: A multicentric randomized hydroxychloroquine controlled clinical trial in Indian healt | J Ayurveda Integr Med
+- new | 2025 | 41140145 | Review | The effect of Withania somnifera (Ashwagandha) on mental health symptoms in individuals with mental disorders: systematic review and meta-analysis. | BJPsych Open
+- new | 2025 | 41635453 | Randomized Controlled Trial | Efficacy and safety of Ashwagandha (Withania somnifera) root extract on stress and weight management in adults: a prospective, randomized, double-blind, placebo-controlled study. | J Med Life
+- new | 2025 | 39026098 | Systematic Review/Network Meta-Analysis/Research Support, Non-U.S. Gov't | Nutraceuticals and phytoceuticals in the treatment of schizophrenia: a systematic review and network meta-analysis "Nutra NMA SCZ". | Mol Psychiatry
+- new | 2025 | 41527658 |  | Efficacy and Safety of Polyherbal Formulation in Low Sperm Count Participants: A Randomized, Multicenter, Double-Blinded, Placebo-Controlled, Interventional Study. | Cureus
+- new | 2025 | 40657001 |  | Effects of an 8-week high intensity interval training (HIIT) and ashwagandha supplementation on aerobic capacity, muscle oxygenation and haematological parameters in healthy men. | Biol Sport
+- new | 2025 | 41394012 | Clinical Trial | Efficacy and safety of Shatavari root extract (Asparagus racemosus) for menopausal symptoms: a randomized, double-blind, three-arm, placebo-controlled study. | Front Reprod Health
+- new | 2025 | 41356880 | Review | Ashwagandha as an Adaptogenic Herb: A Comprehensive Review of Immunological and Neurological Effects. | Cureus
+- new | 2025 | 41394145 | Systematic Review | Systematic review and network meta-analysis of the effects of plant active substance on quality of life in breast cancer patients. | Front Pharmacol
+- new | 2025 | 40606615 |  | Reproductive and developmental safety assessment of Ashwagandha (Withania somnifera) root extract in Wistar rats. | Front Pharmacol
+- new | 2025 | 40792075 |  | Randomized, Double-Blind, Crossover Study Comparing the Bioavailability of 4 Ashwagandha (Withania somnifera (L.) Dunal) Extracts in Healthy Adults Under Fasting Condition. | Curr Ther Res Clin Exp
+- new | 2025 | 40768551 | Review | Herbal Medicines in Autism Spectrum Disorder: Therapeutic Potential, Plant Components, and Dosage Guidelines. | Altern Ther Health Med
+- new | 2025 | 39963957 | Research Support, Non-U.S. Gov't | An open-label, single dose, safety and pharmacokinetic study of Withania somnifera root extract in healthy volunteers. | Drug Metab Pers Ther
+- HELD REF-2247 | 2024 | 39348746 | Systematic Review/Meta-Analysis | Effects of Ashwagandha (Withania Somnifera) on stress and anxiety: A systematic review and meta-analysis. | Explore (NY)
+- new | 2024 | 38863743 |  | A standardized combination of Terminalia chebula and Withania somnifera extracts enhances immune function in adults: a pilot randomized, double-blind, placebo-controlled clinical s | Food Nutr Res
+- new | 2024 | 39083548 | Systematic Review/Meta-Analysis | Safety and efficacy of Withania somnifera for anxiety and insomnia: Systematic review and meta-analysis. | Hum Psychopharmacol
+- HELD REF-2251 | 2024 | 38732539 | Randomized Controlled Trial | Effects of Withania somnifera Extract in Chronically Stressed Adults: A Randomized Controlled Trial. | Nutrients
+- new | 2024 | 39469483 |  | Short-term influence of Immufen™ on mild allergic rhinitis: a randomized, double-blind, placebo-controlled study. | Front Allergy
+- new | 2024 | 38154316 |  | Clinical safety and tolerability evaluation of Withania somnifera (L.) Dunal (Ashwagandha) root extract in healthy human volunteers. | J Ayurveda Integr Med
+- new | 2024 | 39286132 |  | Shoden promotes Relief from stress and anxiety: A randomized, double-blind, placebo-controlled study on healthy subjects with high stress levels. | Heliyon
+- new | 2024 | 39381480 |  | Evaluation of Withania somnifera (L.) Dunal (Ashwagandha) on Physical Performance, Biomarkers of Inflammation, and Muscle Status in Healthy Volunteers: A Randomized, Double-Blind,  | Cureus
+- new | 2024 | 39830533 | Review | Uncovering the Role of Indian Medicinal Botanicals in COVID-19 Prevention and Management: A Review. | Cureus
+- new | 2024 | 37878284 | Randomized Controlled Trial | A Standardized Withania somnifera (Linn.) Root Extract with Piperine Alleviates the Symptoms of Anxiety and Depression by Increasing Serotonin Levels: A Double-Blind, Randomized, P | J Integr Complement Med
+- new | 2024 | 39911483 |  | The role of Ashwagandha in modulating gut parameters in dogs-a randomized double-blind placebo-controlled trial. | Front Vet Sci
+- new | 2024 | 38887495 |  | Dietary supplementation with plant extracts for amelioration of persistent myofascial discomfort in the cervical and back regions: a randomized double-blind controlled study. | Front Nutr
+- new | 2024 | 39189195 |  | Effectiveness of Enriched Milk with Ashwagandha Extract and Tryptophan for Improving Subjective Sleep Quality in Adults with Sleep Problems: A Randomized Double-Blind Controlled Tr | Clocks Sleep
+- new | 2024 | 38316221 | Randomized Controlled Trial/Equivalence Trial | Evaluation of the efficacy and safety of a herbal formulation for rheumatoid arthritis - A non-inferiority randomized controlled trial. | J Ethnopharmacol
+- new | 2024 | 39312772 | Clinical Trial Protocol/Research Support, Non-U.S. Gov't | Ayurvedic Management of Presbycusis (Project TOPMAC): Protocol for an Exploratory Randomized Controlled Trial. | JMIR Res Protoc
+- new | 2024 | 38691810 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A Novel Herbal Composition Alleviates Functional Constipation, Reduces Gastrointestinal Transit Time, and Improves Bowel Function in Adults: A Double-Blind, Randomized Clinical Stu | J Am Nutr Assoc
+- new | 2024 | 38260297 | Preprint | Nutraceuticals and phytoceuticals in the treatment of schizophrenia: a systematic review and network meta-analysis. | Res Sq
+- new | 2024 | 40226680 | Clinical Trial/Research Support, Non-U.S. Gov't | Effectiveness of a Saffron and Withania Supplement on Mood in Women With Mild-to-Moderate Anxiety During the COVID-19 Lockdown. | Depress Anxiety
+- new | 2024 | 38931168 | Randomized Controlled Trial | Acute and Repeated Ashwagandha Supplementation Improves Markers of Cognitive Function and Mood. | Nutrients
+- new | 2024 | 37697053 | Systematic Review | Do "testosterone boosters" really increase serum total testosterone? A systematic review. | Int J Impot Res
+- new | 2024 | 38122911 | Clinical Trial | Clinical pharmacokinetic evaluation of Withania somnifera (L.) Dunal root extract in healthy human volunteers: A non-randomized, single dose study utilizing UHPLC-MS/MS analysis. | J Ethnopharmacol
+- new | 2023 | 38988644 | Randomized Controlled Trial/Multicenter Study | Effects of Ashwagandha ( Withania somnifera) standardized root extract on physical endurance and VO (2max) in healthy adults performing resistance training: An eight-week, prospect | F1000Res
+- new | 2023 | 37832082 | Randomized Controlled Trial | A standardized Ashwagandha root extract alleviates stress, anxiety, and improves quality of life in healthy adults by modulating stress hormones: Results from a randomized, double- | Medicine (Baltimore)
+- new | 2023 | 37686829 | Review | Targeting Metabolic Syndrome in Hidradenitis Suppurativa by Phytochemicals as a Potential Complementary Therapeutic Strategy. | Nutrients
+- new | 2023 | 37740662 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Exploring the efficacy and safety of a novel standardized ashwagandha (Withania somnifera) root extract (Witholytin®) in adults experiencing high stress and fatigue in a randomized | J Psychopharmacol
+- new | 2023 | 36937128 |  | A Study of Efficacy and Safety of Ashwagandha (Withania somnifera) Lotion on Facial Skin in Photoaged Healthy Adults. | Cureus
+- new | 2023 | 37482107 | Randomized Controlled Trial | Ashwagandha (Withania somnifera) and Shunthi (Zingiber officinale) in mild and moderate COVID-19: An open-label randomized controlled exploratory trial. | Complement Ther Med
+- new | 2023 | 37013429 | Systematic Review | Achievements in Hypothyroidism Treatment with Herbal Medicine: A Systematic Review of Randomized Controlled Trials. | Curr Drug Discov Technol
+- new | 2023 | 37469645 |  | Nicotine Free Herbal Composition for Smoking De-Addiction - A Placebo Controlled, Double Blind, Randomized, Multicentric Clinical Study. | J Pharm Bioallied Sci
+- new | 2023 | 38006746 |  | Effects of Withania somnifera root extract serum application on hair health in healthy adults: A prospective, double-blind, randomized, parallel, placebo-controlled study. | J Ayurveda Integr Med
+- new | 2023 | 35971456 |  | A methodological analysis of CTRI registered clinical trials on ayurveda interventions for COVID-19 management. | J Ayurveda Integr Med
+- new | 2023 | 36419388 | Randomized Controlled Trial/Clinical Trial, Phase III | Phase III randomized clinical trial of BV-4051, an Ayurvedic polyherbal formulation in moderate SARS-CoV-2 infections and its impact on inflammatory biomarkers. | Phytother Res
+- new | 2023 | 38505111 |  | Safety and efficacy of COROPROTECT kit as an add-on therapy in the management of mild-to-moderate COVID-19: A randomized, placebo-controlled trial. | Ayu
+- new | 2023 | 37361940 | Review | Efficacy and Safety of Add-On Plant-Based Drugs for COVID-19 Patients: A Review of the Randomized Control Trials. | Infect Drug Resist
+- new | 2023 | 37359123 |  | Evaluation of Indian ginseng [Withania somnifera (L.) Dunal] breeding lines and genotype-by-environment interaction across production environments in western India. | Vegetos
+- HELD REF-3861 | 2022 | 36017529 | Meta-Analysis/Systematic Review | Does Ashwagandha supplementation have a beneficial effect on the management of anxiety and stress? A systematic review and meta-analysis of randomized controlled trials. | Phytother Res
+- new | 2022 | 36062480 | Review | Potential clinical applications of Ashwagandha (Withania somnifera) in medicine and neuropsychiatry. | Expert Rev Clin Pharmacol
+- HELD REF-2546 | 2022 | 35378276 | Systematic Review/Research Support, Non-U.S. Gov't/Network Meta-Analysis | Medicinal herbs for the treatment of anxiety: A systematic review and network meta-analysis. | Pharmacol Res
+- new | 2022 | 35433723 | Published Erratum | Corrigendum: Randomized, Double Blind, Placebo Controlled, Clinical Trial to Study Ashwagandha Administration in Participants Vaccinated Against COVID-19 on Safety, Immunogenicity, | Front Med (Lausanne)
+- new | 2022 | 35319399 |  | An Insight of Clinical Evidence of Ayurveda Interventions in the Management of COVID-19 Patients. | Infect Disord Drug Targets
+- new | 2022 | 35784687 |  | Withania somnifera (L.) Dunal as Add-On Therapy for COPD Patients: A Randomized, Placebo-Controlled, Double-Blind Study. | Front Pharmacol
+- new | 2022 | 35873404 |  | Effect of standardized root extract of ashwagandha (Withania somnifera) on well-being and sexual performance in adult males: A randomized controlled trial. | Health Sci Rep
+- new | 2022 | 36049429 | Scoping Review | Botanicals in health and disease of the testis and male fertility: A scoping review. | Phytomedicine
+- new | 2022 | 35810031 | Research Support, Non-U.S. Gov't/Scoping Review | Nonpharmacological Interventions for the Management of Testosterone and Sperm Parameters: A Scoping Review. | Clin Ther
+- new | 2022 | 35402495 | Review | Phytotherapy for the Treatment of Glioblastoma: A Review. | Front Surg
+- new | 2022 | 36231152 | Research Support, Non-U.S. Gov't | Effects of Acute Ashwagandha Ingestion on Cognitive Function. | Int J Environ Res Public Health
+- new | 2022 | 36431167 |  | Combining Topical and Oral Botanicals for Skin Redness, Pigmentation, Sleep, and Mood: A Randomized Controlled Study. | J Clin Med
+- new | 2022 | 35713134 | Review/Research Support, Non-U.S. Gov't | Clinical Evidence for the Effectiveness of Herbal Medicines in the Treatment of an Obsessive- Compulsive Disorder: A Review Study. | Curr Drug Discov Technol
+- new | 2022 | 33650944 | Systematic Review | Modulation of the hypothalamic-pituitary-adrenal (HPA) axis by plants and phytonutrients: a systematic review of human trials. | Nutr Neurosci
+- new | 2022 | 35311615 | Meta-Analysis/Research Support, Non-U.S. Gov't | Clinician guidelines for the treatment of psychiatric disorders with nutraceuticals and phytoceuticals: The World Federation of Societies of Biological Psychiatry (WFSBP) and Canad | World J Biol Psychiatry
+- new | 2022 | 35984870 | Randomized Controlled Trial | The Perceived Impact of Ashwagandha on Stress, Sleep Quality, Energy, and Mental Clarity for College Students: Qualitative Analysis of a Double-Blind Randomized Control Trial. | J Med Food
+- new | 2022 | 35984871 | Randomized Controlled Trial | The Impact of Ashwagandha on Stress, Sleep Quality, and Food Cravings in College Students: Quantitative Analysis of a Double-Blind Randomized Control Trial. | J Med Food
+- new | 2022 | 34838432 |  | Efficacy of Withania somnifera supplementation on adult's cognition and mood. | J Ayurveda Integr Med
+- new | 2022 | 35692129 | Review | Ameliorative Effects of Phytomedicines on Alzheimer's Patients. | Curr Alzheimer Res
+- HELD REF-2254 | 2021 | 33600918 | Randomized Controlled Trial | A double-blind, randomized, placebo-controlled trial on the effect of Ashwagandha (Withania somnifera dunal.) root extract in improving cardiorespiratory endurance and recovery in  | J Ethnopharmacol
+- HELD REF-2245 | 2021 | 34559859 | Meta-Analysis/Systematic Review | Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis. | PLoS One
+- new | 2021 | 33338583 | Randomized Controlled Trial | Safety of Ashwagandha Root Extract: A Randomized, Placebo-Controlled, study in Healthy Volunteers. | Complement Ther Med
+- new | 2021 | 33670194 | Review | Effects of Ashwagandha (Withania somnifera) on Physical Performance: Systematic Review and Bayesian Meta-Analysis. | J Funct Morphol Kinesiol
+- new | 2021 | 34553463 | Randomized Controlled Trial | Effect of an ashwagandha (Withania Somnifera) root extract on climacteric symptoms in women during perimenopause: A randomized, double-blind, placebo-controlled study. | J Obstet Gynaecol Res
+- new | 2021 | 34858513 |  | Efficacy and Safety of Ashwagandha Root Extract on Cognitive Functions in Healthy, Stressed Adults: A Randomized, Double-Blind, Placebo-Controlled Study. | Evid Based Complement Alternat Med
+- new | 2021 | 34132429 | Systematic Review | Promising traditional Indian medicinal plants for the management of novel Coronavirus disease: A systematic review. | Phytother Res
+- new | 2021 | 32818573 | Multicenter Study/Randomized Controlled Trial | Clinical evaluation of the pharmacological impact of ashwagandha root extract on sleep in healthy volunteers and insomnia patients: A double-blind, randomized, parallel-group, plac | J Ethnopharmacol
+- new | 2021 | 33596494 | Randomized Controlled Trial | Randomized placebo-controlled pilot clinical trial on the efficacy of ayurvedic treatment regime on COVID-19 positive patients. | Phytomedicine
+- new | 2021 | 34441940 |  | Immunomodulatory Effect of Withania somnifera (Ashwagandha) Extract-A Randomized, Double-Blind, Placebo Controlled Trial with an Open Label Extension on Healthy Participants. | J Clin Med
+- new | 2021 | 34055580 |  | Comparative retrospective open-label study of ayurvedic medicines and their combination with allopathic drugs on asymptomatic and mildly-symptomatic COVID-19 patients. | J Herb Med
+- new | 2021 | 34082792 | Clinical Trial Protocol/Letter | Safety and efficacy of Ayurvedic interventions and Yoga on long term effects of COVID-19: A structured summary of a study protocol for a randomized controlled trial. | Trials
+- new | 2021 | 34418550 | Multicenter Study/Randomized Controlled Trial | Withania somnifera as a safer option to hydroxychloroquine in the chemoprophylaxis of COVID-19: Results of interim analysis. | Complement Ther Med
+- new | 2021 | 33150931 | Systematic Review | Examining the Effects of Herbs on Testosterone Concentrations in Men: A Systematic Review. | Adv Nutr
+- new | 2021 | 34744458 |  | Effect of Pharmacological and Neurostimulation Interventions for Cognitive Domains in Patients with Bipolar Disorder: A Systematic Review and Network Meta-Analysis of Randomized Co | Clin Epidemiol
+- new | 2021 | 34144529 | Randomized Controlled Trial | Analysis of Clinical Trial Registry of India for Evidence of Anti-Arthritic Properties of Withania somnifera (Ashwagandha). | Altern Ther Health Med
+- new | 2020 | 32540634 | Randomized Controlled Trial | A randomized, double blind, placebo controlled study to evaluate the effects of ashwagandha (Withania somnifera) extract on sleep quality in healthy adults. | Sleep Med
+- new | 2020 | 32316411 | Meta-Analysis/Systematic Review | Effects of Ashwagandha (Withania somnifera) on VO(2max): A Systematic Review and Meta-Analysis. | Nutrients
+- new | 2020 | 31742775 | Systematic Review | A systematic review of the clinical use of Withania somnifera (Ashwagandha) to ameliorate cognitive dysfunction. | Phytother Res
+- new | 2020 | 32201301 | Systematic Review | Safety and clinical effectiveness of Withania Somnifera (Linn.) Dunal root in human ailments. | J Ethnopharmacol
+- new | 2020 | 32183355 |  | Effects of an Adaptogenic Extract on Electrical Activity of the Brain in Elderly Subjects with Mild Cognitive Impairment: A Randomized, Double-Blind, Placebo-Controlled, Two-Armed  | Pharmaceuticals (Basel)
+- new | 2020 | 32226684 |  | Efficacy and Tolerability of Ashwagandha Root Extract in the Elderly for Improvement of General Well-being and Sleep: A Prospective, Randomized, Double-blind, Placebo-controlled St | Cureus
+- new | 2020 | 33622986 |  | Elucidation of genotype-environment interactions and genetic stability parameters for yield, quality and agromorphological traits in ashwagandha (Withania somnifera (L.) Dunal). | J Genet
+- new | 2020 | 35370376 |  | Efficacy of Brimhana Nasya and Ashwagandha (Withania somnifera (L.) Dunal) root powder in primary insomnia in elderly male: A randomized open-label clinical study. | Ayu
+- new | 2019 | 30854916 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A Randomized, Double-Blind, Placebo-Controlled, Crossover Study Examining the Hormonal and Vitality Effects of Ashwagandha ( Withania somnifera) in Aging, Overweight Males. | Am J Mens Health
+- HELD REF-2248 | 2019 | 31517876 | Randomized Controlled Trial | An investigation into the stress-relieving and pharmacological actions of an ashwagandha (Withania somnifera) extract: A randomized, double-blind, placebo-controlled study. | Medicine (Baltimore)
+- new | 2019 | 31728244 |  | Efficacy and Safety of Ashwagandha (Withania somnifera) Root Extract in Insomnia and Anxiety: A Double-blind, Randomized, Placebo-controlled Study. | Cureus
+- new | 2019 | 32021735 |  | Adaptogenic and Anxiolytic Effects of Ashwagandha Root Extract in Healthy Adults: A Double-blind, Randomized, Placebo-controlled Clinical Study. | Cureus
+- new | 2019 | 31439071 | Meta-Analysis/Research Support, Non-U.S. Gov't/Review | An update on the efficacy of anti-inflammatory agents for patients with schizophrenia: a meta-analysis. | Psychol Med
+- new | 2019 | 31046033 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effects of a standardized extract of Withania somnifera (Ashwagandha) on depression and anxiety symptoms in persons with schizophrenia participating in a randomized, placebo-contro | Ann Clin Psychiatry
+- HELD REF-2472 | 2018 | 28829155 | Randomized Controlled Trial | Efficacy and Safety of Ashwagandha Root Extract in Subclinical Hypothyroid Patients: A Double-Blind, Randomized Placebo-Controlled Trial. | J Altern Complement Med
+- new | 2018 | 30466985 | Meta-Analysis/Systematic Review | Withania somnifera (Indian ginseng) in male infertility: An evidence-based systematic review and meta-analysis. | Phytomedicine
+- new | 2018 | 29706766 |  | Test for Non-Synergistic Interactions in Phytomedicine, Just as You Do for Isolated Compounds. | J Exp Neurosci
+- new | 2018 | 29953014 | Clinical Trial Protocol | Study protocol and rationale for a prospective, randomized, double-blind, placebo-controlled study to evaluate the effects of Ashwagandha (Withania somnifera) extract on nonrestora | Medicine (Baltimore)
+- new | 2018 | 29933868 | Randomized Controlled Trial | Comparative study of effect of Withania somnifera as an adjuvant to DOTS in patients of newly diagnosed sputum smear positive pulmonary tuberculosis. | Indian J Tuberc
+- new | 2018 | 29770466 | Comparative Study/Randomized Controlled Trial | Comparative evaluation of the effects of Withania somnifera with pentoxifylline on the sperm parameters in idiopathic male infertility: A triple-blind randomised clinical trial. | Andrologia
+- new | 2018 | 29995356 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Adjunctive Use of a Standardized Extract of Withania somnifera (Ashwagandha) to Treat Symptom Exacerbation in Schizophrenia: A Randomized, Double-Blind, Placebo-Controlled Study. | J Clin Psychiatry
+- new | 2018 | 30463324 | Randomized Controlled Trial | Effects of an Aqueous Extract of Withania somnifera on Strength Training Adaptations and Recovery: The STAR Trial. | Nutrients
+- HELD REF-2253 | 2017 | 28471731 | Randomized Controlled Trial | Efficacy and Safety of Ashwagandha (Withania somnifera (L.) Dunal) Root Extract in Improving Memory and Cognitive Functions. | J Diet Suppl
+- new | 2017 | 27055824 | Randomized Controlled Trial | Body Weight Management in Adults Under Chronic Stress Through Treatment With Ashwagandha Root Extract: A Double-Blind, Randomized, Placebo-Controlled Trial. | J Evid Based Complementary Altern Med
+- new | 2017 | 29263589 |  | Nutritional enrichment of broiler breast meat through dietary supplementation of Indian ginseng Withania somnifera and synbiotic substances under semi-arid climatic conditions. | Vet World
+- new | 2017 | 28865750 |  | Evaluation of Kunapa jala and Pancha gavya on plant quality, physiology, biochemistry, yield and growth attributes - A case study of Withania somnifera Dun. | J Ayurveda Integr Med
+- new | 2016 | 27647541 |  | A randomized, double blind placebo controlled study of efficacy and tolerability of Withaina somnifera extracts in knee joint pain. | J Ayurveda Integr Med
+- new | 2016 | 27515872 | Randomized Controlled Trial | Evaluation of the efficacy of Withania somnifera (Ashwagandha) root extract in patients with obsessive-compulsive disorder: A randomized double-blind placebo-controlled trial. | Complement Ther Med
+- new | 2015 | 26730141 |  | Efficacy of Ashwagandha (Withania somnifera [L.] Dunal) in improving cardiorespiratory endurance in healthy athletic adults. | Ayu
+- new | 2015 | 26504795 | Randomized Controlled Trial | Efficacy and Safety of Ashwagandha (Withania somnifera) Root Extract in Improving Sexual Function in Women: A Pilot Study. | Biomed Res Int
+- new | 2015 | 25857501 | Clinical Trial/Research Support, Non-U.S. Gov't | Efficacy & safety evaluation of Ayurvedic treatment (Ashwagandha powder & Sidh Makardhwaj) in rheumatoid arthritis patients: a pilot prospective study. | Indian J Med Res
+- HELD REF-2252 | 2015 | 26609282 | Randomized Controlled Trial | Examining the effect of Withania somnifera supplementation on muscle strength and recovery: a randomized controlled trial. | J Int Soc Sports Nutr
+- new | 2014 | 25405876 | Research Support, U.S. Gov't, P.H.S./Systematic Review | An alternative treatment for anxiety: a systematic review of human trial results reported for the Ayurvedic herb ashwagandha (Withania somnifera). | J Altern Complement Med
+- new | 2014 | 24497737 |  | Effect of standardized aqueous extract of Withania somnifera on tests of cognitive and psychomotor performance in healthy human participants. | Pharmacognosy Res
+- HELD REF-2473 | 2014 | 25624699 |  | Subtle changes in thyroid indices during a placebo-controlled study of an extract of Withania somnifera in persons with bipolar disorder. | J Ayurveda Integr Med
+- new | 2014 | 25364199 |  | Evaluation of antioxidant potential of Rasayana drugs in healthy human volunteers. | Ayu
+- new | 2013 | 23142798 | Controlled Clinical Trial/Research Support, Non-U.S. Gov't | Effect of Withania somnifera (Ashwagandha) on the development of chemotherapy-induced fatigue and quality of life in breast cancer patients. | Integr Cancer Ther
+- new | 2013 | 23796876 | Clinical Trial/Research Support, Non-U.S. Gov't | Efficacy of Withania somnifera on seminal plasma metabolites of infertile males: a proton NMR study at 800 MHz. | J Ethnopharmacol
+- new | 2013 | 24330893 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Randomized placebo-controlled adjunctive study of an extract of withania somnifera for cognitive dysfunction in bipolar disorder. | J Clin Psychiatry
+- new | 2013 | 24371462 |  | Clinical Evaluation of the Spermatogenic Activity of the Root Extract of Ashwagandha (Withania somnifera) in Oligospermic Males: A Pilot Study. | Evid Based Complement Alternat Med
+- new | 2012 | 23125505 |  | Exploratory study to evaluate tolerability, safety, and activity of Ashwagandha (Withania somnifera) in healthy volunteers. | J Ayurveda Integr Med
+- new | 2012 | 23723668 |  | Clinical evaluation of Ashokarishta, Ashwagandha Churna and Praval Pishti in the management of menopausal syndrome. | Ayu
+- new | 2012 | 22529679 |  | Evaluating higher doses of Shunthi - Guduchi formulations for safety in treatment of osteoarthritis knees: A Government of India NMITLI arthritis project. | J Ayurveda Integr Med
+- new | 2012 | 23326093 |  | Effects of eight-week supplementation of Ashwagandha on cardiorespiratory endurance in elite Indian cyclists. | J Ayurveda Integr Med
+- new | 2012 | 22973447 | Comparative Study/Research Support, Non-U.S. Gov't | Differential activities of the two closely related withanolides, Withaferin A and Withanone: bioinformatics and experimental evidences. | PLoS One
+- new | 2012 | 23439798 |  | A prospective, randomized double-blind, placebo-controlled study of safety and efficacy of a high-concentration full-spectrum extract of ashwagandha root in reducing stress and anx | Indian J Psychol Med
+- new | 2011 | 22529644 |  | Efficacy of Ashwagandha (Withania somnifera Dunal. Linn.) in the management of psychogenic erectile dysfunction. | Ayu
+- new | 2010 | 22131739 |  | A clinical study of Ashwagandha ghrita and Ashwagandha granules for its Brumhana and Balya effect. | Ayu
+- new | 2010 | 19504465 | Randomized Controlled Trial | In vivo enhancement of natural killer cell activity through tea fortified with Ayurvedic herbs. | Phytother Res
+- new | 2010 | 19501822 | Controlled Clinical Trial/Research Support, Non-U.S. Gov't | Withania somnifera improves semen quality by regulating reproductive hormone levels and oxidative stress in seminal plasma of infertile males. | Fertil Steril
+- new | 2010 | 20975835 | Research Support, Non-U.S. Gov't | Selective killing of cancer cells by Ashwagandha leaf extract and its component Withanone involves ROS signaling. | PLoS One
+- new | 2010 | 21170205 |  | Effects of Withania somnifera (Ashwagandha) and Terminalia arjuna (Arjuna) on physical performance and cardiorespiratory endurance in healthy young adults. | Int J Ayurveda Res
+- new | 2010 | 21455448 |  | Efficacy and safety of livwin (polyherbal formulation) in patients with acute viral hepatitis: A randomized double-blind placebo-controlled clinical trial. | Int J Ayurveda Res
+- new | 2009 | 19439847 | Clinical Trial/Research Support, Non-U.S. Gov't | Improvement of balance in progressive degenerative cerebellar ataxias after Ayurvedic therapy: a preliminary report. | Neurol India
+- new | 2009 | 19388865 | Clinical Trial/Research Support, Non-U.S. Gov't | In vivo effects of Ashwagandha (Withania somnifera) extract on the activation of lymphocytes. | J Altern Complement Med
+- new | 2004 | 17043520 |  | A 32-week randomized, placebo-controlled clinical evaluation of RA-11, an Ayurvedic drug, on osteoarthritis of the knees. | J Clin Rheumatol
+- new | 2000 | 11116534 | Clinical Trial/Controlled Clinical Trial | Hypoglycemic, diuretic and hypocholesterolemic effect of winter cherry (Withania somnifera, Dunal) root. | Indian J Exp Biol
+- new | 2000 | 21407960 |  | A double-blind, placebo-controlled evaluation of the anxiolytic efficacy ff an ethanolic extract of withania somnifera. | Indian J Psychiatry
+- new | 1991 | 1943180 | Clinical Trial/Randomized Controlled Trial | Treatment of osteoarthritis with a herbomineral formulation: a double-blind, placebo-controlled, cross-over study. | J Ethnopharmacol
+
+### PubMed SR - 80 hits, 41 not already listed above, 35 new
+- HELD REF-3864 | 2026 | 42367407 | Review | Ashwagandha (Withania somnifera)-Associated Liver Injury: A Scoping Review of Clinical Characteristics and Safety Considerations. | Cureus
+- HELD REF-3880 | 2026 | 40887707 | Systematic Review | A Systematic and Ethnobotanical Review of Ashwagandha's ( Withania Somnifera ) Teratogenic and Abortifacient Potentials. | Phytother Res
+- new | 2026 | 42068281 | Review | Effects of ashwagandha supplementation on athletic performance and recovery: A narrative review. | Nutr Health
+- HELD REF-3860 | 2026 | 42199854 | Systematic Review | Effects of Withania somnifera (L.) Dunal (Ashwagandha) on cognitive and physical function in adults: a systematic review and meta-analysis. | Front Pharmacol
+- new | 2026 | 42154395 | Review | Plant-derived neuroprotective compounds and nanoformulations targeting Parkinson's disease: a semi-systematic review of mechanisms and therapeutic potential. | Metab Brain Dis
+- new | 2026 | 43044392 | Review | Exploring the integration of Ayurveda in aquaculture: A scoping review. | J Ayurveda Integr Med
+- new | 2026 | 41843701 | Systematic Review | Improving Cognition in Bipolar Disorder: A Systematic Review of Current Pharmacological and Nutraceutical Approaches. | Neuropsychobiology
+- new | 2026 | 41176190 | Systematic Review | Hairy roots as a biotechnological tool for medicinal plant secondary metabolites: A systematic review. | J Biotechnol
+- new | 2026 | 41249015 | Systematic Review | Effects of Ashwagandha on Reproductive Health: A Systematic Review of Sex-Specific Hormonal and Fertility Outcomes. | Phytother Res
+- new | 2026 | 42220661 | Review | A to Z of Health: An Evidence-Based Narrative Review of Multivitamin-Multimineral and Nutraceutical Supplementation. | Cureus
+- new | 2026 | 42359794 | Review | Ayurvedic Dravya-Based Herbal Products for Cognition, Stress, Sleep, and Psychiatric Symptoms: A Node-Resolved Systematic Review and Meta-Analysis. | J Integr Complement Med
+- new | 2026 | 42694495 | Review | Ayurvedic Interventions for Primary Insomnia in the Elderly: A Systematic Review of Clinical Evidence and Research Gaps. | Glob Adv Integr Med Health
+- new | 2025 | 41368179 |  | Comprehensive safety evaluation of Withania somnifera (Ashwagandha): an AI-driven meta-analysis and quantitative structure-activity relationship based toxicity assessment. | Front Nutr
+- new | 2025 | 40421322 | Systematic Review | Medicinal Plants Used to Treat Evil Eye Illness in Ethiopia: A Systematic Review. | ScientificWorldJournal
+- new | 2025 | 40868260 | Review | An Overview of the Role of Medicinal Plants in Parkinson's Disease: A Semi-Systematic Review. | Biomedicines
+- new | 2025 | 40843911 | Review | Biopsychological Effects of Ashwagandha (Withania somnifera) in Athletes and Healthy Individuals: A Systematic Review. | Muscles
+- new | 2025 | 41475897 | Scoping Review/Research Support, N.I.H., Extramural | Identifying immunostimulatory herbal supplements that may flare autoimmune skin diseases: a systematic scoping review. | Lupus Sci Med
+- HELD REF-3862 | 2025 | 40746175 | Systematic Review/Meta-Analysis | Dual impact of Ashwagandha: Significant cortisol reduction but no effects on perceived stress - A systematic review and meta-analysis. | Nutr Health
+- new | 2024 | 38301299 | Scoping Review | A scoping review of Ayurvedic rasayana adaptogens in oncology. | J Ayurveda Integr Med
+- new | 2024 | 39171682 | Systematic Review | A systematic literature review of natural products for male sexual dysfunction. | Urologia
+- new | 2024 | 37561965 | Research Support, Non-U.S. Gov't/Scoping Review | The Role of Dietary Ingredients in Mental Energy - A Scoping Review of Randomized Controlled Trials. | J Am Nutr Assoc
+- new | 2024 | 39212516 | Systematic Review | Therapeutic Evaluation of Unani Medicine, Including Single Drugs and Polyherbal Formulations with Special Reference to Neurodegenerative Disorders. | Altern Ther Health Med
+- new | 2024 | 39155932 | Review | The benefits of ashwagandha (Withania somnifera) supplements on brain function and sports performance. | Front Nutr
+- new | 2024 | 38592845 | Review | Withania somnifera (L.) Dunal, a Potential Source of Phytochemicals for Treating Neurodegenerative Diseases: A Systematic Review. | Plants (Basel)
+- new | 2023 | 36705012 | Systematic Review | Interventions for generalized anxiety disorder. | Curr Opin Psychiatry
+- HELD REF-0741 | 2023 | 34978226 | Systematic Review | Plant-derived nootropics and human cognition: A systematic review. | Crit Rev Food Sci Nutr
+- new | 2023 | 38140274 | Systematic Review | Effects of Withania somnifera on Cortisol Levels in Stressed Human Subjects: A Systematic Review. | Nutrients
+- new | 2023 | 36797613 | Systematic Review | Herbal Therapeutics for Alzheimer's Disease: Ancient Indian Medicine System from the Modern Viewpoint. | Curr Neuropharmacol
+- new | 2023 | 36987052 | Review | Nootropic Herbs, Shrubs, and Trees as Potential Cognitive Enhancers. | Plants (Basel)
+- new | 2023 | 37428341 | Systematic Review/Research Support, Non-U.S. Gov't | Effects of Withania somnifera (Ashwagandha) on Hematological and Biochemical Markers, Hormonal Behavior, and Oxidant Response in Healthy Adults: A Systematic Review. | Curr Nutr Rep
+- new | 2022 | 35151215 | Review | Withania somnifera (L.) Dunal: Phytochemistry, structure-activity relationship, and anticancer potential. | Phytomedicine
+- new | 2022 | 35993457 | Systematic Review/Research Support, Non-U.S. Gov't | Herbal Medicines for Idiopathic Male Infertility: A Systematic Review. | Curr Drug Discov Technol
+- new | 2022 | 35234023 | Systematic Review/Research Support, Non-U.S. Gov't | The most important medicinal plants affecting sperm and testosterone production: a systematic review. | JBRA Assist Reprod
+- new | 2020 | 33099465 | Systematic Review | Dietary interventions and cognition: A systematic review of clinical trials. | Psychiatriki
+- new | 2020 | 32124509 | Systematic Review | Herbal medicines and phytochemicals for obsessive-compulsive disorder. | Phytother Res
+- new | 2020 | 31975514 | Meta-Analysis/Systematic Review | Withania somnifera (Indian ginseng) in diabetes mellitus: A systematic review and meta-analysis of scientific evidence from experimental research to clinical application. | Phytother Res
+- new | 2019 | 31871942 | Published Erratum | Corrigendum to "Effects of Withania somnifera on Reproductive System: A Systematic Review of the Available Evidence". | Biomed Res Int
+- HELD REF-2547 | 2018 | 29575228 | Systematic Review | Herbal medicines in the treatment of psychiatric disorders: 10-year updated review. | Phytother Res
+- new | 2018 | 29670898 | Systematic Review | Effects of Withania somnifera on Reproductive System: A Systematic Review of the Available Evidence. | Biomed Res Int
+- new | 2018 | 29168225 | Systematic Review | GABA-modulating phytomedicines for anxiety: A systematic review of preclinical and clinical evidence. | Phytother Res
+- new | 2015 | 25828061 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Withania somnifera (Ashwagandha) in neurobehavioural disorders induced by brain oxidative stress in rodents: a systematic review and meta-analysis. | J Pharm Pharmacol
+
+### PubMed SAFE - 561 hits, 143 not already listed above, 139 new
+- HELD REF-3879 | 2026 | 41502355 | Review | Potential Adverse Effects of Ashwagandha: A Critical Review of Preclinical and Clinical Evidence. | Phytother Res
+- new | 2026 | 41830041 | Review | The Clinical Implications of Ashwagandha (Withania somnifera L.) with a Special Reference to Side Effects-A Review. | Nutrients
+- new | 2026 | 42236145 | Letter | Modulation of cytochrome P450 and P-glycoprotein by Ashwagandha (Withania somnifera): implications for CDK4/6 inhibitor therapy. | Eur J Hosp Pharm
+- new | 2026 | 42311410 | Review | Modulation of monoaminergic neurotransmission in substance use disorders: a neuropharmacological perspective focusing on plant-derived metabolites. | Front Pharmacol
+- new | 2026 | 42056745 | Review | Exploring phytomedicine in space medicine: Addressing health challenges in microgravity. | Life Sci Space Res (Amst)
+- new | 2026 | 42529606 |  | Ashwagandha-Induced Herb-Induced Liver Injury Assessed With the Updated 2016 RUCAM. | Case Reports Hepatol
+- new | 2026 | 42288367 | Review | Herbal Products and Dietary Supplements in Radiation Oncology: Evidence, Safety, and Practical Patient Counseling. | Semin Radiat Oncol
+- new | 2026 | 41458530 |  | Safety and Tolerability of Withania somnifera Root Extract in Healthy Male Participants: A Pilot Randomized, Double-Blind, Placebo-Controlled Clinical Trial. | Food Sci Nutr
+- new | 2026 | 42835472 | Review | Plant Part-Specific Differences in Ashwagandha (Withania somnifera): A Comparative Evaluation of Root and Leaf Evidence for Safety and Regulation. | Food Sci Nutr
+- new | 2026 | 42780946 | Clinical Trial | Efficacy and safety of a sustained release ashwagandha root extract capsules on muscle strength and cardiorespiratory endurance in recreationally active individuals: a randomized,  | Front Nutr
+- new | 2025 | 39136211 | Review | Challenges in herbal-induced liver injury identification and prevention. | Liver Int
+- new | 2025 | 40951251 | Review | Pharmacological Insights Into Ashwagandha (Withania somnifera): A Review of Its Immunomodulatory and Neuroprotective Properties. | Cureus
+- new | 2025 | 41287814 | Review | Harnessing microbial factories for withaferin-a: the future of plant-based oncotherapeutics. | 3 Biotech
+- new | 2025 | 40154100 | Review | Molecular insights into anti-inflammatory activities of selected Indian herbs. | J Ayurveda Integr Med
+- new | 2025 | 38716550 | Review | Emerging Natural Therapies for the Treatment of Inflammatory Bowel Disease. | Curr Pharm Biotechnol
+- new | 2025 | 40122993 | Review | Innovative nanocarriers in arthritis therapy: the role of herbal cubosomes. | Inflammopharmacology
+- new | 2025 | 41202345 | Review | Potential therapeutic use of Indian medicinal plants for preeclampsia management. | J Ayurveda Integr Med
+- new | 2025 | 41008984 | Review | Management and Prevention of Neurodegenerative Disorders: Can Antioxidant-Rich Dietary Interventions Help? | Antioxidants (Basel)
+- new | 2025 | 38676473 | Review | Nature's Pharmacy: Herbal Interventions in Rheumatoid Arthritis Treatment: A Comprehensive Review. | Curr Rheumatol Rev
+- new | 2025 | 40896056 | Case Reports | Acute-Onset Dystonia Following Ashwagandha Supplementation (Withania somnifera): A Case Report. | Cureus
+- new | 2025 | 40640164 |  | Phylogenomics and metabolic engineering reveal a conserved gene cluster in Solanaceae plants for withanolide biosynthesis. | Nat Commun
+- new | 2025 | 40322495 | Review | Traditional Herbal Plants and their Phytoconstituents Based Remedies for Respiratory Diseases: A Review. | Open Respir Med J
+- new | 2025 | 39297456 | Review | Utilizing Indigenous Flora in East Africa for Breast Cancer Treatment: An Overview. | Anticancer Agents Med Chem
+- new | 2025 | 40261648 | Published Erratum | Acute and sub-chronic oral GLP toxicity of Withania somnifera root extract in Sprague Dawley rats. | Drug Metab Pers Ther
+- new | 2025 | 41404493 |  | Formulation and In Vitro Characterisation of Withaferin A-Loaded Liposomal Gels for the Topical Management of Chronic Inflammatory Skin Conditions. | Br J Biomed Sci
+- new | 2025 | 41220389 |  | Phytochemical Strategies for Schizophrenia Management: Bridging Traditional Remedies with Modern Psychiatry. | Cent Nerv Syst Agents Med Chem
+- new | 2025 | 40834765 |  | An in vitro evaluation of common botanical extracts on carboxylesterase 1 catalytic activity. | Drug Metab Dispos
+- new | 2025 | 40551718 |  | Ashwagandha (Withania somnifera) Plant Extracts Affect the Cytochrome P450 System and Cytotoxicity of Primary Human Hepatocytes. | J Diet Suppl
+- new | 2025 | 40476122 | Case Reports | Unmasking Potential Withdrawal Effects of Ashwagandha: A Case Report and Review. | Cureus
+- new | 2025 | 41584153 |  | Self-administered complementary and alternative methods of treating mental disorders among students in Wrocław: a cross-sectional study. | Front Public Health
+- new | 2025 | 40023576 |  | Evaluation of reversible cytochrome P450 inhibition by Withania somnifera leaf and root extracts. | Drug Metab Dispos
+- new | 2025 | 41324719 |  | Osmotic stress triggers calcium-mediated expression of the aquaporin (TIP2;1) gene in ashwagandha (Withania somnifera L. Dunal). | Mol Biol Rep
+- new | 2025 | 40508211 | Review | Preclinical Evidence of Withania somnifera and Cordyceps spp.: Neuroprotective Properties for the Management of Alzheimer's Disease. | Int J Mol Sci
+- new | 2025 | 38528750 | Review | Dietary Supplement-Induced Hepatotoxicity: A Clinical Perspective. | J Diet Suppl
+- new | 2025 | 41322767 | Case Reports | Parasomnia, Acute Confusion, and Transient Amnesia Temporally Associated With Ashwagandha Ingestion. | Cureus
+- new | 2024 | 39304112 | Conference Proceedings | Botanical-induced toxicity: Liver injury and botanical-drug interactions. A report on a society of Toxicology Annual Meeting symposium. | Regul Toxicol Pharmacol
+- new | 2024 | 38482621 | Review | Safety Aspects of Herb Interactions: Current Understanding and Future Prospects. | Curr Drug Metab
+- new | 2024 | 38318860 | Review/Research Support, Non-U.S. Gov't | ALSUntangled #74: Withania Somnifera (Ashwagandha). | Amyotroph Lateral Scler Frontotemporal D
+- new | 2024 | 39417037 |  | Liver toxicity and repair evaluated by histopathology and electric modulus. | Toxicol Res (Camb)
+- new | 2024 | 38536526 | Review | Pharmacological and immunomodulatory modes of action of medically important phytochemicals against arthritis: A molecular insight. | Mol Biol Rep
+- new | 2024 | 38640296 | Review | A comprehensive review on the hepatotoxicity of herbs used in the Indian (Ayush) systems of alternative medicine. | Medicine (Baltimore)
+- new | 2024 | 39599622 | Review | Quantifying Withanolides in Plasma: Pharmacokinetic Studies and Analytical Methods. | Nutrients
+- new | 2024 | 38794144 | Review | Potential Anti-Tumorigenic Properties of Diverse Medicinal Plants against the Majority of Common Types of Cancer. | Pharmaceuticals (Basel)
+- new | 2024 | 39102266 | Research Support, Non-U.S. Gov't | Estimated Exposure to 6 Potentially Hepatotoxic Botanicals in US Adults. | JAMA Netw Open
+- new | 2024 | 39139804 | Review | Addressing GI Health Through the Bidirectional Modulation of the Gut-Brain Axis With Herbal Extracts: A Narrative Review. | Cureus
+- new | 2024 | 37753786 |  | Phytoconstituents of Ashwagandha as potential inhibitors of human islet amyloid polypeptide (hIAPP): an in silico investigation. | J Biomol Struct Dyn
+- new | 2024 | 38222494 |  | Mutagenicity and safety evaluation of Ashwagandha (Withania somnifera) root aqueous extract in different models. | Toxicol Rep
+- new | 2024 | 38853132 |  | Protective effects of Withania somnifera against cyclophosphamide-induced testicular damage in rats. | Clin Exp Reprod Med
+- new | 2024 | 38873278 |  | Various investigations of ameliorative role of Ashwagandha seeds (Withania somnifera) against amoxicillin toxicity. | Toxicol Res (Camb)
+- new | 2024 | 38941032 | Review | Herbal and Non-Herbal Dietary Supplements for Psychiatric Indications: Considerations in Liver Transplantation. | Curr Psychiatry Rep
+- new | 2024 | 39272948 |  | Molecular Insights into the Anticancer Activity of Withaferin-A: The Inhibition of Survivin Signaling. | Cancers (Basel)
+- new | 2024 | 38729986 | Published Erratum | Author Correction: Withania somnifera (L.) Dunal whole-plant extract demonstrates acceptable non-clinical safety in rat 28-day subacute toxicity evaluation under GLP-compliance. | Sci Rep
+- new | 2024 | 38559552 | Case Reports | Painless Thyroiditis by Withania somnifera (Ashwagandha). | Cureus
+- new | 2024 | 38574517 | Case Reports | An integrative approach for management of post-traumatic dorsal foot wounds - A case report. | J Ayurveda Integr Med
+- new | 2024 | 39490493 |  | In silico screening and identifying phytoconstituents of Withania somnifera as potent inhibitors of BRCA1 mutants: A therapeutic against breast cancer. | Int J Biol Macromol
+- new | 2024 | 39253456 | Preprint | Withaferin A reduces pulmonary eosinophilia and IL-25 production in a mouse model of allergic airways disease. | bioRxiv
+- new | 2024 | 39440339 |  | Anti-inflammatory and anti-angiogenic effects of Withania somnifera extract on liver toxicity induced by silver nanoparticles in vivo. | J Med Life
+- new | 2024 | 37076466 | Review/Research Support, Non-U.S. Gov't | The Therapeutic Effects of Withaferin A against Cancer: Overview and Updates. | Curr Mol Med
+- new | 2024 | 37442493 |  | Ashwagandha- Withania somnifera (L.) Dunal as a multipotent neuroprotective remedy for genetically induced motor dysfunction and cellular toxicity in human neurodegenerative diseas | J Ethnopharmacol
+- new | 2024 | 38537487 | Case Reports | Ayurveda management for acute upper limb ischemia - a case report. | J Ayurveda Integr Med
+- new | 2023 | 37756041 | Review | Ashwagandha-induced liver injury-A case series from India and literature review. | Hepatol Commun
+- new | 2023 | 37603263 | Review | Over the Counter Supplements for Memory: A Review of Available Evidence. | CNS Drugs
+- new | 2023 | 37671233 | Case Reports | Recurrent Reversible Cerebral Vasoconstriction Syndrome: A Report of Two Cases. | Cureus
+- new | 2023 | 37261298 | Review | Anti-inflammatory and memory-enhancing properties of Chinese herbal extracts: The possible application in Alzheimer's disease. | Tzu Chi Med J
+- new | 2023 | 37885922 |  | Sub-acute toxicity of Ashwagandha (Withania somnifera) root extract in wistar rats. | Toxicol Rep
+- HELD REF-5199 | 2023 | 37829299 |  | Harder, better, faster, stronger? Retrospective chart review of adverse events of interactions between adaptogens and antidepressant drugs. | Front Pharmacol
+- new | 2023 | 37063285 | Review | An updated review on phytochemistry and molecular targets of Withania somnifera (L.) Dunal (Ashwagandha). | Front Pharmacol
+- new | 2023 | 37469923 |  | Perspective Toward Complementary & Alternative Medicines in the Prevention of COVID-19 Infection. | Indian J Community Med
+- new | 2023 | 37513827 | Review | Medicinal Characteristics of Withania somnifera L. in Colorectal Cancer Management. | Pharmaceuticals (Basel)
+- new | 2023 | 37711361 |  | Ninety-day repeated dose toxicity of Ashwagandha (Withania somnifera) root extract in Wistar rats. | Toxicol Rep
+- new | 2023 | 35139495 |  | Can Traditional Treatment Such as Ashwagandha Be Beneficial in Treating Depression? | Altern Ther Health Med
+- new | 2023 | 38144272 |  | Pharmacokinetics and bioequivalence of Withania somnifera (Ashwagandha) extracts - A double blind, crossover study in healthy adults. | Heliyon
+- new | 2023 | 36916966 |  | Withaferin A Protects against Primary and Recurrent Tuberculosis by Modulating Mycobacterium-Specific Host Immune Responses. | Microbiol Spectr
+- new | 2023 | 35549811 |  | Computational assessment of Withania somnifera phytomolecules as putative inhibitors of Mycobacterium tuberculosis CTP synthase PyrG. | J Biomol Struct Dyn
+- new | 2023 | 36900932 | Case Reports | Liver Dangers of Herbal Products: A Case Report of Ashwagandha-Induced Liver Injury. | Int J Environ Res Public Health
+- new | 2023 | 38562158 |  | Supplements Are Not a Synonym for Safe: Suspected Liver Injury From Ashwagandha. | Fed Pract
+- new | 2023 | 37533233 | Review | A critical assessment of the whole plant-based phytotherapeutics from Withania somnifera (L.) Dunal with respect to safety and efficacy vis-a-vis leaf or root extract-based formula | Toxicol Mech Methods
+- new | 2023 | 38023598 |  | Development of a High Penetration Safe Irrigant from Withania somnifera. | Int J Appl Basic Med Res
+- new | 2023 | 36937644 | Case Reports | Ashwagandha-induced acute liver injury: A case report. | Clin Case Rep
+- new | 2023 | 36017806 |  | Evaluation of the Herb-Drug Interaction Potential of Commonly Used Botanicals on the US Market with Regard to PXR- and AhR-Mediated Influences on CYP3A4 and CYP1A2. | J Diet Suppl
+- new | 2022 | 36407193 | Case Reports | A Case of Supplement-Induced Hepatitis. | Cureus
+- new | 2022 | 36518386 |  | Safety, toxicity and pharmacokinetic assessment of oral Withaferin-A in mice. | Toxicol Rep
+- new | 2022 | 36578541 | Review | Withania somnifera (L.) Dunal (Ashwagandha); current understanding and future prospect as a potential drug candidate. | Front Pharmacol
+- new | 2022 | 35475098 | Case Reports | Ashwagandha as a Unique Cause of Thyrotoxicosis Presenting With Supraventricular Tachycardia. | Cureus
+- new | 2022 | 36285806 | Review | Natural Products for the Treatment of Drug Addiction: Narrative Review. | Chem Biodivers
+- new | 2022 | 35335986 | Review | Withania somnifera: Progress towards a Pharmaceutical Agent for Immunomodulation and Cancer Therapeutics. | Pharmaceutics
+- new | 2022 | 34520289 |  | Antileishmanial and lung adenocarcinoma cell toxicity of Withania somnifera (Linn.) dunal root and fruit extracts. | Nat Prod Res
+- new | 2022 | 34903587 | Review | Withaferin A in the Treatment of Liver Diseases: Progress and Pharmacokinetic Insights. | Drug Metab Dispos
+- new | 2022 | 36404953 |  | Identification of potential inhibitors of brain-specific CYP46A1 from phytoconstituents in Indian traditional medicinal plants. | J Proteins Proteom
+- new | 2022 | 35533610 | Review | Withania somnifera - a magic plant targeting multiple pathways in cancer related inflammation. | Phytomedicine
+- new | 2022 | 36447681 |  | Efficacy and Safety of Ashwagandha (Withania somnifera) Root Extract for Improvement of Sexual Health in Healthy Women: A Prospective, Randomized, Placebo-Controlled Study. | Cureus
+- new | 2022 | 36046742 | Review/Research Support, Non-U.S. Gov't | Withania somnifera (L.) Dunal (Ashwagandha) for the possible therapeutics and clinical management of SARS-CoV-2 infection: Plant-based drug discovery and targeted therapy. | Front Cell Infect Microbiol
+- new | 2022 | 35929620 | Review | Ayurvedic Herbal Therapies: A Review of Treatment and Management of Dementia. | Curr Alzheimer Res
+- new | 2022 | 35773300 |  | Withania somnifera (L.) Dunal whole-plant extract demonstrates acceptable non-clinical safety in rat 28-day subacute toxicity evaluation under GLP-compliance. | Sci Rep
+- new | 2022 | 35268576 |  | Pharmacokinetic Study of Withanosides and Withanolides from Withania somnifera Using Ultra-High Performance Liquid Chromatography-Tandem Mass Spectrometry (UHPLC-MS/MS). | Molecules
+- new | 2022 | 34961685 | Case Reports | Ayurvedic management in limb girdle muscular dystrophy - A case report. | J Ayurveda Integr Med
+- new | 2022 | 33573549 | Review | Role of Medicinal Plants against Neurodegenerative Diseases. | Curr Pharm Biotechnol
+- new | 2021 | 32242751 | Review | Pharmacological evaluation of Ashwagandha highlighting its healthcare claims, safety, and toxicity aspects. | J Diet Suppl
+- HELD REF-2246 | 2021 | 34254920 | Review | Effects of Withania somnifera (Ashwagandha) on Stress and the Stress- Related Neuropsychiatric Disorders Anxiety, Depression, and Insomnia. | Curr Neuropharmacol
+- new | 2021 | 33755655 | Review | Ashwagandha supplements. | Med Lett Drugs Ther
+- new | 2021 | 34187981 | Letter/Comment | Ashwagandha-Induced Liver Injury: Self-Reports on Commercial Websites as Useful Adjunct Tools for Causality Assessment. | Am J Gastroenterol
+- new | 2021 | 33390130 | Review | Natural Products as Anticancer Agents. | Curr Drug Targets
+- new | 2021 | 34630872 | Review | Herbal and dietary supplement induced liver injury: Highlights from the recent literature. | World J Hepatol
+- new | 2021 | 33840171 |  | In silico discovery and evaluation of phytochemicals binding mechanism against human catechol-O-methyltransferase as a putative bioenhancer of L-DOPA therapy in Parkinson disease. | Genomics Inform
+- HELD REF-2255 | 2021 | 33359918 | Review | Review on anticancerous therapeutic potential of Withania somnifera (L.) Dunal. | J Ethnopharmacol
+- new | 2021 | 33957677 |  | Withanone Ameliorates Stress Symptoms in Caenorhabditis Elegans by Acting through Serotonin Receptors. | Pharmacopsychiatry
+- new | 2021 | 34115763 | Research Support, Non-U.S. Gov't | Ayurveda botanicals in COVID-19 management: An in silico multi-target approach. | PLoS One
+- new | 2021 | 34989203 |  | Evaluation of Matcha (Camellia sinensis) and Ashwagandha (Withania somnifera) Efficacy Against Utero-Ovarian Injury in Rats. | Pak J Biol Sci
+- new | 2021 | 34485538 | Review | A Perspective on Withania somnifera Modulating Antitumor Immunity in Targeting Prostate Cancer. | J Immunol Res
+- new | 2020 | 34321168 | Review | Orthobiologics with phytobioactive cues: A paradigm in bone regeneration. | Biomed Pharmacother
+- new | 2020 | 33182809 | Review | Tackling Chronic Inflammation with Withanolide Phytochemicals-A Withaferin a Perspective. | Antioxidants (Basel)
+- new | 2020 | 31991029 | Research Support, N.I.H., Extramural/Research Support, N.I.H., Intramural | Ashwagandha-induced liver injury: A case series from Iceland and the US Drug-Induced Liver Injury Network. | Liver Int
+- new | 2020 | 32173425 | Review | Withania somnifera (L.) Dunal: A potential therapeutic adjuvant in cancer. | J Ethnopharmacol
+- new | 2020 | 32727824 | Research Support, N.I.H., Extramural/Review | A Comprehensive Review and Perspective on Anticancer Mechanisms of Withaferin A in Breast Cancer. | Cancer Prev Res (Phila)
+- new | 2020 | 33291236 | Review | Exploring the Multifaceted Therapeutic Potential of Withaferin A and Its Derivatives. | Biomedicines
+- new | 2020 | 31733132 | Letter/Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Cell-line-based assay for the toxicity/benefit analysis of lipopolysaccharides in plants. | Chem Biol Drug Des
+- new | 2020 | 33066617 | Review | Pharmacology of Herbal Sexual Enhancers: A Review of Psychiatric and Neurological Adverse Effects. | Pharmaceuticals (Basel)
+- new | 2020 | 31884466 | Research Support, Non-U.S. Gov't | Screening of Nutraceuticals and Plant Extracts for Inhibition of Amyloid-β Fibrillation. | J Alzheimers Dis
+- new | 2019 | 31731424 | Review | Withania Somnifera (Ashwagandha) and Withaferin A: Potential in Integrative Oncology. | Int J Mol Sci
+- new | 2019 | 30414087 | Review | Nootropic and Anti-Alzheimer's Actions of Medicinal Plants: Molecular Insight into Therapeutic Potential to Alleviate Alzheimer's Neuropathology. | Mol Neurobiol
+- new | 2019 | 30685490 | Research Support, N.I.H., Extramural | Withaferin A-mediated apoptosis in breast cancer cells is associated with alterations in mitochondrial dynamics. | Mitochondrion
+- new | 2018 | 30334243 | Review | Herb-Drug Interactions in Cancer Care. | Oncology (Williston Park)
+- new | 2018 | 28981338 | Case Reports/Review | Heart Toxicity Related to Herbs and Dietary Supplements: Online Table of Case Reports. Part 4 of 5. | J Diet Suppl
+- new | 2017 | 27837436 | Review | Withaferin A and its potential role in glioblastoma (GBM). | J Neurooncol
+- new | 2017 | 28207892 |  | Triethylene glycol, an active component of Ashwagandha (Withania somnifera) leaves, is responsible for sleep induction. | PLoS One
+- new | 2017 | 27544001 | Review | Management of Parkinson's disease in Ayurveda: Medicinal plants and adjuvant measures. | J Ethnopharmacol
+- new | 2017 | 28299798 |  | Sterol glycosyltransferases required for adaptation of Withania somnifera at high temperature. | Physiol Plant
+- new | 2017 | 27867044 | Review/Research Support, N.I.H., Extramural | Mitochondrial dysfunction in cancer chemoprevention by phytochemicals from dietary and medicinal plants. | Semin Cancer Biol
+- new | 2016 | 25845640 | Review | Anticancer activities of Withania somnifera: Current research, formulations, and future perspectives. | Pharm Biol
+- new | 2016 | 27187469 | Research Support, Non-U.S. Gov't | Withania somnifera Induces Cytotoxic and Cytostatic Effects on Human T Leukemia Cells. | Toxins (Basel)
+- new | 2016 | 27441058 |  | Effect of Withania somnifera (L.) Dunal on Sex Hormone and Gonadotropin Levels in Addicted Male Rats. | Int J Fertil Steril
+- new | 2016 | 27297507 |  | Safety assessment of Withania somnifera extract standardized for Withaferin A: Acute and sub-acute toxicity study. | J Ayurveda Integr Med
+- new | 2015 | 25829577 |  | Standardized extract of Withania somnifera (Ashwagandha) markedly offsets rotenone-induced locomotor deficits, oxidative impairments and neurotoxicity in Drosophila melanogaster. | J Food Sci Technol
+- new | 2015 | 26445714 |  | Phytoremedial effect of Withania somnifera against arsenic-induced testicular toxicity in Charles Foster rats. | Avicenna J Phytomed
+- new | 2013 | 23597834 | Research Support, Non-U.S. Gov't | Herbal polysaccharides and cough reflex. | Respir Physiol Neurobiol
+- new | 2013 | 23737641 | Review | Rasayana drugs from the Ayurvedic system of medicine as possible radioprotective agents in cancer treatment. | Integr Cancer Ther
+- new | 2012 | 31643854 | Review | Ashwagandha. | 
+- new | 2012 | 22987912 | Case Reports | Ashwagandha root in the treatment of non-classical adrenal hyperplasia. | BMJ Case Rep
+- new | 2012 | 22377401 |  | Protective effect of Withania somnifera against radiation-induced hepatotoxicity in rats. | Ecotoxicol Environ Saf
+- new | 2007 | 17475558 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't/Review | Natural products as a gold mine for arthritis treatment. | Curr Opin Pharmacol
+- new | 2007 | 18398493 |  | Indian herbs and herbal drugs used for the treatment of diabetes. | J Clin Biochem Nutr
+- new | 2003 | 12722129 | Research Support, Non-U.S. Gov't | Protective effect of a polyherbal formulation (Immu-21) against cyclophosphamide-induced mutagenicity in mice. | Phytother Res
+- new | 1998 | 9849630 |  | Suppressive effect of cyclophosphamide-induced toxicity by Withania somnifera extract in mice. | J Ethnopharmacol
+
+### PubMed OBS - 22 hits, 11 not already listed above, 11 new
+- new | 2026 | 42827946 |  | Public knowledge, safety perceptions, and use patterns of ashwagandha (Withania somnifera) among Saudi adults: a mixed-methods study. | Front Pharmacol
+- new | 2026 | 42295756 | Research Support, N.I.H., Intramural | Emerging Patterns in Dietary Supplement Use Among US Adults, 1999-2023. | JAMA Netw Open
+- new | 2026 | 41063394 | Observational Study/Multicenter Study | Safety of 12-Months Administration of Ashwagandha ( Withania somnifera ) Standardized Root Extract in Healthy Adults: A Prospective, Observational Study. | Phytother Res
+- new | 2026 | 42448731 |  | Prevalence and patterns of use of dietary supplements and OTC medications for mood improvement and stress relief among adults in Poland. | Sci Rep
+- new | 2025 | 40677428 |  | Effectiveness of Multisymptom Support for Better Relief and Alleviation of Common Effects in Perimenopause (EMBRACE PERIMENOPAUSE). | Cureus
+- new | 2025 | 40215578 |  | Evaluation of Yograj Guggulu, Ashwagandha Churna and Narayana Taila in management of Osteoarthritis Knee: A study in tribal dominant community. | J Ayurveda Integr Med
+- new | 2023 | 37444092 | Research Support, Non-U.S. Gov't | Athletes Perceived Level of Risk Associated with Botanical Food Supplement Use and Their Sources of Information. | Int J Environ Res Public Health
+- new | 2020 | 30904387 |  | Safety and pharmacokinetics of Withaferin-A in advanced stage high grade osteosarcoma: A phase I trial. | J Ayurveda Integr Med
+- new | 2017 | 28526626 | Observational Study/Research Support, Non-U.S. Gov't | Longevity and healthy ageing genes FOXO3A and SIRT3: Serum protein marker and new road map to burst oxidative stress by Withania somnifera. | Exp Gerontol
+- new | 2015 | 26605154 |  | Effect of Brahmyadi Churna (Brahmi, Shankhapushpi, Jatamansi, Jyotishmati, Vacha, Ashwagandha) and tablet Shilajatu in essential hypertension: An observational study. | J Adv Pharm Technol Res
+- new | 2000 | 10930594 |  | Association of L-DOPA with recovery following Ayurveda medication in Parkinson's disease. | J Neurol Sci
+
+### PubMed REV - 338 hits, 12 not already listed above, 10 new
+- new | 2026 | 40418260 | Review | Dietary Protocols to Promote and Improve Restful Sleep: A Narrative Review. | Nutr Rev
+- new | 2026 | 41839508 | Review | New and emerging treatments for anxiety disorders. | BMJ
+- new | 2025 | 40647248 | Review | Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review. | Nutrients
+- new | 2025 | 39910586 | Review | Withania somnifera (Ashwagandha) supplementation: a review of its mechanisms, health benefits, and role in sports performance. | Nutr Metab (Lond)
+- new | 2024 | 38558676 | Review | Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health. | Cureus
+- new | 2024 | 39057095 | Review | Ashwagandha-Induced Programmed Cell Death in the Treatment of Breast Cancer. | Curr Issues Mol Biol
+- new | 2023 | 38003702 | Review | Can Ashwagandha Benefit the Endocrine System?-A Review. | Int J Mol Sci
+- new | 2023 | 37111543 | Review | Ashwagandha (Withania somnifera)-Current Research on the Health-Promoting Activities: A Narrative Review. | Pharmaceutics
+- HELD REF-2249 | 2021 | 34649336 | Review | Withania somnifera (L.) Dunal (Ashwagandha): A comprehensive review on ethnopharmacology, pharmacotherapeutics, biomedicinal and toxicological aspects. | Biomed Pharmacother
+- new | 2021 | 33917843 | Review | Neuroprotective Herbs for the Management of Alzheimer's Disease. | Biomolecules
+- HELD REF-1350 | 2021 | 34116572 | Review | Medicinal Plants for Insomnia Related to Anxiety: An Updated Review. | Planta Med
+- new | 2006 | 30000965 | Review | Withania. | 
+
+### ClinicalTrials.gov - 89 registered studies
+- NCT03437668 | TERMINATED | results=True | PHASE2,PHASE3 | Adjunctive Withania Somnifera (Ashwagandha) for Persistent Symptoms in People With Schizophrenia | conds: Schizophrenia | intr: WSE, Placebo Oral Tablet
+- NCT07215455 | COMPLETED | results=False | NA | Ashwagandha Extract for Weight and Stress Management in Overweight and Obese Adults | conds: Weight Management, Stress | intr: Ashwagandha 300 mg standardized root extract, Identical placebo capsule.
+- NCT07750899 | COMPLETED | results=False | NA | The Effect of Standardized Withania Somnifera Extract on Endocrine, Metabolic, and Psychometric Parameters, in Women With Polyendocrine Meta | conds: Polyendocrine Metabolic Ovarian Syndrome, Stress, Polycystic Ovarian Syndrome (PCOS), Depression Symptoms | intr: Withania somnifera, Active comparator
+- NCT00689195 | UNKNOWN | results=False | PHASE1,PHASE2 | Pilot Study of Curcumin Formulation and Ashwagandha Extract in Advanced Osteosarcoma | conds: Osteosarcoma | intr: Curcumin powder, Ashwagandha extract | pubs: ['41685666:DERIVED (new)']
+- NCT05602389 | COMPLETED | results=False | NA | Study to Assess the Effect of Multi-herb Formulae and an Ashwagandha Root Formula on the Modulation of the Stress and Related Symptoms | conds: Stress | intr: VL-G-A57, VL-G-E12, Placebo | pubs: ['41656269:DERIVED (new)']
+- NCT06972706 | COMPLETED | results=False | NA | Efficacy and Safety of Shatavari in Women Sexual Wellness: A Prospective, Randomized, Double-Blind, Three-arm, Parallel, Placebo-Controlled  | conds: Sexual Health | intr: Shatavari, Shatavari + Ashwagandha extract, Placebo
+- NCT05610735 | RECRUITING | results=False | PHASE1,PHASE2 | Combination Therapy for Recurrent Ovarian Cancer | conds: Recurrent Ovarian Cancer | intr: DOXIL, Withaferin A, Ashwagandha, Combination of ASWD and DOXIL
+- NCT06889584 | COMPLETED | results=False | NA | Supplement Combination on Stress and Sleep | conds: Healthy | intr: All Active Supplement Combinations (Ashwagandha, Rhodiola rosea, magnesium threonate, L-theanine, an
+- NCT07008300 | WITHDRAWN | results=False | EARLY_PHASE1 | Safety, Tolerability, and Pharmacokinetics of an Oral Withania Somnifera Product in Older Adults | conds: Healthy, Aging | intr: Shoden
+- NCT07768709 | NOT_YET_RECRUITING | results=False | NA | Holistic Healing for Knee Osteoarthritis | conds: Knee Osteoarthritis (Knee OA) | intr: Trayodashang Guggulu, Ashwagandha Churna, Janubasti, Mahanarayana Taila
+- NCT02172625 | COMPLETED | results=True | NA | The Effect of Protandim Supplementation on Oxidative Damage and Athletic Performance | conds: Oxidative Stress | intr: Protandim Dietary Supplement, Placebo Group | pubs: ['27513339:RESULT (new)']
+- NCT06247813 | UNKNOWN | results=False | PHASE2 | Pilot Study: Impact of Biomarker-Guided Dietary Supplementation on Quality-of-Life Measures in Subjects With Chronic Pain | conds: Chronic Pain | intr: Inflammation Support Formula, Nerve Health Formula, Redox Support Formula
+- NCT06596928 | COMPLETED | results=False | NA | A Clinical Trial to Evaluate the Efficacy of a Men's Supplement in Supporting Testosterone, Improving Cognitive Function, Mood, and Sexual F | conds: Sexual Function, Cognitive Functions, Testosterone | intr: Essential Elements T-Hero Platinum, Placebo
+- NCT07578857 | COMPLETED | results=False | NA | Combined Effects of Withania Somnifera & Syzgium Cumini on Hyperlipidemia | conds: Hyperlipidemias | intr: Atorvastatin 10mg, Group B (treatment group 1), Group C (treatment group 2), Group D (treatment grou
+- NCT03533972 | COMPLETED | results=False | PHASE1,PHASE2 | Effect of Ashwagandha on Salivary Antioxidant and Serum c Reactive Protein in Chronic Generalized Periodontitis | conds: Chronic Periodontitis | intr: Ashwagandha, Placebo
+- NCT06261476 | UNKNOWN | results=False | NA | Safety of Ashwagandha (Withania Somnifera) Root Extract | conds: Healthy | intr: Ashwagandha (Withnia somnifera)
+- NCT06716554 | UNKNOWN | results=False | NA | Efficacy and Safety of Shatavari for Treatment of Menopausal Symptoms in Women: A Randomized, Double-blind, Three-arm, Parallel, Placebo-con | conds: Menopause, Hot Flashes, Mood | intr: Shatavari extract, Shatavari + Ashwagandha extract, Placebo | pubs: ['41394012:DERIVED (new)']
+- NCT06676605 | COMPLETED | results=False | NA | Impact of Ashwagandha in Obesity Parameters from Mexican Adults | conds: Obesity, Overweight | intr: Withania somnifera, Placebo Intervention
+- NCT03780621 | COMPLETED | results=False | PHASE1 | Effects of an Adaptogenic Extract on Electrical Activity of the Brain in Elderly Subjects With Cognitive Impairment | conds: Cognitive Impairment, Mild | intr: Andrographis and Withania, Placebo
+- NCT04716647 | COMPLETED | results=False | NA | Feasibility of Ayurveda in Patients With Mild-to-Moderate COVID-19: A Community-Based Participatory Research | conds: Covid19 | intr: Ayurveda
+- NCT06154616 | COMPLETED | results=False | NA | Efficacy of Different Types of Milk in Improving Sleep Quality in Subjects With Sleep Problems (Milca) | conds: Poor Quality Sleep | intr: Control Product, Experimental Product: 250, Experimental Product: 250 + TRP, Experimental Product: 6
+- NCT01793935 | COMPLETED | results=True | NA | Withania Somnifera: an Immunomodulator and Anti-inflammatory Agent for Schizophrenia | conds: Schizophrenia, Schizoaffective Disorder | intr: Sensoril®, Placebo | pubs: ['29995356:DERIVED (new)']
+- NCT07541157 | COMPLETED | results=False | NA | Effect of Ashwagandha as Adjunct Therapy on BDNF and Cognitive Function in Schizophrenia Patients | conds: Schizophrenia Patients | intr: Risperidone 4mg/day, Ashwagandha, Placebo
+- NCT03262805 | COMPLETED | results=False | NA | To Assess the Lanconone® (E-OA-07) Efficacy in Physical Activity-related Pain- LEAP Study | conds: Knee Osteoarthritis | intr: Lanconone, Placebo
+- NCT05684991 | UNKNOWN | results=False | NA | Prospective, Multi Centric, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of KSM-66 Ashwagandha (Wi | conds: Anxiety, Stress | intr: KMS-66 Ashwagandha 300mg, placebo capsule
+- NCT05210218 | COMPLETED | results=False | NA | Cinnamon and Withania on Weight Loss | conds: Obesity | intr: Cinnamomum cassia (CC) and Withania somnifera (WS) (300 mg+150mg, respectively), placebo
+- NCT07151261 | COMPLETED | results=False | NA | Ashwagandha for Nighttime Waking | conds: Disturbed Sleep | intr: Ashwagandha, Placebo
+- NCT05831241 | COMPLETED | results=False | NA | Effects of Ashwagandha Extract (Capsule KSM-66 300 mg) on Sexual Health in Healthy Women | conds: Sexual Health | intr: Ashwagandha, Placebo
+- NCT07594444 | RECRUITING | results=False | NA | Whey Protein and Adaptogenic Supplementation in Physically Active Females | conds: Sports Nutritional Sciences, Recovery, Muscle Strength Recovery, Muscle Strength | intr: Whey protein, Whey Protein With Adaptogenic Blend, Plant Protein Supplement, Plant Protein With Adap
+- NCT00761761 | COMPLETED | results=True | PHASE3 | Sensoril(Ashwaganhda)for Bipolar Disorder | conds: Bipolar I Disorder, Bipolar II Disorder, Bipolar Disorder NOS | intr: Sensoril, Placebo | pubs: ['24330893:DERIVED (new)']
+- NCT07135830 | NOT_YET_RECRUITING | results=False | NA | Ashwagandha (Withania Somnifera) and Its Effects on Recovery Perceived and Muscle Strength in Male Handball Players | conds: Strength Training Adaptations, Recovery | intr: Handball training
+- NCT07917637 | COMPLETED | results=False | NA | Ashwagandha Added to Risperidone for Quality of Life and Inflammation in Schizophrenia | conds: Schizophrenia | intr: Withania somnifera (Ashwagandha) Extract, Risperidone 4mg/day, Placebo capsules
+- NCT06264986 | COMPLETED | results=True | NA | The Effects of Ashwagandha (Withania Somnifera) Supplementation on Exercise Performance in Female Footballers | conds: Muscle Strength | intr: Ashwagandha, Placebo | pubs: ['39954269:DERIVED (new)']
+- NCT07792967 | NOT_YET_RECRUITING | results=False | NA | Physical Activity Modifies Exercise Responsiveness | conds: Multimorbidity | intr: SLIMM - Sit less, interact, move more, PB125
+- NCT07724873 | RECRUITING | results=False | PHASE1,PHASE2 | Study to Evaluate the Safety and Effectiveness of Withaferin A as a Treatment to Prevent GvHD in Transplant Patients | conds: Hematopoietic Stem Cell Transplant (HSCT), GVHD - Graft-Versus-Host Disease, Hematological Malignancy | intr: SWA (standardized root extract of Withania somnifera) | pubs: ['25452693:RESULT (new)', '22982675:RESULT (new)', '32160294:RESULT (new)', '32537114:RESULT (new)', '30904387:RESULT (new)', '36518386:RESULT (new)', '34204308:RESULT (new)', '33574236:RESULT (new)', '27250656:RESULT (new)', '26408225:RESULT (new)', '32684166:RESULT (new)', '32416453:RESULT (new)', '5449164:RESULT (new)', '26959007:RESULT (new)', '22754076:RESULT (new)', ':RESULT (-)', ':RESULT (-)', '18997826:RESULT (new)', '9746768:RESULT (new)', '3513012:RESULT (new)', '22410750:RESULT (new)', '12663454:RESULT (new)', '10845900:RESULT (new)', '31678539:RESULT (new)', '19282026:RESULT (new)', '23802653:RESULT (new)']
+- NCT05862519 | UNKNOWN | results=False | NA | A Clinical Study to Evaluate the Efficacy of Four Supplements on Improving Readiness for Intimacy | conds: Libido, Intimacy, Gastrointestinal Issues | intr: Reset, Stay Ready Fiber, Libido, Testosterone supplement
+- NCT03206567 | COMPLETED | results=False | NA | Efficacy and Safety of a Nutraceutical Supplement With Standardized Botanicals in Women With Thinning Hair | conds: Hair Thinning | intr: Nutrafol Supplement capsules, Placebo capsules | pubs: ['29742189:DERIVED (new)']
+- NCT02920125 | COMPLETED | results=False | PHASE3 | Study the Result of Ayurvedic SUVED & Reimmugen (Colostrum) Treatment on Vascular Disease, CAD, CVA, DVT. | conds: Coronary Artery Disease, Cerebro Vascular Disease, Ischemic Heart Disease, Deep Vein Thrombosis | intr: SUVED, REIMMUGEN, Grain flour placebo
+- NCT05840731 | UNKNOWN | results=False | PHASE4 | Role of Ashwagandha Extract (Capsule KSM-66 300 mg) in Improving Sexual Health in Healthy Men | conds: Sexual Health | intr: Ashwagandha, Placebo
+- NCT06065241 | COMPLETED | results=False | NA | Quantifiably Determine if the Botanical Formulation, LLP-01, Has a Significant Clinical Effect on Proteomic Inflammatory and Cardiovascular  | conds: Aging, Inflammation | intr: LLP-01, Placebo
+- NCT06714942 | UNKNOWN | results=False | NA | Efficacy and Safety of a Proprietary Blend of Ashwagandha Root Extract (Aqueous) in Adult Men and Women With High Stress and Anxiety: A Rand | conds: Stress, Anxiety | intr: Proprietary Blend of Ashwagandha, KSM-66 Ashwagandha root extract, Placebo
+- NCT07441070 | RECRUITING | results=False | NA | Effect of Ashwagandha Root Extract on Stress, Anxiety, and Sleep Quality in Adults Experiencing Minority Stress | conds: Minority Stress, Psychological Stress, Anxiety | intr: Ashwagandha Root Extract, Placebo Capsule
+- NCT06184061 | COMPLETED | results=False | NA | Acute Effects of Herbal Dietary Supplements on Aerobic Performance | conds: Diet, Healthy | intr: Herbal Supplement
+- NCT01125501 | WITHDRAWN | results=False | NA | Protandim and the Metabolic Syndrome | conds: Metabolic Syndrome | intr: Protandim
+- NCT06235177 | UNKNOWN | results=False | EARLY_PHASE1 | Psychoneuromentalism Disorder: A Medical Condition That Affects People With Psychological Impairments From Health Issues | conds: Schizoaffective Disorder, Bipolar Type, Bipolar Disorder, ADHD - Combined Type, Dissociative Disorder | intr: Decompartmentalization Framework, Liquid Herbal TInctures, Mental Imagery, Clinical Yoga
+- NCT06900569 | COMPLETED | results=False | NA | Ashwagandha Supplementation for Prevention of Muscle Damage | conds: Muscle Damage | intr: Ashwagandha, Placebo
+- NCT05339958 | COMPLETED | results=False | NA | Nutraceutical Supplement With Standardized Botanicals in Males With Thinning Hair | conds: Hair Thinning | intr: Nutrafol® Men Hair Growth Nutraceutical, Placebo Supplement
+- NCT03112824 | COMPLETED | results=False | NA | Functional Assessment of Ashwagandaha Root Extract During Weight Loss | conds: Stress Reaction, Sleep Disturbance, Craving, Obesity | intr: Ashwagandha Root Extract Capsule, Placebo Capsule
+- NCT06763809 | COMPLETED | results=False | NA | A Randomized Placebo-Controlled Study to Evaluate the Effects of a Gummy and Capsule Supplement on Symptoms of Premenstrual Syndrome | conds: PMS, Menstrual Cramp, Mood Change | intr: PMS Capsule, Capsule Placebo, PMS Gummy, Gummy Placebo
+- NCT07343219 | SUSPENDED | results=False | NA | Effects of Root Extract Ashwagandha (KSM-66) on Physiological Stress, Perception of Recovery and Muscle Strength in Youth Footballers | conds: Performance, Recovery, Strength, Aerobic Endurance | intr: Root extract Ashwagandha, Corn Starch
+- NCT07210229 | NOT_YET_RECRUITING | results=False | NA | The Effectiveness of a Proprietary Ashwagandha Extract on Menopausal Symptoms: A Three-Arm Randomized, Double-Blinded, Placebo Controlled Cl | conds: Menopausal Hot Flashes, Menopausal Women | intr: ashwagandha root, ashwagandha root and leaf, Placebo
+- NCT05332743 | COMPLETED | results=False | NA | Nutraceutical Supplement With Vegan Botanicals in Females With Self-Perceived Thinning Hair | conds: Hair Thinning | intr: Nutrafol Vegan Women's Hair Supplement | pubs: ['39093662:DERIVED (new)']
+- NCT05430685 | COMPLETED | results=False | PHASE2 | The Impact of Ashwagandha on Perceived Stress, Sleep and Food Cravings in College Students | conds: Stress, Sleep, Craving, Well Being | intr: Ashwagandha, Placebo | pubs: ['35984871:DERIVED (new)', '35984870:DERIVED (new)']
+- NCT07708987 | RECRUITING | results=False | PHASE2 | Study of Standardized Withaferin-A for the Treatment of Steroid Refractory Acute Graft Versus Host Disease. | conds: Hematological Malignancy, GVHD - Graft-Versus-Host Disease, Steriod Refractory | intr: Standardized Withaferin A (SWA) | pubs: ['30904387:RESULT (new)', '32416453:RESULT (new)', '32160294:RESULT (new)', '27899357:RESULT (new)', '29171820:RESULT (new)', '22510384:RESULT (new)', '22533831:RESULT (new)', '22110505:RESULT (new)', '23892326:RESULT (new)', '5449164:RESULT (new)', '26408225:RESULT (new)', '32043777:RESULT (new)', ':RESULT (-)', '11301861:RESULT (new)', '21558065:RESULT (new)', '19282026:RESULT (new)', '23802653:RESULT (new)']
+- NCT04092647 | UNKNOWN | results=False | PHASE2 | Ashwagandha for Cognitive Dysfunction | conds: Chemo Fog | intr: Ashwagandha, Placebo | pubs: ['41685666:DERIVED (new)']
+- NCT05031351 | UNKNOWN | results=False | PHASE2 | NF-κB Inhibition in Amyotrophic Lateral Sclerosis | conds: ALS | intr: Withania somnifera, Placebo
+- NCT07960030 | ACTIVE_NOT_RECRUITING | results=False | NA | Efficacy and Tolerability of FOSFORESTART® Dietary Supplement in Adults With Short-Term Fatigue. | conds: Fatigue Symptom, Asthenia | intr: FOSFORESTART®, Placebo
+- NCT00817752 | COMPLETED | results=False | PHASE1 | Ashwagandha: Effects on Stress, Inflammation and Immune Cell Activation | conds: Inflammation, Cancer, Autoimmune Diseases | intr: Ashwagandha
+- NCT00719953 | COMPLETED | results=True | PHASE4 | Study to Assess the Efficacy of Cognitex | conds: Elderly, Memory Impairment | intr: Cognitex | pubs: ['22432687:DERIVED (new)']
+- NCT07787507 | COMPLETED | results=False | NA | Withania Somnifera for Moderate-to-Severe Persistent Asthma | conds: Asthma | intr: Withania somnifera Root Powder, Starch Placebo Capsules, Standard Asthma Treatment
+- NCT07716904 | RECRUITING | results=False | NA | Whey Protein and Adaptogenic Supplementation in Physically Active Males | conds: Sports Nutritional Sciences, Sports Nutrition, Recovery, Recovery Following Exercise | intr: Whey protein, Dietary Supplement: Whey Protein With Adaptogenic Blend
+- NCT06244147 | COMPLETED | results=False |  | Long Term Safety and Efficacy of KSM-66 Ashwagandha in Adults | conds: All | intr: KSM-66 Ashwagandha Root Extract | pubs: ['41063394:DERIVED (new)']
+- NCT07890935 | NOT_YET_RECRUITING | results=False | NA | Effects of Root Extract Ashwagandha (KSM-66) on Perception of Recovery and Muscle Strength in Adolescents Aged 11 to 19 Engaged in Grassroot | conds: Strength, Stress, Exercise Adaptation, Sleep | intr: Ashwagandha, Placebo
+- NCT06793891 | RECRUITING | results=False | NA | Effects of Ashwagandha Extract on Stress Levels | conds: Stress | intr: ashwagandha root, ashwagandha root and leaf, placebo
+- NCT05994794 | COMPLETED | results=False | NA | Role of a Dietary Supplement in Lowering SAH in Healthy Adults With Elevated Plasma SAH and Normal Homocysteine Levels | conds: Elevated S-adenosylhomocysteine | intr: Alpha-GPC, Creatine and Ashwagandha (Sensoril®), Placebo | pubs: ['40883125:DERIVED (new)']
+- NCT03596307 | UNKNOWN | results=False | NA | The Effects of Ashwagandha in Endurance Exercise Performance | conds: Healthy | intr: Ashwagandha extract, Placebo
+- NCT06174441 | COMPLETED | results=False | NA | The Effect of 24-week Dietary Intake of Food Supplements on Hair | conds: Hair Thinning, Hair Loss | intr: Investigational product 1 (CPMSM), Investigational product 2 (HC+), Placebo
+- NCT06429059 | COMPLETED | results=True | PHASE2 | ROAR-DIGAP: A Widely Inclusive, Largely Virtual Pilot Trial Utilizing DIGAP (Deep Integrated Genomics Analysis Platform) To Personalize Trea | conds: Amyotrophic Lateral Sclerosis ALS | intr: Astaxanthin, Protandim, Melatonin, MitoQ
+- NCT07041853 | COMPLETED | results=False | NA | The Effects of KSM-66 Ashwagandha Supplementation on Recovery and Muscle Strength in Academy Athletes | conds: Recovery, Strength, Exercise Training | intr: KSM-66 Ashwagandha, Placebo | pubs: ['41599843:DERIVED (new)']
+- NCT07182253 | COMPLETED | results=False | NA | Effect of Single Dose of Ashwagandha Root Extract on Sexual Health in Women. | conds: Female Sexual Health | intr: KSM-66 Ashwagandha® capsule, Identical Placebo capsule
+- NCT07752641 | COMPLETED | results=False | NA | Effect of HIFAS MENOPAUSE on Quality of Life in Postmenopausal Women | conds: Menopause, Menopausal Symptoms | intr: HIFAS MENOPAUSE
+- NCT07853274 | COMPLETED | results=False | NA | Dose-Response Effects of Short-Term Ashwagandha on Anaerobic Exercise and Cognitive Function in Resistance-Trained Athletes | conds: Resistance Exercise Performance, Cognitive Functions, Anaerobic Performance, Dietary Supplementation Athletic Performance | intr: Low-dose Ashwagandha Supplement, High-dose Ashwagandha Supplement, Maltodextrin (Placebo)
+- NCT04048031 | COMPLETED | results=False | NA | Efficacy and Safety of a Nutraceutical Supplement With Standardized Botanicals in Peri-menopausal and Menopausal Women With Thinning Hair | conds: Hair Thinning | intr: Nutrafol Supplement Capsules, Placebo Capsules | pubs: ['35816069:DERIVED (new)', '33400421:DERIVED (new)']
+- NCT07215689 | RECRUITING | results=False | NA | Effects of KSM-66 Ashwagandha® (300 mg) on Skin and Hair Health in Healthy Men and Women" | conds: Skin Health, Hair Health | intr: KSM-66 Ashwagandha® capsule, Placebo Capsule(s)
+- NCT07461402 | COMPLETED | results=False | NA | Plant Protein With Ashwagandha-Rhodiola for Sleep Quality | conds: Sleep Quality, Sleep Disorders, Insomnia | intr: Plant Protein Supplement, Rhodiola rosea Extract, Ashwagandha KSM-66, Placebo | pubs: [':RESULT (-)']
+- NCT01311180 | COMPLETED | results=False | PHASE2 | A Clinical Trial to Study the Effects of Sensoril® for Patients With Generalized Anxiety Disorder | conds: Generalized Anxiety Disorder | intr: Sensoril®, Placebo
+- NCT05368909 | COMPLETED | results=False | NA | Clinical Study to Assess a Dietary Supplement on Sleep Health and Quality | conds: Sleep Quality, Sleep Health | intr: Sleep Supplement, Placebo
+- NCT07575516 | COMPLETED | results=False | PHASE2 | Effectiveness of Ashwagandha in Schizophrenia Patients on Risperidone | conds: Schizophrenia Patients, Neuroinflammation | intr: Risperidone 4mg/day, Ashwagandha, Placebo
+- NCT04733924 | COMPLETED | results=False | NA | Efficacy and Tolerability of Sensoril® in Improving Immunity and Thereby Reducing Incidence of Upper Respiratory Tract Infections | conds: Immune Health | intr: Aqueous extract of roots plus leaves of Withania somnifera 125 mg, Aqueous extract of roots plus lea
+- NCT04598243 | UNKNOWN | results=False | EARLY_PHASE1 | Treatment of Fibromyalgia and CFS With Ribose, Ashwagandha, Rhodiola, Licorice, Schisandra and Green Tea Extract | conds: Fibromyalgia, CFS | intr: Smart Energy System
+- NCT07766408 | COMPLETED | results=False | NA | A Clinical Trial to Evaluate the Effects of a Dietary Supplement on Digestive Health, Energy, and Skin Health | conds: Digestive Health, Skin Health, Energy, Vitality | intr: MultiMineral 102 Gummies
+- NCT02027467 | COMPLETED | results=False | NA | Study to Assess the Effect of StemAlive® Supplement on the Levels of Stem Cells in Human Volunteers | conds: Healthy | intr: StemAlive®, Placebo (For StemAlive®)
+- NCT04872946 | COMPLETED | results=False | NA | Topical and Oral Regimen for Skin Health | conds: Skin Abnormalities | intr: Tea, Serum, Moisturizer
+- NCT07898670 | NOT_YET_RECRUITING | results=False | NA | Effects of Ashwagandha Supplementation on Quality of Life and Well-Being in Women With Endometriosis | conds: Endometriosis, Quality of Life, Pain, Perceived Stress | intr: Ashwagandha, placebo capsule
+- NCT07647081 | NOT_YET_RECRUITING | results=False | NA | The Impacts of Ashwagandha Supplementation on Diurnal Cortisol and Stress Among Women | conds: Stress | intr: Placebo, KSM-66 Ashwagandha
+- NCT07085819 | RECRUITING | results=False | NA | Sleep Promoting Properties of a Botanical Extract in a Population Complaining From Non-Restorative Sleep (NRS) | conds: Non Restorative Sleep, Sleep Disorder (Disorder) | intr: Botanical Extract, 125mg, Botanical Extract, 250mg, Botanical Extract, 500mg, Pacebo
+- NCT07828548 | NOT_YET_RECRUITING | results=False | NA | Effect of the Ansileve Supplement on the Well-being of Parents of Children Who Have Experienced a Medical Emergency: A Randomized Controlled | conds: Parenting Anxiety, Child Hospitalization, Psychological Well-being | intr: Ansileve SOS Spray, Ansileve
+- NCT07803068 | RECRUITING | results=False | NA | The Impact of 12-week Ashwagandha Supplementation Induced by Resistance Training on Strength, Levels of Neurotrophic and Stress Response Pro | conds: Strength Training Adaptations, Stress, Sleep Quality, Cognitive Functions | intr: Ashwagandha, Placebo, Resistance training
+- NCT06171724 | TERMINATED | results=True | EARLY_PHASE1 | Ashwagandha Pharmacokinetics Study in Older Adults | conds: Healthy, Aging | intr: Shoden
+
+### OpenAlex no-PMID trial-worded - 6035 hits, 21 without PMID, 21 new
+- new | 2026 | 10.1080/09712119.2026.2628614 | article | Efficacy of Ashwagandha root extract on cognition parameters in geriatric dogs: a randomized, double-blind, placebo-controlled trial | Journal of Applied Animal Research
+- new | 2026 | 10.37275/ehi.v6i1.132 | article | Comparative Efficacy and Acute Tolerability of a Standardized Withania somnifera Root Extract Versus Sertraline in Generalized Anxiety Disorder: A Randomized, Double-Blind, Placebo | Eureka Herba Indonesia
+- new | 2026 | 10.6084/m9.figshare.31353679 | article | Efficacy of Ashwagandha root extract on cognition parameters in geriatric dogs: a randomized, double-blind, placebo-controlled trial | Figshare
+- new | 2026 | 10.5530/ajbls.20260084 | review | Role of Withania somnifera (Ashwagandha) in Stress Management: A Systematic Review of Randomized Controlled Trials | Asian Journal of Biological and Life Sci
+- new | 2026 | 10.17605/osf.io/vyn4d | study-registration | Ashwagandha (Withania somnifera) supplementation and cardiovascular risk factors in adults: a systematic review and meta-analysis of randomised controlled trials (protocol register | Open Science Framework
+- new | 2026 | 10.21608/aprh.2026.468427.1355 | review | Updates on Efficacy of Ashwagandha (Withania somnifera (L.) Dunal) on stress and anxiety: A Systematic Mini-Review of Randomized Controlled Trials | Journal of Advanced Pharmacy Research
+- new | 2026 | 10.46405/ejms.v8i11.599 | review | Efficacy of Ashwagandha (Withania somnifera) on the Management of Anxiety and Stress in Adults: A Systematic Review and Meta-Analysis of Randomized Controlled Trials | Europasian Journal of Medical Sciences
+- new | 2025 | 10.1016/j.cdnut.2025.106183 | article | A Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Effects of a Reishi Mushroom and Ashwagandha Supplement on Perceived Stress in Healthy Adults | Current Developments in Nutrition
+- new | 2025 | 10.7860/jcdr/2025/78162.22142 | article | A Comparative Analysis of Vidarikand Vati (Pueraria Tuberosa DC) and Ashwagandha Vati (Withania Somnifera Linn.) for Karshya (Underweight): A Randomised Controlled Trial Research P | JOURNAL OF CLINICAL AND DIAGNOSTIC RESEA
+- new | 2024 | 10.5455/aam.43833 | article | Immunological Effect of the drug “Immune”- an Ayurveda medication in COVID-19 patients- A Randomized Control Trial | Annals of Ayurvedic Medicine
+- new | 2024 | 10.7860/jcdr/2024/69926.20229 | article | Evaluation of Bruhaniya Effects of Kushmanda Granules and Ashwagandha Granules in Karshya: A Randomised Controlled Trial Protocol | JOURNAL OF CLINICAL AND DIAGNOSTIC RESEA
+- new | 2023 | 10.5281/zenodo.19631435 | article | Randomized Trial of Herbal Antidepressants | Zenodo (CERN European Organization for N
+- new | 2022 | 10.1016/j.jveb.2022.03.002 | article | Efficacy and safety of standardized Ashwagandha (Withania somnifera) root extract on reducing stress and anxiety in domestic dogs: A randomized controlled trial | Journal of Veterinary Behavior
+- new | 2021 | 10.1016/j.hermed.2021.100434 | review | Ashwagandha (Withania somnifera) for the treatment and enhancement of mental and physical conditions: A systematic review of human trials | Journal of Herbal Medicine
+- new | 2019 | 10.7860/jcdr/2019/37590.12441 | article | Evaluation of Analgesic Activity of Standardised Aqueous Extract of Withania somnifera in Healthy Human Volunteers using Mechanical Pain Model | JOURNAL OF CLINICAL AND DIAGNOSTIC RESEA
+- new | 2018 | 10.1016/j.hermed.2018.01.001 | article | A double-blind, randomized, placebo-controlled trial evaluating safety and efficacy of an ayurvedic botanical formulation in reducing menopausal symptoms in otherwise healthy women | Journal of Herbal Medicine
+- new | 2017 | 10.4103/ijrh.ijrh_87_16 | article | Homoeopathic pathogenetic trial of Withania somnifera: A multicentric, double-blind, randomised, placebo-controlled trial | Indian Journal of Research in Homoeopath
+- new | 2016 | 10.18203/2319-2003.ijbcp20164114 | article | Effect of Withania somnifera on physical and cardiovascular performance induced by physical stress in healthy human volunteers | International Journal of Basic & Clinica
+- new | 2015 | https://openalex.org/W2188585774 | article | EVALUATION OF A HIGHLY STANDARDIZED WITHANIA SOMNIFERA EXTRACT ON ENDOTHELIAL DYSFUNCTION AND BIOMARKERS OF OXIDATIVE STRESS IN PATIENTS WITH TYPE 2 DIABETES MELLITUS: A RANDOMIZED | International Journal of Ayurveda and Ph
+- new | 2012 | 10.1186/isrctn31871098 | study-registration | Randomised controlled trial of Withania somnifera root powder in Parkinson?s Disease | 
+- new | 2008 | https://openalex.org/W2187897333 | article | A Standardized Withania Somnifera Extract Significantly Reduces Stress-Related Parameters in Chronically Stressed Humans: A Double-Blind, Randomized, Placebo-Controlled Study | 
+
+## zea-mays (Zea mays) - name clause: "corn silk"[tiab] OR "cornsilk"[tiab] OR "Maydis stigma"[tiab] OR "Stigma maydis"[tiab] OR "Zea mays stigma"[tiab]
+
+### PubMed HT - 12 hits, 12 not already listed above, 11 new
+- new | 2025 | 41228506 | Randomized Controlled Trial | Effects of Mulberry Leaf and Corn Silk Extracts Against α-Amylase and α-Glucosidase In Vitro and on Postprandial Glucose in Prediabetic Individuals: A Randomized Crossover Trial. | Nutrients
+- HELD REF-1627 | 2025 | 40437199 | Review/Research Support, Non-U.S. Gov't | Unlocking Corn Silk's Potential: Bioactive Compounds Targeting Age-Related Diseases. | Mol Nutr Food Res
+- new | 2025 | 40187731 | Randomized Controlled Trial | Postprandial glycemic effects of lactose-hydrolyzed milk supplemented with mulberry leaf and corn silk extracts in adults with type 2 diabetes: A randomized crossover trial. | Clin Nutr ESPEN
+- new | 2024 | 39151489 | Randomized Controlled Trial | Nontargeted metabolomic profiling analysis of patients with type 2 diabetes mellitus undergoing corn silk treatment. | Medicine (Baltimore)
+- new | 2023 | 38716323 |  | Efficacy of an Oral Solution Containing Five Herbal Extracts in the Treatment of Urolithiasis: A Randomized, Single-blind, Placebo-controlled Clinical Trial. | J Res Pharm Pract
+- new | 2019 | 30792743 | Review | Corn Silk Tea for Hypertension: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. | Evid Based Complement Alternat Med
+- new | 2019 | 31423665 | Meta-Analysis/Systematic Review | Corn silk decoction for blood lipid in patients with angina pectoris: A systematic review and meta-analysis. | Phytother Res
+- new | 2019 | 31554322 |  | Postprandial Glycemic and Insulinemic Effects of the Addition of Aqueous Extracts of Dried Corn Silk, Cumin Seed Powder or Tamarind Pulp, in Two Forms, Consumed with High Glycemic  | Foods
+- new | 2016 | 27909554 |  | High maysin corn silk extract reduces body weight and fat deposition in C57BL/6J mice fed high-fat diets. | Nutr Res Pract
+- new | 2015 | 25727941 | Randomized Controlled Trial | Corn silk aqueous extracts and intraocular pressure of systemic and non-systemic hypertensive subjects. | Clin Exp Optom
+- new | 2015 | 25236247 | Research Support, Non-U.S. Gov't | Influence of variety and harvest maturity on phytochemical content in corn silk. | Food Chem
+- new | 2014 | 24834096 |  | Evaluation of a crataegus-based multiherb formula for dyslipidemia: a randomized, double-blind, placebo-controlled clinical trial. | Evid Based Complement Alternat Med
+
+### PubMed SR - 3 hits, 1 not already listed above, 1 new
+- new | 2026 | 41815193 | Review | Anti-Diabetic Potential of Corn (Zea mays L.) Silk: A Systematic Review and Meta-Analysis of Preclinical Studies. | Prev Nutr Food Sci
+
+### PubMed SAFE - 34 hits, 31 not already listed above, 30 new
+- new | 2026 | 42276680 | Case Reports/Research Support, Non-U.S. Gov't | A patient with cardiac and cerebrovascular comorbidity. | J Vasc Nurs
+- new | 2026 | 42372610 |  | Synthesis and valorization of corn silk-derived carbon dots for antimicrobial fruit preservation. | Int J Food Microbiol
+- new | 2026 | 42264256 |  | Nanoparticle-based delivery of corn silk extract for the treatment of CCl₄-induced hepatotoxicity. | Int J Biol Macromol
+- new | 2025 | 40161258 |  | Protective effects of corn silk and asparagus Officinalis against formaldehyde-induced reproductive toxicity in male rats via CDK2/Spem1/Fbxo47 and Tet1 pathways. | Toxicol Res (Camb)
+- new | 2025 | 39487006 | Research Support, Non-U.S. Gov't | The protective effect of two highly branched polysaccharides from corn silk fermented by Lactobacillus plantarum against acute liver injury. | Carbohydr Polym
+- HELD REF-0558 | 2025 | 40984809 | Research Support, Non-U.S. Gov't | Toxicological Assessment of a Standardized Dry Extract of Zea mays L. (Poaceae) Stigmas During Gestation: Effects on Maternal Parameters and Fetal Outcomes in Wistar Rats. | Birth Defects Res
+- new | 2024 | 38737932 |  | Hypolipidemic and hepatoprotective effects of corn silk extract in nicotine-administered male mice. | Gastroenterol Hepatol Bed Bench
+- new | 2024 | 39104778 |  | From waste to wonder: exploring the hypoglycemic and anti-oxidant properties of corn processing by-products. | Front Chem
+- new | 2023 | 37187994 | Review | Bioactive compounds of corn silk and their role in management of glycaemic response. | J Food Sci Technol
+- new | 2023 | 37361240 | Review | Anti-cancerous effect of corn silk: a critical review on its mechanism of action and safety evaluation. | 3 Biotech
+- new | 2022 | 35780286 |  | Antioxidant Activity and Profile of Phenolic Compounds in Selected Herbal Plants. | Plant Foods Hum Nutr
+- new | 2022 | 36504586 |  | Effect of Corn Silk Aqueous Extract on Brown Adipose Tissue of Embryos and Neonates of Diabetic Pregnant Mice: A Histological Study. | J Microsc Ultrastruct
+- new | 2021 | 32856245 |  | Ameliorative effects of corn silk extract on acetaminophen-induced renal toxicity in rats. | Environ Sci Pollut Res Int
+- new | 2021 | 34753973 |  | Evaluation of antimicrobial activities of plant aqueous extracts against Salmonella Typhimurium and their application to improve safety of pork meat. | Sci Rep
+- new | 2021 | 34250618 |  | Hypouricemia effects of corn silk flavonoids in a mouse model of potassium oxonated-induced hyperuricemia. | J Food Biochem
+- new | 2020 | 32733590 |  | Increment of Lysosomal Biogenesis by Combined Extracts of Gum Arabic, Parsley, and Corn Silk: A Reparative Mechanism in Mice Renal Cells. | Evid Based Complement Alternat Med
+- new | 2019 | 31315278 |  | Potential Photoprotective Effect of Dietary Corn Silk Extract on Ultraviolet B-Induced Skin Damage. | Molecules
+- new | 2018 | 29662850 |  | Acute and Subacute Toxicity Evaluation of Corn Silk Extract. | Prev Nutr Food Sci
+- new | 2018 | 34466444 |  | Effect of Methanolic Extract of Corn Silk on Cisplatin-Induced Nephrotoxicity in Rats. | Galen Med J
+- new | 2018 | 30558395 |  | Evaluation of the safety of oral intake of aqueous extract of Stigma maydis (corn silk) in rats. | Acta Sci Pol Technol Aliment
+- new | 2017 | 28356987 |  | Pro-apoptotic and anti-proliferative effects of corn silk extract on human colon cancer cell lines. | Oncol Lett
+- new | 2017 | 28758910 |  | Development of a UPLC-MS/MS Method for Simultaneous Determination of Six Flavonoids in Rat Plasma after Administration of Maydis stigma Extract and Its Application to a Comparative | Molecules
+- new | 2017 | 28419963 |  | Acute toxicity and anti-fatigue activity of polysaccharide-rich extract from corn silk. | Biomed Pharmacother
+- new | 2016 | 25329720 | Case Reports/Letter | Corn Silk Tea and Enuresis. | J Child Adolesc Psychopharmacol
+- new | 2016 | 27159805 |  | Zea mays, Stigma maydis prevents and extenuates acetaminophen-perturbed oxidative onslaughts in rat hepatocytes. | Pharm Biol
+- new | 2016 | 27396347 |  | Toxicological evaluation of the flavonoid-rich extract from Maydis stigma: Subchronic toxicity and genotoxicity studies in mice. | J Ethnopharmacol
+- new | 2015 | 26690395 | Research Support, Non-U.S. Gov't | Safety Evaluation, in Vitro and in Vivo Antioxidant Activity of the Flavonoid-Rich Extract from Maydis stigma. | Molecules
+- new | 2014 | 25376340 |  | Internet claims on dietary and herbal supplements in advanced nephropathy: truth or myth. | Am J Nephrol
+- new | 2013 | 24223020 |  | Use of herbal supplements for overactive bladder. | Rev Urol
+- new | 2011 | 21397679 | Research Support, Non-U.S. Gov't | Subchronic toxicity study of corn silk with rats. | J Ethnopharmacol
+- new | 2009 | 19770791 | Case Reports/Review | Bartter's syndrome in pregnancy: review of potassium homeostasis in gestation. | Am J Med Sci
+
+### PubMed OBS - 0 hits, 0 not already listed above, 0 new
+
+### PubMed REV - 13 hits, 7 not already listed above, 4 new
+- new | 2026 | 42735296 | Review | Neuroprotective effect of corn silk (Zea mays L.) and its isolated compounds in neurodegenerative diseases: a review of pre-clinical studies. | Nat Prod Res
+- HELD REF-1630 | 2024 | 38936581 | Review | Extraction, purification, structural characteristics, and pharmacological activities of the polysaccharides from corn silk: A review. | Int J Biol Macromol
+- new | 2024 | 39065719 | Review | Research on the Mechanism and Material Basis of Corn (Zea mays L.) Waste Regulating Dyslipidemia. | Pharmaceuticals (Basel)
+- HELD REF-1632 | 2024 | 38398644 | Review | An Umbrella Insight into the Phytochemistry Features and Biological Activities of Corn Silk: A Narrative Review. | Molecules
+- new | 2020 | 32014475 | Review | Recent developments in stigma maydis polysaccharides: Isolation, structural characteristics, biological activities and industrial application. | Int J Biol Macromol
+- new | 2017 | 28950827 | Research Support, Non-U.S. Gov't/Review | Beneficial Effects of Corn Silk on Metabolic Syndrome. | Curr Pharm Des
+- HELD REF-0436 | 2012 | 22890173 | Research Support, Non-U.S. Gov't/Review | Corn silk (Stigma maydis) in healthcare: a phytochemical and pharmacological review. | Molecules
+
+### ClinicalTrials.gov - 4 registered studies
+- NCT07378033 | ENROLLING_BY_INVITATION | results=False | NA | Body Fat Reduction and Weight Management | conds: Obesity & Overweight | intr: Dietary Supplement, Placebo Control
+- NCT06624423 | COMPLETED | results=False | NA | Effect of Corn Silk Tea on Hypertension | conds: Hypertension | intr: corn silk tea
+- NCT07182500 | RECRUITING | results=False | PHASE2 | The Effect of Bifidobacterium Probiotics on Gut Microbiota Changes in Healthy Adults During Short-term Travel Along the Silk Road | conds: Healthy Adult Volunteer | intr: Probiotic, Placebo
+- NCT06240273 | UNKNOWN | results=False | NA | Assessment of Therapeutic Potential of Stigma Maydis (Cornsilk) on Metabolic Syndrome | conds: Metabolic Syndrome | intr: Corn silk powder
+
+### OpenAlex no-PMID trial-worded - 670 hits, 68 without PMID, 68 new
+- new | 2026 | 10.22271/phyto.2026.v15.i1c.15718 | article | Therapeutic potential of corn silk (Zea mays L.): A comprehensive review with emphasis on urolithiasis management | Journal of Pharmacognosy and Phytochemis
+- new | 2026 | 10.5281/zenodo.21022511 | article | FORMULATION AND EVALUATION OF CORN SILK (STIGMA MAYDIS) HERBAL SYRUP FOR THE SUPPORTIVE MANAGEMENT OF URINARY TRACT INFECTIONS | World Journal of Pharmaceutical Research
+- new | 2026 | 10.12944/crnfsj.14.2.1 | article | Exploring the Potential of Corn Silk from By-Product to Bioresource through its Nutritional, Pharmacological, and Industrial Uses | Current Research in Nutrition and Food S
+- new | 2026 | 10.53552/ijmfmap.12.1.2026.1-5 | article | The potential of corn silk (Zea mays L.) in glycemic control and its indirect relevance to diabetic wound healing: A scoping review | International Journal of Minor Fruits Me
+- new | 2026 | 10.1016/j.jff.2026.107615 | article | Effects of a formulation of mulberry leaf extract, corn silk extract, and resistant dextrin on glucose metabolism, lipid profiles, and body composition in type 2 diabetes: A random | Journal of Functional Foods
+- new | 2026 | 10.55813/gaea/jessr/v6/n2/246 | article | Composición química de subproductos agroindustriales del maíz (Zea mays) utilizados en la alimentación de rumiantes | Journal of Economic and Social Science R
+- new | 2026 | 10.55813/gaea/jessr/v6/n2/247 | article | Degradabilidad ruminal in vitro y cinética de fermentación de residuos agroindustriales de maíz (Zea mays) como alternativa para la alimentación de rumiantes | Journal of Economic and Social Science R
+- new | 2026 | 10.56326/pallangga.v4i1.4766 | article | Pemanfaatan Rambut Jagung (Zea mays L.) Sebagai Bahan Dasar Minuman Teh Herbal Dengan Penambahan Madu | PALLANGGA Journal of Agriculture Science
+- new | 2026 | 10.55606/jurrikes.v5i2.9417 | article | Inovasi Zea Coffee Tab Berbasis Robusta dan Rambut Jagung sebagai Minuman Fungsional untuk Remaja Overweight | JURNAL RISET RUMPUN ILMU KESEHATAN
+- new | 2026 | 10.5281/zenodo.24548832 | article | Medicinal Plants in the Management of Urolithiasis: A Review | Zenodo (CERN European Organization for N
+- new | 2026 | 10.48048/tis.2027.13896 | article | Clinical and Biologic Efficacy of Thai Herbal Blood Glucose-Lowering Formulation for the Treatment of Borderline Diabetes: A Pilot Double-Blind Randomized Controlled Trial | Trends in Sciences
+- new | 2025 | https://openalex.org/W7215216367 | article | THE BENEFICIAL EFFECTS OF CORN SILK (ZEA MAYS) IN GALLSTONE DISEASE | International Multidisciplinary Journal 
+- new | 2025 | 10.18502/kls.v9i1.19362 | article | Effect of Gelatin Addition on the Physicochemical Properties of Corn Silk Jelly Candy | KnE Life Sciences
+- new | 2025 | 10.21608/jhe.2025.415732 | article | Ameliorating Effect of Corn Silk and Forssk Herb (Achillea Fragrantissima) On renal functions of Diabetic Rats | مجلة الاقتصاد المنزلي
+- new | 2025 | 10.2174/0122103155406318250924033339 | article | Corn Silk (Stigma maydis) as a Source of Therapeutic Agents: A Comprehensive Review of Phytochemicals, Antioxidant and Anticancer Properties, and Clinical Translation Challenges | The Natural Products Journal
+- new | 2025 | 10.21608/ejvs.2024.283915.2020 | article | Corn Silk (Stigma maydis) Ameliorates Indomethacin–Induced Colitis in Rats via Modulation of Keap1/Nrf2 Signaling Pathway | Egyptian Journal of Veterinary Science
+- new | 2025 | 10.55110/mcj.v4i2.216 | article | Pengaruh Pendidikan Kesehatan tentang Pemanfaatan Rambut Jagung sebagai Antidiabetes Terhadap Tingkat Pengetahuan Pasien Penderita Diabetes Mellitus | Mando Care Jurnal.
+- new | 2025 | https://openalex.org/W7131682600 | article | Pengaruh penambahan serai wangi (Cymbopogon nardus L.) terhadap mutu teh herbal rambut jagung | TEKNOLOGI PANGAN Media Informasi dan Kom
+- new | 2025 | 10.1117/12.3095497 | conference-paper | Research progress in prevention and treatment of hyperuricemia with natural plants | International Conference on Biomedicine 
+- new | 2025 | 10.15421/0225029 | article | The effect of some amino acids and natural materials on inhibiting the swarming motility of Proteus mirabilis | Regulatory Mechanisms in Biosystems
+- new | 2025 | 10.1681/asn.20252xhz94jf | article | Minimal Change Disease in a Healthy Man Following Nonsteroidal Anti-Inflammatory Drug (NSAID) and Herbal Supplement Use | Journal of the American Society of Nephr
+- new | 2024 | 10.20473/jfiki.v11i12024.20-33 | article | Skin Penetration of Corn Silk (Zea mays L.) Transdermal Patch on Wistar Mice Skin Using Franz Diffusion Cell | JURNAL FARMASI DAN ILMU KEFARMASIAN INDO
+- new | 2024 | 10.12677/tcm.2024.134121 | article | Observation on the Therapeutic Effect of Yuling Daicha Drink in Health Management for People with Hyperuricemia | Traditional Chinese Medicine
+- new | 2024 | 10.24843/jbiounud.2024.v28.i01.p04 | article | Pengaruh penambahan Lactobacillus plantarum dalam pembuatan mie kering berbahan rambut jagung manis (Zea mays var. Saccharata) | Jurnal Biologi Udayana
+- new | 2024 | 10.14416/j.kmutnb.2024.10.019 | article | Development of Ready-to-Eat Nutritional Corn Silk Soup for The Elderly and NCDs Patients | The Journal of King Mongkut s University
+- new | 2023 | 10.18517/ijaseit.13.1.16559 | article | The Effect of Ratio of Methanol and Concentration of Methanol in Corn Silk Extracts with Ultrasonic-assisted Extraction | International Journal on Advanced Scienc
+- new | 2023 | https://openalex.org/W7215254953 | article | Quality of Herbal Tea Combination Between Corn Silk and Stevia Leaf on Variation of Temperature and Drying Duration | Proceeding of International Conference o
+- new | 2023 | https://openalex.org/W7215433080 | article | Quality of Herbal Tea Combination Between Corn Silk and Mint Leaf in a Variation of Temperature and Drying Duration | Proceeding of International Conference o
+- new | 2022 | 10.21608/enj.2022.230086 | article | The Effect of Corn Silk Powder on Rats with Diabetic Nephropathy | Bulletin of the National Nutrition Insti
+- new | 2022 | 10.1016/j.eujim.2022.102111 | review | Evening versus morning administration of drug therapy for hypertension: A meta-analysis of randomized controlled trials | European Journal of Integrative Medicine
+- new | 2022 | https://openalex.org/W7220518749 | article | Corn silk (Stigma maydis) aqueous extract attenuates high-salt induced glucose dysregulation and cardiac dyslipidemia: Involvement of phosphoinositide 3-kinase activities | Journal of African Association of Physio
+- new | 2021 | 10.21608/sjseas.2021.207280 | article | Potential Ameliorative Effects of Corn Silk on Hepatic Damage induced by Carbon tetrachloride in Experimental Rats | المجلة العلمية للتربية النوعية والعلوم ا
+- new | 2021 | 10.52711/0974-360x.2021.00958 | article | Study of the effect of alcoholic extracts of Maidenhair fern and corn silk in breaking up kidney stones out of living body | Research Journal of Pharmacy and Technol
+- new | 2020 | 10.30596/bf.v5i2.3989 | article | Effects of Corn Silk (Stigma Maydis) Against Blood Glucose Levels of Type 2 Diabetes Mellitus Patients | Buletin Farmatera
+- new | 2020 | 10.1088/1755-1315/475/1/012023 | conference-paper | The characteristics of corn silk (Zea mays L.) herbal drinks tea with vacuum drying method as antioxidant | IOP Conference Series Earth and Environm
+- new | 2020 | https://openalex.org/W3010992664 | article | The Effect of Corn Silk Ethanol Extract (Zea Mays. L) on Decreasing the Blood Glucose Levels | International Journal of Nursing and Hea
+- new | 2020 | 10.3746/jkfn.2020.49.12.1309 | article | Immuno-Enhancing and Anticancer Effects of Sweet Potato Peel-Based Plant Mixture | Journal of the Korean Society of Food Sc
+- new | 2019 | 10.18517/ijaseit.9.3.9037 | article | The Influence of Type of Solvent and Extraction Temperature of Corn Silk Extracts | International Journal on Advanced Scienc
+- new | 2019 | 10.24843/itepa.2019.v08.i01.p11 | article | PENGARUH WAKTU EKSTRAKSI DAN KONSENTRASI ETANOL MENGGUNAKAN METODE MICROWAVE ASSISTED EXTRACTION (MAE) TERHADAP AKTIVITAS ANTIOKSIDAN EKSTRAK RAMBUT JAGUNG (Zea mays L.) | Jurnal Ilmu dan Teknologi Pangan (ITEPA)
+- new | 2019 | 10.18517/ijaseit.9.2.8297 | article | The Optimization of Temperature and Length of Extraction of Local Corn Silk Powder Using Response Surface Methodology | International Journal on Advanced Scienc
+- new | 2018 | https://openalex.org/W2908580966 | article | Zea Mays L to The Decreasing Blood Glucose Levels in Animal Trial(Rat) with Diabetes Mellitus: Systematic Review | 
+- new | 2018 | 10.21608/jfds.2018.77775 | article | Evaluation of the Efficacy of Corn Silk and Vitamin D on Hyperlipidemia and Obesity in Experimental Rats | Journal of Food and Dairy Sciences
+- new | 2018 | 10.55014/pij.v1i3.45 | article | Growth And Haematological Parameters of Japanese Quails (Corturnix Cortunix Japonica) Fed Dried Corn Silk Polyalthia Longifolia Leaf Meal Mixture | Pacific International Journal
+- new | 2018 | 10.26911/theicph.2018.05.17 | conference-abstract | The Effect of Corn Silk Tea on Blood Glucose Level in Patients with Type 2 Diabetes Mellitus | Reaching the Unreached: Improving Popula
+- new | 2018 | 10.5455/jrtm.2018/299146 | article | Clinical Evaluation of Paneeya Kshara (Oral Administration of Alkaline Medicine) in the Management of Pittashaya Ashmari (Cholelithiasis) | JOURNAL OF RESEARCH IN TRADITIONAL MEDIC
+- new | 2018 | 10.20546/ijcrar.2018.602.004 | article | A Study of Antibiotic Sensitivity and the Effect of Corn Silk Extract on the Bacteria that Isolated from Urine of hemodialysis Patients in Kirkuk city, Iraq | International Journal of Current Researc
+- new | 2018 | 10.20546/ijcmas.2018.708.060 | article | Detection of Some Types of Bacteria in Patients with Kidney Stones and the Use of Corn Silk Extracts to Effectively Inhibit the Urease Enzyme in Klebsiella Species | International Journal of Current Microbi
+- new | 2017 | 10.22146/ifnp.24280 | article | Extract Corn Silk with Variation of Solvents on Yield, Total Phenolics, Total Flavonoids and Antioxidant Activity | Indonesian Food and Nutrition Progress
+- new | 2017 | 10.26623/jprt.v13i2.933 | article | Pengaruh Waktu Ekstraksi dan Konsentrasi Ekstrak Rambut Jagung (Corn Silk) Terhadap pH, Total Fenol Dan Aktivitas Antibakteri | Jurnal Pengembangan Rekayasa dan Teknolo
+- new | 2017 | https://openalex.org/W2996550953 | dissertation | Daya Antibakteri Ekstrak Etanol Rambut Jagung (Zea mays L.) terhadap Bakteri Staphylococcus aureus dan Escherichia coli = The Antibacterial Capability of Extract Ethanol Corn Silk  | Universitas Kristen Satya Wacana Institu
+- new | 2016 | 10.26911/theicph.2016.070 | conference-abstract | EFFECT OF CORN SILK-BOILED WATER ON CHOLESTEROL LEVEL IN PATIENTS WITH HYPERCHOLESTEROLEMIA IN BANDUNG, WEST JAVA | 
+- new | 2016 | 10.1515/macvetrev-2015-0065 | article | Cardiotoxicity Study of the Aqueous Extract of Corn Silk in Rats | Macedonian Veterinary Review
+- new | 2016 | 10.21475/ajcs.2016.10.05.p7389 | article | Anthocyanin content, total phenolic content, and antiradical capacity in different ear components of purple waxy corn at two maturation stages | Australian Journal of Crop Science
+- new | 2016 | https://openalex.org/W2549774856 | dissertation | Effect of volunteer corn density on deoxynivalenol production by Fusarium graminearum in hybrid corn | Purdue e-Pubs (Purdue University System)
+- new | 2014 | https://openalex.org/W2379096993 | conference-paper | A Randomized, Placebo-Controlled, Crossover Study to Evaluate the Efficacy of a Beverage Mixed with Pumpkin, Corn Silk, and Adzuki Bean in Overweight Young Women | 한국식품영양과학회 산업심포지움발표집
+- new | 2014 | https://openalex.org/W2125831038 | article | CONTROL OF HERBICIDE-RESISTANT VOLUNTEER CORN IN HERBICIDE-RESISTANT SOYBEAN | Lincoln (University of Nebraska)
+- new | 2013 | https://openalex.org/W2134130478 | article | The Effect of Corn Cob and Corn Silk (Zea mays L.) Decoction on the Normal Blood Pressure on Adult Female | 
+- new | 2012 | 10.5455/jice.20120525123150 | article | Use of Aqueous Extract of Corn Silk in the Treatment of Urinary Tract Infection | Journal of Intercultural Ethnopharmacolo
+- new | 2012 | 10.5455/jice.20120622035628 | article | Nephroprotective effect of Corn Silk extract on oxalic acid-induced nephrocalcinosis in rabbit model | Journal of Intercultural Ethnopharmacolo
+- new | 2012 | 10.1016/j.juro.2012.02.1151 | article | UROLOGICAL PRACTICES IN THE ANCIENT AMERICAS | The Journal of Urology
+- new | 2011 | 10.5897/ajb10.2671 | article | Protective effects of flavonoids from corn silk on oxidative stress induced by exhaustive exercise in mice | AFRICAN JOURNAL OF BIOTECHNOLOGY
+- new | 2009 | https://openalex.org/W2366987740 | article | Effect of stigma maydis decoction on endothelium-dependent blood vessel dilational function in patients with coronary heart disease | Xinxueguan kangfu yixue zazhi
+- new | 2005 | https://openalex.org/W3120162270 | article | 2004 Colorado field crop insect management research and demonstration trials | Digital Collections of Colorado (Colorad
+- new | 2003 | https://openalex.org/W2759723951 | book-chapter | Random Pictures of People, Friends and Foes | TSpace (University of Toronto)
+- new | 1989 | https://openalex.org/W3088311309 | article | Northern and Western Corn Rootworm (Coleoptera: Chrysomelidae) : Flight Activity and Oviposition Behavior in Corn and Nonhost Plant Habitats | Open PRAIRIE (South Dakota State Univers
+- new | 1986 | https://openalex.org/W2915914771 | report | Fungicide and Insecticide Trials 1986 | The Atrium (University of Guelph)
+- new | 1984 | 10.1093/jee/77.5.1176 | article | Effects of Corn Phenology on Spatial Distribution and Population Estimation of Adult Northern Corn Rootworms (Coleoptera: Chrysomelidae) | Journal of Economic Entomology
+- new | 1981 | 10.31274/rtd-180813-5447 | dissertation | Intrafield dispersal of adult corn rootworms | Iowa State University Digital Repository
+
+## zingiber-officinale (Zingiber officinale) - name clause: "Zingiber officinale"[tiab] OR "ginger extract"[tiab] OR "ginger powder"[tiab] OR "ginger supplementation"[tiab] OR "ginger supplement"[tiab] OR "ginger root"[tiab] OR "ginger capsule"[tiab] OR "ginger capsules"[tiab] OR "ginger"[ti]
+
+### PubMed HT - 560 hits, 200 not already listed above, 181 new
+- new | 2026 | 42178586 | Review | Ginger supplementation and metabolic health: an umbrella review of meta-analyses of randomized trials. | Diabetol Metab Syndr
+- new | 2026 | 42153012 |  | Ginger supplementation in children with oligoarticular juvenile idiopathic arthritis: A triple-blind randomized clinical trial. | Avicenna J Phytomed
+- new | 2026 | 41195902 | Systematic Review | Ginger (Zingiber Officinale) Supplementation and Biomarkers of Cardiovascular Disease - A Systematic Review. | J Diet Suppl
+- new | 2026 | 42196994 | Review | A Review of the Properties of Clinically Evaluated Plant-Derived Agents in the Treatment of Respiratory Infections. | Nutrients
+- HELD REF-3866 | 2026 | 42566667 | Systematic Review/Meta-Analysis | Ginger Supplementation and Blood Pressure in Adults: A GRADE-Based Systematic Review and Dose-Response Meta-Analysis of Randomized Controlled Trials. | J Hum Nutr Diet
+- new | 2026 | 42968062 | Systematic Review/Meta-Analysis | Effects of ginger intervention on anthropometric and body composition indices in patients with type 2 diabetes: a GRADE-assessed systematic review and meta-analysis of randomized c | BMC Complement Med Ther
+- new | 2026 | 42647342 |  | Ginger Supplementation Improves Performance and Attenuates Perceived Exertion and Neuromuscular Fatigue in CrossFit(®) Athletes. | J Funct Morphol Kinesiol
+- new | 2026 | 41831719 | Clinical Trial Protocol | Influence of ginger root extract supplementation on the microbiota-gut-brain axis in individuals with sciatica: Study protocol for a double-blind, placebo-controlled randomized tri | Clin Nutr ESPEN
+- new | 2026 | 43012770 | Meta-Analysis | Efficacy of ginger on chemotherapy-induced nausea and vomiting in breast cancer: A meta-analysis. | Medicine (Baltimore)
+- new | 2026 | 41909864 |  | Protective effects of rosemary and ginger extracts on DNA integrity, oxidative stress, and vascular endothelial function: a pilot randomized, double-blind, placebo-controlled trial | Food Sci Biotechnol
+- new | 2026 | 41804150 |  | IMPACT OF GINGER SUPPLEMENTATION ON BLOOD PRESSURE AND GLUCOSE LEVELS IN PATIENTS WITH TYPE 2 DIABETES MELLITUS AND CARDIOVASCULAR DISEASE. | Georgian Med News
+- new | 2026 | 42550208 |  | Performance of a sirolimus-eluting balloon with phospholipid nanocarriers in the treatment of long de novo coronary artery disease: the prospective GINGER trial. | Clin Res Cardiol
+- new | 2026 | 43066473 |  | Effects of Ginger Supplementation on Sexual Behavior and Sexual Functioning: Evidence from Cross-Sectional, Experimental, and Longitudinal Studies. | Int J Sex Health
+- new | 2026 | 43122903 | Evaluation Study | Field Evaluation of Single and Composite Bacillus Formulations for Ginger Bacterial Wilt Management and Rhizome Quality Improvement. | J Agric Food Chem
+- new | 2026 | 42601183 |  | Ginger for the treatment and prevention of migraine headaches: a systematic review and meta-analysis of randomised controlled trials. | BMJ Evid Based Med
+- new | 2025 | 40808693 | Systematic Review | Pharmacological properties of ginger (Zingiber officinale): what do meta-analyses say? a systematic review. | Front Pharmacol
+- HELD REF-3867 | 2025 | 38625733 | Systematic Review/Meta-Analysis | Efficacy and Safety of Ginger on Chemotherapy-Induced Nausea and Vomiting: A Systematic Review and Meta-analysis of Randomized Controlled Trials. | Cancer Nurs
+- new | 2025 | 40641727 | Review | Evidence-Based Human Clinical Trials on Antidiabetic Herbal Remedies Commonly Used in the Middle East. | Sultan Qaboos Univ Med J
+- new | 2025 | 40841392 | Randomized Controlled Trial | A Triple-blind randomized controlled trial on the effects of turmeric versus ginger on inflammatory biomarkers in patients with COVID-19. | Sci Rep
+- new | 2025 | 40732990 | Randomized Controlled Trial | Effects of Ginger Supplementation on Markers of Inflammation and Functional Capacity in Individuals with Mild to Moderate Joint Pain. | Nutrients
+- new | 2025 | 40226035 | Review | Effectiveness of ginger supplementation in alleviating hyperemesis gravidarum: a systematic review and meta-analysis. | Am J Transl Res
+- new | 2025 | 40856681 | Randomized Controlled Trial | The Effect of Ginger and Mint on Postoperative Nausea and Vomiting in Patients Undergoing Total Thyroidectomy. | J Perianesth Nurs
+- new | 2025 | 41010475 | Randomized Controlled Trial | Synergistic Effects of Green Tea Extract and Ginger Supplementation on Endurance Performance and Thermal Perception in Normothermic and Cold Environments: A Randomized, Placebo-Con | Nutrients
+- new | 2025 | 41101746 | Systematic Review/Meta-Analysis | Impact of ginger supplementation on obesity indices and Adipokine profiles in adults: A GRADE-based systematic review and dose-response meta-analysis of randomized controlled trial | Complement Ther Med
+- new | 2025 | 41051148 | Randomized Controlled Trial | The effect of ginger essential oil, lemongrass essential oil and combination of ginger and lemongrass essential oils on symptoms of menopausal women. | Afr J Reprod Health
+- HELD REF-3875 | 2025 | 41123858 | Meta-Analysis/Systematic Review | Antioxidant and anti-inflammatory effects of ginger supplementation in adults: a GRADE-assessed systematic review and dose-response meta-analysis of randomised controlled trials. | Inflammopharmacology
+- new | 2025 | 40134126 | Clinical Trial, Phase III/Randomized Controlled Trial | Effect of honey-ginger mouthwash on oral mucositis in patients undergoing chemotherapy. | J Immunoassay Immunochem
+- new | 2025 | 40474983 |  | Evaluation of Adverse Effects and Tolerability of Dietary Ginger Supplementation in Patients With Functional Dyspepsia. | Curr Ther Res Clin Exp
+- new | 2025 | 40421412 |  | Comparative Study on the Prokinetic Effects of Ginger, Caraway, and Peppermint in Relieving Gastrointestinal Disturbances in Pulmonary TB Patients: A Clinical Trial. | Food Sci Nutr
+- HELD REF-3868 | 2024 | 38770631 | Systematic Review/Meta-Analysis | Ginger for Pain Management in Primary Dysmenorrhea: A Systematic Review and Meta-Analysis. | J Integr Complement Med
+- new | 2024 | 38461442 | Randomized Controlled Trial | Effect of ginger and P6 acupressure on chemotherapy-induced nausea and vomiting: a randomized controlled study. | Rev Esc Enferm USP
+- HELD REF-0634 | 2024 | 37699474 | Randomized Controlled Trial/Multicenter Study/Research Support, Non-U.S. Gov't | Effect of a Standardized Ginger Root Powder Regimen on Chemotherapy-Induced Nausea and Vomiting: A Multicenter, Double-Blind, Placebo-Controlled Randomized Trial. | J Acad Nutr Diet
+- new | 2024 | 39770492 |  | Low-Dose Oral Ginger Improves Daily Symptom Scores in Asthma. | Pharmaceuticals (Basel)
+- new | 2024 | 39053695 | Systematic Review/Meta-Analysis | The effect of oral supplementation of ginger on glycemic control of patients with type 2 diabetes mellitus - A systematic review and meta-analysis. | Clin Nutr ESPEN
+- new | 2024 | 39020488 | Randomized Controlled Trial | Effect of ginger-partitioned moxibustion combined with ringheaded thumb-tack needle stimulation on gastrointestinal reactions of malignant tumor patients undergoing chemotherapy. | Zhen Ci Yan Jiu [eng,chi]
+- new | 2024 | 39212491 | Randomized Controlled Trial | Effectiveness and safety of steamed ginger extract on mild osteoarthritis: a randomized, double-blind, placebo-controlled clinical trial. | Food Funct
+- new | 2024 | 39416604 |  | Role of Ginger in management of nausea among patients receiving chemotherapy. | Pak J Med Sci
+- new | 2024 | 38316805 | Randomized Controlled Trial | Effect of ginger supplementation on the fecal microbiome in subjects with prior colorectal adenoma. | Sci Rep
+- new | 2024 | 40259958 |  | The adjuvant therapy of edible herbal product including colchicum bulb, olive leaf, black cumin seeds, lavender flower, and ginger rhizome on the outcome of patients with severe an | Avicenna J Phytomed
+- new | 2024 | 39803948 | Video-Audio Media/Research Support, Non-U.S. Gov't | Ginger Moxibustion, A Non-pharmacological Treatment, for Diarrhea in Patients with Chronic Obstructive Pulmonary Disease. | J Vis Exp
+- new | 2024 | 39173346 | Review | Effectivity of oral ginger supplementation for chemotherapy induced nausea and vomiting (CINV) in children: A systematic review of clinical trials. | J Ayurveda Integr Med
+- new | 2024 | 37817641 | Randomized Controlled Trial | The Effects of Ginger (Zingiber Officinale Roscoe) on Non-Alcoholic Fatty Liver Disease in Patients with Type 2 Diabetes Mellitus: A Randomized Double-Blinded Placebo-Controlled Cl | J Diet Suppl
+- new | 2024 | 38261398 | Systematic Review/Meta-Analysis | Ginger intervention on body weight and body composition in adults: a GRADE-assessed systematic review and dose-response meta-analysis of 27 randomized controlled trials. | Nutr Rev
+- new | 2024 | 39259072 | Randomized Controlled Trial | The efficacy and safety of ginger (Zingiber officinale) rhizome extract in outpatients with COVID-19: A randomized double-blind placebo-control clinical trial. | Medicine (Baltimore)
+- new | 2024 | 39203851 | Randomized Controlled Trial | Beneficial Effects of Ginger Extract on Eye Fatigue and Shoulder Stiffness: A Randomized, Double-Blind, and Placebo-Controlled Parallel Study. | Nutrients
+- new | 2024 | 36809190 | Research Support, Non-U.S. Gov't | Effects of Ginger on Disgust, Sexual Arousal, and Sexual Engagement: A Placebo-Controlled Experiment. | J Sex Res
+- new | 2024 | 39307002 |  | Cross-cultural study on the uses of traditional herbal medicine to treat various women's health issues in Northeast India. | J Ayurveda Integr Med
+- new | 2023 | 36974730 | Randomized Controlled Trial | The effect of ginger (Zingiber officinale) supplementation on clinical, biochemical, and anthropometric parameters in patients with multiple sclerosis: a double-blind randomized co | Food Funct
+- new | 2023 | 37459441 | Randomized Controlled Trial | Beetroot, watermelon and ginger juice supplementation may increase the clinical outcomes of Intracytoplasmic Sperm Injection cycles. | JBRA Assist Reprod
+- new | 2023 | 36786398 | Meta-Analysis/Systematic Review | Effect of ginger (Zingiber officinale) intake on human serum lipid profile: Systematic review and meta-analysis. | Phytother Res
+- new | 2023 | 33789250 | Review | Effects of Red Pepper, Ginger, and Turmeric on Energy Metabolism: Review of Current Knowledge. | Altern Ther Health Med
+- new | 2023 | 37384126 |  | Effect of E-PR-01 on Activity-Induced Acute Knee Joint Discomfort in Healthy Individuals: A Randomized, Placebo-Controlled, Double-Blind, Cross-Over Study. | J Pain Res
+- new | 2023 | 37051346 |  | Combination of the effect of ginger and anti-inflammatory diet on children with obesity with nonalcoholic fatty liver disease: A randomized clinical trial. | Food Sci Nutr
+- new | 2023 | 38020739 |  | The Effects of Ginger (Zingiber officinale) Extract Ointment on Pain and Episiotomy Wound Healing in Nulliparous Women: A Randomized Clinical Trial. | J Caring Sci
+- new | 2023 | 36789081 | Review | Ginger as an anticolorectal cancer spice: A systematic review of in vitro to clinical evidence. | Food Sci Nutr
+- new | 2023 | 37771933 |  | The Effect of Ginger Supplementation on the Improvement of Dyspeptic Symptoms in Patients With Functional Dyspepsia. | Cureus
+- new | 2023 | 36058824 | Randomized Controlled Trial | "Effects of abdominal massage applied with ginger and lavender oil for elderly with constipation: A randomized controlled trial". | Explore (NY)
+- new | 2023 | 37737262 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Ginger intake suppresses neutrophil extracellular trap formation in autoimmune mice and healthy humans. | JCI Insight
+- new | 2023 | 36570345 |  | The efficacy and safety of ginger supplementation in patients with multiple sclerosis: A rationale and study protocol for a double-blind randomized controlled trial. | Health Sci Rep
+- new | 2023 | 37228303 |  | Effect of Zingiber officinale on Lipid Profile and Some Inflammatory Markers in Diabetic Hemodialysis Patients: A Randomized Double-Blind Placebo-Controlled Clinical Trial. | Evid Based Complement Alternat Med
+- new | 2023 | 37146845 |  | Herbs for lochia discharge used among postpartum women in Taiwan. | J Ethnopharmacol
+- new | 2023 | 37545930 | Meta-Analysis | Ginger supplementation for the treatment of non-alcoholic fatty liver disease: a meta-analysis of randomized controlled trials. | Afr Health Sci
+- new | 2023 | 36900554 |  | The Effect of Ginger (Zingiber officinale Roscoe) Aqueous Extract on Postprandial Glycemia in Nondiabetic Adults: A Randomized Controlled Trial. | Foods
+- new | 2023 | 37690779 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Effect of Ginger Root Powder on Gastrointestinal Bacteria Composition, Gastrointestinal Symptoms, Mental Health, Fatigue, and Quality of Life: A Double-Blind Placebo-Controlled Tri | J Nutr
+- new | 2023 | 36800950 | Randomized Controlled Trial | The effect of zingiber officinale on prooxidant-antioxidant balance and glycemic control in diabetic patients with ESRD undergoing hemodialysis: a double-blind randomized control t | BMC Complement Med Ther
+- new | 2022 | 36501010 | Meta-Analysis/Systematic Review | Effects of Ginger Intake on Chemotherapy-Induced Nausea and Vomiting: A Systematic Review of Randomized Clinical Trials. | Nutrients
+- HELD REF-0635 | 2022 | 31937153 | Meta-Analysis | Effect of ginger in the treatment of nausea and vomiting compared with vitamin B6 and placebo during pregnancy: a meta-analysis. | J Matern Fetal Neonatal Med
+- new | 2022 | 35147170 | Research Support, Non-U.S. Gov't/Systematic Review | Orally consumed ginger and human health: an umbrella review. | Am J Clin Nutr
+- new | 2022 | 36058007 | Randomized Controlled Trial | Ginger supplementation does not increase energy expenditure in female adults. | Nutrition
+- new | 2022 | 35713447 | Randomized Controlled Trial | Use of ginger to control nausea and vomiting caused by chemotherapy in patients with cervical cancer undergoing treatment: An experiment. | Medicine (Baltimore)
+- new | 2022 | 35623800 | Review/Research Support, Non-U.S. Gov't | Nutritional benefits of ginger for patients with non-communicable diseases. | Clin Nutr ESPEN
+- new | 2022 | 35916113 |  | Pharmacokinetics of Gingerols, Shogaols, and Their Metabolites in Asthma Patients. | J Agric Food Chem
+- new | 2022 | 36300661 | Systematic Review | Integrative and complementary practices to control nausea and vomiting in pregnant women: a systematic review. | Rev Esc Enferm USP [eng,por]
+- new | 2022 | 35949312 | Review | The effects of ginger and its constituents in the prevention of metabolic syndrome: A review. | Iran J Basic Med Sci
+- new | 2022 | 35031435 | Meta-Analysis/Systematic Review | The effect of ginger supplementation on metabolic profiles in patients with type 2 diabetes mellitus: A systematic review and meta-analysis of randomized controlled trials. | Complement Ther Med
+- new | 2022 | 35219104 | Letter/Comment | Comment on Lu et al (2022) "The preventive and relieving effects of ginger on postoperative nausea and vomiting: A systematic review and meta-analysis of randomized controlled tria | Int J Nurs Stud
+- new | 2022 | 36165525 | Systematic Review/Meta-Analysis | The Effect of Ginger (Zingiber officinale) on Improving Blood Lipids and Body Weight; A Systematic Review and Multivariate Meta-analysis of Clinical Trials. | Curr Pharm Des
+- new | 2022 | 33789272 | Systematic Review | Efficacy and Safety of Ginger regarding Human Milk Volume and Related Clinical Outcomes: A Systematic Review of Randomized Controlled Trials. | Complement Med Res
+- new | 2022 | 35966727 |  | Clinical Evaluation of a Novel Tablet Formulation of Traditional Thai Polyherbal Medicine Named Nawametho in Comparison with Its Decoction in the Treatment of Hyperlipidemia. | Evid Based Complement Alternat Med
+- new | 2022 | 36578045 |  | Ginger supplement significantly reduced length of hospital stay in individuals with COVID-19. | Nutr Metab (Lond)
+- new | 2022 | 36184251 | Systematic Review | The efficacy of Zingiber officinale on dyslipidaemia, blood pressure, and inflammation as cardiovascular risk factors: A systematic review. | Clin Nutr ESPEN
+- new | 2022 | 35899230 |  | Do Chest Compresses with Mustard or Ginger Affect Warmth Regulation in Healthy Adults? A Randomized Controlled Trial. | Evid Based Complement Alternat Med
+- new | 2022 | 34345586 |  | Wrinkle reduction using a Sasang constitutional medicine-based topical herbal cream in So-eum subjects: A split-face randomized double-blind placebo-controlled study. | Integr Med Res
+- new | 2022 | 35096113 |  | Efficacy of Ginger Supplementation in Relieving Persistent Hypothyroid Symptoms in Patients with Controlled Primary Hypothyroidism: A Pilot Randomized, Double-Blind, Placebo-Contro | Evid Based Complement Alternat Med
+- new | 2022 | 36232567 | Meta-Analysis/Systematic Review | Efficacy and Safety of Ginger on the Side Effects of Chemotherapy in Breast Cancer Patients: Systematic Review and Meta-Analysis. | Int J Mol Sci
+- new | 2022 | 31994374 |  | Efficacy of artichoke and ginger extracts with simethicone to treat gastrointestinal symptoms in endurance athletes: a pilot study. | Minerva Gastroenterol (Torino)
+- new | 2022 | 36568722 |  | Effect of a Boswellia and Ginger Mixture on the Memory Dysfunction of the Mild Traumatic Brain Injury Patients: A Randomized, Double-Blind Controlled Trial. | Bull Emerg Trauma
+- new | 2022 | 36417646 |  | Self-medication practices with conventional and herbal drugs among ear, nose, and throat patients. | Rev Assoc Med Bras (1992)
+- new | 2021 | 34851560 |  | Ginger for Migraine. | J Clin Psychiatry
+- new | 2021 | 33458848 | Meta-Analysis/Systematic Review | Effect of ginger (Zingiber officinale) supplementation on oxidative stress parameters: A systematic review and meta-analysis. | J Food Biochem
+- new | 2021 | 34425005 | Letter/Comment | Letter: ginger as anti-emetic for acute gastroenteritis in children-interpreting evidence gingerly. | Aliment Pharmacol Ther
+- new | 2021 | 32624375 |  | Effectiveness of ginger on pain following periodontal surgery - A randomized cross-over clinical trial. | J Ayurveda Integr Med
+- new | 2021 | 34425012 | Letter/Comment | Letter: ginger as anti-emetic for acute gastroenteritis in children: interpreting evidence gingerly. Authors' reply. | Aliment Pharmacol Ther
+- new | 2021 | 35126568 |  | Effect of Zingiber officinale Roscoe rhizome (ginger) capsule on postpartum pain: Double-blind randomized clinical trial. | J Res Med Sci
+- new | 2021 | 34930049 | Review | Is 6-Shogaol an Effective Phytochemical for Patients With Lower-risk Myelodysplastic Syndrome? A Narrative Review. | Integr Cancer Ther
+- HELD REF-3869 | 2021 | 33293189 | Meta-Analysis/Systematic Review | The efficacy of ginger for the treatment of migraine: A meta-analysis of randomized controlled studies. | Am J Emerg Med
+- new | 2021 | 34929824 |  | Ginger honey affects cortisol, estrogen and glutathione levels; preliminary study to target preconceptional women. | Gac Sanit
+- new | 2021 | 35185533 | Review | Comparison of Herbal Medicines Used for Women's Menstruation Diseases in Different Areas of the World. | Front Pharmacol
+- new | 2021 | 33097364 |  | Anti-inflammatory and antimicrobial effects of Zingiber officinale mouthwash on patients with fixed orthodontic appliances. | Am J Orthod Dentofacial Orthop
+- new | 2020 | 31935866 | Systematic Review | Ginger on Human Health: A Comprehensive Systematic Review of 109 Randomized Controlled Trials. | Nutrients
+- new | 2020 | 32312261 | Clinical Trial, Phase II/Comparative Study/Randomized Controlled Trial | Ginger extract versus Loratadine in the treatment of allergic rhinitis: a randomized controlled trial. | BMC Complement Med Ther
+- HELD REF-0605 | 2020 | 32603204 | Meta-Analysis/Systematic Review | Efficacy of herbal medicine (cinnamon/fennel/ginger) for primary dysmenorrhea: a systematic review and meta-analysis of randomized controlled trials. | J Int Med Res
+- new | 2020 | 32180294 | Randomized Controlled Trial | Herbal formulation "turmeric extract, black pepper, and ginger" versus Naproxen for chronic knee osteoarthritis: A randomized, double-blind, controlled clinical trial. | Phytother Res
+- new | 2020 | 32436242 | Review | Clinical trials on pain lowering effect of ginger: A narrative review. | Phytother Res
+- new | 2020 | 33118988 |  | Effectiveness of ginger to overcome nausea and vomiting caused by chemotherapy in breast cancer patients. | Can Oncol Nurs J
+- new | 2020 | 32183895 | Clinical Trial Protocol | Ginger in patients with active ulcerative colitis: a study protocol for a randomized controlled trial. | Trials
+- HELD REF-3874 | 2020 | 32214292 | Meta-Analysis/Systematic Review | Effectiveness of Ginger on Pain and Function in Knee Osteoarthritis: A PRISMA Systematic Review and Meta-Analysis. | Pain Physician
+- new | 2020 | 32763761 | Meta-Analysis/Systematic Review | Effect of ginger (Zingiber officinale) on inflammatory markers: A systematic review and meta-analysis of randomized controlled trials. | Cytokine
+- new | 2020 | 33221781 |  | Ginger (Zingiber officinale (L.) Rosc) improves oxidative stress and trace elements status in patients with alopecia areata. | Niger J Clin Pract
+- new | 2020 | 32158249 |  | Effect of Ginger Powder Supplementation in Patients with Non-Alcoholic Fatty Liver Disease: A Randomized Clinical Trial. | Clin Exp Gastroenterol
+- HELD REF-3870 | 2020 | 31398997 | Randomized Controlled Trial | Double-blind placebo-controlled randomized clinical trial of ginger (Zingiber officinale Rosc.) in the prophylactic treatment of migraine. | Cephalalgia
+- HELD REF-3872 | 2020 | 30299178 | Randomized Controlled Trial | A Randomized Double-Blind Trial of Ginger Root for Reducing Muscle Soreness and Improving Physical Performance Recovery Among Experienced Recreational Distance Runners. | J Diet Suppl
+- new | 2020 | 31745695 | Clinical Trial, Phase II | The effect of ginger (Zingiber officinale Roscoe) in patients with advanced cancer. | Support Care Cancer
+- new | 2020 | 32714473 |  | Clinical Evaluation of the Use of Ginger Extract in the Preventive Management of Motion Sickness. | Curr Ther Res Clin Exp
+- new | 2020 | 33053078 | Randomized Controlled Trial | Effectiveness of ginger in reducing metabolic levels in people with diabetes: a randomized clinical trial. | Rev Lat Am Enfermagem [eng,por,spa]
+- new | 2020 | 33003645 | Systematic Review | Do Interventions with Diet or Dietary Supplements Reduce the Disease Activity Score in Rheumatoid Arthritis? A Systematic Review of Randomized Controlled Trials. | Nutrients
+- new | 2019 | 30972845 | Meta-Analysis/Systematic Review | Does ginger supplementation lower blood pressure? A systematic review and meta-analysis of clinical trials. | Phytother Res
+- new | 2019 | 29393665 | Meta-Analysis/Systematic Review | The effects of ginger intake on weight loss and metabolic profiles among overweight and obese subjects: A systematic review and meta-analysis of randomized controlled trials. | Crit Rev Food Sci Nutr
+- new | 2019 | 30957134 |  | Prevalence of herbal medicines in patients with chronic allergic disorders in Western Saudi Arabia. | Saudi Med J
+- new | 2019 | 31225678 | Systematic Review | The effect of ginger (Zingiber officinale) on chemotherapy-induced nausea and vomiting in breast cancer patients: A systematic literature review of randomized controlled trials. | Phytother Res
+- new | 2019 | 30299420 | Meta-Analysis/Systematic Review | Does the Oral Administration of Ginger Reduce Chemotherapy-Induced Nausea and Vomiting?: A Meta-analysis of 10 Randomized Controlled Trials. | Cancer Nurs
+- HELD REF-3870 | 2019 | 29768938 | Randomized Controlled Trial | Double-blind placebo-controlled randomized clinical trial of ginger ( Zingiber officinale Rosc.) addition in migraine acute treatment. | Cephalalgia
+- HELD REF-0639 | 2019 | 30921234 | Meta-Analysis/Systematic Review | Dietary ginger as a traditional therapy for blood sugar control in patients with type 2 diabetes mellitus: A systematic review and meta-analysis. | Medicine (Baltimore)
+- new | 2019 | 30661947 |  | Ayurvedic polyherbal combination (PDBT) for prediabetes: A randomized double blind placebo controlled study. | J Ayurveda Integr Med
+- new | 2019 | 31519467 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Efficacy of Ginger (Zingiber officinale) in Ameliorating Chemotherapy-Induced Nausea and Vomiting and Chemotherapy-Related Outcomes: A Systematic Review Update and Meta-Analysis. | J Acad Nutr Diet
+- new | 2019 | 32280660 |  | The effect of ginger supplementation on IL2, TNFα, and IL1β cytokines gene expression levels in patients with active rheumatoid arthritis: A randomized controlled trial. | Med J Islam Repub Iran
+- new | 2019 | 30935515 | Randomized Controlled Trial | Zingiber officinale and oxidative stress in patients with ulcerative colitis: A randomized, placebo-controlled, clinical trial. | Complement Ther Med
+- new | 2019 | 31903330 |  | Dose Ginger Have Preventative Effects on PONV-Related Eye Surgery? A Clinical Trial. | Anesth Pain Med
+- new | 2019 | 30844477 | Randomized Controlled Trial | The effect of ginger supplementation on some immunity and inflammation intermediate genes expression in patients with active Rheumatoid Arthritis. | Gene
+- new | 2019 | 31380260 |  | The Gastro-protective Effect of Ginger (Zingiber officinale Roscoe) in Helicobacter pylori Positive Functional Dyspepsia. | Adv Pharm Bull
+- new | 2019 | 31201146 | Randomized Controlled Trial | The efficacy of a Persian herbal formulation on functional bloating: A double-blind randomized controlled trial. | J Integr Med
+- new | 2019 | 30611269 |  | Use of alternative medicine, ginger and licorice among Danish pregnant women - a prospective cohort study. | BMC Complement Altern Med
+- new | 2019 | 30745246 |  | Effect of ginger extract on expression of GATA3, T-bet and ROR-γt in peripheral blood mononuclear cells of patients with Allergic Asthma. | Allergol Immunopathol (Madr)
+- new | 2019 | 31275882 |  | Effects of ginger supplementation on anthropometric, glycemic and metabolic parameters in subjects with metabolic syndrome: A randomized, double-blind, placebo-controlled study. | J Diabetes Metab Disord
+- new | 2019 | 32021341 |  | The effects of ginger supplementation on inflammatory, antioxidant, and periodontal parameters in type 2 diabetes mellitus patients with chronic periodontitis under non-surgical pe | Diabetes Metab Syndr Obes
+- HELD REF-3468 | 2019 | 30670277 | Randomized Controlled Trial | The effect of frankincense (Boswellia serrata, oleoresin) and ginger (Zingiber officinale, rhizoma) on heavy menstrual bleeding: A randomized, placebo-controlled, clinical trial. | Complement Ther Med
+- new | 2018 | 29632841 | Review | The effectiveness and safety of Iranian herbal medicines for treatment of premenstrual syndrome: A systematic review. | Avicenna J Phytomed
+- new | 2018 | 29614764 | Review | How Safe Is Ginger Rhizome for Decreasing Nausea and Vomiting in Women during Early Pregnancy? | Foods
+- new | 2018 | 30545531 | Randomized Controlled Trial | Effect of Ginger and Novafen on menstrual pain: A cross-over trial. | Taiwan J Obstet Gynecol
+- new | 2018 | 30466995 | Meta-Analysis | Ginger (Zingiber officinale): An alternative for the prevention of postoperative nausea and vomiting. A meta-analysis. | Phytomedicine
+- new | 2018 | 29541142 | Review | Effects of Ginger (Zingiber officinale Roscoe) on Type 2 Diabetes Mellitus and Components of the Metabolic Syndrome: A Systematic Review and Meta-Analysis of Randomized Controlled  | Evid Based Complement Alternat Med
+- new | 2018 | 30402121 |  | Hyperthermic Effect of Ginger (Zingiber officinale) Extract-Containing Beverage on Peripheral Skin Surface Temperature in Women. | Evid Based Complement Alternat Med
+- new | 2018 | 29842963 | Systematic Review | The use of medicinal plants by pregnant women in Africa: A systematic review. | J Ethnopharmacol
+- new | 2018 | 28877566 |  | Is Ginger Effective in Reducing Post-tonsillectomy Morbidity? A Prospective Randomised Clinical Trial. | Clin Exp Otorhinolaryngol
+- new | 2018 | 30411974 |  | Effects of Fenugreek, Ginger, and Turmeric Supplementation on Human Milk Volume and Nutrient Content in Breastfeeding Mothers: A Randomized Double-Blind Controlled Trial. | Breastfeed Med
+- new | 2017 | 28659234 | Comparative Study/Randomized Controlled Trial | Use of ginger versus stretching exercises for the treatment of primary dysmenorrhea: a randomized controlled trial. | J Integr Med
+- new | 2017 | 28390419 |  | Which potential harms and benefits of using ginger in the management of nausea and vomiting of pregnancy should be addressed? a consensual study among pregnant women and gynecologi | BMC Complement Altern Med
+- new | 2017 | 27841938 |  | Effectiveness of Ginger Essential Oil on Postoperative Nausea and Vomiting in Abdominal Surgery Patients. | J Altern Complement Med
+- new | 2017 | 28203106 |  | Antioxidant activity of ginger extract as a daily supplement in cancer patients receiving adjuvant chemotherapy: a pilot study. | Cancer Manag Res
+- new | 2017 | 28349496 | Clinical Trial, Phase II/Multicenter Study/Randomized Controlled Trial | A phase II randomized double-blind placebo-controlled study of 6-gingerol as an anti-emetic in solid tumor patients receiving moderately to highly emetogenic chemotherapy. | Med Oncol
+- new | 2017 | 28554360 | Comment | Evidence appraisal of Seidi J, Ebnerasooli S, Shahsawari S, Nzarian S. The influence of oral ginger before operation on nausea and vomiting after cataract surgery under general ane | AORN J
+- new | 2017 | 29137696 | Randomized Controlled Trial | Effects of Self-Knee Massage With Ginger Oil in Patients With Osteoarthritis: An Experimental Study. | Res Theory Nurs Pract
+- new | 2017 | 28546803 |  | Effect of Tribulus terrestris, ginger, saffron, and Cinnamomum on menopausal symptoms: a randomised, placebo-controlled clinical trial. | Prz Menopauzalny
+- new | 2017 | 29354973 | Randomized Controlled Trial | [Effects of ginger-separated moxibustion at Baliao points combined with Bushen Huoxue formula on patients with decreased ovarian reserve function]. | Zhongguo Zhen Jiu [chi]
+- new | 2017 | 28666335 | Multicenter Study/Randomized Controlled Trial | A randomized, double-blind, placebo-controlled, multicenter study of a ginger extract in the management of chemotherapy-induced nausea and vomiting (CINV) in patients receiving hig | Ann Oncol
+- HELD REF-0841 | 2016 | 27677719 | Review | Botanicals and Their Bioactive Phytochemicals for Women's Health. | Pharmacol Rev
+- HELD REF-2586 | 2016 | 27000311 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Dietary supplements for dysmenorrhoea. | Cochrane Database Syst Rev
+- new | 2016 | 27419081 |  | Effect of ginger powder supplementation on nitric oxide and C-reactive protein in elderly knee osteoarthritis patients: A 12-week double-blind randomized placebo-controlled clinica | J Tradit Complement Med
+- new | 2016 | 27274753 | Review | Efficacy of Oral Ginger (Zingiber officinale) for Dysmenorrhea: A Systematic Review and Meta-Analysis. | Evid Based Complement Alternat Med
+- new | 2016 | 27374286 | Clinical Trial | Ginger Orally Disintegrating Tablets to Improve Swallowing in Older People. | Biol Pharm Bull
+- new | 2016 | 27110262 |  | Ginger Supplementation in Nonalcoholic Fatty Liver Disease: A Randomized, Double-Blind, Placebo-Controlled Pilot Study. | Hepat Mon
+- new | 2016 | 27563640 |  | Design, formulation, and evaluation of ginger medicated chewing gum. | Adv Biomed Res
+- new | 2016 | 27806832 | Meta-Analysis | The effect of ginger supplementation on serum C-reactive protein, lipid profile and glycaemia: a systematic review and meta-analysis. | Food Nutr Res
+- new | 2016 | 27559855 | Randomized Controlled Trial | Effect of Ginger Supplementation on Proinflammatory Cytokines in Older Patients with Osteoarthritis: Outcomes of a Randomized Controlled Clinical Trial. | J Nutr Gerontol Geriatr
+- SEEN | 2016 | 27644672 | Randomized Controlled Trial | Effect of Ginger and Chamomile on Nausea and Vomiting Caused by Chemotherapy in Iranian Women with Breast Cancer. | Asian Pac J Cancer Prev
+- new | 2016 | 26948519 | Randomized Controlled Trial | Ginger for Prevention of Antituberculosis-induced Gastrointestinal Adverse Reactions Including Hepatotoxicity: A Randomized Pilot Clinical Trial. | Phytother Res
+- new | 2015 | 25954317 |  | The Effect of Ginger (Zingiber officinalis) and Artichoke (Cynara cardunculus) Extract Supplementation on Functional Dyspepsia: A Randomised, Double-Blind, and Placebo-Controlled C | Evid Based Complement Alternat Med
+- new | 2015 | 25912592 | Research Support, Non-U.S. Gov't/Systematic Review | Can nausea and vomiting be treated with ginger extract? | Eur Rev Med Pharmacol Sci
+- HELD REF-3873 | 2015 | 25300574 | Meta-Analysis/Research Support, Non-U.S. Gov't | Efficacy and safety of ginger in osteoarthritis patients: a meta-analysis of randomized placebo-controlled trials. | Osteoarthritis Cartilage
+- new | 2015 | 26200194 | Systematic Review | Ginger (Zingiber officinale) as an Analgesic and Ergogenic Aid in Sport: A Systemic Review. | J Strength Cond Res
+- new | 2015 | 25719344 | Randomized Controlled Trial | The effect of ginger (Zingiber officinale) on glycemic markers in patients with type 2 diabetes. | J Complement Integr Med
+- new | 2015 | 26339671 |  | Ginger Essence Effect on Nausea and Vomiting After Open and Laparoscopic Nephrectomies. | Nurs Midwifery Stud
+- new | 2015 | 26177393 | Meta-Analysis/Systematic Review | Efficacy of Ginger for Alleviating the Symptoms of Primary Dysmenorrhea: A Systematic Review and Meta-analysis of Randomized Clinical Trials. | Pain Med
+- new | 2015 | 25579196 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Wrist-ankle acupuncture and ginger moxibustion for preventing gastrointestinal reactions to chemotherapy: A randomized controlled trial. | Chin J Integr Med
+- new | 2015 | 26793652 |  | Acute effects of ginger extract on biochemical and functional symptoms of delayed onset muscle soreness. | Med J Islam Repub Iran
+- new | 2015 | 26488162 | Observational Study | The Effect of Ginger (Zingiber officinale) on Platelet Aggregation: A Systematic Literature Review. | PLoS One
+- new | 2015 | 26414587 | Randomized Controlled Trial | Oral intake of ginger for chemotherapy-induced nausea and vomiting among women with breast cancer. | Clin J Oncol Nurs
+- HELD REF-0295 | 2014 | 24642205 | Meta-Analysis/Systematic Review | A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting. | Nutr J
+- new | 2014 | 23657930 | Comparative Study/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Comparison between the efficacy of ginger and sumatriptan in the ablative treatment of the common migraine. | Phytother Res
+- new | 2014 | 24218997 | Review | Ginger for prevention or treatment of drug-induced nausea and vomiting. | Curr Clin Pharmacol
+- new | 2014 | 24390893 | Meta-Analysis | Effects of ginger for nausea and vomiting in early pregnancy: a meta-analysis. | J Am Board Fam Med
+- new | 2014 | 25031533 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Adjunctive treatment with oral AKL1, a botanical nutraceutical, in chronic obstructive pulmonary disease. | Int J Chron Obstruct Pulmon Dis
+- new | 2013 | 23448741 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Ginger as an antiemetic modality for chemotherapy-induced nausea and vomiting: a systematic review and meta-analysis. | Oncol Nurs Forum
+- new | 2013 | 23550785 | Research Support, Non-U.S. Gov't/Systematic Review | Ginger (Zingiber officinale) and chemotherapy-induced nausea and vomiting: a systematic literature review. | Nutr Rev
+- new | 2013 | 23865123 | Randomized Controlled Trial | The effect of ginger for relieving of primary dysmenorrhoea. | J Pak Med Assoc
+- new | 2013 | 22951628 | Systematic Review | The effectiveness and safety of ginger for pregnancy-induced nausea and vomiting: a systematic review. | Women Birth
+- new | 2012 | 23964445 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | The efficacy of powdered ginger in osteoarthritis of the knee. | J Med Assoc Thai
+- new | 2011 | 22060218 | Review | Omega-3 fatty acids and ginger in maternal health: pharmacology, efficacy, and safety. | J Midwifery Womens Health
+- new | 2009 | 19250006 | Randomized Controlled Trial | Effects of ginger capsules on pregnancy, nausea, and vomiting. | J Altern Complement Med
+- new | 2008 | 27819836 |  | The clinical effectiveness of Ginger (Zingiber Officinale) in adults with osteoarthritis. | JBI Libr Syst Rev
+- new | 2008 | 21631828 |  | The clinical effectiveness of Ginger (Zingiber officinale) in adults with osteoarthritis. | Int J Evid Based Healthc
+- new | 2006 | 30000845 | Review | Ginger. | 
+- new | 2006 | 17036477 | Randomized Controlled Trial | [Randomized controlled study on ginger-salt-partitioned moxibustion at shenque (CV 8) on urination disorders poststroke]. | Zhongguo Zhen Jiu [chi]
+- new | 2005 | 15802416 | Systematic Review | Effectiveness and safety of ginger in the treatment of pregnancy-induced nausea and vomiting. | Obstet Gynecol
+- new | 2005 | 15772458 | Meta-Analysis/Systematic Review | [Is ginger a clinically relevant antiemetic? A systematic review of randomized controlled trials]. | Forsch Komplementarmed Klass Naturheilkd [ger]
+- new | 2002 | 12011896 | Review | Overview of nausea and vomiting of pregnancy with an emphasis on vitamins and ginger. | Am J Obstet Gynecol
+- new | 2000 | 10793599 | Systematic Review | Efficacy of ginger for nausea and vomiting: a systematic review of randomized clinical trials. | Br J Anaesth
+- new | 2000 | 10607493 | Clinical Trial/Randomized Controlled Trial/Research Support, Non-U.S. Gov't | A randomized, placebo-controlled, cross-over study of ginger extracts and ibuprofen in osteoarthritis. | Osteoarthritis Cartilage
+- new | 1995 | 7646942 | Clinical Trial/Controlled Clinical Trial | Zingiber officinale (ginger) used to prevent 8-Mop associated nausea. | Dermatol Nurs
+- new | 1988 | 11538042 | Comparative Study/Research Support, U.S. Gov't, Non-P.H.S./Research Support, U.S. Gov't, P.H.S. | Comparison of efficacy of ginger with various antimotion sickness drugs. | Clin Res Pr Drug Regul Aff
+
+### PubMed SR - 153 hits, 56 not already listed above, 54 new
+- new | 2027 | 42767407 | Systematic Review/Meta-Analysis | Herbal medicine among vulnerable populations in Cameroon: a systematic review and meta-analysis with clinical, mechanistic, and global health perspectives. | J Ethnopharmacol
+- new | 2026 | 42320776 | Systematic Review | Multi-herb formulations modulating gut microbiota: A systematic review and data-driven analysis. | J Ethnopharmacol
+- new | 2026 | 42154395 | Review | Plant-derived neuroprotective compounds and nanoformulations targeting Parkinson's disease: a semi-systematic review of mechanisms and therapeutic potential. | Metab Brain Dis
+- new | 2026 | 41764614 | Review | Herbal Medicines and Drugs Interactions: Cytochrome P450 Responsibility. | Curr Med Chem
+- new | 2026 | 42015754 | Review | Ginger-derived nanoparticles targeting NF-κB mediated inflammatory pathways: a systematic review of in vitro and in vivo evidence. | Future Sci OA
+- new | 2026 | 41494611 | Systematic Review | Trends and multidisciplinary research of torch ginger [Etlingera elatior (Jack) R.M.Sm.]: A systematic review. | J Ethnopharmacol
+- new | 2026 | 43044392 | Review | Exploring the integration of Ayurveda in aquaculture: A scoping review. | J Ayurveda Integr Med
+- new | 2026 | 43114039 |  | Effects of Ginger (Zingiber officinale) Supplementation on Glycemic Control and Lipid Profile in Adults with Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis of Rand | J Integr Complement Med
+- new | 2026 | 43114303 | Systematic Review/Network Meta-Analysis | Active substances of plants in the treatment of allergic rhinitis: a systematic review and network meta-analysis. | BMC Complement Med Ther
+- new | 2026 | 42613614 | Systematic Review | Ginger in supportive therapy against side effects of oncological treatment: a systematic review. | BMC Complement Med Ther
+- new | 2026 | 42620607 |  | Ginger as a low-cost option for postoperative nausea and vomiting prevention after laparoscopic surgery in low- and middle-income countries: a systematic review and meta-analysis p | Int J Surg Protoc
+- new | 2026 | 42959837 |  | The efficacy of ginger for treating chemotherapy-induced nausea and vomiting in patients with cancer: a systematic review and meta-analysis. | Asian Biomed (Res Rev News)
+- HELD REF-3865 | 2026 | 42337792 | Meta-Analysis/Systematic Review/Research Support, Non-U.S. Gov't | Meta-analysis of the effects of ginger supplementation on glycemic control, blood pressure and lipid profile in patients with type 2 diabetes. | Syst Rev
+- new | 2025 | 40077632 | Systematic Review | Effectiveness of Herbal Medicines with Anti-Inflammatory, Antimicrobial, and Antioxidant Properties in Improving Oral Health and Treating Gingivitis and Periodontitis: A Systematic | Nutrients
+- new | 2025 | 40518517 | Systematic Review | Beneficial effects of ginger on prevention of obesity through Modulation of gut microbiota. | J Health Popul Nutr
+- new | 2025 | 40380319 | Systematic Review | Systematic review of the impact of ginger extract and alpinetin on pregnancy outcomes in animal models. | BMC Complement Med Ther
+- new | 2025 | 41322706 | Review | Analgesic Efficacy of Phytotherapeutic Agents in Dental Pain Management: A Systematic Review. | Int J Dent
+- new | 2025 | 40149916 | Review | Interplay Between Traditional and Scientific Knowledge: Phytoconstituents and Their Roles in Lung and Colorectal Cancer Signaling Pathways. | Biomolecules
+- new | 2025 | 40649889 | Systematic Review | Zingerone as a Neuroprotective Agent Against Cognitive Disorders: A Systematic Review of Preclinical Studies. | Int J Mol Sci
+- new | 2024 | 38706368 | Systematic Review | A Systematic Review of Herbal Interventions for the Management of Cardiovascular Diseases. | Curr Cardiol Rev
+- new | 2024 | 38102801 | Systematic Review | Therapeutic effects and mechanisms of action of ginger and its bioactive components on inflammatory response, oxidative stress, the immune system, and organ failure in sepsis: a co | Nutr Rev
+- new | 2024 | 39110055 | Systematic Review | Medicinal Plants Cultivated in Egypt with Antiviral Potential: A Systematic Review. | Altern Ther Health Med
+- new | 2024 | 38700145 | Systematic Review | The impact of systemic administration of polyphenols on periodontitis associated with diabetes mellitus: a systematic review. | Acta Odontol Scand
+- new | 2024 | 39343171 | Review/Research Support, Non-U.S. Gov't | The Use of Ginger Bioactive Compounds in Pregnancy: An Evidence Scan and Umbrella Review of Existing Meta-Analyses. | Adv Nutr
+- new | 2024 | 38538551 | Systematic Review | Antimicrobial activity of essential oils against biofilms formed in dental acrylic resin: a systematic review of in vitro studies. | Biofouling
+- new | 2023 | 37033930 | Meta-Analysis/Systematic Review | Efficacy and safety of dietary polyphenols in rheumatoid arthritis: A systematic review and meta-analysis of 47 randomized controlled trials. | Front Immunol
+- new | 2023 | 38102373 | Meta-Analysis/Systematic Review | 2023 MASCC/ESMO consensus antiemetic guidelines related to integrative and non-pharmacological therapies. | Support Care Cancer
+- new | 2023 | 37484695 | Review | The Efficacy of Herbs as Complementary and Alternative Therapy in Recovery and Clinical Outcome Among People with COVID-19: A Systematic Review, Meta-Analysis, and Meta-Regression. | Ther Clin Risk Manag
+- new | 2023 | 37226794 |  | Zingiber officinale Roscoe (Ginger) and its Bioactive Compounds in Diabetes: A Systematic Review of Clinical Studies and Insight of Mechanism of Action. | Curr Med Chem
+- new | 2023 | 37175266 | Systematic Review | Extraction, Purification, Structural Characteristics, Biological Activities, and Applications of the Polysaccharides from Zingiber officinale Roscoe. (Ginger): A Review. | Molecules
+- new | 2023 | 37379959 | Network Meta-Analysis | Ginger (Zingiber officinale Roscoe) preparations for prophylaxis of postoperative nausea and vomiting: A Bayesian network meta-analysis. | J Ethnopharmacol
+- HELD REF-0637 | 2022 | 35458170 | Meta-Analysis/Systematic Review | A Meta-Analysis of the Impact of Nutritional Supplementation on Osteoarthritis Symptoms. | Nutrients
+- new | 2022 | 35729087 | Systematic Review | Zingiber officinale: A Systematic Review of Botany, Phytochemistry and Pharmacology of Gut Microbiota-Related Gastrointestinal Benefits. | Am J Chin Med
+- new | 2022 | 35080542 | Systematic Review | Ginger: a systematic review of clinical trials and recent advances in encapsulation of its bioactive compounds. | Food Funct
+- new | 2022 | 35106852 | Meta-Analysis/Systematic Review | A systematic review and meta-analysis of preclinical and clinical studies on the efficacy of ginger for the treatment of fatty liver disease. | Phytother Res
+- new | 2022 | 36369018 | Systematic Review | Renoprotective effects of the ginger (Zingiber officinale) on Diabetic kidney disease, current knowledge and future direction: a systematic review of animal studies. | BMC Complement Med Ther
+- new | 2021 | 32954562 | Systematic Review | Ginger (Zingiber officinale Rosc.) and its bioactive components are potential resources for health beneficial agents. | Phytother Res
+- new | 2021 | 34191404 | Systematic Review | A systematic review on the effect of Ginger (Zingiber officinale) on improvement of biological and fertility indices of sperm in laboratory animals, poultry and humans. | Vet Med Sci
+- new | 2021 | 33842121 |  | Efficacy of Ginger in the Treatment of Primary Dysmenorrhea: A Systematic Review and Meta-analysis. | Cureus
+- new | 2021 | 33884948 | Systematic Review | Clinical trials with plants in diabetes mellitus therapy: a systematic review. | Expert Rev Clin Pharmacol
+- new | 2021 | 34132429 | Systematic Review | Promising traditional Indian medicinal plants for the management of novel Coronavirus disease: A systematic review. | Phytother Res
+- new | 2021 | 34857250 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | The effects of the ginger supplements on inflammatory parameters in type 2 diabetes patients: A systematic review and meta-analysis of randomised controlled trials. | Clin Nutr ESPEN
+- new | 2020 | 32147845 | Meta-Analysis/Systematic Review | The effects of ginger supplementation on markers of inflammatory and oxidative stress: A systematic review and meta-analysis of clinical trials. | Phytother Res
+- new | 2020 | 32147034 | Systematic Review | Therapeutic potential of medicinal plants indicated by the Brazilian public health system in treating the collateral effects induced by chemotherapy, radiotherapy, and chemoradioth | Complement Ther Med
+- new | 2019 | 31331547 | Systematic Review | Ginger for health care: An overview of systematic reviews. | Complement Ther Med
+- new | 2019 | 31129571 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | Herbal medications for anxiety, depression, pain, nausea and vomiting related to preoperative surgical patients: a systematic review and meta-analysis of randomised controlled tria | BMJ Open
+- new | 2018 | 29193411 | Systematic Review | A systematic review of the anti-obesity and weight lowering effect of ginger (Zingiber officinale Roscoe) and its mechanisms of action. | Phytother Res
+- new | 2017 | 28872719 | Meta-Analysis/Systematic Review | Oral herbal medicines marketed in Brazil for the treatment of osteoarthritis: A systematic review and meta-analysis. | Phytother Res
+- new | 2016 | 27397554 | Systematic Review | Herbal Medicines in Idiopathic Heavy Menstrual Bleeding: A Systematic Review. | Phytother Res
+- new | 2011 | 22054010 | Research Support, Non-U.S. Gov't/Systematic Review | The use of ginger (Zingiber officinale) for the treatment of pain: a systematic review of clinical trials. | Pain Med
+- new | 2010 | 20824826 | Systematic Review | WITHDRAWN: Interventions for nausea and vomiting in early pregnancy. | Cochrane Database Syst Rev
+- new | 2009 | 19575486 | Systematic Review | A systematic review of the efficacy and safety of herbal medicines used in the treatment of obesity. | World J Gastroenterol
+- new | 2006 | 16389016 | Meta-Analysis/Research Support, Non-U.S. Gov't/Systematic Review | The efficacy of ginger for the prevention of postoperative nausea and vomiting: a meta-analysis. | Am J Obstet Gynecol
+- new | 2005 | 16194058 | Review | Zingiberis rhizoma: a comprehensive review on the ginger effect and efficacy profiles. | Phytomedicine
+- new | 2002 | 11869567 | Systematic Review | Interventions for nausea and vomiting in early pregnancy. | Cochrane Database Syst Rev
+- new | 2000 | 10796155 | Systematic Review | Interventions for nausea and vomiting in early pregnancy. | Cochrane Database Syst Rev
+
+### PubMed SAFE - 776 hits, 136 not already listed above, 135 new
+- new | 2026 | 41809463 | Editorial | Ginger as a nutraceutical shield: Counteracting acrylamide-induced liver injury. | World J Hepatol
+- new | 2026 | 41612765 | Review | Therapeutic Potential of Ginger Rhizomes (Zingiber officinale) on Leukemia. | Biotechnol Appl Biochem
+- new | 2026 | 41457469 | Review | Ginger as a Modulator of Drug Metabolizing Enzymes and Transporters: Potential Implications for Herb-Drug Interactions. | J Diet Suppl
+- new | 2026 | 42150513 |  | Ginger-derived exosome-like nanoparticles enable enhanced transdermal delivery of finasteride for androgenetic alopecia treatment. | Colloids Surf B Biointerfaces
+- new | 2026 | 42892104 |  | Echinacea and Ginger combination reduces inflammatory responses of preeclamptic placental cells. | J Reprod Immunol
+- new | 2026 | 42865816 |  | Daikenchuto and Processed Ginger Alleviate Liver Ischemia-Reperfusion Injury by Enhancing Anti-Inflammatory Effects and HO-1 Production. | JGH Open
+- new | 2026 | 42163735 |  | Exploring the Therapeutic Potential of Ginger (Zingiber officinale) Against Type 2 Diabetes: A Bioinformatic Approach. | Curr Top Med Chem
+- new | 2026 | 41761875 | Review | Safety Assessment of Zingiber officinale (Ginger) - Derived Ingredients as Used in Cosmetics. | Int J Toxicol
+- new | 2026 | 41352834 |  | Metabolomic and biofunctional insights into lemon-ginger mixture protection against heated oil hepatotoxicity. | Food Res Int
+- new | 2026 | 41617244 | Review | Ginger pharmacology from tradition to innovation: modern clinical relevance and nanotherapeutics. | J Sci Food Agric
+- new | 2026 | 42459862 |  | Developmental toxicity and physicochemical characterization of cisplatin-loaded ginger oil nanoemulsion in casper zebrafish. | Front Toxicol
+- new | 2026 | 41754892 |  | Ginger and Its Purified Major Components Inhibit Clinically Relevant Uptake and Efflux Transporters In Vitro. | Pharmaceutics
+- new | 2025 | 40021394 | Letter | Pharmacodynamic interaction between ginger and antiplatelet drugs: A case report. | Therapie
+- new | 2025 | 39849554 |  | Folic acid-modified ginger-derived extracellular vesicles for targeted treatment of rheumatoid arthritis by remodeling immune microenvironment via the PI3K-AKT pathway. | J Nanobiotechnology
+- new | 2025 | 41306344 |  | Zerumbet Ginger Extract Attenuates Chemotherapy-Induced Toxicity and Promotes Tumor Suppression in a Murine Breast Cancer Model. | Food Sci Nutr
+- new | 2025 | 40103924 |  | Carbon dots derived from Zingiber officinale Rosc (ginger) with hemostatic effects. | Front Mol Biosci
+- new | 2025 | 41179736 |  | Ginger mitigates acrylamide-induced hepatotoxicity through antioxidant and anti-inflammatory mechanisms in rats. | World J Hepatol
+- new | 2025 | 40642556 |  | Ginger as a Potential Remedy for Periodontitis Treatment: A Review on the Present Evidence. | Health Sci Rep
+- new | 2025 | 40721940 |  | Pharmacokinetic, toxicological, and molecular interaction assessment of ginger-derived phenolics for SARS-CoV-2 main protease Inhibition. | Sci Rep
+- new | 2025 | 39829385 |  | Ginger leaf polyphenols mitigate β-amyloid toxicity via JNK/FOXO pathway activation in Caenorhabditis elegans. | Food Funct
+- new | 2025 | 40255738 | Review | Ginger: A Nutraceutical Supplement for Protection Against Various Cardiovascular Diseases in Clinical Trials. | Cureus
+- new | 2025 | 40587106 |  | Hepatoprotective Activity of Red Ginger Extract on Acetaminophen-induced Liver Injury Models in HepG2 Cells. | Ann Afr Med [eng,fre]
+- new | 2025 | 41669306 |  | Maternal Consumption of Nano-Ginger: Implications for Fetal Development and Organogenesis in Rat Models. | Adv Biomed Res
+- new | 2024 | 33351444 | Study Guide | Ginger Root. | 
+- new | 2024 | 38482621 | Review | Safety Aspects of Herb Interactions: Current Understanding and Future Prospects. | Curr Drug Metab
+- new | 2024 | 39358946 | Review | Ameliorative Effects of Ginger on Allergic Diseases: An Updated Review. | Mol Nutr Food Res
+- new | 2024 | 38465436 | Review | Safety Issues of Herb-Warfarin Interactions. | Curr Drug Metab
+- new | 2024 | 38397532 |  | Physicochemical, Rheological and Sensory Evaluation of Herbal Bread Containing Turmeric, Ginger, and Black Cumin Powder. | Foods
+- new | 2024 | 38301328 |  | Genome-wide characterization and function analysis of ginger (Zingiber officinale Roscoe) ZoGRFs in responding to adverse stresses. | Plant Physiol Biochem
+- new | 2024 | 39479629 |  | Antioxidative properties, phenolic compounds, and in vitro protective efficacy of multi-herbal hydro-alcoholic extracts of ginger, turmeric, and thyme against the toxicity of aflat | Food Sci Nutr
+- new | 2024 | 38904001 |  | Unraveling the interconversion pharmacokinetics and oral bioavailability of the major ginger constituents: [6]-gingerol, [6]-shogaol, and zingerone after single-dose administration | Front Pharmacol
+- new | 2024 | 39481488 |  | Kinetic study and optimization of ginger mediated ochratoxin A reduction: An eco-friendly approach including toxicity evaluation. | Chemosphere
+- new | 2024 | 38191734 |  | In-vivo and in-silico studies to identify toxicity mechanisms of permethrin with the toxicity-reducing role of ginger. | Environ Sci Pollut Res Int
+- new | 2024 | 39193679 | Randomized Controlled Trial | An oil-in-water emulsion containing a combination of ginger extract and synthetic cannabidiol with potent in vitro anti-inflammatory effects alleviates symptoms of atopic dermatiti | Eur J Dermatol
+- new | 2024 | 39274163 |  | Study of the Reinforcing Effect and Antibacterial Activity of Edible Films Based on a Mixture of Chitosan/Cassava Starch Filled with Bentonite Particles with Intercalated Ginger Es | Polymers (Basel)
+- new | 2024 | 39463708 |  | Effects of silver nanoparticle based on ginger extract on Leishmania infantum and Leishmania tropica parasites: in vitro. | Arch Razi Inst
+- new | 2024 | 39680258 |  | Characterization, Formulation, and Toxicity of Plant Oils on Duponchelia fovealis Caterpillars Zeller 1847 (Lepidoptera: Crambidae). | Neotrop Entomol
+- new | 2023 | 38077642 | Review | Research progress of ginger in the treatment of gastrointestinal tumors. | World J Gastrointest Oncol
+- new | 2023 | 37375903 | Review | Atrazine Toxicity: The Possible Role of Natural Products for Effective Treatment. | Plants (Basel)
+- new | 2023 | 38026983 |  | The effect of ginger extract on cisplatin-induced acute anorexia in rats. | Front Pharmacol
+- new | 2023 | 36698731 | Letter | Reply to Letter to Editor by Elumalai et al. re : "Ginger (Zingiber officinale roscoe) extract could upregulate the renal expression of NRF2 and TNFα and prevents ethanol-induced t | Avicenna J Phytomed
+- new | 2023 | 38001868 | Review | Ginger Bioactives: A Comprehensive Review of Health Benefits and Potential Food Applications. | Antioxidants (Basel)
+- new | 2023 | 36698736 | Letter | Letter to Editor on: "Ginger (Zingiber officinale roscoe) extract could upregulate the renal expression of NRF2 and TNFα and prevents ethanol-induced toxicity in rat kidney" by Akb | Avicenna J Phytomed
+- new | 2023 | 37426206 |  | Biosynthesized Nanosilver from Ginger Extract Exhibits Antioxidant and Hepatic Responses during Eimeria papillata Infection. | ACS Omega
+- new | 2023 | 36639041 | Review | The natural occurrence, toxicity mechanisms and management strategies of Fumonisin B1：A review. | Environ Pollut
+- new | 2023 | 35575100 |  | The role of ginger's extract and N-acetylcysteine against docetaxel-induced oxidative stress and genetic disorder. | Drug Chem Toxicol
+- new | 2023 | 37586787 | Case Reports | Spice-drug interactions: a case report on the use of turmeric, curry and ginger in a renal transplant patient on tacrolimus. | Eur J Hosp Pharm
+- new | 2023 | 35723853 |  | Hepatorenal Toxicity of Inorganic Arsenic in White Pekin Ducks and Its Amelioration by Using Ginger. | Biol Trace Elem Res
+- new | 2023 | 36948091 |  | Black ginger extract and its active compound, 5,7-dimethoxyflavone, increase intestinal drug absorption via efflux drug transporter inhibitions. | Drug Metab Pharmacokinet
+- new | 2023 | 38039010 |  | Circulating microRNAs as novel biomarkers for measuring the potency of ginger extract against cyclophosphamide toxicity in rat renal tissues: molecular and histopathological study. | Eur Rev Med Pharmacol Sci
+- new | 2023 | 37768921 | Research Support, Non-U.S. Gov't | Drosophila melanogaster as a model for studies related to the toxicity of lavender, ginger and copaiba essential oils. | PLoS One
+- new | 2022 | 35164040 | Review | Zingiber officinale var. rubrum: Red Ginger's Medicinal Uses. | Molecules
+- new | 2022 | 36422140 |  | Ginger Loaded Polyethylene Oxide Electrospun Nanomembrane: Rheological and Antimicrobial Attributes. | Membranes (Basel)
+- new | 2022 | 36268117 | Review | Elucidating the Beneficial Effects of Ginger (Zingiber officinale Roscoe) in Parkinson's Disease. | ACS Pharmacol Transl Sci
+- new | 2022 | 36130944 |  | Impact of Sulfur Fumigation on Ginger: Chemical and Biological Evidence. | J Agric Food Chem
+- new | 2022 | 34882874 | Review | Ginger and its constituents: Role in treatment of inflammatory bowel disease. | Biofactors
+- new | 2022 | 36364288 |  | Ginger Constituent 6-Shogaol Attenuates Vincristine-Induced Activation of Mouse Gastroesophageal Vagal Afferent C-Fibers. | Molecules
+- new | 2022 | 35251202 | Review | The Antiemetic Mechanisms of Gingerols against Chemotherapy-Induced Nausea and Vomiting. | Evid Based Complement Alternat Med
+- new | 2022 | 36234956 | Review | Polyphenol-Rich Ginger (Zingiber officinale) for Iron Deficiency Anaemia and Other Clinical Entities Associated with Altered Iron Metabolism. | Molecules
+- new | 2022 | 35152443 |  | Bentong ginger oleoresin mitigates liver injury and modulates gut microbiota in mouse with nonalcoholic fatty liver disease induced by high-fat diet. | J Food Sci
+- new | 2022 | 34477526 |  | The Antitumor Activity of Ginger against Colorectal Cancer Induced by Dimethylhydrazine in Rats. | Anticancer Agents Med Chem
+- new | 2022 | 34309869 |  | Ginger and 6-gingerol prevent lipopolysaccharide-induced intestinal barrier damage and liver injury in mice. | J Sci Food Agric
+- new | 2022 | 35473345 | Randomized Controlled Trial/Research Support, Non-U.S. Gov't | Ginger-indirect moxibustion plus acupuncture versus acupuncture alone for chronic fatigue syndrome: a randomized controlled trial. | J Tradit Chin Med
+- new | 2022 | 36098526 | Research Support, Non-U.S. Gov't | Soil Bacterial Community May Offer Solutions for Ginger Cultivation. | Microbiol Spectr
+- new | 2022 | 35604184 |  | The in vitro anti-Leishmania Effect of Zingiber officinale Extract on Promastigotes and Amastigotes of Leishmania major and Leishmania tropica. | Turkiye Parazitol Derg
+- new | 2022 | 34839461 |  | Toxicity and tissue accumulation characteristics of the herbicide pendimethalin under silicon application in ginger (Zingiber officinale Roscoe). | Environ Sci Pollut Res Int
+- new | 2021 | 34388275 | Review | Ginger: A complementary approach for management of cardiovascular diseases. | Biofactors
+- new | 2021 | 33706399 | Observational Study | Ginger (Zingiber officinale) Root Extract During Pregnancy: A Clinical Feasibility Study. | Planta Med
+- new | 2021 | 34159624 |  | Anti-inflammatory activity of ginger modulates macrophage activation against the inflammatory pathway of monosodium glutamate. | J Food Biochem
+- new | 2021 | 33628715 |  | The effect of ginger (Zingiber officinale) feed on cardiac biomarker in medium-dose isoproterenol-induced myocardial toxicity. | Avicenna J Phytomed
+- new | 2021 | 33907672 |  | Ginger (Zingiber officinale roscoe) extract could upregulate the renal expression of NRF2 and TNFα and prevents ethanol-induced toxicity in rat kidney. | Avicenna J Phytomed
+- new | 2021 | 34414026 |  | Identification and expression profile of the soil moisture and Ralstonia solanacearum response CYPome in ginger (Zingiber officinale). | PeerJ
+- new | 2021 | 33039627 | Review | Ethnomedicinal uses, biological activities, phytochemistry and conservation of African ginger (Siphonochilus aethiopicus): A commercially important and endangered medicinal plant. | J Ethnopharmacol
+- new | 2020 | 31989713 | Review | Ginger and avocado as nutraceuticals for obesity and its comorbidities. | Phytother Res
+- new | 2020 | 31155951 | Research Support, Non-U.S. Gov't | Palliative Role of Aqueous Ginger Extract on N-Nitroso-N-Methylurea-Induced Gastric Cancer. | Nutr Cancer
+- new | 2020 | 32224390 |  | Photochemistry and proteomics of ginger (Zingiber officinale Roscoe) under drought and shading. | Plant Physiol Biochem
+- new | 2020 | 30701569 | Letter | Pharmacokinetic herb-drug interaction between ginger and crizotinib. | Br J Clin Pharmacol
+- new | 2019 | 30352300 | Review | Ameliorative and protective effects of ginger and its main constituents against natural, chemical and radiation-induced toxicities: A comprehensive review. | Food Chem Toxicol
+- new | 2019 | 30659535 | Review | Ginger: A Novel Strategy to Battle Cancer through Modulating Cell Signalling Pathways: A Review. | Curr Pharm Biotechnol
+- new | 2019 | 30152038 | Case Reports/Letter | Case of anaphylaxis caused by black ginger in a dietary supplement. | J Dermatol
+- new | 2019 | 31737748 |  | Isolation, Purification, and Characterization of Ginger-derived Nanoparticles (GDNPs) from Ginger, Rhizome of Zingiber officinale. | Bio Protoc
+- new | 2019 | 31214760 |  | Ginger extract has anti-leukemia and anti-drug resistant effects on malignant cells. | J Cancer Res Clin Oncol
+- new | 2019 | 30979347 |  | Phytochemicals, antioxidant activity and hepatoprotective effect of ginger (Zingiber officinale) on diethylnitrosamine toxicity in rats. | Biomarkers
+- new | 2019 | 35528415 |  | Protective effect of ginger (Zingiber officinale) against PCB-induced acute hepatotoxicity in male rats. | RSC Adv
+- new | 2019 | 30839397 |  | Histological study of the protective role of ginger on piroxicam-induced liver toxicity in mice. | J Chin Med Assoc
+- new | 2019 | 31693975 |  | Alleviating effects of silicate, selenium, and microorganism fertilization on lead toxicity in ginger (Zingiber officinale Roscoe). | Plant Physiol Biochem
+- new | 2019 | 31293891 |  | Efficacy of Ginger (Zingiber officinale) in Ameliorating Streptozotocin-Induced Diabetic Liver Injury in Rats: Histological and Biochemical Studies. | J Microsc Ultrastruct
+- new | 2019 | 30660591 |  | Neuromodulatory effects of ethyl acetate fraction of Zingiber officinale Roscoe extract in rats with lead-induced oxidative stress. | J Integr Med
+- new | 2018 | 34466433 | Case Reports | Chronic Dysuria Following Ginger (Zingiber officinale) Use: A Case Report. | Galen Med J
+- new | 2018 | 29445099 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Pharmacokinetic-pharmacodynamic correlations in the development of ginger extract as an anticancer agent. | Sci Rep
+- new | 2018 | 30025908 | Case Reports/Letter/Research Support, Non-U.S. Gov't | Allergy to ginger with cysteine proteinase GP-I as the relevant allergen. | Ann Allergy Asthma Immunol
+- new | 2018 | 29328426 |  | Relaxant and vasoprotective effects of ginger extracts on porcine coronary arteries. | Int J Mol Med
+- new | 2018 | 29730760 |  | Dual protective effect of ginger and rosemary extracts against CCl(4)-induced hepatotoxicity in rats. | Environ Sci Pollut Res Int
+- new | 2018 | 28533126 |  | Sonodynamic therapy combined with novel anti-cancer agents, sanguinarine and ginger root extract: Synergistic increase in toxicity in the presence of PANC-1 cells in vitro. | Ultrason Sonochem
+- new | 2018 | 30311471 | Review | Torch Ginger (<I>Etlingera elatior</I>): A Review on its Botanical Aspects, Phytoconstituents and Pharmacological Activities. | Pak J Biol Sci
+- new | 2018 | 30466989 |  | Ginger causes subfertility and abortifacient in mice by targeting both estrous cycle and blastocyst implantation without teratogenesis. | Phytomedicine
+- new | 2017 | 28132501 |  | Ginger Extract-Loaded Solid Dispersion System with Enhanced Oral Absorption and Antihypothermic Action. | J Agric Food Chem
+- new | 2017 | 28475920 |  | Protective effects of phenolics rich extract of ginger against Aflatoxin B(1)-induced oxidative stress and hepatotoxicity. | Biomed Pharmacother
+- new | 2017 | 29181121 |  | Ginger Oleoresin Alleviated γ-Ray Irradiation-Induced Reactive Oxygen Species via the Nrf2 Protective Response in Human Mesenchymal Stem Cells. | Oxid Med Cell Longev
+- new | 2017 | 27608741 |  | Structure-based design of selective phosphodiesterase 4B inhibitors based on ginger phenolic compounds. | J Biomol Struct Dyn
+- new | 2017 | 28737969 |  | High Hydrostatic Pressure Extract of Ginger Exerts Antistress Effects in Immobilization-Stressed Rats. | J Med Food
+- new | 2016 | 26842968 | Review | Ginger augmented chemotherapy: A novel multitarget nontoxic approach for cancer management. | Mol Nutr Food Res
+- new | 2016 | 27053918 | Review | The Effectiveness of Ginger in the Prevention of Nausea and Vomiting during Pregnancy and Chemotherapy. | Integr Med Insights
+- new | 2016 | 27981254 |  | Ginger (Zingiber officinale) induces apoptosis in Trichomonas vaginalis in vitro. | Int J Reprod Biomed
+- new | 2016 | 24097362 |  | Intervention of ginger or propolis ameliorates methotrexate-induced ileum toxicity. | Toxicol Ind Health
+- new | 2016 | 27840537 |  | The Prophylactic Effect of Hydroalcoholic Extract of Zingiber Officinale (Ginger) on Ethanol-Induced Reproductive Toxicity in Male Rats. | Iran J Med Sci
+- new | 2016 | 26528730 |  | Ginger and alpha lipoic acid ameliorate age-related ultrastructural changes in rat liver. | Biotech Histochem
+- new | 2016 | 26079851 |  | Ginger extract modulates Pb-induced hepatic oxidative stress and expression of antioxidant gene transcripts in rat liver. | Pharm Biol
+- new | 2016 | 26546552 | Published Erratum | Erratum to: Genetic and Histopathological Responses to Cadmium Toxicity in Rabbit's Kidney and Liver: Protection by Ginger (Zingiber officinale). | Biol Trace Elem Res
+- new | 2015 | 26610593 |  | Ginger-derived nanoparticles protect against alcohol-induced liver damage. | J Extracell Vesicles
+- new | 2015 | 25838819 | Review | Ginger and its constituents: role in prevention and treatment of gastrointestinal cancer. | Gastroenterol Res Pract
+- new | 2015 | 25744927 | Case Reports | [Drug-induced liver injury caused by a dietary supplement (Kin-toki Shoga(®)) made from ginger]. | Nihon Shokakibyo Gakkai Zasshi [jpn]
+- new | 2015 | 26283843 |  | Protective effects of ginger and marshmallow extracts on indomethacin-induced peptic ulcer in rats. | J Nat Sci Biol Med
+- new | 2015 | 25733806 | Research Support, Non-U.S. Gov't | Estimation of the binding modes with important human cytochrome P450 enzymes, drug interaction potential, pharmacokinetics, and hepatotoxicity of ginger components using molecular  | Drug Des Devel Ther
+- new | 2013 | 23638927 | Review | Ginger in the prevention of nausea and vomiting: a review. | Crit Rev Food Sci Nutr
+- new | 2012 | 38381909 | Review | Ginger. | 
+- new | 2012 | 22596078 | Review | Radioprotective effects of Zingiber officinale Roscoe (ginger): past, present and future. | Food Funct
+- new | 2012 | 22540971 | Research Support, Non-U.S. Gov't/Review | Zingiber officinale (ginger) as an anti-emetic in cancer chemotherapy: a review. | J Altern Complement Med
+- new | 2012 | 21292422 | Case Reports | Herbal syncope: ginger-provoked bradycardia. | Am J Emerg Med
+- new | 2012 | 22196569 | Review | Ginger to reduce nausea and vomiting during pregnancy: evidence of effectiveness is not the same as proof of safety. | Complement Ther Clin Pract
+- new | 2011 | 22006742 | Review | Zingiber officinale Roscoe (ginger) as an adjuvant in cancer treatment: a review. | J BUON
+- new | 2011 | 21929329 | Review | Update on the chemopreventive effects of ginger and its phytochemicals. | Crit Rev Food Sci Nutr
+- new | 2010 | 20667464 |  | Safety and efficacy of Zingiber officinale roots on fertility of male diabetic rats. | Food Chem Toxicol
+- new | 2010 | 20930461 |  | Protective effect of Etlingera elatior (torch ginger) extract on lead acetate--induced hepatotoxicity in rats. | J Toxicol Sci
+- new | 2009 | 18037515 | Letter/Review | Ginger (Zingiber officinale Roscoe): a hot remedy for cardiovascular disease? | Int J Cardiol
+- new | 2009 | 19371770 |  | Protective effect of ginger extract against bromobenzene-induced hepatotoxicity in male rats. | Food Chem Toxicol
+- HELD REF-0007 | 2008 | 17950516 | Review | Some phytochemical, pharmacological and toxicological properties of ginger (Zingiber officinale Roscoe): a review of recent research. | Food Chem Toxicol
+- new | 2006 | 17021826 | Research Support, Non-U.S. Gov't | Chemopreventive property of dietary ginger in rat urinary bladder chemical carcinogenesis. | World J Urol
+- new | 2005 | 16135602 | Comment/Letter | Effectiveness and safety of ginger in the treatment of pregnancy-induced nausea and vomiting. | Obstet Gynecol
+- new | 2004 | 14742762 | Case Reports/Research Support, Non-U.S. Gov't/Review | Ginger-associated overanticoagulation by phenprocoumon. | Ann Pharmacother
+- new | 2000 | 11091007 |  | The safety of a ginger extract in the rat. | J Ethnopharmacol
+- new | 1995 | 7733179 | Case Reports | Ginger-Sweet. | Am J Nurs
+- new | 1995 | 7571360 | Historical Article | Ginger Jake and the blues: a tragic song of poisoning. | Vet Hum Toxicol
+- new | 1991 | 1888002 | Comment/Letter | Ginger as an antiemetic: possible side effects due to its thromboxane synthetase activity. | Anaesthesia
+- new | 1986 | 3528776 |  | Ginger: inhibition of thromboxane synthetase and stimulation of prostacyclin: relevance for medicine and psychiatry. | Med Hypotheses
+- new | 1978 | 666613 |  | Jamaica ginger paralysis. Forty-seven-year follow-up. | Arch Neurol
+
+### PubMed OBS - 51 hits, 37 not already listed above, 37 new
+- new | 2027 | 42929404 |  | Novel antibiofilm combination using natural products against Escherichia coli and Pseudomonas aeruginosa biofilms. | Pak J Pharm Sci
+- new | 2027 | 42636558 |  | Ethnoveterinary herbal practices are associated with reduced within-farm antibiotic use and improved farm performance in commercial poultry in Bangladesh: A multi-district cross-se | J Ethnopharmacol
+- new | 2026 | 38030481 |  | Home Remedies ("Paati Vaidyam") for Voice Disorders: Some Common Practices Among School Teachers. | J Voice
+- new | 2026 | 42163992 | Review | Antihypertensive Plants Used by the Anak Dalam Tribe in Jambi, Indonesia: Ethnobotanical Insights and Pharmacological Potential as Alternatives to Conventional Medicine. | Drug Des Devel Ther
+- new | 2025 | 41326733 |  | Prevalence, associated factors, and safety implications of prehospital herbal medicine use in Southwestern, Ethiopia. | Sci Rep
+- new | 2025 | 41454964 |  | Association Between Daily Ginger Consumption and the Risk of Sarcopenia in a Large-Scale Older Population: The TCLSIH Cohort Study. | Calcif Tissue Int
+- new | 2025 | 40517276 |  | Herbal medicine use and associated factors among lactating mothers visiting maternal and child health clinic at Woldia comprehensive specialized hospital, North Wollo Zone, Ethiopi | J Health Popul Nutr
+- new | 2024 | 38827648 |  | Attitude and Practice of Pharmacy Students Toward Traditional Herbal Medicines, Sudan. | Integr Pharm Res Pract
+- new | 2024 | 39698068 |  | Effect of ginger extract on Korean black goat biceps femoris as a tenderizer. | Heliyon
+- new | 2024 | 39590324 |  | The Effect of Geranylgeraniol and Ginger on Satellite Cells Myogenic State in Type 2 Diabetic Rats. | Curr Issues Mol Biol
+- new | 2024 | 39086363 | Research Support, Non-U.S. Gov't | Consumption and adverse reaction reporting of herbal medicines among people living with HIV at University teaching hospitals in Blantyre, Malawi and Ibadan, Nigeria. | Malawi Med J
+- new | 2023 | 36798849 |  | The COVID-19 wave was already here: High seroprevalence of SARS-CoV-2 antibodies among staff and students in a Cameroon University. | J Public Health Afr
+- new | 2023 | 36837393 | Randomized Controlled Trial | Hemp Seed Oil in Association with β-Caryophyllene, Myrcene and Ginger Extract as a Nutraceutical Integration in Knee Osteoarthritis: A Double-Blind Prospective Case-Control Study. | Medicina (Kaunas)
+- new | 2022 | 35928277 |  | Irrational Use of Selected Herbal Medicines During Pregnancy: A Pharmacoepidemiological Evidence From Yemen. | Front Pharmacol
+- new | 2022 | 35610698 |  | A cross-sectional study of herbal medicine use and contributing factors among pregnant women on antenatal care follow-up at Dessie Referral Hospital, Northeast Ethiopia. | BMC Complement Med Ther
+- new | 2022 | 35596542 | Observational Study/Research Support, Non-U.S. Gov't | Prevalence, Beliefs, and the Practice of the Use of Herbal and Dietary Supplements Among Adults in Saudi Arabia: An Observational Study. | Inquiry
+- new | 2022 | 35463071 |  | Safety and Efficacy of Medicinal Plants Used to Manufacture Herbal Products with Regulatory Approval in Uganda: A Cross-Sectional Study. | Evid Based Complement Alternat Med
+- new | 2021 | 34702241 |  | Herbal medicines use and associated factors among pregnant women in Debre Tabor town, north West Ethiopia: a mixed method approach. | BMC Complement Med Ther
+- new | 2021 | 36570027 |  | Use of and attitudes towards herbal medicine during the COVID-19 pandemic: A cross-sectional study in Vietnam. | Eur J Integr Med
+- new | 2020 | 31494201 | Clinical Trial | Plasma metabolomics of depressed patients and treatment with Xiaoyaosan based on mass spectrometry technique. | J Ethnopharmacol
+- new | 2020 | 32116721 |  | Public Knowledge, Attitude, and Practice on Herbal Remedies Used During Pregnancy and Lactation in West Bank Palestine. | Front Pharmacol
+- new | 2019 | 31239649 |  | Predictive factors of adherence to an association of glucosamine sulfate, copper, and ginger extracts in patients with symptomatic osteoarthritis: a prospective open-label French n | Patient Prefer Adherence
+- new | 2018 | 30391934 |  | Medicinal plants' use among patients with dyslipidemia: an Iranian cross-sectional survey. | J Complement Integr Med
+- new | 2017 | 29154059 |  | Traditional herbal medicine use among people living with HIV/AIDS in Gondar, Ethiopia: Do their health care providers know? | Complement Ther Med
+- new | 2017 | 28348610 |  | Comparison of anti-inflammatory and analgesic effects of Ginger powder and Ibuprofen in postsurgical pain model: A randomized, double-blind, case-control clinical trial. | Dent Res J (Isfahan)
+- new | 2017 | 28336112 |  | Evaluation of daily ginger consumption for the prevention of chronic diseases in adults: A cross-sectional study. | Nutrition
+- new | 2016 | 27290916 | Review/Research Support, Non-U.S. Gov't | Anticancer Potential of Ginger: Mechanistic and Pharmaceutical Aspects. | Curr Pharm Des
+- new | 2016 | 27115042 |  | Searching for Evidence to Support the Use of Ginger in the Prevention of Chemotherapy-Induced Nausea and Vomiting. | J Altern Complement Med
+- new | 2016 | 27644633 | Clinical Trial, Phase II/Clinical Trial, Phase III/Randomized Controlled Trial | Efficacy of Ginger in Control of Chemotherapy Induced Nausea and Vomiting in Breast Cancer Patients Receiving Doxorubicin-Based Chemotherapy. | Asian Pac J Cancer Prev
+- new | 2015 | 25093607 | Case Reports | Assessment of fetal and neonatal outcomes in the offspring of women who had been treated with dried ginger (Zingiberis rhizoma siccus) for a variety of illnesses during pregnancy. | J Obstet Gynaecol
+- new | 2013 | 22706624 | Research Support, N.I.H., Extramural/Research Support, Non-U.S. Gov't | Safety of ginger use in pregnancy: results from a large population-based cohort study. | Eur J Clin Pharmacol
+- new | 2013 | 23106949 |  | Dietary practices of Saudi women during puerperium. | J Obstet Gynaecol Res
+- new | 2012 | 23365744 |  | A synoviocyte model for osteoarthritis and rheumatoid arthritis: response to Ibuprofen, betamethasone, and ginger extract-a cross-sectional in vitro study. | Arthritis
+- new | 2010 | 21284139 | Research Support, Non-U.S. Gov't | Herbal medicine: affecting factors and prevalence of use among Thai population in Bangkok. | J Med Assoc Thai
+- new | 2006 | 16484711 | Comparative Study/Review | Targeting angiogenesis with integrative cancer therapies. | Integr Cancer Ther
+- new | 2003 | 14583914 | Systematic Review | Interventions for nausea and vomiting in early pregnancy. | Cochrane Database Syst Rev
+- new | 2002 | 12630492 |  | Antibacterial effect of Zingiber officinale and Garcinia kola on respiratory tract pathogens. | East Afr Med J
+
+### PubMed REV - 333 hits, 15 not already listed above, 13 new
+- new | 2024 | 38903613 | Review | A critical review of Ginger's (Zingiber officinale) antioxidant, anti-inflammatory, and immunomodulatory activities. | Front Nutr
+- new | 2024 | 38072785 | Review | Ginger for treating nausea and vomiting: an overview of systematic reviews and meta-analyses. | Int J Food Sci Nutr
+- new | 2024 | 38558676 | Review | Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health. | Cureus
+- HELD REF-0413 | 2023 | 37240430 | Review | The Management of Diabetes Mellitus Using Medicinal Plants and Vitamins. | Int J Mol Sci
+- new | 2023 | 36585999 | Review | Revisiting the therapeutic potential of gingerols against different pharmacological activities. | Naunyn Schmiedebergs Arch Pharmacol
+- new | 2022 | 36364048 | Review | Effect of Ginger on Inflammatory Diseases. | Molecules
+- new | 2021 | 33174095 | Review | Plants Used as Antihypertensive. | Nat Prod Bioprospect
+- new | 2021 | 34981485 | Review | Role of Herbal Medicines in the Management of Brain Injury. | Adv Exp Med Biol
+- new | 2021 | 34577171 | Review | Ginger, a Possible Candidate for the Treatment of Dementias? | Molecules
+- new | 2019 | 31151279 | Review | Bioactive Compounds and Bioactivities of Ginger (Zingiber officinale Roscoe). | Foods
+- new | 2019 | 30680163 | Review | Ginger in gastrointestinal disorders: A systematic review of clinical trials. | Food Sci Nutr
+- new | 2018 | 30360442 | Research Support, Non-U.S. Gov't/Review | Ginger and Testosterone. | Biomolecules
+- HELD REF-3956 | 2015 | 26228533 | Research Support, Non-U.S. Gov't/Review | Gingerols and shogaols: Important nutraceutical principles from ginger. | Phytochemistry
+- new | 2007 | 17575660 | Review | Ginger: an overview. | Am Fam Physician
+- new | 1994 | 35952003 | Review | Ginger. | 
+
+### ClinicalTrials.gov - 100 registered studies
+- NCT07212907 | RECRUITING | results=False | NA | Probiotic and Ginger Supplement for Symptoms and Quality of Life in Functional Dyspepsia (SUBTILE) | conds: Functional Dyspepsia | intr: Symbiosys® Stomalex (commercial name)
+- NCT07599930 | RECRUITING | results=False | NA | Impact of a Novel Functional Snack on Perimenopausal Symptoms and Well-being | conds: Perimenopause, Perimenopause-Related Depression, Mood, Sleep | intr: Functional Snacks, Placebo Snacks
+- NCT03698318 | COMPLETED | results=False | NA | Pharmacokinetics Assessing Bioavailability of Gingerols and Shogaols of Five Ginger Extracts | conds: Healthy Subject | intr: Tested product n°1, Tested product n°2, Tested product n°3, Tested product n°4
+- NCT06313814 | UNKNOWN | results=False | NA | The Effect of Ginger on Functional Dyspepsia Symptoms and Body Fat Content Among Patients With Functional Dyspepsia | conds: Functional Dyspepsia | intr: Swanson ginger capsule | pubs: ['40474983:DERIVED (new)']
+- NCT03519698 | COMPLETED | results=False | NA | Footbaths With Ginger, Mustard & Warm Water Only in Female Adolescents With & Without Anorexia Nervosa | conds: Anorexia Nervosa | intr: Warm water, Mustard, Ginger
+- NCT07721012 | NOT_YET_RECRUITING | results=False | PHASE2 | Huanghou Zhixie Diwan in the Treatment of Irritable Bowel Syndrome With Diarrhea (IBS-D) | conds: Patients With Irritable Bowel Syndrome With Diarrhea | intr: Huanghou Zhixie Diwan group, Huanghou Zhixie Diwan mimic
+- NCT02535195 | COMPLETED | results=False | PHASE2,PHASE3 | Effect of Ginger Supplement on Non-alcoholic Fatty Liver | conds: Non-alcoholic Fatty Liver Disease | intr: Ginger supplement, Placebo (starch)
+- NCT01429935 | UNKNOWN | results=False | PHASE2 | Anti Inflammatory and Analgesic Effect of Ginger Powder in Dental Pain Model | conds: Impacted Third Molar Tooth | intr: Ginger powder, Ibuprofen, placebo
+- NCT04606680 | UNKNOWN | results=False | NA | Herb-partitioned Moxibustion Plus Lifestyle Modification Treatment for Simple Obesity | conds: Obesity | intr: Heat application at acupoints, Medicated plaster at acupoints, Herb-partitioned moxibustion at acupo | pubs: ['33545941:DERIVED (new)']
+- NCT01344538 | COMPLETED | results=True | PHASE2 | Ginger for Colorectal Cancer Prevention | conds: Colorectal Cancer | intr: Ginger Root Extract (Pure Encapsulations), Placebo Capsule | pubs: ['23303903:RESULT (new)', '23222413:RESULT (new)', '24760534:DERIVED (new)']
+- NCT02955134 | COMPLETED | results=False | NA | The Study of Chinese Medicine for the Treatment of Chronic Atrophic Gastritis | conds: Chronic Atrophic Gastritis | intr: Talcid®, Chinese medicine prescription, Placebo, Compound Azimtamide Entieric-coated Tablets | pubs: ['41932668:DERIVED (new)']
+- NCT07155876 | COMPLETED | results=False | NA | Exploring the Effect of Aromatherapy | conds: Anxiety, Labor Pain, Nausea and Vomiting | intr: Aromatherapy plus standard of care, Standard of Care Only
+- NCT06629246 | COMPLETED | results=False | NA | Pogejiuxin Decoction Combination of Conventional Western Medicine for the Treatment of Heart Failure With Preserved Ejection Fraction | conds: Heart Failure, Diastolic (HFpEF) | intr: Conventional heart failure treatment, Pogejiuxin decoction combined with conventional heart failure  | pubs: ['33628294:RESULT (new)', '23747768:RESULT (new)', '31475794:RESULT (new)']
+- NCT05343910 | COMPLETED | results=False | NA | The Effect of Aroma Massage on Constipation | conds: Constipation | intr: Aroma massage
+- NCT00754286 | COMPLETED | results=False | NA | A Randomized Trial of The Effectiveness of Aromatherapy on Chemotherapy Induced Nausea and Vomiting in Children With Cancer | conds: Brain Tumors, Leukemia, Sarcomas, Neuroblastoma | intr: Aromatherapy Scented Wand, Placebo wand
+- NCT04340661 | TERMINATED | results=False | NA | Effects of a Food Supplement Composed by BIOintestil ® (Bionocol®) on Microbiota and Inflammatory Profile in Irritable Bowel Syndrome Patien | conds: Irritable Bowel Syndrome | intr: BIOintestil, PLACEBO
+- NCT03260751 | COMPLETED | results=False | NA | Efficacy and Safety of Zingiber Officinale Roscoe Extract on Body Fat | conds: Obesity | intr: Zingiber officinale Roscoe extract 200 mg, Placebo
+- NCT03449303 | COMPLETED | results=False | NA | Chemotherapy-Induced Peripheral Neuropathy-Essential Oil Intervention | conds: Breast Cancer, Peripheral Neuropathies | intr: EOI, Placebo
+- NCT00537875 | COMPLETED | results=False | NA | Evaluation of the Effect of Zingiber Officinalis on Nausea and Vomiting in Patients Receiving Cisplatin Based Regimens | conds: Nausea, Vomiting | intr: Ginger, Placebo
+- NCT07571772 | COMPLETED | results=False | NA | The Effect of Hot Compress in Patients With Knee Osteoarthritis | conds: Osteoarthritis, Knee, Pain | intr: Hot Compress Application Group with Black Cumin Oil
+- NCT02470845 | COMPLETED | results=False | NA | Trial of Tian Jiu Therapy for Allergic Rhinitis | conds: Allergic Rhinitis (AR) | intr: herbal patches of Tian Jiu group, placebo patches of placebo-control group | pubs: ['27189087:DERIVED (new)']
+- NCT07971509 | NOT_YET_RECRUITING | results=False | NA | Guipi Mixture for Functional Dyspepsia With Heart-Spleen Deficiency | conds: Functional Dyspepsia, Dyspepsia, Heart-Spleen Deficiency | intr: Guipi Mixture, Rabeprazole and Trimebutine | pubs: ['16718749:RESULT (new)', '29099093:RESULT (new)']
+- NCT02044432 | COMPLETED | results=False | NA | Treatment of Patients With Chronic Osteoarthritis With Ginger Kidney Compress - a Randomized, Controlled Trial | conds: Osteoarthritis | intr: ginger compress
+- NCT07720336 | RECRUITING | results=False | NA | AROMA-NT: Essential Oils and Wearable TENS Device for Chronic Nausea | conds: Chronic Nausea, Anxiety | intr: Inhaled Essential Oils, Wearable TENS Device
+- NCT01956500 | COMPLETED | results=False | NA | Instaflex and Joint Pain in Community Adults | conds: Joint Pain, Stiffness, Function | intr: Instaflex, Placebo | pubs: ['24274358:DERIVED (new)']
+- NCT06762834 | ACTIVE_NOT_RECRUITING | results=False | NA | Investigating the Role of Ginger Tea ORAC Value in Hypertension Management | conds: Hypertension | intr: Ginger tea, self administred Ginger tea
+- NCT05471245 | COMPLETED | results=False | NA | AnGiographic Performance With A Sirolimus-elutiNG Balloon in the TrEatment of De Novo CoronaRy Artery Disease | conds: Coronary Restenosis | intr: Magic Touch SCB by Concept Medical Inc. | pubs: ['42550208:DERIVED (new)']
+- NCT06150469 | RECRUITING | results=False | NA | Efficacy of Inhaled Aromatherapy on Nausea and Vomiting in Hematological Malignancies | conds: Hematological Malignancies | intr: "Blend of ginger and lemon essential oils", "Neutral oil"
+- NCT04560114 | COMPLETED | results=True | PHASE2 | Effect of Inhaled Aromatherapy on Chemo-Induced Nausea Vomiting (NCVI): CINVAROM (Chemotherapy Induced Nausea Vomiting and AROMatherapy) | conds: Nausea and Vomiting, Aromatherapy, Essential Oil, Suportive Care | intr: Essential oils
+- NCT07901426 | ACTIVE_NOT_RECRUITING | results=False | NA | Evaluation of the Scalp Skin Care Effects of Premium Revitalizing Elixir and Topical 5% Minoxidil | conds: Scalp Health, Alopecia, Hair Condition, Hair Loss | intr: Base formula only, Base formula plus Centella asiatica extracellular vesicles, IGF-1 & FGF-7, Base f
+- NCT07792395 | NOT_YET_RECRUITING | results=False | PHASE2 | Ginger's Therapeutic Potential in Asthma | conds: Asthma | intr: Ginger Extract, Placebo
+- NCT07571343 | RECRUITING | results=False | NA | Fueling Labor: Protein Supplementation for Intrapartum Glucose Control | conds: Diabetes During Pregnancy | intr: High-Protein Beverage (Genius Gourmet Sparkling Protein Water), Standard Clear Liquid Diet, Continuo
+- NCT04879810 | COMPLETED | results=False | NA | Plant Exosomes +/- Curcumin to Abrogate Symptoms of Inflammatory Bowel Disease | conds: Irritable Bowel Disease | intr: Sigmoidoscopy and biopsy, blood work
+- NCT03370328 | COMPLETED | results=False | NA | Reducing Up-set Stomach and Vomiting After Surgery Using Essential Oils | conds: Nausea | intr: Peppermint oil, Ginger oil
+- NCT06200415 | COMPLETED | results=False | PHASE2 | Glucosamine Sulphate Versus Ginger in Non-Surgical Periodontal Therapy | conds: Periodontal Pocket | intr: Glucosamine Sulfate, Ginger Oil
+- NCT07370740 | RECRUITING | results=False | NA | A Clinical Trial to Investigate the Safety and Efficacy of Bloat on Postprandial Bloating and Its Effects Over Time in Healthy Women | conds: Bloating, Gastrointestinal Symptoms, Intestinal Gas | intr: Bloat, Placebo
+- NCT06772974 | NOT_YET_RECRUITING | results=False | NA | Tablet Ginger Versus Tablet Doxylamine Succinate in Control of Nausea and Vomiting in Pregnancy | conds: Nausea Gravidarum, Hyperemesis Gravidarum | intr: Doxylamine Succinate USP, Ginger
+- NCT05221892 | COMPLETED | results=False | PHASE4 | Evaluation of Aminobutyric Acid, Glutamic Acid, Calcium, Thiamine, Pyridoxine and Cyanocobalamin as Therapy for Vertigo | conds: Vertigo | intr: Gamma-aminobutyric acid tartarate, glutamic acid, dibasic calcium phosphate, thiamine nitrate, pyrid | pubs: ['3537898:RESULT (new)', '10793599:RESULT (new)']
+- NCT07030491 | NOT_YET_RECRUITING | results=False | NA | The Effect of Lactation Cookies on Breastfeeding Outcomes in Lactating Women | conds: Breastfeeding | intr: Lactation Cookies, Control Cookies
+- NCT07081802 | RECRUITING | results=False | NA | The Effect of Perioperative Transcutaneous Electrical Acupoint Stimulation Combined With Traditional Chinese Medicine on Gastrointestinal Fu | conds: ERAS, Traditional Chinese Medication (TCM) | intr: Da Jian Zhong Tang (Zanthoxylum, Ginger, Ginseng, Maltose), Transcutaneous Electrical Acupoint Stimu
+- NCT07380581 | COMPLETED | results=False | PHASE1,PHASE2 | The Herbal Acupoint Patch for Dialysis Patient With Fistula-related Pain | conds: End Stage Chronic Renal Failure, Myofacial Pain | intr: Artemisias-ginger patch (AGP), Sham (No Treatment)
+- NCT05882864 | UNKNOWN | results=False | PHASE4 | Efficacy of Ginger Muco-bioadhesive Gel in Management of Oral Lichen Planus With Immunohistochemical Analysis | conds: Oral Lichen Planus | intr: 6-Gingerol, Triamcinolone Acetonide 0.1% Oromucosal Paste
+- NCT03530787 | COMPLETED | results=False | NA | Cosmetic Effects of Topical Acetyl Zingerone | conds: Wrinkle Appearance, Skin Pigment, Erythema, Side Effect | intr: Acetyl Zingerone Topical Cream, Topical cream
+- NCT04595006 | ACTIVE_NOT_RECRUITING | results=False | NA | Brown Fat Activation and Browning Efficiency Augmented by Chronic Cold and Nutraceuticals for Brown Adipose Tissue-mediated Effect Against M | conds: Energy Expenditure, Obesity, Brown Adipose Tissue | intr: Cold Stimulation (CS), Browning Nutraceutical (BN), Cold Stimulation and Browning Nutraceutical (CSB | pubs: ['41942741:DERIVED (new)']
+- NCT02761720 | COMPLETED | results=False |  | Mobile App for Mood in Pregnancy (Ginger iO) | conds: Mood Disorders, Depression | intr: No Intervention
+- NCT03562429 | UNKNOWN | results=False | PHASE2,PHASE3 | The Efficacy of TGF for Treating Osteoarthritis of the Knee | conds: Osteoarthritis, Knee | intr: TGF, TGFP
+- NCT03125551 | WITHDRAWN | results=False | NA | ROTEM and Dietary Supplements | conds: Dietary Supplements, Bleeding Tendency; Due to Coagulation Defect | intr: Ginger, Garlic, Ginkgo Biloba, Ginseng
+- NCT07181057 | COMPLETED | results=False | NA | Neurocognitive Effects of Meal Timing in a One-Meal-a-Day Regimen | conds: Fasting State, Cognitive Abilities | intr: one-meal-a-day (OMAD)
+- NCT05520411 | COMPLETED | results=False | NA | Examining the Effectiveness of Digestive Enzymes at Reducing Bloating and Stomach Distension | conds: Stomach Distended, Bloating | intr: HUM Flatter Me
+- NCT00064272 | COMPLETED | results=False | PHASE2 | UMCCOP 02-01 Ginger in Treating Nausea and Vomiting in Patients Receiving Chemotherapy for Cancer | conds: Nausea and Vomiting, Unspecified Adult Solid Tumor, Protocol Specific | intr: ginger extract, placebo
+- NCT04769193 | COMPLETED | results=False | NA | A Clinical Trial Evaluating the Efficacy of a Skin Cream in Improving Facial Appearance and Skin Elasticity | conds: Atrophy, Hemifacial, Elastosis, Photoaging | intr: Adipeau face cream
+- NCT02213549 | COMPLETED | results=False | NA | Effect of Coadministration of Ume Paste (Prunus Mume) and Ginger Powder | conds: Prediabetes | intr: Placebo, Ume paste and ginger powder
+- NCT03089593 | COMPLETED | results=False | NA | Thermogenic Effect of Ginger | conds: Healthy Volunteers | intr: Extract of ginger, Placebo (Cellulose) | pubs: ['33487261:DERIVED (new)']
+- NCT03990935 | UNKNOWN | results=False | NA | Remineralization Potential of Ginger and Rosemary Herbals Versus Sodium Fluoride in Treatment of White Spot Lesions | conds: White Spot Lesions | intr: ginger and rosemary gel
+- NCT04478630 | TERMINATED | results=False | NA | The Effects of Inhaled Aromatherapy on Chemotherapy Induced Nausea (CINV) and Vomiting | conds: Nausea, Vomiting | intr: Peppermint Essential Oil, Ginger Essential Oil, or Pure Vanilla Extract
+- NCT05594329 | COMPLETED | results=False | NA | Neurological, Inflammatory and Metabolic Effects of Acute Mushroom Intervention in Older Adults | conds: Cognitive Change, Mood, Metabolism, Inflammatory Response | intr: Instant noodle soup containing containing the equivalent of 2 servings (18.78g) of powdered Pleurotu
+- NCT03262805 | COMPLETED | results=False | NA | To Assess the Lanconone® (E-OA-07) Efficacy in Physical Activity-related Pain- LEAP Study | conds: Knee Osteoarthritis | intr: Lanconone, Placebo
+- NCT06122467 | COMPLETED | results=False | NA | A Single Group Study to Evaluate the Efficacy of a Cosmetic Product Line on Acne Symptoms | conds: Acne | intr: EQ Exfoliating Cleanser, EQ Gel, EQ Moisturizer
+- NCT05875233 | COMPLETED | results=False | NA | A Study to Evaluate the Effect of Elix Cycle Balance and Daily Harmony on Polycystic Ovary Syndrome | conds: Polycystic Ovary Syndrome | intr: Elix Daily Harmony, Elix Cycle Balance
+- NCT04997889 | UNKNOWN | results=False | NA | Efficacy (Preliminary) and Safety of Artificial Salivary Containing Cumin and Ginger Extract in Healthy Volunteer | conds: Health, Subjective | intr: Artificial salivary containing cumin and ginger extract, Commercial artificial salivary
+- NCT04690283 | UNKNOWN | results=False | PHASE3 | Yiqi Wenjing Prescriptions Preventive Efficacy of Oxaliplatin-induced Peripheral Neuropathy Clinical Trial | conds: Chemotherapy-induced Peripheral Neuropathy, Colorectal Cancer | intr: Mimetic granules of Yiqi-Wenjing prescriptions, Huangqi-Guizhi-Wuwu granules, Danggui-Sini granules | pubs: ['34630609:DERIVED (new)']
+- NCT03028454 | COMPLETED | results=False | NA | Effects of Ginger on Muscle Soreness and Dysfunction Stemming From Downhill Running | conds: Muscle Soreness | intr: Ginger Root, Placebo
+- NCT07240246 | COMPLETED | results=False | NA | Effect of a Dietary Supplement on Hormones Involved in Appetite Regulation in Overweight and Obese Adults | conds: GLP-1, Obesity &Amp; Overweight, Dietary Supplement | intr: Intervention: Dietary Supplement with Plant Extracts, Placebo
+- NCT04368663 | RECRUITING | results=False | NA | The Beneficial Effect of TJ-134 for Patients With Symptomatic Pneumatosis Cystoides Intestinalis | conds: Pneumatosis Cystoides Intestinalis | intr: Japanese traditional medicine group
+- NCT07475299 | NOT_YET_RECRUITING | results=False | NA | Synbiotic Supplement With Botanical Extracts for Gut Microbiota Balance in Irritable Bowel Syndrome | conds: Irritable Bowel Syndrome (IBS) | intr: Synbiotic supplement containing probiotic strains, botanical extracts, magnesium, vitamin B1, and L-
+- NCT07150533 | COMPLETED | results=False | NA | Green Tea Extract and Ginger | conds: Nutritional Supplementation, Exercise Physiology | intr: Placebo Arm, Green Tea Extract, Ginger, Combined Supplement (Green Tea + Ginger) | pubs: ['41010475:DERIVED (new)']
+- NCT02576808 | COMPLETED | results=False | PHASE2 | Study of Efficacy and Safety of Ginger Extract Compared With Loratadine for Treatment of Allergic Rhinitis | conds: Rhinitis,Allergic | intr: Ginger extract, Loratadine | pubs: ['32312261:DERIVED (new)']
+- NCT03676803 | COMPLETED | results=True | NA | Effect of Spice Consumption on the Microbiome | conds: Microbiota | intr: mixed spices, placebo capsule containing 5 g of maltodextrin
+- NCT07848984 | NOT_YET_RECRUITING | results=False | PHASE2 | Chinese Herbal Acupoint Application Combined With Triple Antiemetic Therapy for Prevention of Chemotherapy-Induced Nausea and Vomiting in Br | conds: Breast Neoplasms | intr: Chinese Herbal Acupoint Application, Sham Acupoint Application, Standard Triple Antiemetic Therapy
+- NCT02003651 | COMPLETED | results=False | NA | Echinacea and Acute Respiratory Illness | conds: Acute Respiratory Infections | intr: Quick Defense, Placebo
+- NCT04822844 | COMPLETED | results=False | NA | Implementing a Nurse-Driven Aromatherapy Protocol to Decrease the Effect of Postoperative Nausea and Vomiting | conds: Postoperative Nausea and Vomiting (PONV) | intr: Lavender Essential Oil, Ginger Essential Oil
+- NCT02524002 | COMPLETED | results=False | NA | Enhanced vs. Routine Clear Liquid Intake in Labor | conds: Abnormal Labor, Failed Induction of Labor, Ketosis | intr: Accel Gel, Usual clear diet
+- NCT02709954 | ACTIVE_NOT_RECRUITING | results=False | PHASE1 | Ethanol and Cannabinoid Effects on Simulated Driving and Related Cognition: Sub-Study I | conds: Cannabis, Alcohol Effect, Driving Under the Influence of Alcohol and Other Drugs | intr: Active inhaled delta-9-THC, Placebo, Placebo, Active Oral Ethanol
+- NCT05832463 | COMPLETED | results=False | NA | Effects of a Novel Supplement on Glycemic Variability Measured by Continuous Glucose Monitoring | conds: Healthy | intr: Carbohydrate blocking supplement (CBS), Placebo capsule
+- NCT05880589 | UNKNOWN | results=False | NA | Efficacy and Safety of Milk Secretory Supplement in Breast-feeding Volunteers | conds: Lactation | intr: Milk secretory supplement group, Placebo group
+- NCT07595640 | NOT_YET_RECRUITING | results=False | EARLY_PHASE1 | Effect of Ginger on Heavy Menstrual Bleeding in Women With Coagulation Disorders | conds: Women With Coagulation Disorders | intr: Ginger, Placebo
+- NCT02289235 | COMPLETED | results=False | EARLY_PHASE1 | Effects of Ginger on Nonalcoholic Fatty Liver Disease in T2DM | conds: Fatty Liver, Diabetes Mellitus, Type 2 | intr: Ginger, Placebo
+- NCT02592161 | COMPLETED | results=False | PHASE2 | Clinical Study of Efficacy and Safety of Chung A Won in Women's Patients With Osteoporosis | conds: Osteoporosis | intr: Experimental
+- NCT04455009 | COMPLETED | results=False | NA | Acute Effects of Fitness Drink Formulas on Energy Expenditure and Fat Metabolism | conds: Caffeine, Diet, Healthy, Fat Burn, Cognitive Change | intr: Fitness Drink Formula
+- NCT05595915 | COMPLETED | results=False | PHASE1,PHASE2 | COMP-4 Supplementation and Brachial Artery FMD | conds: Aging, Endothelial Dysfunction, Senescence | intr: COMP-4
+- NCT04513093 | COMPLETED | results=False | NA | Aromatherapy Massage Applied on Constipation | conds: Constipation | intr: Aromatherapy Massage
+- NCT02809027 | COMPLETED | results=False | PHASE4 | Efficacy of Ginger in the Prevention of Abdominal Distention in Post Cesarean Section Patient | conds: Post Cesarean Section Patient | intr: Ginger, Placebo | pubs: ['4937581:RESULT (new)', '21218090:RESULT (new)']
+- NCT02189980 | UNKNOWN | results=False | NA | Aromatherapy Using a Nasal Clip After Surgery | conds: Post-operative Nausea | intr: Aromatherapy blend, Duration of effectiveness of the essential oil blend, Participant comfort using 
+- NCT00611156 | COMPLETED | results=False | NA | Examination of the Effects of Four Different Spices on Energy Metabolism | conds: Healthy | intr: ginger, black pepper, horseradish, mustard | pubs: ['23021155:DERIVED (new)']
+- NCT04943705 | UNKNOWN | results=False | NA | Evaluation of the Clinical Efficacy of Moxibustion With Regulating Yin and Yang in the Treatment of Menopausal Obesity | conds: Obesity | intr: Yin and Yang Regulating Moxibustion | pubs: ['35966744:DERIVED (new)']
+- NCT00954902 | COMPLETED | results=False | NA | Effects of Antioxidants on Cardiovascular Risk Measures (Spice Study) | conds: Cardiovascular, Psychological Stress | intr: High Antioxidant Spice Blend, Trier Psychological Stressor, Placebo antioxidant concentrate | pubs: ['25592751:DERIVED (new)']
+- NCT07655219 | NOT_YET_RECRUITING | results=False | NA | Assessment of the Efficacy of a Highly Standardized Ginger and Perilla Nutraceutical (Dispepril®) in Improving Gastric and Intestinal Sympto | conds: Functional Dysphonia | intr: Dispepril® (Pharmextracta S.p.A. Pontenure, Italy), Half-Dose PPI Plus Dispepril®, Full-Dose Proton 
+- NCT07281885 | RECRUITING | results=False | NA | Aromatherapy in Reducing PONV for Total Joint Replacement Patients | conds: Total Joint Replacement Surgery, Postoperative Nausea and Vomiting | intr: Aromatherapy patches, Placebo Patches, Control (Standard treatment)
+- NCT05855369 | RECRUITING | results=False | PHASE2,PHASE3 | Study of Chemosensory Enhancement Through Neuromodulation Training (SCENT for Long COVID) | conds: Smell Dysfunction, Olfactory Disorder, Long COVID | intr: Trigeminal Nerve Stimulation (TNS), Active Smell Training (ST), Placebo Smell Training (PBO)
+- NCT07540351 | NOT_YET_RECRUITING | results=False | PHASE1 | Efficacy and Safety of Yiqi Wenyang Sanhan Formula Combined With Acupoint Application in Patients With Combined Allergic Rhinitis and Asthma | conds: Allergic Rhinitis With Asthma | intr: Yiqi Wenyang Sanhan Formula Combined with Acupoint Application, placebo of Yiqi Wenyang Sanhan Formu
+- NCT03064958 | COMPLETED | results=False | NA | The Acute Effect of Spices on Vascular Health | conds: Oxidative Stress | intr: Herbs and spices, High fat meal | pubs: ['32211803:DERIVED (new)']
+- NCT05896878 | TERMINATED | results=False | NA | The Effects of Daily Anti-inflammatory Supplementation on Foundation Pain Index Scores in Chronic Opiate Patients | conds: Pain, Chronic, Opioid Dependence, Opioid Use, Inflammation Chronic | intr: Root.Health Dietary Supplement
+- NCT04345549 | COMPLETED | results=False | NA | Ayurveda Self-Management for Flu Like Symptoms During the Covid-19 Outbreak | conds: Flu Like Symptom, Flu Like Illness | intr: Individualised Ayurveda
+- NCT07215676 | COMPLETED | results=False | NA | A Trial of a Multi-Component Nutritional Supplement in Hydrogen-Dominant Small Intestinal Bacterial Overgrowth | conds: Small Intestinal Bacterial Overgrowth Syndrome (SIBO), Small Intestinal Bacterial Overgrowth | intr: AV1PD1A
+- NCT04222738 | COMPLETED | results=False | PHASE4 | The Cardiovascular Effects of Ginger (Zingiber Officinale) in Patients With Type II Diabetes Mellitus | conds: Cardiovascular Benefits of Zingiber Officinale Roscoe in Patients With Type 2 Diabetes Mellitus Before and After 6 Weeks of add-on Therapy | intr: GINOFF1 | pubs: ['35039142:DERIVED (new)']
+- NCT06124326 | COMPLETED | results=False | NA | A Single Group Study to Evaluate the Effects of a Supplement on Premenstrual Syndrome | conds: Premenstrual Syndrome | intr: Premenstrual Syndrome Supplement
+- NCT04971668 | COMPLETED | results=False | NA | Aromatherapy Versus Gum Chewing on Preoperative Anxiety | conds: Anxiety | intr: Aromatherapy, Gum Chewing, Controlled | pubs: ['29624026:RESULT (new)']
+- NCT06423248 | COMPLETED | results=False | NA | Culinary Spices in Metabolic Syndrome. | conds: Metabolic Syndrome | intr: Ginger, black seed, cinnamon, Placebo
+- NCT07894406 | NOT_YET_RECRUITING | results=False | NA | The Effect of a Ginger Formula on Menstrual Health vs a Placebo | conds: Painful Menstruation | intr: Ginger formula, Placebo
+- NCT02570633 | COMPLETED | results=False | NA | Ginger Capsules for the Prophylactic Treatment of Migraine | conds: Migraine | intr: Extract of ginger, Cellulose | pubs: ['31398997:DERIVED (HELD REF-3870)']
+
+### OpenAlex no-PMID trial-worded - 15144 hits, 29 without PMID, 28 new
+- new | 2026 | 10.3390/jal6020035 | article | The Effect of Boosting Dietary Lactobacillus and Phytochemical Rich Foods on Biomarkers of Longevity—A Phase II Randomised Placebo Controlled Trial | Journal of Ageing and Longevity
+- new | 2026 | 10.1155/dth/8731967 | article | Efficacy and Safety of Topical Sanshool‐Derived Formulations for Melasma: A Randomized, Double‐Blind, Placebo‐Controlled Trial | Dermatologic Therapy
+- new | 2026 | 10.1016/j.jff.2026.107316 | article | The effects of ginger (Zingiber officinale) supplementation on the hormonal profile, hirsutism, amenorrhea, dysmenorrhea, and hair loss in women with polycystic ovary syndrome: a r | Journal of Functional Foods
+- new | 2026 | 10.52711/0974-360x.2026.00563 | review | Pharmacological Potential of Ginger (Zingiber officinale) in Migraine: A Systematic Review of Randomized Controlled Trials | Research Journal of Pharmacy and Technol
+- new | 2026 | 10.25176/rfmh.v26i2.8749 | article | Efficacy and safety of oral Zingiber officinale for nausea and vomiting: A systematic review of randomized controlled trials | Revista de la Facultad de Medicina Human
+- new | 2024 | 10.1016/j.hermed.2024.100962 | article | The efficacy of ginger in reducing post-spinal puncture shivering in cesarean section patients: a randomised clinical trial | Journal of Herbal Medicine
+- new | 2023 | 10.1016/j.hermed.2023.100746 | article | The effect of ginger and curcumin co-supplementation in postmenopausal women with osteoporosis: a randomised, triple-blind, placebo-controlled clinical trial | Journal of Herbal Medicine
+- new | 2023 | 10.35755/jmedassocthai.2023.06.13859 | article | The Effects of Ginger on Unstimulated Salivary Flow Rate: A Double-Blind, Randomized, Placebo-Control Trial | Journal of the Medical Association of Th
+- new | 2022 | 10.5812/jjnpp-120449 | article | The Effect of Ginger (Zingiber officinale Rosc.) Consumption in Headache Prophylaxis in Patients with Migraine: A Randomized Placebo-Controlled Clinical Trial | Jundishapur Journal of Natural Pharmaceu
+- new | 2022 | 10.31011/reaid-2022-v.96-n.37-art.1312 | article | EFFECTIVENESS OF GINGER IN REDUCING PRESSURE LEVELS IN PERSONS WITH DIABETES: PLACEBO-CONTROLLED RANDOMIZED CLINICAL TRIAL | Revista Enfermagem Atual In Derme
+- new | 2022 | 10.52547/jmp.21.81.51 | article | Effects of Imfluna, an Iranian traditional polyherbal medicine, on COVID-19 symptoms: A randomized, double-blind and placebo-controlled clinical trial | Journal of Medicinal Plants
+- new | 2022 | 10.1016/j.sexol.2022.03.004 | article | Effects of oral ginger capsule on sexual function and sexual quality of life in women: A double-blinded, randomized, placebo-controlled trial | Sexologies
+- new | 2022 | 10.1016/j.eujim.2022.102166 | article | Dose-effect relationship of ginger-partitioned moxibustion for allergic rhinitis: Study protocol for a randomized, placebo-controlled and parallel clinical trial | European Journal of Integrative Medicine
+- new | 2020 | 10.47070/ijapr.v8isupply2.1694 | article | EFFECT OF ZANJABĪL (ZINGIBER OFFICINALE) IN NON-ALCOHOLIC FATTY LIVER DISEASE- A RANDOMIZED CONTROLLED TRIAL | International Journal of Ayurveda and Ph
+- new | 2019 | 10.22159/ajpcr.2019.v12i3.30716 | article | USING BREWER’S YEAST AND GINGER IN THE MANAGEMENT OF CONSTIPATION-PREDOMINANT IRRITABLE BOWEL SYNDROME: A RANDOMIZED DOUBLE-BLIND PLACEBO-CONTROLLED TRIAL | Asian Journal of Pharmaceutical and Clin
+- new | 2018 | 10.26226/morressier.5afadd8bf314ac000849ae3b | other | Ginger for chemotherapy-induced nausea and vomiting? Protocol for a double-blind placebo-controlled randomized trial | 
+- new | 2017 | 10.1136/bmjopen-2016-015415.133 | article | THE EFFECT OF ZINGIBER OFFICINALE (GINGER) ON HYPERTENSION; A SYSTEMATIC REVIEW OF RANDOMISED CONTROLLED TRIALS | BMJ Open
+- new | 2016 | 10.1016/j.eujim.2016.09.004 | review | Point-of-care application of: ‘Efficacy and safety of ginger in osteoarthritis patients: a meta-analysis of randomized placebo-controlled trials’ | European Journal of Integrative Medicine
+- new | 2016 | 10.1016/j.jff.2016.12.006 | review | Effect of ginger ( Zingiber officinale ) on blood glucose and lipid concentrations in diabetic and hyperlipidemic subjects: A meta-analysis of randomized controlled trials | Journal of Functional Foods
+- new | 2015 | 10.15171/ps.2015.35 | article | Effects of Supplementation with Ginger (Zingiber officinale Roscoe) on Serum Glucose, Lipid Profile and Oxidative Stress in Obese Women: A Randomized, Placebo-Controlled Clinical T | Pharmaceutical Sciences
+- new | 2014 | 10.1016/j.joca.2014.02.601 | review | Efficacy and safety of ginger in osteoarthritis patients: a systematic review and meta-analysis of randomized placebo-controlled trials | Osteoarthritis and Cartilage
+- new | 2014 | https://openalex.org/W2294234499 | article | EVALUATION OF THE EFFICACY OF GINGER ON OBESITY MANAGEMENT: A RANDOMIZED, DOUBLE-BLIND, PLACEBO CONTROLLED CLINICAL TRIAL | 
+- new | 2014 | 10.1200/jco.2014.32.15_suppl.9647 | conference-abstract | A phase II randomized, double-blind placebo-controlled trial of an antiemetic, 6-gingerol in solid tumor patients receiving moderately to highly emetogenic adjuvant chemotherapy. | Journal of Clinical Oncology
+- new | 2013 | 10.1200/jco.2013.31.15_suppl.e20524 | conference-abstract | Phase II randomized, placebo-controlled trial of phytotherapeutic product Catuama for breast cancer women undergoing adjuvant radiation therapy. | Journal of Clinical Oncology
+- HELD REF-3873 | 2012 | 10.1016/j.joca.2012.02.486 | review | Efficacy and safety of ginger in osteoarthritis patients: a meta-analysis of randomized placebo-controlled trials | Osteoarthritis and Cartilage
+- new | 2012 | 10.4081/ams.2012.e1 | article | Efficacious blinding of ginger for randomized controlled trials | Alternative Medicine Studies
+- new | 2009 | 10.1200/jco.2009.27.15_suppl.9511 | conference-abstract | Ginger for chemotherapy-related nausea in cancer patients: A URCC CCOP randomized, double-blind, placebo-controlled clinical trial of 644 cancer patients | Journal of Clinical Oncology
+- new | 2003 | https://openalex.org/W2244279523 | article | THE EFFECT OF GINGER EXTRACT (ZINGIBER OFFICINALE) ON REDUCTION OF PAIN IN PATIENTS WITH OSTEOARTHRITIS: A RANDOMIZED, DOUBLE BLIND, PLACEBO-CONTROLLED TRIAL | 
+- new | 2001 | 10.1097/00006250-200104000-00017 | article | Ginger for Nausea and Vomiting in Pregnancy: Randomized, Double-Masked, Placebo-Controlled Trial | Obstetrics and Gynecology

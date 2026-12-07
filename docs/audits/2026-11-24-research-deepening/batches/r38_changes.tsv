@@ -1,0 +1,25 @@
+plant	condition	ref	op
+vitex_agnus_castus	menopause	REF-5745	add
+vitex_agnus_castus	menopause	REF-5746	add
+vitex_agnus_castus	menopause	-	note
+vitex_agnus_castus	menopause	-	status=verified
+vitex_agnus_castus	hot-flashes	REF-5745,REF-5746	newpair
+withania_somnifera	low-libido	REF-5749,REF-5750,REF-5751	newpair
+withania_somnifera	menopause	REF-5752,REF-5753	newpair
+withania_somnifera	hot-flashes	REF-5752	newpair
+zea_mays	high-blood-pressure	REF-5755	newpair
+zea_mays	blood-sugar	REF-5756	newpair
+zingiber_officinale	high-cholesterol	REF-5758,REF-5759	newpair
+zingiber_officinale	metabolic-support	REF-5760,REF-5761	newpair
+zingiber_officinale	heavy-bleeding	REF-5762	newpair
+zingiber_officinale	indigestion	REF-5763	add
+zingiber_officinale	indigestion	REF-5764	add
+zingiber_officinale	indigestion	REF-5765	nulladd
+zingiber_officinale	indigestion	-	note
+zingiber_officinale	indigestion	-	status=verified
+vitex_agnus_castus	cinew	Fertility treatment: a woman who took ch	REF-5747
+vitex_agnus_castus	cinew	Seeds: a mass of swallowed chasteberry s	REF-5748
+withania_somnifera	cinew	Safety: in a 2026 RCT in 1,002 adults wi	REF-5754
+zea_mays	cinew	Toxicity tests: a corn silk extract caus	REF-5757
+zingiber_officinale	dciadd	anticoagulants-antiplatelets	REF-5766
+zingiber_officinale	cinew	Liver: a 70-year-old woman developed dru	REF-5767

@@ -1903,6 +1903,18 @@
      ]
     },
     {
+     "condition": "low-libido",
+     "label": "Low libido",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5749",
+      "REF-5750",
+      "REF-5751"
+     ]
+    },
+    {
      "condition": "depression",
      "label": "Low mood / depression",
      "evidence": 7,
@@ -1910,6 +1922,27 @@
      "inferred": false,
      "references": [
       "REF-3863"
+     ]
+    },
+    {
+     "condition": "menopause",
+     "label": "Menopause",
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5752",
+      "REF-5753"
+     ]
+    },
+    {
+     "condition": "hot-flashes",
+     "label": "Hot flashes",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5752"
      ]
     },
     {
@@ -4917,13 +4950,26 @@
      ]
     },
     {
+     "condition": "hot-flashes",
+     "label": "Hot flashes",
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5745",
+      "REF-5746"
+     ]
+    },
+    {
      "condition": "menopause",
      "label": "Menopause",
-     "evidence": 2,
-     "status": "needs-review",
-     "inferred": true,
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
      "references": [
-      "REF-1612"
+      "REF-1612",
+      "REF-5745",
+      "REF-5746"
      ]
     }
    ]
@@ -5834,6 +5880,26 @@
    "common_slug": "corn-silk",
    "wp_post_id": null,
    "indications": [
+    {
+     "condition": "high-blood-pressure",
+     "label": "High blood pressure",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5755"
+     ]
+    },
+    {
+     "condition": "blood-sugar",
+     "label": "Blood sugar / diabetes support",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5756"
+     ]
+    },
     {
      "condition": "cancer",
      "label": "Cancer (anticancer research)",
@@ -8307,6 +8373,17 @@
      ]
     },
     {
+     "condition": "high-cholesterol",
+     "label": "High cholesterol",
+     "evidence": 8,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5758",
+      "REF-5759"
+     ]
+    },
+    {
      "condition": "inflammation",
      "label": "Inflammation (general)",
      "evidence": 8,
@@ -8328,6 +8405,17 @@
      "references": [
       "REF-0605",
       "REF-3868"
+     ]
+    },
+    {
+     "condition": "metabolic-support",
+     "label": "Metabolic support",
+     "evidence": 8,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5760",
+      "REF-5761"
      ]
     },
     {
@@ -8372,6 +8460,20 @@
      ]
     },
     {
+     "condition": "indigestion",
+     "label": "Indigestion",
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-0007",
+      "REF-0077",
+      "REF-3876",
+      "REF-5763",
+      "REF-5764"
+     ]
+    },
+    {
      "condition": "muscle-soreness",
      "label": "Muscle soreness",
      "evidence": 6,
@@ -8383,15 +8485,13 @@
      ]
     },
     {
-     "condition": "indigestion",
-     "label": "Indigestion",
-     "evidence": 2,
-     "status": "needs-review",
-     "inferred": true,
+     "condition": "heavy-bleeding",
+     "label": "Heavy menstrual bleeding",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
      "references": [
-      "REF-0007",
-      "REF-0077",
-      "REF-3876"
+      "REF-5762"
      ]
     },
     {

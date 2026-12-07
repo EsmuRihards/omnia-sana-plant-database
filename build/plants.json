@@ -69016,11 +69016,13 @@
     {
      "condition": "menopause",
      "reference_ids": [
-      "REF-1612"
+      "REF-1612",
+      "REF-5745",
+      "REF-5746"
      ],
-     "status": "needs-review",
-     "note": "Proposed for menopausal complaints, but rigorous trials of vitex alone are lacking (review)",
-     "evidence": 2,
+     "status": "verified",
+     "note": "In two placebo-controlled RCTs in menopausal women (Iran 2019, 52 women for 8 weeks; India 2026, 60 women for 60 days), vitex extract lowered menopausal symptom scores more than placebo, including vasomotor and anxiety scores",
+     "evidence": 6,
      "label": "Menopause"
     },
     {
@@ -69068,6 +69070,17 @@
      ],
      "evidence": 10,
      "label": "PMS / premenstrual syndrome"
+    },
+    {
+     "condition": "hot-flashes",
+     "note": "In two small placebo-controlled RCTs in menopausal women (2019, 2026), vitex extract reduced vasomotor (hot-flush) symptom scores more than placebo",
+     "reference_ids": [
+      "REF-5745",
+      "REF-5746"
+     ],
+     "status": "verified",
+     "evidence": 6,
+     "label": "Hot flashes"
     }
    ],
    "contraindications": [
@@ -69093,6 +69106,22 @@
      "reference_ids": [
       "REF-0434",
       "REF-3118"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Fertility treatment: a woman who took chasteberry at the start of an unstimulated IVF cycle had disordered reproductive hormones and symptoms of mild ovarian hyperstimulation; her cycles before and after were normal (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5747"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Seeds: a mass of swallowed chasteberry seeds (phytobezoar) caused a blocked colon (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5748"
      ],
      "status": "verified"
     }
@@ -69450,6 +69479,39 @@
      "status": "verified",
      "evidence": 7,
      "label": "Low mood / depression"
+    },
+    {
+     "condition": "low-libido",
+     "note": "In placebo-controlled RCTs, 8 weeks of ashwagandha root extract improved sexual desire and overall sexual function in healthy men (2025, 2026) and healthy women (2022); all three trials were conducted in India",
+     "reference_ids": [
+      "REF-5749",
+      "REF-5750",
+      "REF-5751"
+     ],
+     "status": "verified",
+     "evidence": 7,
+     "label": "Low libido"
+    },
+    {
+     "condition": "menopause",
+     "note": "In 2025 and 2026 placebo-controlled RCTs in menopausal and postmenopausal women, ashwagandha root extract reduced menopausal symptom scores more than placebo",
+     "reference_ids": [
+      "REF-5752",
+      "REF-5753"
+     ],
+     "status": "verified",
+     "evidence": 6,
+     "label": "Menopause"
+    },
+    {
+     "condition": "hot-flashes",
+     "note": "In a 2025 placebo-controlled RCT in women with menopausal symptoms, ashwagandha root extract reduced hot-flash episodes and Menopause Rating Scale scores more than placebo",
+     "reference_ids": [
+      "REF-5752"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Hot flashes"
     }
    ],
    "contraindications": [
@@ -69476,6 +69538,14 @@
      "severity": "caution",
      "reference_ids": [
       "REF-3864"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Safety: in a 2026 RCT in 1,002 adults with stress and anxiety, 8 weeks of ashwagandha root extract (600 mg a day) caused no serious adverse events, and fewer adverse events were reported than with placebo (5.6% vs 9.2%) (RCT). This does not remove the caution about rare liver injury.",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5754"
      ],
      "status": "verified"
     }
@@ -69812,6 +69882,26 @@
      "status": "verified",
      "evidence": 1,
      "label": "Urinary tract infection (UTI)"
+    },
+    {
+     "condition": "high-blood-pressure",
+     "note": "In a 2019 meta-analysis of 5 RCTs (567 people), adding corn silk tea to blood-pressure medicines controlled blood pressure more often than the medicines alone; the trials were of poor methodological quality",
+     "reference_ids": [
+      "REF-5755"
+     ],
+     "status": "verified",
+     "evidence": 7,
+     "label": "High blood pressure"
+    },
+    {
+     "condition": "blood-sugar",
+     "note": "In a 2024 RCT in people newly diagnosed with type 2 diabetes, a corn silk water extract for 3 months lowered HbA1c and fasting blood glucose more than placebo",
+     "reference_ids": [
+      "REF-5756"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Blood sugar / diabetes support"
     }
    ],
    "contraindications": [
@@ -69831,6 +69921,14 @@
       "REF-0558"
      ],
      "status": "needs-review"
+    },
+    {
+     "note": "Toxicity tests: a corn silk extract caused no toxicity in mice at a single 2,000 mg/kg dose or at 500 mg/kg a day for 4 weeks (animal study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5757"
+     ],
+     "status": "verified"
     }
    ],
    "references": [
@@ -70115,20 +70213,25 @@
     },
     {
      "condition": "indigestion",
-     "note": "Traditional remedy for dyspepsia and mild spasmodic stomach complaints (EU herbal monograph; Grieve, A Modern Herbal)",
+     "note": "Traditional remedy for dyspepsia and mild spasmodic stomach complaints (EU herbal monograph; Grieve, A Modern Herbal); in a 2025 placebo-controlled RCT in 80 people with functional dyspepsia, a steamed ginger extract improved indigestion, abdominal pain and reflux scores, and in a 2023 RCT ginger root powder improved indigestion symptoms; a 2011 trial in functional dyspepsia sped stomach emptying but did not improve symptoms",
      "reference_ids": [
       "REF-0007",
       "REF-0077",
-      "REF-3876"
+      "REF-3876",
+      "REF-5763",
+      "REF-5764"
      ],
-     "status": "needs-review",
+     "status": "verified",
      "mechanistic_exclude_ids": [
       "REF-0164",
       "REF-0295",
       "REF-0634",
       "REF-0635"
      ],
-     "evidence": 2,
+     "null_result_ids": [
+      "REF-5765"
+     ],
+     "evidence": 6,
      "label": "Indigestion"
     },
     {
@@ -70249,6 +70352,38 @@
      "status": "verified",
      "evidence": 6,
      "label": "Muscle soreness"
+    },
+    {
+     "condition": "high-cholesterol",
+     "note": "Meta-analyses of RCTs found ginger lowered blood lipids, though not consistently: a 2023 analysis found lower total cholesterol and triglycerides (LDL unchanged), and a 2018 analysis of 12 trials found lower LDL and triglycerides (total cholesterol unchanged)",
+     "reference_ids": [
+      "REF-5758",
+      "REF-5759"
+     ],
+     "status": "verified",
+     "evidence": 8,
+     "label": "High cholesterol"
+    },
+    {
+     "condition": "metabolic-support",
+     "note": "In a 2024 GRADE-assessed meta-analysis of 27 RCTs (1,309 people), ginger reduced body weight (about 1.5 kg), BMI, waist size and body fat (low to very low certainty); a 2019 meta-analysis of 14 RCTs in overweight people found a similar effect on weight",
+     "reference_ids": [
+      "REF-5760",
+      "REF-5761"
+     ],
+     "status": "verified",
+     "evidence": 8,
+     "label": "Metabolic support"
+    },
+    {
+     "condition": "heavy-bleeding",
+     "note": "In a 2015 placebo-controlled RCT in young women with heavy menstrual bleeding, ginger capsules over three cycles reduced menstrual blood loss more than placebo",
+     "reference_ids": [
+      "REF-5762"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Heavy menstrual bleeding"
     }
    ],
    "contraindications": [
@@ -70297,6 +70432,14 @@
       "REF-0063"
      ],
      "status": "verified"
+    },
+    {
+     "note": "Liver: a 70-year-old woman developed drug-induced liver injury with jaundice after two months of a ginger dietary supplement; it improved slowly with supportive care after stopping (case report).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5767"
+     ],
+     "status": "verified"
     }
    ],
    "drug_class_interactions": [
@@ -70305,7 +70448,8 @@
      "severity": "caution",
      "mechanism": "Ginger has mild antiplatelet activity; a controlled trial found no significant change in warfarin levels or INR at normal doses, but caution and monitoring are advised when combined with blood thinners or antiplatelet drugs.",
      "reference_ids": [
-      "REF-2443"
+      "REF-2443",
+      "REF-5766"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",

@@ -127,8 +127,12 @@ indications:
 - condition: menopause
   reference_ids:
   - REF-1612
-  status: needs-review
-  note: Proposed for menopausal complaints, but rigorous trials of vitex alone are lacking (review)
+  - REF-5745
+  - REF-5746
+  status: verified
+  note: In two placebo-controlled RCTs in menopausal women (Iran 2019, 52 women for 8 weeks; India 2026,
+    60 women for 60 days), vitex extract lowered menopausal symptom scores more than placebo, including
+    vasomotor and anxiety scores
 - condition: menstrual-cramps
   reference_ids:
   - REF-0433
@@ -163,6 +167,13 @@ indications:
   status: verified
   null_result_ids:
   - REF-1607
+- condition: hot-flashes
+  note: In two small placebo-controlled RCTs in menopausal women (2019, 2026), vitex extract reduced vasomotor
+    (hot-flush) symptom scores more than placebo
+  reference_ids:
+  - REF-5745
+  - REF-5746
+  status: verified
 contraindications:
 - note: Reported adverse events are mild and reversible (nausea, headache, gastrointestinal upset, menstrual
     changes, acne, itching or rash).
@@ -177,14 +188,26 @@ contraindications:
   reference_ids:
   - REF-0434
   status: verified
-- note: Avoid during pregnancy and breastfeeding. A systematic review found only poor-grade evidence
-    (theoretical, expert opinion and in vitro) suggesting oestrogenic, progesteronic, uterine-stimulant
-    and emmenagogue activity, and expert opinion actively conflicts on whether chastetree increases or
-    decreases lactation. The precaution rests on absence of safety data rather than on demonstrated harm.
+- note: Avoid during pregnancy and breastfeeding. A systematic review found only poor-grade evidence (theoretical,
+    expert opinion and in vitro) suggesting oestrogenic, progesteronic, uterine-stimulant and emmenagogue
+    activity, and expert opinion actively conflicts on whether chastetree increases or decreases lactation.
+    The precaution rests on absence of safety data rather than on demonstrated harm.
   severity: caution
   reference_ids:
   - REF-0434
   - REF-3118
+  status: verified
+- note: 'Fertility treatment: a woman who took chasteberry at the start of an unstimulated IVF cycle had
+    disordered reproductive hormones and symptoms of mild ovarian hyperstimulation; her cycles before
+    and after were normal (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5747
+  status: verified
+- note: 'Seeds: a mass of swallowed chasteberry seeds (phytobezoar) caused a blocked colon (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5748
   status: verified
 references:
 - REF-0433
@@ -250,4 +273,16 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Planta Medica e
   REF-1607 ("most trials cannot be used as evidence") moved to no-effect for PMS; four placebo
   RCTs (Schellenberg 2001 BMJ, two Chinese BNO 1095 trials, Ze 440) added. Gaps:
   menstrual-bleeding MA REF-3115 found no effect (no heavy-bleeding pair).
-  | 2026-11-19 (monograph-source audit): botanical_description, habitat, traditional_uses, constituents[1], preparations[0] and dosage[0] cited only REF-0433 (systematic review of clinical trials). RE-SOURCED: WHO Fructus Agni Casti vol. 4 (REF-3970, new; description, distribution, flavonoids, uses, posology) + Wikipedia REF-3390 (monk''s pepper, lavender midsummer spikes, cultivation); REF-0433 kept for the PMS trial finding. Corrected: vitexin is not among the fruit flavonoids WHO lists (casticin is the main one); the fruit is a small reddish drupe, not a dark peppercorn-like berry. Dropped as unsupported: riverbanks and coastal scrub, Central Asia, woody root, flowering July-September, monastic use to reduce libido, 20-40 mg extract over several cycles, agnuside standardisation, antioxidant role.'
+  | 2026-11-19 (monograph-source audit): botanical_description, habitat, traditional_uses, constituents[1], preparations[0] and dosage[0] cited only REF-0433 (systematic review of clinical trials). RE-SOURCED: WHO Fructus Agni Casti vol. 4 (REF-3970, new; description, distribution, flavonoids, uses, posology) + Wikipedia REF-3390 (monk''s pepper, lavender midsummer spikes, cultivation); REF-0433 kept for the PMS trial finding. Corrected: vitexin is not among the fruit flavonoids WHO lists (casticin is the main one); the fruit is a small reddish drupe, not a dark peppercorn-like berry. Dropped as unsupported: riverbanks and coastal scrub, Central Asia, woody root, flowering July-September, monastic use to reduce libido, 20-40 mg extract over several cycles, agnuside standardisation, antioxidant role.
+  | 2026-12-07: symptom-source audit research-deepening batch 38 - Searched PubMed (Vitex
+  agnus-castus / chasteberry / chaste tree / Agni casti fructus / Ze 440 / BNO 1095 tiab: 88 HT,
+  25 SR, 97 SAFE hits), Europe PMC, ClinicalTrials.gov (8) and OpenAlex. PMS (10) and pain (8,
+  mastalgia) were not padded. Added: 2019 Kermanshah and 2026 Indian placebo RCTs to menopause
+  (now verified) and as a NEW hot-flashes pair; IVF hyperstimulation and seed-bezoar cases as
+  cautions. Not added: sexual function - a 2021 Rasht RCT improved only the overall FSFI score (no
+  single domain, including desire) and a 2023 Vitagnus RCT reported only total FSFI, so no
+  low-libido pair; a 2021 Shiraz depression trial (within-group change only); a 1993 luteal-phase
+  RCT (hormone outcomes); PCOS inflammatory and lipid RCTs (surrogates); vitex vs St John''s wort
+  or vitamin E (active comparators); Phyto-Female Complex, Fertilityblend, PREMEN-CALM, seed
+  cycling and Menohelp (combinations); a 2011 SCIENCEDOMAIN (Beall-listed publisher) menopause
+  trial; a 2026 adolescent Ze 440 case series.'

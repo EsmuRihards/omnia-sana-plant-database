@@ -221,17 +221,24 @@ indications:
   - REF-0638
 - condition: indigestion
   note: Traditional remedy for dyspepsia and mild spasmodic stomach complaints (EU herbal monograph; Grieve,
-    A Modern Herbal)
+    A Modern Herbal); in a 2025 placebo-controlled RCT in 80 people with functional dyspepsia, a steamed
+    ginger extract improved indigestion, abdominal pain and reflux scores, and in a 2023 RCT ginger root
+    powder improved indigestion symptoms; a 2011 trial in functional dyspepsia sped stomach emptying but
+    did not improve symptoms
   reference_ids:
   - REF-0007
   - REF-0077
   - REF-3876
-  status: needs-review
+  - REF-5763
+  - REF-5764
+  status: verified
   mechanistic_exclude_ids:
   - REF-0164
   - REF-0295
   - REF-0634
   - REF-0635
+  null_result_ids:
+  - REF-5765
 - condition: inflammation
   note: Ginger lowered inflammatory markers (CRP, IL-6) in a meta-analysis of randomized trials
   reference_ids:
@@ -309,13 +316,35 @@ indications:
   - REF-3871
   - REF-3872
   status: verified
+- condition: high-cholesterol
+  note: 'Meta-analyses of RCTs found ginger lowered blood lipids, though not consistently: a 2023 analysis
+    found lower total cholesterol and triglycerides (LDL unchanged), and a 2018 analysis of 12 trials
+    found lower LDL and triglycerides (total cholesterol unchanged)'
+  reference_ids:
+  - REF-5758
+  - REF-5759
+  status: verified
+- condition: metabolic-support
+  note: In a 2024 GRADE-assessed meta-analysis of 27 RCTs (1,309 people), ginger reduced body weight (about
+    1.5 kg), BMI, waist size and body fat (low to very low certainty); a 2019 meta-analysis of 14 RCTs
+    in overweight people found a similar effect on weight
+  reference_ids:
+  - REF-5760
+  - REF-5761
+  status: verified
+- condition: heavy-bleeding
+  note: In a 2015 placebo-controlled RCT in young women with heavy menstrual bleeding, ginger capsules
+    over three cycles reduced menstrual blood loss more than placebo
+  reference_ids:
+  - REF-5762
+  status: verified
 contraindications:
 - note: Ginger is widely considered safe at culinary and conventional supplemental doses. At high doses
     (>5 g/day), ginger may cause heartburn, acid reflux, mouth irritation, and mild gastrointestinal discomfort.
     Ginger may modestly inhibit platelet aggregation and enhance the effects of anticoagulants (e.g.,
     warfarin) - clinical significance at dietary amounts is low, but caution is warranted with high-dose
-    supplementation alongside blood-thinning medications (Shalansky et al., 2007). May lower blood sugar -
-    monitor closely if combining with antidiabetic medications.
+    supplementation alongside blood-thinning medications (Shalansky et al., 2007). May lower blood sugar
+    - monitor closely if combining with antidiabetic medications.
   severity: caution
   reference_ids:
   - REF-0007
@@ -361,6 +390,12 @@ contraindications:
   - REF-0295
   - REF-0063
   status: verified
+- note: 'Liver: a 70-year-old woman developed drug-induced liver injury with jaundice after two months
+    of a ginger dietary supplement; it improved slowly with supportive care after stopping (case report).'
+  severity: caution
+  reference_ids:
+  - REF-5767
+  status: verified
 drug_class_interactions:
 - drug_class: anticoagulants-antiplatelets
   severity: caution
@@ -369,6 +404,7 @@ drug_class_interactions:
     blood thinners or antiplatelet drugs.
   reference_ids:
   - REF-2443
+  - REF-5766
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-03'
@@ -435,7 +471,26 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   | 2026-11-19: lookalikes_review none-known -> has-lookalikes. Added Asarum europaeum (European wild ginger, Latvian parastā kumeļpēda; severity dangerous): Latvijas daba REF-3951 (poisonous, common throughout Latvia), aristolochic acid REF-3947/REF-3948, ginger aroma REF-3953, ginger is a cultigen not found wild REF-3954. Approved by the owner 2026-11-19. NOTE: botanical_description cites REF-0634, a chemotherapy-nausea RCT that does not describe the plant - wrong-source citation, still to fix.
   | 2026-11-19: botanical_description RE-SOURCED. It cited REF-0634 (Crichton 2023, a chemotherapy-nausea RCT that says nothing about the plant). Now Flora of China vol. 24 (REF-3955, read from the archived PDF) plus Wikipedia Ginger (REF-3954, herbaceous perennial; pseudostems of rolled leaf bases). Dropped as unsupported: ''rarely flowers in cultivation'', ''rarely sets seed; propagated by rhizome division'', ''plus fibrous roots''. STILL WRONG-SOURCED (REF-0634 is the only reference): traditional_uses (verified), preparations[1] capsules (verified; the trial supports nausea capsules only, not joint pain), dosage[0] (draft). Owner informed.
   | 2026-11-19: traditional_uses, preparations[1] and dosage[0] RE-SOURCED (all cited only REF-0634, a chemotherapy-nausea RCT). traditional_uses now: Ali 2008 REF-0007 (Chinese, Ayurvedic, Tibb-Unani uses since antiquity), Grieve 1931 REF-3876 (stimulant, carminative), EMA 2025 monograph REF-3142 (indications read from the archived PDF EMA/HMPC/885789/2022 Rev. 1), Viljoen 2014 REF-0295, Bartels 2015 REF-3873, Lin 2025 REF-3867. Dropped as unsupported: ''one of the longest and most widespread medicinal histories of any spice'', ''warming''. preparations[1]: Crichton REF-0634 + Lin REF-3867 (capsules) + Araya-Quintanilla REF-3874 (knee-OA capsules). dosage[0]: replaced the unsourced trial-dose summary (draft) with the EMA 2025 posology (verified from the PDF). Still on REF-0634 and plausibly mis-sourced: constituents[0] (6-gingerol chemistry, cites REF-0634 + REF-0637).
-  | 2026-11-19 (monograph-source audit): constituents[0] RE-SOURCED. It cited REF-0634 (chemotherapy-nausea RCT) and REF-0637 (osteoarthritis supplement meta-analysis), neither of which describes ginger chemistry; REF-0637 dropped. Now Semwal 2015 Phytochemistry review REF-3956 (new; abstract: gingerols are the major pungent compounds, heat-labile, dehydrate to shogaols that give dried ginger its pungency; nausea/arthritis/pain associated with gingerols; both groups anti-inflammatory and antioxidant) + Mashhadi 2013 REF-0164 (full text PMC3665023: non-volatile pungent compounds are gingerols, shogaols, paradols, zingerone) + REF-0634 kept only for the 84 mg/day regimen, now stated as delayed (not acute or anticipatory) nausea. Dropped notably 6-gingerol: Semwal abstract names the class, not the analogue.'
+  | 2026-11-19 (monograph-source audit): constituents[0] RE-SOURCED. It cited REF-0634 (chemotherapy-nausea RCT) and REF-0637 (osteoarthritis supplement meta-analysis), neither of which describes ginger chemistry; REF-0637 dropped. Now Semwal 2015 Phytochemistry review REF-3956 (new; abstract: gingerols are the major pungent compounds, heat-labile, dehydrate to shogaols that give dried ginger its pungency; nausea/arthritis/pain associated with gingerols; both groups anti-inflammatory and antioxidant) + Mashhadi 2013 REF-0164 (full text PMC3665023: non-volatile pungent compounds are gingerols, shogaols, paradols, zingerone) + REF-0634 kept only for the 84 mg/day regimen, now stated as delayed (not acute or anticipatory) nausea. Dropped notably 6-gingerol: Semwal abstract names the class, not the analogue.
+  | 2026-12-07: symptom-source audit research-deepening batch 38 - Searched PubMed (Zingiber
+  officinale / ginger extract, powder, supplement(ation), root or capsule(s) tiab, "ginger" in
+  titles: 560 HT (listing capped at 200), 153 SR, 776 SAFE hits) plus direct searches for lipids,
+  weight, dyspepsia/IBS, fatty liver and heavy menstrual bleeding, Europe PMC, ClinicalTrials.gov
+  (100) and OpenAlex. Nausea, pain and arthritis (9), blood sugar and menstrual cramps (8) were
+  not padded (e.g. CINV, PONV and dysmenorrhoea meta-analyses, 2026 T2D meta-analysis). Added: NEW
+  high-cholesterol pair (2023 and 2018 lipid meta-analyses, inconsistent components); NEW
+  metabolic-support pair (2024 and 2019 weight meta-analyses); NEW heavy-bleeding pair (2015
+  placebo RCT); 2025 steamed-ginger and 2023 ginger-powder RCTs to indigestion (now verified) with
+  the 2011 functional-dyspepsia trial as a NULL; the 2004 phenprocoumon over-anticoagulation case
+  to the approved anticoagulants interaction; a 2015 Japanese supplement liver-injury case as a
+  caution. Not added: fatty liver - a 2023 meta-analysis of 4 RCTs found lower ALT and insulin
+  resistance only (surrogates), so no liver pair; IBS - 2014 pilot RCT no better than placebo (no
+  pair to record it on); a 2022 women''s sexual-function RCT (within-group FSFI change only); 2020
+  crizotinib interaction letter (abstract gives no details; full text not open); turmeric + curry
+  + ginger with tacrolimus (several spices), black ginger (Kaempferia parviflora) anaphylaxis
+  (other species); 2012 bradycardia, 2018 GP-I allergy and 2025 antiplatelet letters (no
+  abstract); a 2018 dysuria case (no causality assessment); ginger + artichoke, ginger + curcumin,
+  brewer''s yeast + ginger and other combinations; frankincense + ginger HMB trial (already held).'
 references:
 - REF-0269
 - REF-0639

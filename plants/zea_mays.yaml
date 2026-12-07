@@ -185,6 +185,19 @@ indications:
   reference_ids:
   - REF-3877
   status: verified
+- condition: high-blood-pressure
+  note: In a 2019 meta-analysis of 5 RCTs (567 people), adding corn silk tea to blood-pressure medicines
+    controlled blood pressure more often than the medicines alone; the trials were of poor methodological
+    quality
+  reference_ids:
+  - REF-5755
+  status: verified
+- condition: blood-sugar
+  note: In a 2024 RCT in people newly diagnosed with type 2 diabetes, a corn silk water extract for 3
+    months lowered HbA1c and fasting blood glucose more than placebo
+  reference_ids:
+  - REF-5756
+  status: verified
 contraindications:
 - note: As a diuretic it should be taken with plenty of fluids; use caution alongside prescription diuretics
     or medicines that affect potassium.
@@ -200,6 +213,12 @@ contraindications:
   - REF-0436
   - REF-0558
   status: needs-review
+- note: 'Toxicity tests: a corn silk extract caused no toxicity in mice at a single 2,000 mg/kg dose or
+    at 500 mg/kg a day for 4 weeks (animal study).'
+  severity: info
+  reference_ids:
+  - REF-5757
+  status: verified
 references:
 - REF-1624
 - REF-1625
@@ -257,4 +276,15 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Molecules phyto
   infection or UTI: moved to mechanistic; cough, sore-throat and infection dropped (its demulcent
   use is urinary). Grieve corn silk REF-3877 (cystitis, bladder irritation, gravel) now carries
   UTI and urinary support. Rat diuresis study REF-0557 retagged preclinical. Gap: corn silk
-  decoction lipid MA (Chinese modified decoctions, unblinded).'
+  decoction lipid MA (Chinese modified decoctions, unblinded).
+  | 2026-12-07: symptom-source audit research-deepening batch 38 - Searched PubMed (corn silk /
+  cornsilk / Maydis stigma / Zea mays stigma tiab - the binomial alone was not used because it
+  returns maize-crop literature: 12 HT, 3 SR, 34 SAFE hits), Europe PMC, ClinicalTrials.gov (4)
+  and OpenAlex. Added: NEW high-blood-pressure pair (2019 meta-analysis; add-on to drugs,
+  poor-quality trials - owner flag); NEW blood-sugar pair (2024 placebo RCT); 2018 mouse toxicity
+  study as an info note. Not added: the 2019 lipid meta-analysis in angina (4 mostly unblinded
+  trials that mix corn silk with "modified" multi-herb decoctions), mulberry leaf + corn silk and
+  five-herb urolithiasis products (combinations), a 2012 uncontrolled UTI study, a 2015
+  intraocular-pressure study (no vocabulary condition), a 2016 enuresis letter (no abstract),
+  preclinical diabetes and liver studies. Registered, not yet published: NCT06624423 (corn silk
+  tea for hypertension).'

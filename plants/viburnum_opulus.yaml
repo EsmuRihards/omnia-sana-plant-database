@@ -161,6 +161,19 @@ contraindications:
   reference_ids:
   - REF-0439
   status: needs-review
+- note: 'Toxicity tests: a European cranberrybush (cramp bark) fruit juice extract caused no toxicity
+    in rats at a single 2,000 mg/kg dose, but 28 days at 2,000 mg/kg a day harmed the kidney, liver and
+    fat tissue in mice; the no-adverse-effect level was 500 mg/kg a day (animal study).'
+  severity: info
+  reference_ids:
+  - REF-5741
+  status: verified
+- note: 'Drug metabolism: in lab tests, a commercial cramp bark preparation inhibited some drug-metabolising
+    liver enzymes (CYPs); whether this matters in people is unknown (lab study).'
+  severity: info
+  reference_ids:
+  - REF-5742
+  status: verified
 references:
 - REF-1133
 - REF-1134
@@ -254,4 +267,13 @@ internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herba
   REF-1140 and the Nutrients review REF-0610 (never names cramps) removed from menstrual-cramps,
   which now rests on traditional use only (verified -> needs-review). Ureteral-stone RCT REF-1139
   (retagged rct) removed from the analgesic action. Grieve REF-3851 added to muscle-spasm.
-  | 2026-11-19 (monograph-source audit): dosage[0] checked against REF-1139 and kept; added the schedule and result as the abstract gives them. ''Standardised'' dropped (not stated).'
+  | 2026-11-19 (monograph-source audit): dosage[0] checked against REF-1139 and kept; added the schedule and result as the abstract gives them. ''Standardised'' dropped (not stated).
+  | 2026-12-07: symptom-source audit research-deepening batch 37 - Searched PubMed (Viburnum
+  opulus / cramp bark / guelder rose / European cranberrybush / gilaburu / Viburni opuli cortex
+  tiab: 5 HT, 0 SR, 6 SAFE hits), Europe PMC, ClinicalTrials.gov (2) and OpenAlex. No pair change.
+  Added: 2023 fruit-juice toxicity study and 2011 CYP-inhibition screen as info notes. Not added:
+  gilaburu extract for ureteral stones - the 2019 study was retrospective and the 2021 trial
+  (already held) compared it with tamsulosin (active comparator), so no kidney or urinary pair;
+  Viburnum opulus 3X and other homoeopathic dysmenorrhoea studies; Neorenal Forte and other
+  combinations; rodent colitis and colorectal cell studies. Menstrual cramps still rest on
+  traditional use only (no clinical trial of the bark found).'

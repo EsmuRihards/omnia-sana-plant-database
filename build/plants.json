@@ -67527,6 +67527,16 @@
      "status": "needs-review",
      "evidence": 1,
      "label": "Stress"
+    },
+    {
+     "condition": "oral-health",
+     "note": "In a 2016 multicentre RCT in 260 people with chronic gingivitis, rinsing with a vervain decoction for 4 weeks alongside brushing and flossing lowered gum inflammation and plaque scores more than brushing and flossing alone",
+     "reference_ids": [
+      "REF-5738"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Oral & throat health"
     }
    ],
    "contraindications": [
@@ -67551,6 +67561,22 @@
      "severity": "info",
      "reference_ids": [
       "REF-5680"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Pregnancy (animal data): in pregnant rats given vervain extract from day 6 to day 20 of gestation, fetal weight fell and embryo loss rose, and at the highest doses (2,000-3,000 mg/kg) maternal weight gain slowed and fetal bones formed incompletely (animal study).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5739"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Genotoxicity: an aqueous vervain leaf extract was mutagenic in a bacterial (Ames) test but caused no DNA damage in rat bone marrow (lab and animal study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5740"
      ],
      "status": "verified"
     }
@@ -68053,6 +68079,22 @@
       "REF-0439"
      ],
      "status": "needs-review"
+    },
+    {
+     "note": "Toxicity tests: a European cranberrybush (cramp bark) fruit juice extract caused no toxicity in rats at a single 2,000 mg/kg dose, but 28 days at 2,000 mg/kg a day harmed the kidney, liver and fat tissue in mice; the no-adverse-effect level was 500 mg/kg a day (animal study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5741"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Drug metabolism: in lab tests, a commercial cramp bark preparation inhibited some drug-metabolising liver enzymes (CYPs); whether this matters in people is unknown (lab study).",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5742"
+     ],
+     "status": "verified"
     }
    ],
    "references": [
@@ -68412,15 +68454,16 @@
     },
     {
      "condition": "skin-irritation",
-     "note": "Traditionally used for eczema and inflamed skin (Herbal Reality)",
+     "note": "Traditionally used for eczema and inflamed skin (Herbal Reality); in a 2019 RCT in 57 haemodialysis patients with uraemic itch, massage with violet oil eased itching and dry skin more than massage alone",
      "reference_ids": [
-      "REF-0517"
+      "REF-0517",
+      "REF-5743"
      ],
-     "status": "needs-review",
+     "status": "verified",
      "mechanistic_exclude_ids": [
       "REF-0609"
      ],
-     "evidence": 1,
+     "evidence": 5,
      "label": "Skin irritation"
     },
     {
@@ -68443,6 +68486,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Fever"
+    },
+    {
+     "condition": "anxiety",
+     "note": "In a 2021 triple-blind RCT in 84 postmenopausal women, violet syrup (5 ml twice a day for a month) lowered anxiety scores more than placebo; the same trial reported better sleep",
+     "reference_ids": [
+      "REF-5744"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Anxiety"
     }
    ],
    "contraindications": [

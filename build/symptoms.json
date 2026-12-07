@@ -16022,6 +16022,16 @@
      ]
     },
     {
+     "condition": "anxiety",
+     "label": "Anxiety",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5744"
+     ]
+    },
+    {
      "condition": "asthma",
      "label": "Asthma",
      "evidence": 5,
@@ -16052,6 +16062,17 @@
       "REF-0517",
       "REF-1148",
       "REF-3852"
+     ]
+    },
+    {
+     "condition": "skin-irritation",
+     "label": "Skin irritation",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-0517",
+      "REF-5743"
      ]
     },
     {
@@ -16086,16 +16107,6 @@
     {
      "condition": "inflammation",
      "label": "Inflammation (general)",
-     "evidence": 1,
-     "status": "needs-review",
-     "inferred": true,
-     "references": [
-      "REF-0517"
-     ]
-    },
-    {
-     "condition": "skin-irritation",
-     "label": "Skin irritation",
      "evidence": 1,
      "status": "needs-review",
      "inferred": true,
@@ -17000,6 +17011,16 @@
    "common_slug": "vervain",
    "wp_post_id": null,
    "indications": [
+    {
+     "condition": "oral-health",
+     "label": "Oral & throat health",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5738"
+     ]
+    },
     {
      "condition": "anxiety",
      "label": "Anxiety",

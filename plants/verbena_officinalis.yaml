@@ -210,6 +210,13 @@ indications:
   note: inferred from anxiolytic action
   reference_ids: []
   status: needs-review
+- condition: oral-health
+  note: In a 2016 multicentre RCT in 260 people with chronic gingivitis, rinsing with a vervain decoction
+    for 4 weeks alongside brushing and flossing lowered gum inflammation and plaque scores more than brushing
+    and flossing alone
+  reference_ids:
+  - REF-5738
+  status: verified
 contraindications:
 - note: Generally well tolerated in traditional use. Avoid during pregnancy - vervain has a traditional
     uterine-stimulant (oxytocic) reputation linked to verbenalin.
@@ -229,6 +236,19 @@ contraindications:
   severity: info
   reference_ids:
   - REF-5680
+  status: verified
+- note: 'Pregnancy (animal data): in pregnant rats given vervain extract from day 6 to day 20 of gestation,
+    fetal weight fell and embryo loss rose, and at the highest doses (2,000-3,000 mg/kg) maternal weight
+    gain slowed and fetal bones formed incompletely (animal study).'
+  severity: caution
+  reference_ids:
+  - REF-5739
+  status: verified
+- note: 'Genotoxicity: an aqueous vervain leaf extract was mutagenic in a bacterial (Ames) test but caused
+    no DNA damage in rat bone marrow (lab and animal study).'
+  severity: info
+  reference_ids:
+  - REF-5740
   status: verified
 references:
 - REF-1358
@@ -315,4 +335,14 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (
   sleep, depression) - notes now say so.
   | 2026-12-01: symptom-source audit research-deepening batch 34 - Cross-plant addition from batch
   34 (linden): the 1999 radio-iron study (Hurrell et al.) tested vervain alongside lime flower and
-  other drinks; added as an iron-absorption note.'
+  other drinks; added as an iron-absorption note.
+  | 2026-12-07: symptom-source audit research-deepening batch 37 - Searched PubMed (Verbena
+  officinalis / vervain / common vervain / Verbenae herba tiab: 8 HT, 1 SR, 16 SAFE hits), Europe
+  PMC, ClinicalTrials.gov (1) and OpenAlex. Added: NEW oral-health pair (2016 multicentre
+  gingivitis RCT; control was brushing and flossing alone, not a placebo rinse); 2019 OECD
+  prenatal toxicity study in rats as a pregnancy caution; 2019 Ames/micronucleus study as an info
+  note. Not added: Sinupret (BNO 101; gentian, primrose, sorrel, elder, vervain) and the
+  olfactory-function combination, Shi-Bi-Lin and other Chinese formulas (combinations), blue
+  vervain (Verbena hastata) and lemon verbena (Aloysia) - other species, a 1994 contact-dermatitis
+  letter (no abstract), CLL cell and liver-fibrosis lab studies. Anxiety, insomnia and nervous
+  tension still rest on animal data.'

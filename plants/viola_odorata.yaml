@@ -226,10 +226,12 @@ indications:
   - REF-1148
   status: needs-review
 - condition: skin-irritation
-  note: Traditionally used for eczema and inflamed skin (Herbal Reality)
+  note: Traditionally used for eczema and inflamed skin (Herbal Reality); in a 2019 RCT in 57 haemodialysis
+    patients with uraemic itch, massage with violet oil eased itching and dry skin more than massage alone
   reference_ids:
   - REF-0517
-  status: needs-review
+  - REF-5743
+  status: verified
   mechanistic_exclude_ids:
   - REF-0609
 - condition: sore-throat
@@ -243,6 +245,12 @@ indications:
     randomized trial
   reference_ids:
   - REF-1146
+  status: verified
+- condition: anxiety
+  note: In a 2021 triple-blind RCT in 84 postmenopausal women, violet syrup (5 ml twice a day for a month)
+    lowered anxiety scores more than placebo; the same trial reported better sleep
+  reference_ids:
+  - REF-5744
   status: verified
 contraindications:
 - note: Generally well tolerated as flower/leaf preparations. It contains salicylates, so use caution
@@ -341,4 +349,17 @@ internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herba
   COVID RCT REF-1148 added to cough and headache. New pair (owner rule): fever (triple-blind
   placebo RCT REF-1146). Grieve REF-3852 added. Gap: allergic-rhinitis RCT 32507426 (no abstract
   available).
-  | 2026-11-19 (monograph-source audit): preparations[0] (fresh flowers infused into sugar syrup, a soothing cough remedy for children) cited only REF-0609 (RCT of violet syrup for cough in asthmatic children): rewritten to the trial plus Grieve REF-3852 (syrup expectorant and slightly laxative). dosage[0] checked against REF-1150 (5 ml every 12 h for 4 weeks) and kept; removed the unsourced ''2-4 g per cup up to three times daily'' and the aside on the Viola tricolor monograph.'
+  | 2026-11-19 (monograph-source audit): preparations[0] (fresh flowers infused into sugar syrup, a soothing cough remedy for children) cited only REF-0609 (RCT of violet syrup for cough in asthmatic children): rewritten to the trial plus Grieve REF-3852 (syrup expectorant and slightly laxative). dosage[0] checked against REF-1150 (5 ml every 12 h for 4 weeks) and kept; removed the unsourced ''2-4 g per cup up to three times daily'' and the aside on the Viola tricolor monograph.
+  | 2026-12-07: symptom-source audit research-deepening batch 37 - Searched PubMed (Viola odorata
+  / sweet violet / Banafsheh / banafsha / violet oil tiab: 18 HT, 3 SR, 24 SAFE hits), Europe PMC,
+  ClinicalTrials.gov (0) and OpenAlex (61 records without a PMID). Insomnia (9, needs-review),
+  cough (6) and the other existing pairs were not padded (e.g. 2018 violet-oil insomnia RCT, 2018
+  nasal-drop sleep study). Added: 2019 violet-oil pruritus RCT to skin-irritation (now verified);
+  NEW anxiety pair from the 2021 Mashhad syrup RCT (no PMID/DOI; DOAJ link, summary only; same
+  trial as REF-3854). Not added - no abstract available: 2020 violet-oil allergic rhinitis RCT,
+  2024 syrup hot-flush RCT, 2024 vaginal-suppository atrophy RCT, 2025 children''s fever-syrup
+  RCT; 2025 cancer-fatigue tablet pilot (18 patients, between-group comparison not reported);
+  violet vs metronidazole gel and violet syrup vs PEG (active comparators); violet + rose +
+  coriander migraine, violet + Echium + Physalis BPH, saffron + lettuce + violet insomnia,
+  liquorice + violet + Operculina asthma and Unani formulas (combinations); dry-eye nasal oil (no
+  vocabulary match); a 2019 Lebanese four-arm BP trial (full text unavailable).'

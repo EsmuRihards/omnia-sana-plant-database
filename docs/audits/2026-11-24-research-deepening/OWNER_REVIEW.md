@@ -127,3 +127,40 @@ Grouped by batch; each item is "keep as is?" unless stated.
 - F25. Valerian headache and cognitive function from single RCTs. Valerian withdrawal has no specific source (the case reports have no abstracts). (36)
 - F26. Sweet violet anxiety record (no PMID or DOI; summary only). Vervain anxiety and insomnia still rest on animal data. (37)
 - F27. Ginger cholesterol 8 from meta-analyses that disagree on which lipid falls. Ginger heavy-bleeding pair next to its anticoagulant caution. (38)
+
+## Owner decisions (2026-12-08)
+
+### Policy
+- **B1:** recorded no-effect studies stay neutral; they neither lower nor raise a score.
+  - **New audit:** across the whole database, check that every study cited as support really shows a benefit, and every study in null_result_ids really shows no effect. No false positives or negatives.
+- **B2:** a no-effect study contributes nothing. Where a positive qualifying study exists alongside nulls, create the pair from the positive evidence and record the nulls. Studies showing harm are treated as neutral too (arnica soreness).
+- **B3:** keep withholding pairs that conflict with the plant's own caution.
+- **B4:** keep scores as computed; no down-weighting.
+- **B5:** keep compound evidence, labelled.
+- **B6:** remove the astragalus-polysaccharide infusion trial REF-3451 (injected/infused products are not evidence either way).
+- **B7:** allow meta-analyses of surrogate markers to create pairs (e.g. ginger liver support).
+
+### Drafts
+- **Approved:** A7 parsley × immunosuppressants, A8 psilocybin × serotonergic antidepressants, A13 fenugreek × anticoagulants.
+- **Still draft:** A5, A6, A14, A15 (left unticked) and A1-A4, A9-A12 (question skipped).
+
+### Other items
+- **Severities (C):** skipped, unchanged.
+- **Lookalikes (D):** D1 oleander/bay, D2 foxglove/sorrel and D3 the fatal case on the comfrey entry are all approved.
+- **Vocabulary (E):** add thyroid, glaucoma/eye, bone health and PCOS conditions, then wire in their evidence.
+- **Individual (F), change:**
+  - F5: re-check birch wounds and bacopa status.
+  - F8: remove common hawthorn's genus-level BP pair.
+  - F10: manual reads (horsetail hyponatraemia, willowherb REF-2297/2299).
+  - F12: fix fennel's unsourced notes.
+  - F13: withhold ginkgo's 2026 cardiovascular meta-analysis.
+  - F14: cite the ivy meta-analysis instead of its trials.
+  - F15: add hyssop asthma.
+  - F17: re-grade chamomile × anticoagulants.
+  - F18: remove the anise COVID-19 pair.
+  - F19: add the selfheal breast-cancer trial.
+  - F20: reword the psilocybin "non-toxic" caution.
+  - F21: add rhodiola stress.
+  - F22: add cacao mood.
+- **Individual (F), keep as is:** F1, F3, F4, F6, F7, F9, F11, F16, F23, F25, F26, F27.
+- **Covered by B2:** F2 (black cohosh depression), F24 (red clover mood and libido).

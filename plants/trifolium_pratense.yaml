@@ -326,6 +326,35 @@ indications:
   null_result_ids:
   - REF-3810
   - REF-5693
+- condition: depression
+  note: In a 2010 randomized placebo-controlled crossover in 109 postmenopausal women, red clover isoflavones
+    (MF11RCE, 80 mg a day) lowered depression scores far more than placebo; a 2017 systematic review found
+    red clover effects on mood varied between trials
+  reference_ids:
+  - REF-5771
+  status: verified
+- condition: anxiety
+  note: In a 2010 randomized placebo-controlled crossover in 109 postmenopausal women, red clover isoflavones
+    (MF11RCE, 80 mg a day) lowered anxiety scores far more than placebo
+  reference_ids:
+  - REF-5771
+  status: verified
+- condition: low-libido
+  note: In a 2019 triple-blind RCT in 76 postmenopausal women, a red clover vaginal cream for 8 weeks
+    improved all sexual-function domains, including desire, more than placebo; oral red clover showed
+    no effect on sexual function in a 2018 meta-analysis of 2 trials
+  reference_ids:
+  - REF-5787
+  status: verified
+- condition: high-blood-pressure
+  note: In a 2003 randomized crossover in 16 postmenopausal women with type 2 diabetes, red clover isoflavones
+    lowered daytime blood pressure (about 8/4 mmHg) compared with placebo; a 2003 trial of red clover
+    isoflavones in 80 adults found no change in blood pressure
+  reference_ids:
+  - REF-5772
+  status: verified
+  null_result_ids:
+  - REF-5773
 contraindications:
 - note: Generally safe in normal dietary amounts. Isoflavones are phytoestrogens - exercise caution in
     oestrogen-receptor-positive breast cancer patients or those taking hormone therapies. May interact
@@ -467,4 +496,8 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   surrogate), the MF11RCE skin/endometrium papers (same 109-woman trial), soy + red clover
   breast-density meta-analysis (not red-clover specific), combinations with probiotics, black
   cohosh, pomegranate or other botanicals, phytoestrogen safety reviews without red-clover data,
-  2015 psychological-symptoms conference abstract.'
+  2015 psychological-symptoms conference abstract.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): B2/F24 - NEW depression, anxiety (2010 Lipovac crossover), low-libido (2019
+  vaginal-cream RCT, no PMID) and high-blood-pressure (2003 Howes crossover; 2003 Teede trial as a
+  no-effect study) pairs.'

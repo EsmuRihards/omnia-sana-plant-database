@@ -194,12 +194,6 @@ indications:
   note: inferred from anti-inflammatory action
   reference_ids: []
   status: needs-review
-- condition: high-blood-pressure
-  note: Hawthorn (Crataegus spp.) extracts lowered systolic blood pressure by a clinically significant
-    amount in a 2025 meta-analysis of placebo-controlled randomized trials in hypertension
-  reference_ids:
-  - REF-5282
-  status: verified
 contraindications:
 - note: Generally well tolerated. Hawthorn should not replace prescribed cardiac medications without medical
     supervision. May potentiate the effects of cardiac glycosides (digoxin), antihypertensive drugs, and
@@ -316,4 +310,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   monograph covers both species): NEW high-blood-pressure pair from the 2025 MA of placebo RCTs
   (REF-5282, held since batch 9); 2006 adverse-event SR (REF-5285) added to the safety note. C.
   oxyacantha trials (berry extract, ECG) stay on C. laevigata, where that name is recorded as a
-  synonym. No C. monogyna-specific human trial found.'
+  synonym. No C. monogyna-specific human trial found.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F8 - genus-level Crataegus blood-pressure pair removed (REF-5282 stays on C.
+  laevigata).'

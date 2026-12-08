@@ -228,6 +228,14 @@ indications:
   reference_ids:
   - REF-5696
   status: verified
+- condition: lactation-support
+  note: In a 2018 network meta-analysis of 4 studies, fenugreek increased breast-milk volume compared
+    with placebo, and in a 2025 triple-blind RCT in mothers of preterm babies milk volume was higher on
+    day 7 (not day 15); a 2020 Cochrane review rated the evidence for herbal galactagogues very uncertain
+  reference_ids:
+  - REF-5776
+  - REF-5777
+  status: verified
 contraindications:
 - note: The WHO monograph contraindicates fenugreek seed in allergy to the plant and, because it stimulates
     the uterus, in pregnancy. Allergic reactions after eating or inhaling the seed have been reported,
@@ -309,7 +317,9 @@ drug_class_interactions:
   reference_ids:
   - REF-5698
   - REF-5697
-  status: draft
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-08'
 - drug_class: chemotherapy-agents
   severity: insufficient
   mechanism: A woman with metastatic breast cancer developed grade 3 liver injury on the CDK4/6 inhibitor
@@ -401,4 +411,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   meta-analyses (2020, 2026; surrogate, and the 2026 review says the evidence does not support
   testosterone claims), PCOS trials of Furocyst (no vocabulary condition), honey + fenugreek and
   multi-herb galactagogue teas (combinations), a 2001 review listing fenugreek among herbs that
-  may affect warfarin, galactagogue surveys, rodent studies.'
+  may affect warfarin, galactagogue surveys, rodent studies.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): B2 - NEW lactation-support pair (2018 network meta-analysis, 2025 preterm
+  RCT). A13 - anticoagulants-antiplatelets interaction approved.'

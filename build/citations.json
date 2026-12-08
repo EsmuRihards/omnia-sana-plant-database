@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/knowledge-finder@2",
- "count": 4542,
+ "count": 4562,
  "citations": [
   {
    "ref_id": "REF-5100",
@@ -2461,9 +2461,7 @@
     "Ginkgo biloba"
    ],
    "actions": [],
-   "conditions": [
-    "Cardiovascular / heart health"
-   ]
+   "conditions": []
   },
   {
    "ref_id": "REF-3563",
@@ -3711,6 +3709,37 @@
    "actions": [
     "Anticancer (preclinical)"
    ],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-5775",
+   "key": "bahreyni2026cranberrybpma2026",
+   "type": "article",
+   "title": "The Effect of Cranberry Consumption on Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "authors": "Bahreyni, L.Z., Amini, M.R., Sheikhi, L., Taheri, E., Rahimi, P., Samarin, M.M., Sheikhhossein, F., Etesamnia, S., Lohrasbi, N. and Hekmatdoost, A.",
+   "journal": "Clinical Cardiology",
+   "year": "2026",
+   "doi": "10.1002/clc.70254",
+   "url": "",
+   "link": "https://doi.org/10.1002/clc.70254",
+   "link_type": "doi",
+   "citation": "Bahreyni, L.Z., Amini, M.R., Sheikhi, L., Taheri, E., Rahimi, P., Samarin, M.M., Sheikhhossein, F., Etesamnia, S., Lohrasbi, N. and Hekmatdoost, A (2026) 'The Effect of Cranberry Consumption on Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials', Clinical Cardiology, 49(4), pp. e70254. doi:10.1002/clc.70254",
+   "abstract": "BACKGROUND: The aim of this paper, which includes a meta-analysis, is to elucidate the effects of cranberry consumption on systolic and diastolic blood pressure based on all relevant randomized controlled trials (RCTs). MATERIALS AND METHODS: A systematic literature search was performed across the ISI Web of Science, PubMed, Embase, the Cochrane Library, and Google Scholar databases, encompassing trials published until December 2024. Weighted mean differences (WMD) were calculated using random or fixed-effects models. Between-study heterogeneity was evaluated using Cochrane's test and the I² index. This study's registration number in PROSPERO is CRD420251028424. RESULTS: A total of 1204 publications were reviewed, leading to the inclusion of 12 trials for qualitative synthesis and meta-analysis. The pooled effect size indicated statistically nonsignificant reductions of 1.31 mmHg for systolic blood pressure (SBP) (p = 0.19) and 1.31 mmHg for diastolic blood pressure (DBP) (p = 0.12). Stratified analysis showed that the reduction in SBP was statistically significant in studies where cranberry was provided in juice form, with a duration of 8 weeks or less, involving participants with a mean age of < 50 years, and predominantly in females. Furthermore, subgroup analysis indicated a significant reduction in DBP in studies that involved both genders, lasted more than 8 weeks, included participants with a normal body mass index, and had a mean age below 50 years. CONCLUSION: This systematic review and meta-analysis suggest that cranberry consumption was not effective in managing SBP and DBP.",
+   "tier": "review",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "The Effect of Cranberry Consumption on Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "plants": [
+    "American Cranberry",
+    "Bearberry",
+    "Cranberry",
+    "Large cranberry"
+   ],
+   "scientific": [
+    "Vaccinium macrocarpon"
+   ],
+   "actions": [],
    "conditions": []
   },
   {
@@ -7620,16 +7649,12 @@
    ],
    "display": "Hawthorn (Crataegus spp.) Clinically Significantly Reduces Blood Pressure in Hypertension: A Meta-Analysis of Randomized Placebo-Controlled Clinical Trials",
    "plants": [
-    "Hawthorn",
     "Midland Hawthorn",
-    "common hawthorn",
     "may tree",
-    "whitethorn",
     "woodland hawthorn"
    ],
    "scientific": [
-    "Crataegus laevigata",
-    "Crataegus monogyna"
+    "Crataegus laevigata"
    ],
    "actions": [],
    "conditions": [
@@ -7837,6 +7862,40 @@
    ],
    "actions": [],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-5777",
+   "key": "rouhi2025fenugreekpretermmilk",
+   "type": "article",
+   "title": "Investigating the Effectiveness of Fenugreek on the Quantity of Breast Milk and the Level of Prolactin in Mothers of Preterm Newborns: A Randomized Controlled Clinical Trial",
+   "authors": "Rouhi, M., Hossieni, M.B., Khodaie, L., Mohammad-Alizadeh-Charandabi, S. and Mirghafourvand, M.",
+   "journal": "Current Drug Research Reviews",
+   "year": "2025",
+   "doi": "10.2174/0125899775313919240822102906",
+   "url": "",
+   "link": "https://doi.org/10.2174/0125899775313919240822102906",
+   "link_type": "doi",
+   "citation": "Rouhi, M., Hossieni, M.B., Khodaie, L., Mohammad-Alizadeh-Charandabi, S. and Mirghafourvand, M (2025) 'Investigating the Effectiveness of Fenugreek on the Quantity of Breast Milk and the Level of Prolactin in Mothers of Preterm Newborns: A Randomized Controlled Clinical Trial', Current Drug Research Reviews, 17(3), pp. 471--480. doi:10.2174/0125899775313919240822102906",
+   "abstract": "INTRODUCTION: Breast milk is the preferred source of nutrition for premature infants. Galactagogues are used in initiation, induction, and maintenance of lactation. This study examined the effectiveness of fenugreek on prolactin levels and milk volume (primary outcomes), neonatal weight gain, breastfeeding satisfaction, and side effects (secondary outcomes). METHODS: This triple-blind randomized controlled trial was conducted on 68 mothers with preterm newborns less than 32 weeks in Al-Zahra and Taleghani hospitals in Tabriz-Iran. Participants were randomly allocated into fenugreek and placebo groups. About 500 mg of fenugreek and placebo capsules were administered to the participants three times a day, from the fifth day after delivery to the 14th day. Breast milk volume was measured on the fourth day after delivery (one day before the intervention), the seventh day, and the fifteenth day after the intervention. Prolactin levels were measured in the morning before and after the intervention. RESULTS: On the seventh day of the intervention, milk volume was significantly higher in the fenugreek group than in the placebo group (p =0.017). Nevertheless, no statistically significant difference was observed between groups in milk volume (p =0.073) and prolactin level (p =0.324) on day 15. Moreover, no statistically significant difference was observed between groups regarding newborn weight after intervention (p =0.172) or satisfaction with breastfeeding (p =0.484). None of the participants reported any side effects. CONCLUSIONS: Fenugreek increases milk volume but has no significant effect on prolactin levels. Further trials with larger sample sizes should be performed to obtain conclusive results. CLINICAL TRIAL REGISTRATION NUMBER: IRCT20120718010324N62.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Investigating the Effectiveness of Fenugreek on the Quantity of Breast Milk and the Level of Prolactin in Mothers of Preterm Newborns: A Randomized Controlled Clinical Trial",
+   "plants": [
+    "Bird’s foot",
+    "Fenugreek",
+    "Greek clover",
+    "and alholva",
+    "goat’s horn"
+   ],
+   "scientific": [
+    "Trigonella foenum-graecum"
+   ],
+   "actions": [],
+   "conditions": [
+    "Lactation support"
+   ]
   },
   {
    "ref_id": "REF-3836",
@@ -9170,6 +9229,37 @@
    "actions": [
     "Antimicrobial"
    ],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-5770",
+   "key": "anari2025cocoalipidst2ddoseresponse",
+   "type": "article",
+   "title": "Serum lipids changes following cocoa intake in type 2 diabetes patients: a graded dose-response systematic review and meta-analysis of clinical trials",
+   "authors": "Anari, R., Mohseni, H., Motamed, S., Anari, E. and Amani, R.",
+   "journal": "Acta Diabetologica",
+   "year": "2025",
+   "doi": "10.1007/s00592-025-02554-8",
+   "url": "",
+   "link": "https://doi.org/10.1007/s00592-025-02554-8",
+   "link_type": "doi",
+   "citation": "Anari, R., Mohseni, H., Motamed, S., Anari, E. and Amani, R (2025) 'Serum lipids changes following cocoa intake in type 2 diabetes patients: a graded dose-response systematic review and meta-analysis of clinical trials', Acta Diabetologica, 62(12), pp. 2203--2222. doi:10.1007/s00592-025-02554-8",
+   "abstract": "INTRODUCTION: Hyperlipidemia, a prevalent comorbidity among type 2 diabetes patients, is a potential risk factor for cardiovascular diseases. It is unclear whether cocoa has beneficial impacts on the serum lipids of patients with diabetes. METHODS: PubMed, Scopus, and Embase databases were systematically reviewed for clinical trials on cocoa intake and blood lipids in type 2 diabetes until January 1, 2024, and the reference list of relevant articles was searched manually. Two reviewers extracted data and determined the risk of bias (RoB) using the Cochrane tool. The random effect model was applied to calculate standardized mean differences (SMDs). Finally, the certainty and clinical importance of the evidence were checked (PROSPERO registration code: CRD42021224931). RESULT: Eleven RCTs with 506 participants were included. Different forms of cocoa and various intervention durations were applied. Only two RCTs had a low RoB. Findings showed a significant reduction in serum triglyceride (SMD: - 0.57, 95% CI - 1.05, - 0.10, I2: 82.7%), but not in other blood lipids. There was a severe‎ heterogeneity in results justified with discrepancies in age, designs, durations, interventions, body mass index, baseline blood lipids, and risk of bias. The results showed low certainty and unimportant lipid changes. CONCLUSION: Although cocoa may slightly change serum lipids in diabetes, its recommendation for lipids control has fair clinical benefits. Due to the lack of certainty of findings and an inadequate number of studies, further well-designed trials considering possible sources of heterogeneity with low RoB are highly recommended.",
+   "tier": "review",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Serum lipids changes following cocoa intake in type 2 diabetes patients: a graded dose-response systematic review and meta-analysis of clinical trials",
+   "plants": [
+    "Cacao",
+    "Chocolate tree",
+    "Cocoa",
+    "Cocoa bean"
+   ],
+   "scientific": [
+    "Theobroma cacao"
+   ],
+   "actions": [],
    "conditions": []
   },
   {
@@ -13646,7 +13736,9 @@
     "Hyssopus officinalis"
    ],
    "actions": [],
-   "conditions": []
+   "conditions": [
+    "Asthma"
+   ]
   },
   {
    "ref_id": "REF-5442",
@@ -14114,6 +14206,39 @@
    ]
   },
   {
+   "ref_id": "REF-5778",
+   "key": "shrivastava2024flaxseedperimenopause",
+   "type": "article",
+   "title": "Effects of Flaxseed on Perimenopausal Symptoms: Findings From a Single-Blind, Randomized, Placebo-Controlled Study",
+   "authors": "Shrivastava, R., Bhattacharya, S., Verma, N., Mehdi, A.A., Pandey, A. and Ansari, J.A.",
+   "journal": "Cureus",
+   "year": "2024",
+   "doi": "10.7759/cureus.68534",
+   "url": "",
+   "link": "https://doi.org/10.7759/cureus.68534",
+   "link_type": "doi",
+   "citation": "Shrivastava, R., Bhattacharya, S., Verma, N., Mehdi, A.A., Pandey, A. and Ansari, J.A (2024) 'Effects of Flaxseed on Perimenopausal Symptoms: Findings From a Single-Blind, Randomized, Placebo-Controlled Study', Cureus, 16(9), pp. e68534. doi:10.7759/cureus.68534",
+   "abstract": "Background Flaxseed contains many phytoestrogens that share structural similarities with endogenous estrogens. It has beneficial properties that improve hormonal effects that may influence chronic disorders. Objective This study aims to evaluate the impact of flaxseed supplementation on perimenopausal syndrome symptoms and serum polyphenol metabolites enterodiol (ED) and enterolactone (EL). Methods Recruitment of 145 perimenopausal women from Queen Mary's Hospital OPD in K.G.M.U. Lucknow, India, was done for this single-blind randomized placebo-controlled experiment, considering inclusion and exclusion criteria. We randomly divided subjects into two groups using a computer-generated random number table. The intervention group A received 10 grams of flaxseed powder, while the placebo group B received 10 grams of roasted wheat flour for a continuous three months. We measured their demographic characteristics, menopausal symptoms score using the modified Kupperman's index (KI), the menopause rating scale (MRS), and the menopause-specific quality of life (MENQOL) intervention questionnaire. Moreover, using high-performance liquid chromatography (HPLC), biochemical parameters (ED, EL) were assessed both at baseline and after three months. For the statistical analysis, Statistical Product and Service Solutions (SPSS, version 24; IBM SPSS Statistics for Windows, Armonk, NY) was employed. Result The study involved 123 individuals, with 22 subjects losing out during follow-up. From baseline to follow-up comparison, the intervention group demonstrated an average percentage decline in the final score of the KI, MRS, and MENQOL intervention questionnaire of -47.25%, -54.05%, and -50.39%, respectively, while the placebo group demonstrated an average percentage decline of -3.83%, -4.91%, and -7.92%, respectively. From baseline to follow-up, ED and EL levels increased by 2.81-fold and 8.55-fold in the intervention group and decreased by 0.25-fold and 0.27-fold in the placebo group. Conclusion Following three months of supplementation, the intervention group showed substantially lower menopausal symptoms (p < 0.001), and ED and EL levels were considerably higher (p < 0.001). Therefore, flaxseed might ameliorate the symptoms associated with perimenopause.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Effects of Flaxseed on Perimenopausal Symptoms: Findings From a Single-Blind, Randomized, Placebo-Controlled Study",
+   "plants": [
+    "Flaxseed",
+    "common flax",
+    "flax",
+    "linseed"
+   ],
+   "scientific": [
+    "Linum usitatissimum"
+   ],
+   "actions": [],
+   "conditions": [
+    "Menopause"
+   ]
+  },
+  {
    "ref_id": "REF-3625",
    "key": "musazadeh2024flaxinflammation2024",
    "type": "article",
@@ -14515,10 +14640,7 @@
     "Pimpinella anisum"
    ],
    "actions": [],
-   "conditions": [
-    "Diarrhoea",
-    "Loss of appetite"
-   ]
+   "conditions": []
   },
   {
    "ref_id": "REF-3488",
@@ -25528,6 +25650,38 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-5784",
+   "key": "zhou2023gingernafldma",
+   "type": "article",
+   "title": "Ginger supplementation for the treatment of non-alcoholic fatty liver disease: a meta-analysis of randomized controlled trials",
+   "authors": "Zhou, Q., Peng, Y., Chen, F. and Dai, J.",
+   "journal": "African Health Sciences",
+   "year": "2023",
+   "doi": "10.4314/ahs.v23i1.65",
+   "url": "",
+   "link": "https://doi.org/10.4314/ahs.v23i1.65",
+   "link_type": "doi",
+   "citation": "Zhou, Q., Peng, Y., Chen, F. and Dai, J (2023) 'Ginger supplementation for the treatment of non-alcoholic fatty liver disease: a meta-analysis of randomized controlled trials', African Health Sciences, 23(1), pp. 614--621. doi:10.4314/ahs.v23i1.65",
+   "abstract": "INTRODUCTION: The efficacy of ginger supplementation remains controversial for non-alcoholic fatty liver disease. We conduct this meta-analysis to explore the influence of ginger supplementation versus placebo on the treatment of non-alcoholic fatty liver disease. METHODS: We have searched PubMed, EMbase, Web of science, EBSCO, and Cochrane library databases through November 2021 and included randomized controlled trials (RCTs) assessing the efficacy of ginger supplementation versus placebo for non-alcoholic fatty liver disease. This meta-analysis was performed using the random-effect model. RESULTS: Four RCTs involving 177 patients were included in the meta-analysis. Overall, compared with non-alcoholic fatty liver disease, ginger supplementation was associated with significantly reduced alanine aminotransferase (ALT, standard mean difference (SMD)=-0.43; 95% confidence interval [CI]=-0.85 to -0.02; P=0.04), homeostatic Model Assessment of Insulin Resistance (HOMA-IR, SMD=-1.14; 95% CI=-2.05 to -0.22; P=0.02), but revealed no obvious impact on aspartate-aminotransferase (AST, SMD=-0.66; 95% CI=-0.81 to 2.12; P=0.38), total cholesterol (SMD=-0.33; 95% CI=-0.67 to 0.02; P=0.06), low density lipoprotein (LDL, SMD=-0.30; 95% CI=-0.64 to 0.04; P=0.08) or body mass index (BMI, SMD=0; 95% CI=-0.41 to 0.40; P=0.99). CONCLUSIONS: Ginger supplementation benefits to treat non-alcoholic fatty liver disease.",
+   "tier": "review",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Ginger supplementation for the treatment of non-alcoholic fatty liver disease: a meta-analysis of randomized controlled trials",
+   "plants": [
+    "Ginger",
+    "common ginger",
+    "garden ginger"
+   ],
+   "scientific": [
+    "Zingiber officinale"
+   ],
+   "actions": [],
+   "conditions": [
+    "Liver support"
+   ]
+  },
+  {
    "ref_id": "REF-2082",
    "key": "li2023cachillea",
    "type": "article",
@@ -33620,7 +33774,8 @@
    ],
    "actions": [],
    "conditions": [
-    "Blood sugar / diabetes support"
+    "Blood sugar / diabetes support",
+    "High cholesterol"
    ]
   },
   {
@@ -35933,6 +36088,39 @@
     "Antioxidant"
    ],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-5785",
+   "key": "volp2022ivyea575ipdma",
+   "type": "article",
+   "title": "Ivy leaves extract EA 575 in the treatment of cough during acute respiratory tract infections: meta-analysis of double-blind, randomized, placebo-controlled trials",
+   "authors": "Völp, A., Schmitz, J., Bulitta, M., Raskopf, E., Acikel, C. and Mösges, R.",
+   "journal": "Scientific Reports",
+   "year": "2022",
+   "doi": "10.1038/s41598-022-24393-1",
+   "url": "",
+   "link": "https://doi.org/10.1038/s41598-022-24393-1",
+   "link_type": "doi",
+   "citation": "Völp, A., Schmitz, J., Bulitta, M., Raskopf, E., Acikel, C. and Mösges, R (2022) 'Ivy leaves extract EA 575 in the treatment of cough during acute respiratory tract infections: meta-analysis of double-blind, randomized, placebo-controlled trials', Scientific Reports, 12(1), pp. 20041. doi:10.1038/s41598-022-24393-1",
+   "abstract": "Ivy leaves extracts have been used successfully to treat acute cough, and data from well-controlled trials is accumulating. We present a meta-analysis of two double-blind, randomized, placebo-controlled trials. Patients with acute respiratory tract infection (ARTI) received ivy leaves dry extract EA 575 (n = 228) or placebo (n = 162) for 7 days, followed by a 7-day period without treatment. The main efficacy outcome was the Bronchitis Severity Score (BSS). Individual patient data meta-analyses were performed using mixed models for repeated measures, analysis of covariance and logistic ordinal regression. Significant BSS differences between EA 575 and placebo occurred already after 2 days and increased until treatment end, with BSS reductions of 8.6 ± 0.2 and 6.2 ± 0.2 (marginal means ± SEM; p < 0.001). The score reduction for placebo after 7 days was comparable to that for EA 575 after 4 days. In the EA 575 group, the proportion of cough-free patients was 18.1% at treatment end and 56.2% at end of follow-up, compared to 9.3% and 25.6% for placebo, respectively. Adverse event rates for EA 575 and placebo were comparable. EA 575 reduces effectively the intensity of acute cough associated with ARTIs and leads to a significant acceleration of recovery. No safety signals were observed.",
+   "tier": "review",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Ivy leaves extract EA 575 in the treatment of cough during acute respiratory tract infections: meta-analysis of double-blind, randomized, placebo-controlled trials",
+   "plants": [
+    "Common ivy",
+    "English ivy",
+    "Ivy Leaf"
+   ],
+   "scientific": [
+    "Hedera helix"
+   ],
+   "actions": [],
+   "conditions": [
+    "Bronchitis",
+    "Cough"
+   ]
   },
   {
    "ref_id": "REF-1741",
@@ -38654,6 +38842,40 @@
     "Antidiabetic (blood-sugar lowering)"
    ],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-5769",
+   "key": "fusarpoli2022cocoamoodma",
+   "type": "article",
+   "title": "The effect of cocoa-rich products on depression, anxiety, and mood: A systematic review and meta-analysis",
+   "authors": "Fusar-Poli, L., Gabbiadini, A., Ciancio, A., Vozza, L., Signorelli, M.S. and Aguglia, E.",
+   "journal": "Critical Reviews in Food Science and Nutrition",
+   "year": "2022",
+   "doi": "10.1080/10408398.2021.1920570",
+   "url": "",
+   "link": "https://doi.org/10.1080/10408398.2021.1920570",
+   "link_type": "doi",
+   "citation": "Fusar-Poli, L., Gabbiadini, A., Ciancio, A., Vozza, L., Signorelli, M.S. and Aguglia, E (2022) 'The effect of cocoa-rich products on depression, anxiety, and mood: A systematic review and meta-analysis', Critical Reviews in Food Science and Nutrition, 62(28), pp. 7905--7916. doi:10.1080/10408398.2021.1920570",
+   "abstract": "In the popular imaginary, cocoa-derived products, like chocolate, represent a panacea for mood and affectivity. However, whether this is a myth or a fact has yet to be clarified. A systematic review and meta-analysis were conducted according to the PRISMA guidelines to investigate the effect of cocoa-derived food on depressive and anxiety symptoms, positive and negative affect. We searched Web of KnowledgeTM and PsycINFO up to April 3, 2020. After screening 761 records, we selected nine studies. Two trials evaluated the long-term effects of cocoa consumption (>1 week), two studies the short-term effects (3 days), while five studies were conducted in acute (single administration). Random-effects meta-analyses found an overall significant effect of cocoa-rich products on depressive (Hedge's g = -0.42, 95% CI -0.67 to -0.17) and anxiety symptoms (Hedge's g = -0.49, 95% CI -0.78 to -0.19). Moreover, both positive (Hedge's g = 0.41, 95% CI 0.06 to 0.77) and negative affect (Hedge's g = -0.47, 95% CI -0.91 to -0.03) significantly improved. In all meta-analyses, the effect size was medium, while heterogeneity was low. Our findings suggest that the consumption of cocoa-rich products may improve affect and mood in the short term. However, given the short duration of trials, our results cannot be generalized to long-term intake of cocoa-derived food. Cautious interpretation is also needed due to the low number of participants and studies included in the meta-analyses.",
+   "tier": "review",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "The effect of cocoa-rich products on depression, anxiety, and mood: A systematic review and meta-analysis",
+   "plants": [
+    "Cacao",
+    "Chocolate tree",
+    "Cocoa",
+    "Cocoa bean"
+   ],
+   "scientific": [
+    "Theobroma cacao"
+   ],
+   "actions": [],
+   "conditions": [
+    "Anxiety",
+    "Low mood / depression"
+   ]
   },
   {
    "ref_id": "REF-2486",
@@ -59675,6 +59897,39 @@
    ]
   },
   {
+   "ref_id": "REF-5774",
+   "key": "pourmasoumi2020cranberrycardiometabolicma",
+   "type": "article",
+   "title": "The effects of cranberry on cardiovascular metabolic risk factors: A systematic review and meta-analysis",
+   "authors": "Pourmasoumi, M., Hadi, A., Najafgholizadeh, A., Joukar, F. and Mansour-Ghanaei, F.",
+   "journal": "Clinical Nutrition",
+   "year": "2020",
+   "doi": "10.1016/j.clnu.2019.04.003",
+   "url": "",
+   "link": "https://doi.org/10.1016/j.clnu.2019.04.003",
+   "link_type": "doi",
+   "citation": "Pourmasoumi, M., Hadi, A., Najafgholizadeh, A., Joukar, F. and Mansour-Ghanaei, F (2020) 'The effects of cranberry on cardiovascular metabolic risk factors: A systematic review and meta-analysis', Clinical Nutrition, 39(3), pp. 774--788. doi:10.1016/j.clnu.2019.04.003",
+   "abstract": "BACKGROUND & AIMS: The impetus for the current study was to evaluate the efficacy of cranberry supplementation on cardiovascular disease metabolic risk factors in adult populations. METHODS: A systematic review was conducted on PubMed, Scopus, Web of Science and Google Scholar up to June 2018, to identify randomized controlled trials investigating the effect of cranberry supplementation on cardiovascular metabolic risk factors. RESULTS: The results of the pooled effect size indicated that cranberry administration significantly reduced systolic blood pressure and body mass index. No statistically significant change was observed in triacylglycerol, total cholesterol, low-density lipoprotein, high-density lipoprotein, fasting plasma glucose, fasting insulin, homeostasis model assessment of insulin resistance, diastolic blood pressure, waist circumference, C-reactive protein, and intercellular adhesion molecule. Stratified analysis showed that SBP reduction was more pronounced in studies with ≥50 mean age participants. Also, subgroup analysis suggested a significant increase in high-density lipoprotein concentrations in subgroups with subjects <50 mean age, and triacylglycerol levels in subsets with cranberry administered in juice form. CONCLUSIONS: This systematic review and meta-analysis suggests cranberry supplementation may be effective in managing systolic blood pressure, body mass index and high-density lipoprotein in younger adults. Further high-quality studies are needed to confirm these results.",
+   "tier": "review",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "The effects of cranberry on cardiovascular metabolic risk factors: A systematic review and meta-analysis",
+   "plants": [
+    "American Cranberry",
+    "Bearberry",
+    "Cranberry",
+    "Large cranberry"
+   ],
+   "scientific": [
+    "Vaccinium macrocarpon"
+   ],
+   "actions": [],
+   "conditions": [
+    "High blood pressure"
+   ]
+  },
+  {
    "ref_id": "REF-2892",
    "key": "zaklosszyda2020sprouts",
    "type": "article",
@@ -63597,10 +63852,7 @@
     "Hedera helix"
    ],
    "actions": [],
-   "conditions": [
-    "Bronchitis",
-    "Cough"
-   ]
+   "conditions": []
   },
   {
    "ref_id": "REF-1214",
@@ -66765,6 +67017,38 @@
    ]
   },
   {
+   "ref_id": "REF-5787",
+   "key": "khayatan2019redclovervaginalcreamsexual",
+   "type": "article",
+   "title": "The effect of red clover vaginal cream on sexual function in postmenopausal women: A randomized, controlled clinical trial",
+   "authors": "Khayatan, J., Iravani, M., Moghimipour, E., Haghighizadeh, M.H. and Jelodarian, P.",
+   "journal": "Iranian Journal of Obstetrics, Gynecology and Infertility",
+   "year": "2019",
+   "doi": "10.22038/ijogi.2019.13917",
+   "url": "",
+   "link": "https://doi.org/10.22038/ijogi.2019.13917",
+   "link_type": "doi",
+   "citation": "Khayatan, J., Iravani, M., Moghimipour, E., Haghighizadeh, M.H. and Jelodarian, P (2019) 'The effect of red clover vaginal cream on sexual function in postmenopausal women: A randomized, controlled clinical trial', Iranian Journal of Obstetrics, Gynecology and Infertility. doi:10.22038/ijogi.2019.13917",
+   "abstract": "Introduction: Sexual dysfunction in postmenopausal women may decrease their quality of life during this period. Therefore, regarding to the effect of phytoestrogens on the improvement of menopausal symptoms, this study was performed with aim to investigate the effect of red clover vaginal cream on sexual function in postmenopausal women. Methods: This triple-blind clinical trial was conducted in 2018 on 76 postmenopausal women in Ahvaz. Women were randomly divided into two groups: receiving red clover vaginal cream (n=38) and placebo (n=38); they received one applicator of 5 gr vaginal cream every day for 8 weeks. Sexual function was assessed using female sexual function index (FSFI). Data were analyzed by SPSS software (version 22) and using independent t-test, Chi-square, Mann-Whitney, and Wilcoxon tests. PResults: The mean score of all areas of sexual function including: desire, arousal, vaginal moisture, orgasm, sexual satisfaction and pain during intercourse significantly increased after 8 weeks of intervention in both groups that changes were significantly greater in the red clover group (P<0.001). Before the intervention, the mean score of sexual function questionnaire was 9.91± 0.41in the red clover group and 9.77±0.28 in the placebo group; after 8 weeks of intervention, it reached to 28.98±1.72 in the red clover group and 17.59±0.51 in the placebo group. The difference was significantly higher in the red clover group than placebo group (p<0.001). Conclusion: The red clover has beneficial effects on sexual function in postmenopausal women. Therefore, it is recommended as an alternative treatment.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "The effect of red clover vaginal cream on sexual function in postmenopausal women: A randomized, controlled clinical trial",
+   "plants": [
+    "Red Clover",
+    "cow clover",
+    "meadow clover"
+   ],
+   "scientific": [
+    "Trifolium pratense"
+   ],
+   "actions": [],
+   "conditions": [
+    "Low libido"
+   ]
+  },
+  {
    "ref_id": "REF-5492",
    "key": "nayebi2019lemonbalmproductdiabetes",
    "type": "article",
@@ -69744,6 +70028,40 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-5776",
+   "key": "khan2018fenugreekgalactagoguenma",
+   "type": "article",
+   "title": "Effectiveness of fenugreek as a galactagogue: A network meta-analysis",
+   "authors": "Khan, T.M., Wu, D.B. and Dolzhenko, A.V.",
+   "journal": "Phytotherapy Research",
+   "year": "2018",
+   "doi": "10.1002/ptr.5972",
+   "url": "",
+   "link": "https://doi.org/10.1002/ptr.5972",
+   "link_type": "doi",
+   "citation": "Khan, T.M., Wu, D.B. and Dolzhenko, A.V (2018) 'Effectiveness of fenugreek as a galactagogue: A network meta-analysis', Phytotherapy Research, 32(3), pp. 402--412. doi:10.1002/ptr.5972",
+   "abstract": "A systematic review and network-meta analysis (NMA) were performed to test significance of the galactagogue effect of fenugreek administrated to lactating women versus other comparators (i.e., placebo/control/other galactagogues). A pairwise comparison for the treatment effect was carried out to generate the forest plot for the NMA. League tables were generated using treatment effect, weighted mean difference (WMD; 95% confidence interval, CI) for all pairwise comparisons, where WMD > 0 favors the column-defining treatment. Five studies were identified with 122 participants receiving treatment with fenugreek. The NMA results of 4 studies indicated that consumption of fenugreek significantly increased amount of the produced breast milk [11.11, CI 95% 6.77, 15.46] versus placebo. The pairwise comparison revealed that fenugreek was effective as a galactagogue compared to placebo, control, and reference groups WMD 17.79 [CI 11.71, 23.88]. However, the effect of fenugreek was substantially inferior to Coleus amboinicus Lour and palm date. The NMA using pairwise comparison demonstrated the effect of C. amboinicus and palm date in the stimulation of the breast milk production was comparable and superior to all comparators.",
+   "tier": "review",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Effectiveness of fenugreek as a galactagogue: A network meta-analysis",
+   "plants": [
+    "Bird’s foot",
+    "Fenugreek",
+    "Greek clover",
+    "and alholva",
+    "goat’s horn"
+   ],
+   "scientific": [
+    "Trigonella foenum-graecum"
+   ],
+   "actions": [],
+   "conditions": [
+    "Lactation support"
+   ]
+  },
+  {
    "ref_id": "REF-5135",
    "key": "ghorbani2018althaeastomatitispain",
    "type": "article",
@@ -71691,6 +72009,38 @@
    ],
    "actions": [],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-5786",
+   "key": "zhao2018prunellabreastcancerchemo",
+   "type": "article",
+   "title": "Oral Administration of Prunella vulgaris L Improves the Effect of Taxane on Preventing the Progression of Breast Cancer and Reduces Its Side Effects",
+   "authors": "Zhao, J., Ji, D., Zhai, X., Zhang, L., Luo, X. and Fu, X.",
+   "journal": "Frontiers in Pharmacology",
+   "year": "2018",
+   "doi": "10.3389/fphar.2018.00806",
+   "url": "",
+   "link": "https://doi.org/10.3389/fphar.2018.00806",
+   "link_type": "doi",
+   "citation": "Zhao, J., Ji, D., Zhai, X., Zhang, L., Luo, X. and Fu, X (2018) 'Oral Administration of Prunella vulgaris L Improves the Effect of Taxane on Preventing the Progression of Breast Cancer and Reduces Its Side Effects', Frontiers in Pharmacology, 9, pp. 806. doi:10.3389/fphar.2018.00806",
+   "abstract": "We aimed to explore the efficacy and safety of Prunella vulgaris L (PVL) combined with taxane for treatment of patients with breast cancer (BC). The main ingredients of PVL were analyzed by high-performance liquid chromatography (HPLC). In the experiment, 424 patients with BC were evenly assigned into two groups: experimental group (EG, oral administration of PVL and taxane) and control group (CG, oral administration of placebo and taxane). The primary endpoint was pathologic complete response (pCR), which was evaluated using Miller and Payne system. The secondary endpoints included adverse events (AE) and overall survival (OS), which were evaluated by Common Terminology Criteria for Adverse Event version and Kaplan-Meier curves, respectively. Response Evaluation Criteria in Solid Tumors was used to evaluate the clinical efficacy of PVL. Estrogen receptor (ER) status was also measured. The main side effects were compared between the two groups. The main ingredients of PVL were caffeic acid and rosmarinic acid, which both exert anti-tumor properties. The average follow-up time was 41 months. Eighteen and 31 patients dropped out from EG and CG, respectively. Overall, pCRs were detected in 94 cases (25.1%), comprising 61 cases (31.4%) from EG and 33 cases (18.2%) from CG (P < 0.05). PVL treatment improved the pCR rate and OS time compared with those in CG (P < 0.05). The 3-year OS rates were 86.5 and 77.2% in patients from EG and CG, respectively (P < 0.05). Moreover, ER status was associated with pCR rate and could be an independent prognostic factor in BC. Moreover, treatment with PVL prevented side effects, namely, neutrophil-reduced fever and anemia caused by chemotherapy. Hence, chemotherapy using PVL and taxane could be a safe and effective treatment for patients with BC. PVL may be a potential adjuvant medicine for BC treatment.",
+   "tier": "clinical",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Oral Administration of Prunella vulgaris L Improves the Effect of Taxane on Preventing the Progression of Breast Cancer and Reduces Its Side Effects",
+   "plants": [
+    "Selfheal",
+    "heal-all",
+    "woundwort"
+   ],
+   "scientific": [
+    "Prunella vulgaris"
+   ],
+   "actions": [],
+   "conditions": [
+    "Cancer (anticancer research)"
+   ]
   },
   {
    "ref_id": "REF-1616",
@@ -79517,8 +79867,6 @@
     "Expectorant"
    ],
    "conditions": [
-    "Bronchitis",
-    "Cough",
     "Respiratory support"
    ]
   },
@@ -89900,7 +90248,8 @@
    ],
    "actions": [],
    "conditions": [
-    "Cognitive function"
+    "Cognitive function",
+    "Stress"
    ]
   },
   {
@@ -94103,6 +94452,40 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-5782",
+   "key": "pumpa2014arnicadomsdownhill",
+   "type": "article",
+   "title": "The effects of topical Arnica on performance, pain and muscle damage after intense eccentric exercise",
+   "authors": "Pumpa, K.L., Fallon, K.E., Bensoussan, A. and Papalia, S.",
+   "journal": "European Journal of Sport Science",
+   "year": "2014",
+   "doi": "10.1080/17461391.2013.829126",
+   "url": "",
+   "link": "https://doi.org/10.1080/17461391.2013.829126",
+   "link_type": "doi",
+   "citation": "Pumpa, K.L., Fallon, K.E., Bensoussan, A. and Papalia, S (2014) 'The effects of topical Arnica on performance, pain and muscle damage after intense eccentric exercise', European Journal of Sport Science, 14(3), pp. 294--300. doi:10.1080/17461391.2013.829126",
+   "abstract": "The aim of the study was to determine if topical Arnica is effective in reducing pain, indicators of inflammation and muscle damage, and in turn improve performance in well-trained males experiencing delayed onset muscle soreness (DOMS). Twenty well-trained males matched by maximal oxygen uptake (V̇O2 Max) completed a double-blind, randomised placebo-controlled trial. Topical Arnica was applied to the skin superficial to the quadriceps and gastrocnemius muscles immediately after a downhill running protocol designed to induce DOMS. Topical Arnica was reapplied every 4 waking hours for the duration of the study. Performance measures (peak torque, countermovement and squat jump), pain assessments (visual analogue scale (VAS) and muscle tenderness) and blood analysis (interleukin-1 beta, interleukin-6, tumour necrosis factor-alpha, C-reactive protein, myoglobin and creatine kinase) were assessed at seven time points over five days (pre-, post-, 4, 24, 48, 72 and 96 hours after the downhill run). Participants in the topical Arnica group reported less pain as assessed through muscle tenderness and VAS 72 hours post-exercise. The application of topical Arnica did not affect any performance assessments or markers of muscle damage or inflammation. Topical Arnica used immediately after intense eccentric exercise and for the following 96 hours did not have an effect on performance or blood markers. It did however demonstrate the possibility of providing pain relief three days post-eccentric exercise.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "The effects of topical Arnica on performance, pain and muscle damage after intense eccentric exercise",
+   "plants": [
+    "Arnica",
+    "Leopard's bane",
+    "Mountain arnica",
+    "Mountain tobacco",
+    "Wolf's bane"
+   ],
+   "scientific": [
+    "Arnica montana"
+   ],
+   "actions": [],
+   "conditions": [
+    "Muscle soreness"
+   ]
+  },
+  {
    "ref_id": "REF-5026",
    "key": "jaffary2014yarrowleishmaniasis",
    "type": "article",
@@ -94506,6 +94889,39 @@
    ],
    "actions": [],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-5768",
+   "key": "huang2013remifeminparoxetinedepression",
+   "type": "article",
+   "title": "[Clinical study of combined treatment of remifemin and paroxetine for perimenopausal depression]",
+   "authors": "Huang, Y.X., Song, L., Zhang, X., Lun, W.W., Pan, C. and Huang, Y.S.",
+   "journal": "Zhonghua Yi Xue Za Zhi",
+   "year": "2013",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23663341/",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/23663341/",
+   "link_type": "url",
+   "citation": "Huang, Y.X., Song, L., Zhang, X., Lun, W.W., Pan, C. and Huang, Y.S (2013) '[Clinical study of combined treatment of remifemin and paroxetine for perimenopausal depression]', Zhonghua Yi Xue Za Zhi, 93(8), pp. 600--2. Available at: https://pubmed.ncbi.nlm.nih.gov/23663341/",
+   "abstract": "OBJECTIVE: To explore the efficacies and safety of combined treatment of remifemin and paroxetine for perimenopausal depression. METHODS: A total of 120 patients with perimenopausal depression were digital randomly divided into the treatment and control groups (n = 60 each). The treatment group received oral remifemin one tablet twice daily and paroxetine 20 mg once daily for 2 months while the control group oral paroxetine 20 mg once daily for 2 months. The Hamilton depression scale (HAMD) and Kupperman scale were used to assess the therapeutic efficacies. Blood and urine routine, electrocardiography, liver function, kidney function and blood pressure before and after treatment were examined to assess the side effects. RESULTS: For the improvement of perimenopausal depression on HAMD, the total effective rates of the treatment and control groups were 88.3% and 78.3% respectively. The therapeutic efficacy of the treatment group was significantly higher than that of the control group (P < 0.05). After 8-week treatment, Kupperman menopausal indices of the treatment and control groups were 9.89 ± 3.76 and 15.75 ± 5.84 respectively. There was also significant difference (P < 0.01). No significant changes existed in blood routine, urine routine, liver function, kidney function, blood pressure, ECG or blood pressure before and after treatment (P > 0.05). CONCLUSION: The combined treatment of remifemin and paroxetine for perimenopausal depression can improve the efficacies. It is easily accepted by patients for its higher safety and fewer side-effects. It is worthy of a wider application and further researches.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "[Clinical study of combined treatment of remifemin and paroxetine for perimenopausal depression]",
+   "plants": [
+    "Black Cohosh",
+    "Black snakeroot",
+    "Cimicifuga",
+    "Rattleweed"
+   ],
+   "scientific": [
+    "Actaea racemosa"
+   ],
+   "actions": [],
+   "conditions": [
+    "Low mood / depression"
+   ]
   },
   {
    "ref_id": "REF-1070",
@@ -95882,6 +96298,37 @@
    ],
    "scientific": [
     "Geum rivale"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-5779",
+   "key": "dew2013flaxmenopausesr",
+   "type": "article",
+   "title": "Controlled flax interventions for the improvement of menopausal symptoms and postmenopausal bone health: a systematic review",
+   "authors": "Dew, T.P. and Williamson, G.",
+   "journal": "Menopause",
+   "year": "2013",
+   "doi": "10.1097/GME.0b013e3182896ae5",
+   "url": "",
+   "link": "https://doi.org/10.1097/GME.0b013e3182896ae5",
+   "link_type": "doi",
+   "citation": "Dew, T.P. and Williamson, G (2013) 'Controlled flax interventions for the improvement of menopausal symptoms and postmenopausal bone health: a systematic review', Menopause, 20(11), pp. 1207--15. doi:10.1097/GME.0b013e3182896ae5",
+   "abstract": "Concerns regarding hormone therapy safety have led to interest in the use of phytoestrogens for a variety of menopause-related health complaints. Recent meta-analyses concerning soy and postmenopausal bone mineral density, flax and serum cholesterol indicate that significant benefits may be achieved in postmenopausal women. This study aimed to systematically review controlled flax interventions that had reported on menopausal symptoms and bone health in perimenopausal/postmenopausal women. A general search strategy was used to interrogate the Cochrane Library, Embase, MEDLINE, and SciFinder databases. Of 64 initial articles retrieved, we included 11 distinct interventions using flax without cotreatment. Interventions considering hot flush frequency/severity (five studies) and menopausal index scores (five studies) reported improvements from baseline with both flax and control treatments, with no significant difference between groups. There was little evidence to suggest that flax consumption alters circulating sex hormones, but flaxseed intervention increased the urinary 2α-hydroxyestrone/16α-hydroxyestrone ratio, which has been associated with a lower risk of breast cancer. Few studies considered bone mineral density (two studies) or markers of bone turnover (three studies). Flaxseed is currently not indicated for the alleviation of vasomotor symptoms in postmenopausal women. A paucity of appropriate randomized controlled trials means that the effects of flax intervention on postmenopausal bone mineral density are inconclusive.",
+   "tier": "review",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Controlled flax interventions for the improvement of menopausal symptoms and postmenopausal bone health: a systematic review",
+   "plants": [
+    "Flaxseed",
+    "common flax",
+    "flax",
+    "linseed"
+   ],
+   "scientific": [
+    "Linum usitatissimum"
    ],
    "actions": [],
    "conditions": []
@@ -98843,6 +99290,37 @@
    "actions": [
     "Antidiabetic (blood-sugar lowering)"
    ],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-5780",
+   "key": "pruthi2012flaxseedhotflashesn08c7",
+   "type": "article",
+   "title": "A phase III, randomized, placebo-controlled, double-blind trial of flaxseed for the treatment of hot flashes: North Central Cancer Treatment Group N08C7",
+   "authors": "Pruthi, S., Qin, R., Terstreip, S.A., Liu, H., Loprinzi, C.L., Shah, T.R., Tucker, K.F., Dakhil, S.R., Bury, M.J., Carolla, R.L., Steen, P.D., Vuky, J. and Barton, D.L.",
+   "journal": "Menopause",
+   "year": "2012",
+   "doi": "10.1097/gme.0b013e318223b021",
+   "url": "",
+   "link": "https://doi.org/10.1097/gme.0b013e318223b021",
+   "link_type": "doi",
+   "citation": "Pruthi, S., Qin, R., Terstreip, S.A., Liu, H., Loprinzi, C.L., Shah, T.R., Tucker, K.F., Dakhil, S.R., Bury, M.J., Carolla, R.L., Steen, P.D., Vuky, J. and Barton, D.L (2012) 'A phase III, randomized, placebo-controlled, double-blind trial of flaxseed for the treatment of hot flashes: North Central Cancer Treatment Group N08C7', Menopause, 19(1), pp. 48--53. doi:10.1097/gme.0b013e318223b021",
+   "abstract": "OBJECTIVE: Preliminary data suggest that flaxseed, a rich source of dietary lignans, may be a potentially effective treatment of hot flashes. A phase III, randomized, placebo, controlled trial was conducted to evaluate the efficacy of flaxseed in reducing hot flashes. METHODS: Postmenopausal women with or without breast cancer were randomly assigned to a flaxseed bar (providing 410 mg of lignans) for 6 weeks versus a placebo bar. Participants completed daily, prospective, hot flash diaries during the baseline week, and then ate one study bar per day for 6 weeks while recording their daily hot flashes. The intraparticipant difference in hot flash activity between baseline and the last treatment week was the primary endpoint. Adverse effects were evaluated through a self-report and the Common Terminology Criteria assessment. RESULTS: A total of 188 women were enrolled in this trial. The mean hot flash score was reduced 4.9 in the flaxseed group and 3.5 in the placebo group (P = 0.29). In both groups, slightly more than a third of the women received a 50% reduction in their hot flash score. Only one adverse effect was significantly different between groups, grade 1 pruritus, which was more common in the placebo group (8% vs 1%). Both groups reported abdominal distension, flatulence, diarrhea, and nausea. Adherence and ability to detect treatment assignment did not differ between groups. CONCLUSIONS: The results of this trial do not support the use of 410 mg of lignans for the reduction of hot flashes. The bars were fairly well tolerated, with both groups reporting gastrointestinal effects, probably due to the fiber content.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "A phase III, randomized, placebo-controlled, double-blind trial of flaxseed for the treatment of hot flashes: North Central Cancer Treatment Group N08C7",
+   "plants": [
+    "Flaxseed",
+    "common flax",
+    "flax",
+    "linseed"
+   ],
+   "scientific": [
+    "Linum usitatissimum"
+   ],
+   "actions": [],
    "conditions": []
   },
   {
@@ -106491,6 +106969,37 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-5781",
+   "key": "simbalista2010flaxseedbreadclimacteric",
+   "type": "article",
+   "title": "Consumption of a flaxseed-rich food is not more effective than a placebo in alleviating the climacteric symptoms of postmenopausal women",
+   "authors": "Simbalista, R.L., Sauerbronn, A.V., Aldrighi, J.M. and Arêas, J.A.",
+   "journal": "The Journal of Nutrition",
+   "year": "2010",
+   "doi": "10.3945/jn.109.113886",
+   "url": "",
+   "link": "https://doi.org/10.3945/jn.109.113886",
+   "link_type": "doi",
+   "citation": "Simbalista, R.L., Sauerbronn, A.V., Aldrighi, J.M. and Arêas, J.A (2010) 'Consumption of a flaxseed-rich food is not more effective than a placebo in alleviating the climacteric symptoms of postmenopausal women', The Journal of Nutrition, 140(2), pp. 293--7. doi:10.3945/jn.109.113886",
+   "abstract": "Our objective in this work was to test the effects of daily intake of bread produced with partially defatted ground flaxseed on the climacteric symptoms and endometrial thickness of postmenopausal women. A double-blind, placebo-controlled, randomized clinical trial was performed with 38 women who had been postmenopausal for 1-10 y and consumed 2 slices of bread containing 25 g of flaxseed (46 mg lignans) or wheat bran (<1 mg lignans; control) every day for 12 consecutive weeks. The outcome variables were the daily number of hot flashes, the Kupperman Menopausal Index (KMI), and endometrial thickness. The plasma lipid profile (total cholesterol and HDL, LDL, and VLDL cholesterol fractions and triglycerides) and the hormones estradiol, follicle-stimulating hormone, thyroid-stimulating hormone, and free thyroxine also were measured. Food intake was evaluated by means of 2 24-h recalls, before and after the treatment. Twenty patients in the study group and 18 in the control group completed the study. The general characteristics did not differ between the 2 groups at the start of the study. Both had significant, but similar, reductions in hot flashes and KMI after 3 mo of treatment. Moreover, endometrial thickness was not affected in either group. Our findings clearly show that although flaxseed is safe, its consumption at this level (46 mg lignans/d) is no more effective than placebo for reducing hot flashes and KMI.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Consumption of a flaxseed-rich food is not more effective than a placebo in alleviating the climacteric symptoms of postmenopausal women",
+   "plants": [
+    "Flaxseed",
+    "common flax",
+    "flax",
+    "linseed"
+   ],
+   "scientific": [
+    "Linum usitatissimum"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-5397",
    "key": "paulsen2010ivyfalcarinoldermatitis",
    "type": "article",
@@ -106976,6 +107485,39 @@
     "Infection (general)",
     "Inflammation (general)",
     "Respiratory support"
+   ]
+  },
+  {
+   "ref_id": "REF-5771",
+   "key": "lipovac2010redclovermoodcrossover",
+   "type": "article",
+   "title": "Improvement of postmenopausal depressive and anxiety symptoms after treatment with isoflavones derived from red clover extracts",
+   "authors": "Lipovac, M., Chedraui, P., Gruenhut, C., Gocan, A., Stammler, M. and Imhof, M.",
+   "journal": "Maturitas",
+   "year": "2010",
+   "doi": "10.1016/j.maturitas.2009.10.014",
+   "url": "",
+   "link": "https://doi.org/10.1016/j.maturitas.2009.10.014",
+   "link_type": "doi",
+   "citation": "Lipovac, M., Chedraui, P., Gruenhut, C., Gocan, A., Stammler, M. and Imhof, M (2010) 'Improvement of postmenopausal depressive and anxiety symptoms after treatment with isoflavones derived from red clover extracts', Maturitas, 65(3), pp. 258--61. doi:10.1016/j.maturitas.2009.10.014",
+   "abstract": "OBJECTIVE: To evaluate the effect of isoflavones derived from red clover extracts (MF11RCE) over anxiety and depressive symptoms among postmenopausal women. METHODS: One hundred and nine postmenopausal women aged 40 or more were randomly assigned to receive two daily capsules of MF11RCE (80mg red clover isoflavones, Group A) or placebo of equal appearance (Group B) for a 90-day period. After a washout period of 7 days, medication was crossed over and taken for 90 days more. Anxiety and depressive symptoms were measured at baseline, 90 and 187 days with the Hospital Anxiety and Depression Scale (HADS) and Zung's Self Rating Depression Scale (SDS). RESULTS: After receiving the MF11RCE compound the total HADS (anxiety and depression subscale scores also) and the total SDS scores decreased significantly. This effect was equivalent to a 76.9% reduction in the total HADS score (76% for anxiety and 78.3% for depression) and an 80.6% reduction in the total SDS score. After placebo, total HADS (anxiety and depression subscale also) and total SDS scores also decreased significantly in comparison to baseline but only equivalent to an average 21.7% decline. CONCLUSION: Red clover derived isoflavones (MF11RCE) were effective in reducing depressive and anxiety symptoms among postmenopausal women.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Improvement of postmenopausal depressive and anxiety symptoms after treatment with isoflavones derived from red clover extracts",
+   "plants": [
+    "Red Clover",
+    "cow clover",
+    "meadow clover"
+   ],
+   "scientific": [
+    "Trifolium pratense"
+   ],
+   "actions": [],
+   "conditions": [
+    "Anxiety",
+    "Low mood / depression"
    ]
   },
   {
@@ -107758,6 +108300,38 @@
    "conditions": [
     "Wounds"
    ]
+  },
+  {
+   "ref_id": "REF-5783",
+   "key": "adkison2010arnicamusclepainincrease",
+   "type": "article",
+   "title": "The effect of topical arnica on muscle pain",
+   "authors": "Adkison, J.D., Bauer, D.W. and Chang, T.",
+   "journal": "The Annals of Pharmacotherapy",
+   "year": "2010",
+   "doi": "10.1345/aph.1P071",
+   "url": "",
+   "link": "https://doi.org/10.1345/aph.1P071",
+   "link_type": "doi",
+   "citation": "Adkison, J.D., Bauer, D.W. and Chang, T (2010) 'The effect of topical arnica on muscle pain', The Annals of Pharmacotherapy, 44(10), pp. 1579--84. doi:10.1345/aph.1P071",
+   "abstract": "BACKGROUND: The herb Arnica montana, in topical formulations, has been reputed to decrease bruising and muscle pain. This claim has been inadequately and incompletely addressed. OBJECTIVE: To determine whether topical A. montana cream could decrease subjective leg pain following calf raises. Secondary outcomes were effects on ankle range of motion and muscle tenderness. METHODS: A randomized, double-blind, placebo-controlled trial was conducted in 53 subjects. Active range of motion was measured in both ankles, and then a series of calf-raises were completed according to a standardized protocol. Each participant received 2 tubes of cream, 1 with active arnica and 1 with placebo. The creams were applied to the lower legs immediately after the exercise, and again at 24 and 48 hours postexercise according to the \"RIGHT\" or \"LEFT\" labels. At 48 hours postexercise, subjects had their ankle range of motion and muscle tenderness measured. Subjects used the analog scale to rate pain in each leg at baseline, 24 hours, 48 hours, and 72 hours. RESULTS: No significant differences in pain scores were seen before exercise (arnica: 0.07 vs placebo: 0.09, p = 0.32). Pain scores on legs treated with arnica were higher than scores on those receiving placebo 24 hours after exercise (3.04 vs 2.36, respectively; p < 0.005). Pain scores on day 3 (arnica: 3.44 vs placebo: 3.20, p = 0.66) and day 4 (arnica: 2.36 vs placebo: 2.31, p = 0.62) were not significantly different. There was no difference in muscle tenderness (arnica: 1.05 vs placebo: 1.05, p = 1.0). Ankle range of motion did not differ significantly on either day 1 (arnica: 64.70 degrees vs placebo: 66.15, p = 0.352 or day 3 (arnica: 63.32 degrees vs placebo: 65.94, p = 0.058). CONCLUSIONS: Rather than decreasing leg pain, arnica was found to increase leg pain 24 hours after eccentric calf exercises. This effect did not extend to the 48-hour measurement.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "The effect of topical arnica on muscle pain",
+   "plants": [
+    "Arnica",
+    "Leopard's bane",
+    "Mountain arnica",
+    "Mountain tobacco",
+    "Wolf's bane"
+   ],
+   "scientific": [
+    "Arnica montana"
+   ],
+   "actions": [],
+   "conditions": []
   },
   {
    "ref_id": "REF-3830",
@@ -122894,6 +123468,38 @@
    ]
   },
   {
+   "ref_id": "REF-5772",
+   "key": "howes2003redcloverbpdiabetic",
+   "type": "article",
+   "title": "Effects of dietary supplementation with isoflavones from red clover on ambulatory blood pressure and endothelial function in postmenopausal type 2 diabetes",
+   "authors": "Howes, J.B., Tran, D., Brillante, D. and Howes, L.G.",
+   "journal": "Diabetes, Obesity & Metabolism",
+   "year": "2003",
+   "doi": "10.1046/j.1463-1326.2003.00282.x",
+   "url": "",
+   "link": "https://doi.org/10.1046/j.1463-1326.2003.00282.x",
+   "link_type": "doi",
+   "citation": "Howes, J.B., Tran, D., Brillante, D. and Howes, L.G (2003) 'Effects of dietary supplementation with isoflavones from red clover on ambulatory blood pressure and endothelial function in postmenopausal type 2 diabetes', Diabetes, Obesity & Metabolism, 5(5), pp. 325--32. doi:10.1046/j.1463-1326.2003.00282.x",
+   "abstract": "OBJECTIVE: The aim of this study was to determine whether dietary supplementation with isoflavones from red clover affected ambulatory blood pressure and forearm vascular endothelial function in postmenopausal type 2 diabetic women. DESIGN: Sixteen postmenopausal type 2 diabetics treated with diet or oral hypoglycaemic therapy completed a randomized double-blind crossover trial of dietary supplementation with isoflavones from red clover (approximately 50 mg/day) for 4 weeks compared to placebo. Twenty-four-hour ambulatory blood pressure recordings and forearm vascular responses to acetylcholine, nitroprusside and L-nitromonomethylarginine (L-NMMA) were measured at the end of each treatment period. RESULTS: Mean daytime systolic and diastolic blood pressures were significantly lower during isoflavone therapy compared to placebo (-8.0 +/- 3.4 and -4.3 +/- 1.9 mmHg respectively, p < 0.05). The increase in forearm vascular resistance following L-NMMA was significantly greater during isoflavone supplementation (20.9 +/- 6.5) than placebo (3.7 +/- 2.9 arbitrary units, p < 0.05), suggesting an improvement in basal endothelial function. Plasma lipoproteins, glycated haemoglobin and forearm vascular responses to acetylcholine and nitroprusside did not differ significantly between isoflavone and placebo therapy. CONCLUSION: Isoflavone supplementation from red clover may favourably influence blood pressure and endothelial function in postmenopausal type 2 diabetic women.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Effects of dietary supplementation with isoflavones from red clover on ambulatory blood pressure and endothelial function in postmenopausal type 2 diabetes",
+   "plants": [
+    "Red Clover",
+    "cow clover",
+    "meadow clover"
+   ],
+   "scientific": [
+    "Trifolium pratense"
+   ],
+   "actions": [],
+   "conditions": [
+    "High blood pressure"
+   ]
+  },
+  {
    "ref_id": "REF-3540",
    "key": "taylor2003echinaceachildurti",
    "type": "article",
@@ -123488,6 +124094,36 @@
    "scientific": [
     "Crataegus laevigata",
     "Crataegus monogyna"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-5773",
+   "key": "teede2003isoflavonesarterialstiffness",
+   "type": "article",
+   "title": "Isoflavones reduce arterial stiffness: a placebo-controlled study in men and postmenopausal women",
+   "authors": "Teede, H.J., McGrath, B.P., DeSilva, L., Cehun, M., Fassoulakis, A. and Nestel, P.J.",
+   "journal": "Arteriosclerosis, Thrombosis, and Vascular Biology",
+   "year": "2003",
+   "doi": "10.1161/01.ATV.0000072967.97296.4A",
+   "url": "",
+   "link": "https://doi.org/10.1161/01.ATV.0000072967.97296.4A",
+   "link_type": "doi",
+   "citation": "Teede, H.J., McGrath, B.P., DeSilva, L., Cehun, M., Fassoulakis, A. and Nestel, P.J (2003) 'Isoflavones reduce arterial stiffness: a placebo-controlled study in men and postmenopausal women', Arteriosclerosis, Thrombosis, and Vascular Biology, 23(6), pp. 1066--71. doi:10.1161/01.ATV.0000072967.97296.4A",
+   "abstract": "OBJECTIVE: This study was undertaken to address the vascular effects of isolated isoflavones as potential contributors to their cardioprotective properties, focusing on biochanin and formononetin. METHODS AND RESULTS: In a randomized, double-blind trial, 80 healthy subjects, 46 men and 34 women, 45 to 75 years of age, received isoflavones enriched in either biochanin or formononetin (precursors of genistein and daidzein; 80 mg/d) crossed over randomly with placebo in two 6-week periods. The end points were measured at baseline and after each intervention and included large artery stiffness (systemic arterial compliance and pulse wave velocity), endothelial function in conduit arteries (flow-mediated vasodilation), 24-hour ambulatory blood pressure, and total peripheral resistance. Isoflavone intervention significantly reduced arterial stiffness with improved systemic arterial compliance (P=0.04; repeated-measures ANOVA, Bonferroni correction) attributable to a reduction in total peripheral resistance (P=0.03) and a corresponding reduction in central pulse wave velocity (P=0.02) compared with placebo. Isoflavones did not affect blood pressure (P=0.5) or flow-mediated vasodilation (P=0.44). Improvements seemed limited to formononetin-enriched isoflavones (adjusted P=0.06). Formononetin treatment also reduced circulating vascular adhesion cell molecule-1 (P<0.01). CONCLUSIONS: In normotensive men and postmenopausal women, red clover isoflavones enriched in formononetin reduced arterial stiffness and total vascular resistance but had no effect on blood pressure. These effects may partly explain the lower cardiovascular risk in populations eating isoflavone-rich diets.",
+   "tier": "rct",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Isoflavones reduce arterial stiffness: a placebo-controlled study in men and postmenopausal women",
+   "plants": [
+    "Red Clover",
+    "cow clover",
+    "meadow clover"
+   ],
+   "scientific": [
+    "Trifolium pratense"
    ],
    "actions": [],
    "conditions": []

@@ -208,8 +208,6 @@ indications:
   status: verified
   mechanistic_exclude_ids:
   - REF-0402
-  null_result_ids:
-  - REF-3451
 - condition: immune-support
   note: Strengthened cellular immune markers in a meta-analysis of human studies and limited exercise-induced
     immune suppression in athletes (randomized trial)
@@ -285,6 +283,7 @@ references:
 - REF-2262
 - REF-2263
 - REF-0586
+- REF-3451
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)
@@ -356,7 +355,10 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Archives of Pha
   AstraGin, Rubus + Astragalus and Huang Qi formula trials (combinations); stroke-recovery and SAH
   trials (no vocab condition).
   | 2026-11-24: owner approved the research-deepening draft herb-drug interaction(s):
-  cyp3a4-substrates.'
+  cyp3a4-substrates.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): B6 - infused astragalus-polysaccharide trial REF-3451 removed from fatigue
+  no-effect studies (injected/infused products are not evidence); kept in references.'
 drug_class_interactions:
 - drug_class: cyp3a4-substrates
   severity: insufficient

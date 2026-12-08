@@ -187,6 +187,14 @@ indications:
   status: verified
   null_result_ids:
   - REF-5712
+- condition: high-blood-pressure
+  note: In a 2020 meta-analysis of RCTs, cranberry lowered systolic blood pressure; a 2026 meta-analysis
+    of 12 RCTs found no significant change
+  reference_ids:
+  - REF-5774
+  status: verified
+  null_result_ids:
+  - REF-5775
 contraindications:
 - note: Best supported for PREVENTION of recurrent UTIs, not for treating an active infection; an established
     UTI needs proper medical assessment and, usually, antibiotics.
@@ -321,4 +329,7 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (sys
   placebo), CRP/IL-6 and body-weight/liver-enzyme meta-analyses (surrogates), cranberry +
   D-mannose, probiotics or other combinations, 2014 atorvastatin case and 2002 juice-poisoning
   case (no abstract), CYP studies in rodents or in vitro, Vaccinium oxycoccos studies (other
-  species).'
+  species).
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): B2 - NEW high-blood-pressure pair (2020 meta-analysis) with the 2026
+  meta-analysis as a no-effect study.'

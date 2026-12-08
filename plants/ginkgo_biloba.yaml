@@ -148,13 +148,11 @@ indications:
 - condition: cardiovascular-support
   reference_ids:
   - REF-3989
-  - REF-5382
   status: verified
   null_result_ids:
   - REF-3564
-  note: A 2026 meta-analysis of 14 placebo-controlled trials found a modest improvement in walking distance
-    in peripheral arterial disease (intermittent claudication), clearer after 24 weeks, though an earlier
-    Cochrane review found no clinically significant benefit; used for intermittent claudication (WHO monograph)
+  note: Used for intermittent claudication (WHO monograph); a Cochrane review found no clinically significant
+    benefit for walking distance
 - condition: cognitive-function
   note: Ginkgo extract EGb 761 improved cognition in people with dementia in trials and meta-analyses;
     a 2026 Cochrane review found small to moderate benefits in dementia but probably little or no effect
@@ -274,6 +272,7 @@ references:
 - REF-2184
 - REF-2185
 - REF-2186
+- REF-5382
 drug_class_interactions:
 - drug_class: anticoagulants-antiplatelets
   severity: caution
@@ -425,4 +424,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   antihypertensives), Pittler 2000 claudication MA (superseded), dizziness, tinnitus, sudden
   hearing loss, mountain sickness, ADHD, schizophrenia, tardive dyskinesia, glaucoma and vitiligo
   reviews (no vocab condition), Chinese ginkgo injections and patent medicines, combinations,
-  preprints.'
+  preprints.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F13 - the borderline 2026 claudication meta-analysis REF-5382 withheld from
+  cardiovascular-support (kept in references); the Cochrane review prevails.'

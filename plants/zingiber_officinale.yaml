@@ -338,6 +338,12 @@ indications:
   reference_ids:
   - REF-5762
   status: verified
+- condition: liver-support
+  note: In a 2023 meta-analysis of 4 RCTs in non-alcoholic fatty liver disease, ginger lowered the liver
+    enzyme ALT and insulin resistance (surrogate markers); AST, cholesterol and BMI did not change
+  reference_ids:
+  - REF-5784
+  status: verified
 contraindications:
 - note: Ginger is widely considered safe at culinary and conventional supplemental doses. At high doses
     (>5 g/day), ginger may cause heartburn, acid reflux, mouth irritation, and mild gastrointestinal discomfort.
@@ -490,7 +496,10 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   + ginger with tacrolimus (several spices), black ginger (Kaempferia parviflora) anaphylaxis
   (other species); 2012 bradycardia, 2018 GP-I allergy and 2025 antiplatelet letters (no
   abstract); a 2018 dysuria case (no causality assessment); ginger + artichoke, ginger + curcumin,
-  brewer''s yeast + ginger and other combinations; frankincense + ginger HMB trial (already held).'
+  brewer''s yeast + ginger and other combinations; frankincense + ginger HMB trial (already held).
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): B7 - NEW liver-support pair from the 2023 NAFLD meta-analysis (surrogate
+  markers).'
 references:
 - REF-0269
 - REF-0639

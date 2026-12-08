@@ -233,6 +233,15 @@ indications:
   reference_ids:
   - REF-5174
   status: verified
+- condition: muscle-soreness
+  note: In a 2014 placebo-controlled RCT in 20 trained men, arnica gel after downhill running eased muscle
+    pain and tenderness at 72 hours; in a 2010 placebo-controlled trial in 53 adults, arnica cream increased
+    leg pain at 24 hours
+  reference_ids:
+  - REF-5782
+  status: verified
+  null_result_ids:
+  - REF-5783
 contraindications:
 - note: EXTERNAL USE ONLY on unbroken skin. Arnica is toxic if swallowed and can cause stomach pain, vomiting,
     diarrhoea, breathing difficulty, irregular heartbeat and, in serious cases, cardiac arrest; the only
@@ -355,7 +364,10 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (J P
   ointment), umbilical Arnica-Echinacea powder, menthol mud pack and other combinations, LiverTox
   and LactMed arnica pages (NCBI bot check blocked the fetch).
   | 2026-11-24: owner approved the research-deepening draft herb-drug interaction(s):
-  anticoagulants-antiplatelets.'
+  anticoagulants-antiplatelets.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): B2 (harm treated as neutral) - NEW muscle-soreness pair (2014 Pumpa RCT) with
+  the 2010 Adkison RCT (more pain at 24 h) recorded as a no-effect study.'
 drug_class_interactions:
 - drug_class: anticoagulants-antiplatelets
   severity: insufficient

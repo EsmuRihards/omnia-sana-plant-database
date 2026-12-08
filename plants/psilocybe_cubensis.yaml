@@ -162,7 +162,8 @@ indications:
   - REF-5616
   status: verified
 contraindications:
-- note: Psilocybin is physiologically non-toxic and non-addictive in clinical contexts. Psychological
+- note: In clinical trials psilocybin has shown low physical toxicity and is not considered addictive, but
+    serious physical reactions have been reported (see the kidney, heart and catatonia notes). Psychological
     risks include anxiety, paranoia, and triggering of latent psychiatric conditions (contraindicated
     in personal or family history of psychosis or schizophrenia). Use only in appropriate clinical/ceremonial
     settings with trained supervision. Illegal in most jurisdictions. Avoid mixing with lithium (seizure
@@ -304,7 +305,10 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   Cochrane review (pools psilocybin with LSD), 2020 Psychiatry Res meta-analysis (within-group
   effect sizes), takotsubo case after Psilocybe semilanceata (other species), letters without
   abstracts (Japanese serotonin-syndrome cases, prolonged mania case, JAMA Netw Open adverse
-  outcomes), microdosing review (pools LSD).'
+  outcomes), microdosing review (pools LSD).
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): A8 - antidepressants-serotonergic interaction approved; F20 - the
+  "physiologically non-toxic" wording replaced.'
 drug_class_interactions:
 - drug_class: antidepressants-serotonergic
   severity: caution
@@ -314,4 +318,6 @@ drug_class_interactions:
     by a prescriber.
   reference_ids:
   - REF-5626
-  status: draft
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-08'

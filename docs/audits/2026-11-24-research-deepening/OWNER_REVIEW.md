@@ -164,3 +164,39 @@ Grouped by batch; each item is "keep as is?" unless stated.
   - F22: add cacao mood.
 - **Individual (F), keep as is:** F1, F3, F4, F6, F7, F9, F11, F16, F23, F25, F26, F27.
 - **Covered by B2:** F2 (black cohosh depression), F24 (red clover mood and libido).
+
+## Applied, part 1 (2026-12-08, `fix_owner1.py`, change log `batches/owner1_changes.tsv`)
+
+- **Interactions:**
+  - Drafts A7, A8 and A13 approved (now 134 live).
+  - Chamomile × anticoagulants re-graded caution -> insufficient, now citing the two clotting RCTs.
+- **Under B2 (positive evidence makes the pair; nulls neutral):**
+  - Black cohosh depression 5.
+  - Cacao depression 7, anxiety 7 and cholesterol 7.
+  - Red clover depression, anxiety, low libido and blood pressure 5.
+  - Cranberry blood pressure 7.
+  - Fenugreek lactation 8.
+  - Flax menopause 5.
+  - Arnica muscle soreness 5 (the harm trial is recorded as neutral).
+- **Under B7 (surrogate meta-analyses allowed):** ginger liver support 7.
+- **Individual items:**
+  - F14: ivy now cites the IPD meta-analysis in place of its two trials, which raised cough and bronchitis from 7 to 9.
+  - F13: ginkgo cardiovascular 7 -> 1.
+  - F8: common hawthorn blood pressure removed.
+  - F18: anise diarrhea and appetite-loss removed.
+  - F15: hyssop asthma 5.
+  - F21: rhodiola stress 3.
+  - F19: selfheal cancer 2 -> 3 (verified).
+  - F20: psilocybin wording replaced.
+  - B6: REF-3451 removed from astragalus fatigue.
+- **Totals and checks:**
+  - 20 new references (REF-5768..5787).
+  - Symptom-tool pairs 1,543 -> 1,555.
+  - Species audit: "did" added as a stop word (prose false positive); 104 suspects.
+
+**Still to apply:**
+- B1: whole-database no-effect classification audit.
+- B2/B7: retro sweep of earlier campaigns.
+- D1-D3: lookalike entries.
+- E: new conditions.
+- F5, F10, F12.

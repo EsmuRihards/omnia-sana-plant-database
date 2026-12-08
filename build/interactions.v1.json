@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/interactions@1",
- "count": 131,
+ "count": 134,
  "drug_classes": [
   {
    "id": "antibiotics",
@@ -495,10 +495,12 @@
    "wp_post_id": null,
    "drug_class": "anticoagulants-antiplatelets",
    "drug_class_label": "Anticoagulants / antiplatelets",
-   "severity": "caution",
-   "mechanism": "Chamomile contains natural coumarin constituents and has been linked in a case report to increased bleeding when taken with warfarin, so caution is advised when combining it with anticoagulant or antiplatelet drugs.",
+   "severity": "insufficient",
+   "mechanism": "Chamomile contains natural coumarin constituents and one case report linked it to increased bleeding with warfarin; in two small studies in healthy volunteers not taking warfarin, chamomile tea or extract did not change clotting tests or changed them only slightly. Evidence is too limited to judge the risk with blood thinners.",
    "references": [
-    "REF-2447"
+    "REF-2447",
+    "REF-5489",
+    "REF-5490"
    ],
    "status": "approved"
   },
@@ -653,6 +655,22 @@
    "references": [
     "REF-2734",
     "REF-2031"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "trigonella-foenum-graecum",
+   "plant": "Fenugreek",
+   "scientific": "Trigonella foenum-graecum",
+   "common_slug": "fenugreek",
+   "wp_post_id": null,
+   "drug_class": "anticoagulants-antiplatelets",
+   "drug_class_label": "Anticoagulants / antiplatelets",
+   "severity": "caution",
+   "mechanism": "A woman on warfarin had a raised INR while taking boldo and fenugreek products; it returned to normal within a week of stopping them and rose again when both were restarted (Naranjo probable; the two herbs cannot be separated). Separately, large amounts of fenugreek porridge caused severe clotting failure in a person with cirrhosis, reversed with vitamin K (case reports).",
+   "references": [
+    "REF-5698",
+    "REF-5697"
    ],
    "status": "approved"
   },
@@ -1495,6 +1513,21 @@
    "status": "approved"
   },
   {
+   "plant_id": "petroselinum-crispum",
+   "plant": "Parsley",
+   "scientific": "Petroselinum crispum",
+   "common_slug": "parsley",
+   "wp_post_id": null,
+   "drug_class": "immunosuppressants",
+   "drug_class_label": "Immunosuppressants",
+   "severity": "caution",
+   "mechanism": "A kidney transplant recipient who ate excessive amounts of parsley had a sirolimus blood level above the target range; the authors report it as a possible herb-drug interaction (first case report). Sirolimus has a narrow therapeutic window and is affected by CYP3A4 and P-glycoprotein.",
+   "references": [
+    "REF-5572"
+   ],
+   "status": "approved"
+  },
+  {
    "plant_id": "passiflora-incarnata",
    "plant": "Passionflower",
    "scientific": "Passiflora incarnata",
@@ -1663,6 +1696,21 @@
     "REF-2436",
     "REF-2434",
     "REF-2522"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "psilocybe-cubensis",
+   "plant": "Psilocybin mushrooms",
+   "scientific": "Psilocybe cubensis",
+   "common_slug": "psilocybin-mushrooms",
+   "wp_post_id": null,
+   "drug_class": "antidepressants-serotonergic",
+   "drug_class_label": "Antidepressants (SSRIs / SNRIs / MAOIs)",
+   "severity": "caution",
+   "mechanism": "In 611 online reports of taking psilocybin mushrooms with an antidepressant, the effects were weaker than expected in about half of reports with SSRIs or SNRIs, and the weakening was also reported after stopping the antidepressant (report analysis). Antidepressant changes should be supervised by a prescriber.",
+   "references": [
+    "REF-5626"
    ],
    "status": "approved"
   },

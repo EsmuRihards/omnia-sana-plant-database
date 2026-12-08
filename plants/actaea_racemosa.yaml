@@ -219,6 +219,15 @@ indications:
   reference_ids:
   - REF-3408
   status: verified
+- condition: depression
+  note: In a 2013 Chinese RCT in perimenopausal depression, adding a black cohosh extract (Remifemin)
+    to paroxetine gave higher response rates than paroxetine alone; a 2023 meta-analysis of black cohosh
+    trials found no effect on depression scores
+  reference_ids:
+  - REF-5768
+  status: verified
+  null_result_ids:
+  - REF-3404
 contraindications:
 - note: Rare cases of liver injury, including cholestatic and autoimmune-type hepatitis, have been reported;
     a US Pharmacopeia review of 30 reports judged all of them possibly related and recommended a cautionary
@@ -411,7 +420,10 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Climacteric met
   fertility - clomiphene add-on RCTs (Shahin 2008, 2009; Kamel 2014; 2022 PCOS trial) would meet
   inv. 12a, but the 2009 trial now carries an Expression of Concern (Reprod Biomed Online 2026)
   and the PCOS SR found low-quality evidence; (2) depression - a Chinese add-on RCT (Remifemin +
-  paroxetine) is positive while the held 2023 MA found no effect on depression.'
+  paroxetine) is positive while the held 2023 MA found no effect on depression.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): B2 - NEW depression pair from the 2013 Remifemin + paroxetine add-on RCT; the
+  2023 pairwise meta-analysis REF-3404 recorded as a no-effect study (neutral).'
 drug_class_interactions:
 - drug_class: cyp3a4-substrates
   severity: likely-safe

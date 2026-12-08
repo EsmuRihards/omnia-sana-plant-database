@@ -1367,6 +1367,19 @@
      "status": "verified",
      "evidence": 5,
      "label": "Insomnia / sleeplessness"
+    },
+    {
+     "condition": "depression",
+     "note": "In a 2013 Chinese RCT in perimenopausal depression, adding a black cohosh extract (Remifemin) to paroxetine gave higher response rates than paroxetine alone; a 2023 meta-analysis of black cohosh trials found no effect on depression scores",
+     "reference_ids": [
+      "REF-5768"
+     ],
+     "status": "verified",
+     "null_result_ids": [
+      "REF-3404"
+     ],
+     "evidence": 5,
+     "label": "Low mood / depression"
     }
    ],
    "contraindications": [
@@ -7626,6 +7639,19 @@
      "status": "verified",
      "evidence": 5,
      "label": "Pain (general)"
+    },
+    {
+     "condition": "muscle-soreness",
+     "note": "In a 2014 placebo-controlled RCT in 20 trained men, arnica gel after downhill running eased muscle pain and tenderness at 72 hours; in a 2010 placebo-controlled trial in 53 adults, arnica cream increased leg pain at 24 hours",
+     "reference_ids": [
+      "REF-5782"
+     ],
+     "status": "verified",
+     "null_result_ids": [
+      "REF-5783"
+     ],
+     "evidence": 5,
+     "label": "Muscle soreness"
     }
    ],
    "contraindications": [
@@ -9062,9 +9088,6 @@
      "mechanistic_exclude_ids": [
       "REF-0402"
      ],
-     "null_result_ids": [
-      "REF-3451"
-     ],
      "evidence": 9,
      "label": "Fatigue / low energy"
     },
@@ -9175,7 +9198,8 @@
     "REF-0401",
     "REF-2262",
     "REF-2263",
-    "REF-0586"
+    "REF-0586",
+    "REF-3451"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -17657,16 +17681,6 @@
      "status": "needs-review",
      "evidence": 1,
      "label": "Skin irritation"
-    },
-    {
-     "condition": "high-blood-pressure",
-     "note": "Hawthorn (Crataegus spp.) extracts lowered systolic blood pressure by a clinically significant amount in a 2025 meta-analysis of placebo-controlled randomized trials in hypertension",
-     "reference_ids": [
-      "REF-5282"
-     ],
-     "status": "verified",
-     "evidence": 7,
-     "label": "High blood pressure"
     }
    ],
    "contraindications": [
@@ -27354,15 +27368,14 @@
     {
      "condition": "cardiovascular-support",
      "reference_ids": [
-      "REF-3989",
-      "REF-5382"
+      "REF-3989"
      ],
      "status": "verified",
      "null_result_ids": [
       "REF-3564"
      ],
-     "note": "A 2026 meta-analysis of 14 placebo-controlled trials found a modest improvement in walking distance in peripheral arterial disease (intermittent claudication), clearer after 24 weeks, though an earlier Cochrane review found no clinically significant benefit; used for intermittent claudication (WHO monograph)",
-     "evidence": 7,
+     "note": "Used for intermittent claudication (WHO monograph); a Cochrane review found no clinically significant benefit for walking distance",
+     "evidence": 1,
      "label": "Cardiovascular / heart health"
     },
     {
@@ -27515,7 +27528,8 @@
     "REF-2183",
     "REF-2184",
     "REF-2185",
-    "REF-2186"
+    "REF-2186",
+    "REF-5382"
    ],
    "drug_class_interactions": [
     {
@@ -29264,14 +29278,16 @@
      "reference_ids": [
       "REF-0472",
       "REF-0473",
-      "REF-0575",
-      "REF-5395"
+      "REF-5785"
      ],
      "status": "verified",
      "null_result_ids": [
       "REF-0833"
      ],
-     "evidence": 7,
+     "mechanistic_exclude_ids": [
+      "REF-0575"
+     ],
+     "evidence": 9,
      "label": "Bronchitis"
     },
     {
@@ -29280,14 +29296,16 @@
      "reference_ids": [
       "REF-0472",
       "REF-0473",
-      "REF-0575",
-      "REF-5395"
+      "REF-5785"
      ],
      "status": "verified",
      "null_result_ids": [
       "REF-0833"
      ],
-     "evidence": 7,
+     "mechanistic_exclude_ids": [
+      "REF-0575"
+     ],
+     "evidence": 9,
      "label": "Cough"
     },
     {
@@ -29347,7 +29365,9 @@
     "REF-2312",
     "REF-2313",
     "REF-2314",
-    "REF-2315"
+    "REF-2315",
+    "REF-0575",
+    "REF-5395"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -31950,6 +31970,16 @@
      "note": "Traditional expectorant for chronic catarrh and lung complaints (Grieve, A Modern Herbal); extract reduced airway inflammation in asthmatic mice (preclinical)",
      "evidence": 2,
      "label": "Respiratory support"
+    },
+    {
+     "condition": "asthma",
+     "note": "In a 2024 triple-blind placebo-controlled RCT of hyssop syrup added to asthma treatment, people with a productive cough improved in a post-hoc analysis, but lung function worsened in those with a dry cough",
+     "reference_ids": [
+      "REF-5420"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Asthma"
     }
    ],
    "contraindications": [
@@ -35951,6 +35981,21 @@
      "status": "verified",
      "evidence": 5,
      "label": "Menstrual cramps"
+    },
+    {
+     "condition": "menopause",
+     "note": "In a 2024 single-blind placebo-controlled RCT in perimenopausal women in India, 10 g of flaxseed a day for 3 months lowered menopausal symptom scores far more than placebo; earlier placebo-controlled trials, a 2013 systematic review and a 2016 meta-analysis found no clear benefit for hot flushes",
+     "reference_ids": [
+      "REF-5778"
+     ],
+     "status": "verified",
+     "null_result_ids": [
+      "REF-5779",
+      "REF-5780",
+      "REF-5781"
+     ],
+     "evidence": 5,
+     "label": "Menopause"
     }
    ],
    "contraindications": [
@@ -38256,14 +38301,16 @@
    "drug_class_interactions": [
     {
      "drug_class": "anticoagulants-antiplatelets",
-     "severity": "caution",
-     "mechanism": "Chamomile contains natural coumarin constituents and has been linked in a case report to increased bleeding when taken with warfarin, so caution is advised when combining it with anticoagulant or antiplatelet drugs.",
+     "severity": "insufficient",
+     "mechanism": "Chamomile contains natural coumarin constituents and one case report linked it to increased bleeding with warfarin; in two small studies in healthy volunteers not taking warfarin, chamomile tea or extract did not change clotting tests or changed them only slightly. Evidence is too limited to judge the risk with blood thinners.",
      "reference_ids": [
-      "REF-2447"
+      "REF-2447",
+      "REF-5489",
+      "REF-5490"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-03"
+     "reviewed_date": "2026-12-08"
     },
     {
      "drug_class": "sedatives-cns-depressants",
@@ -46281,7 +46328,19 @@
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
    "last_updated": "2026-08-15",
-   "drug_class_interactions": [],
+   "drug_class_interactions": [
+    {
+     "drug_class": "immunosuppressants",
+     "severity": "caution",
+     "mechanism": "A kidney transplant recipient who ate excessive amounts of parsley had a sirolimus blood level above the target range; the authors report it as a possible herb-drug interaction (first case report). Sirolimus has a narrow therapeutic window and is affected by CYP3A4 and P-glycoprotein.",
+     "reference_ids": [
+      "REF-5572"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-08"
+    }
+   ],
    "common_slug": "parsley"
   },
   {
@@ -46519,26 +46578,6 @@
      "status": "verified",
      "evidence": 5,
      "label": "Hot flashes"
-    },
-    {
-     "condition": "diarrhea",
-     "note": "In a 2024 randomized double-blind add-on trial in 225 adults with COVID-19 and digestive symptoms, aniseed powder for 2 weeks improved diarrhoea more often than placebo",
-     "reference_ids": [
-      "REF-5579"
-     ],
-     "status": "verified",
-     "evidence": 5,
-     "label": "Diarrhoea"
-    },
-    {
-     "condition": "appetite-loss",
-     "note": "In the same 2024 randomized double-blind trial in adults with COVID-19, aniseed powder improved loss of appetite more often than placebo",
-     "reference_ids": [
-      "REF-5579"
-     ],
-     "status": "verified",
-     "evidence": 5,
-     "label": "Loss of appetite"
     }
    ],
    "contraindications": [
@@ -46586,7 +46625,8 @@
     "REF-1413",
     "REF-1414",
     "REF-1415",
-    "REF-1416"
+    "REF-1416",
+    "REF-5579"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -49714,7 +49754,7 @@
     },
     {
      "condition": "cancer",
-     "note": "Extracts and compounds slowed several cancer types in cell and animal studies (preclinical)",
+     "note": "Extracts and compounds slowed several cancer types in cell and animal studies (preclinical); a 2018 Chinese trial in 424 breast-cancer patients reported better response and survival when a selfheal preparation was added to chemotherapy (randomisation and blinding not described)",
      "reference_ids": [
       "REF-2922",
       "REF-2916",
@@ -49722,13 +49762,14 @@
       "REF-2879",
       "REF-2885",
       "REF-2886",
-      "REF-2888"
+      "REF-2888",
+      "REF-5786"
      ],
-     "status": "needs-review",
+     "status": "verified",
      "mechanistic_exclude_ids": [
       "REF-2878"
      ],
-     "evidence": 2,
+     "evidence": 3,
      "label": "Cancer (anticancer research)"
     },
     {
@@ -50525,7 +50566,7 @@
    ],
    "contraindications": [
     {
-     "note": "Psilocybin is physiologically non-toxic and non-addictive in clinical contexts. Psychological risks include anxiety, paranoia, and triggering of latent psychiatric conditions (contraindicated in personal or family history of psychosis or schizophrenia). Use only in appropriate clinical/ceremonial settings with trained supervision. Illegal in most jurisdictions. Avoid mixing with lithium (seizure risk).",
+     "note": "In clinical trials psilocybin has shown low physical toxicity and is not considered addictive, but serious physical reactions have been reported (see the kidney, heart and catatonia notes). Psychological risks include anxiety, paranoia, and triggering of latent psychiatric conditions (contraindicated in personal or family history of psychosis or schizophrenia). Use only in appropriate clinical/ceremonial settings with trained supervision. Illegal in most jurisdictions. Avoid mixing with lithium (seizure risk).",
      "severity": "caution",
      "reference_ids": [
       "REF-0040",
@@ -50626,7 +50667,19 @@
    "provenance": "book+pubmed",
    "status": "verified",
    "last_updated": "2026-08-15",
-   "drug_class_interactions": [],
+   "drug_class_interactions": [
+    {
+     "drug_class": "antidepressants-serotonergic",
+     "severity": "caution",
+     "mechanism": "In 611 online reports of taking psilocybin mushrooms with an antidepressant, the effects were weaker than expected in about half of reports with SSRIs or SNRIs, and the weakening was also reported after stopping the antidepressant (report analysis). Antidepressant changes should be supervised by a prescriber.",
+     "reference_ids": [
+      "REF-5626"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-08"
+    }
+   ],
    "common_slug": "psilocybin-mushrooms"
   },
   {
@@ -51511,6 +51564,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Eye strain / eye health"
+    },
+    {
+     "condition": "stress",
+     "note": "In a 2015 randomized trial in 80 mildly anxious adults, rhodiola reduced self-reported stress and anxiety compared with no treatment (no placebo; the authors could not establish cause and effect)",
+     "reference_ids": [
+      "REF-1530"
+     ],
+     "status": "verified",
+     "evidence": 3,
+     "label": "Stress"
     }
    ],
    "contraindications": [
@@ -61635,6 +61698,39 @@
      "status": "verified",
      "evidence": 8,
      "label": "Blood sugar / diabetes support"
+    },
+    {
+     "condition": "depression",
+     "note": "In a 2022 meta-analysis of 9 studies, cocoa-rich products lowered depressive symptoms (medium effect); most studies were single doses or lasted a few days, so long-term effects are unknown",
+     "reference_ids": [
+      "REF-5769"
+     ],
+     "status": "verified",
+     "evidence": 7,
+     "label": "Low mood / depression"
+    },
+    {
+     "condition": "anxiety",
+     "note": "In a 2022 meta-analysis of 9 studies, cocoa-rich products lowered anxiety symptoms (medium effect); most studies were single doses or lasted a few days, so long-term effects are unknown",
+     "reference_ids": [
+      "REF-5769"
+     ],
+     "status": "verified",
+     "evidence": 7,
+     "label": "Anxiety"
+    },
+    {
+     "condition": "high-cholesterol",
+     "note": "In a 2022 meta-analysis of 12 RCTs in type 2 diabetes, long-term cocoa products lowered LDL cholesterol; a 2025 dose-response meta-analysis in type 2 diabetes found only triglycerides changed",
+     "reference_ids": [
+      "REF-5670"
+     ],
+     "status": "verified",
+     "null_result_ids": [
+      "REF-5770"
+     ],
+     "evidence": 7,
+     "label": "High cholesterol"
     }
    ],
    "contraindications": [
@@ -63711,6 +63807,49 @@
      ],
      "evidence": 2,
      "label": "Cognitive function"
+    },
+    {
+     "condition": "depression",
+     "note": "In a 2010 randomized placebo-controlled crossover in 109 postmenopausal women, red clover isoflavones (MF11RCE, 80 mg a day) lowered depression scores far more than placebo; a 2017 systematic review found red clover effects on mood varied between trials",
+     "reference_ids": [
+      "REF-5771"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Low mood / depression"
+    },
+    {
+     "condition": "anxiety",
+     "note": "In a 2010 randomized placebo-controlled crossover in 109 postmenopausal women, red clover isoflavones (MF11RCE, 80 mg a day) lowered anxiety scores far more than placebo",
+     "reference_ids": [
+      "REF-5771"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Anxiety"
+    },
+    {
+     "condition": "low-libido",
+     "note": "In a 2019 triple-blind RCT in 76 postmenopausal women, a red clover vaginal cream for 8 weeks improved all sexual-function domains, including desire, more than placebo; oral red clover showed no effect on sexual function in a 2018 meta-analysis of 2 trials",
+     "reference_ids": [
+      "REF-5787"
+     ],
+     "status": "verified",
+     "evidence": 5,
+     "label": "Low libido"
+    },
+    {
+     "condition": "high-blood-pressure",
+     "note": "In a 2003 randomized crossover in 16 postmenopausal women with type 2 diabetes, red clover isoflavones lowered daytime blood pressure (about 8/4 mmHg) compared with placebo; a 2003 trial of red clover isoflavones in 80 adults found no change in blood pressure",
+     "reference_ids": [
+      "REF-5772"
+     ],
+     "status": "verified",
+     "null_result_ids": [
+      "REF-5773"
+     ],
+     "evidence": 5,
+     "label": "High blood pressure"
     }
    ],
    "contraindications": [
@@ -64569,6 +64708,17 @@
      "status": "verified",
      "evidence": 7,
      "label": "Menstrual cramps"
+    },
+    {
+     "condition": "lactation-support",
+     "note": "In a 2018 network meta-analysis of 4 studies, fenugreek increased breast-milk volume compared with placebo, and in a 2025 triple-blind RCT in mothers of preterm babies milk volume was higher on day 7 (not day 15); a 2020 Cochrane review rated the evidence for herbal galactagogues very uncertain",
+     "reference_ids": [
+      "REF-5776",
+      "REF-5777"
+     ],
+     "status": "verified",
+     "evidence": 8,
+     "label": "Lactation support"
     }
    ],
    "contraindications": [
@@ -64646,6 +64796,18 @@
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
      "reviewed_date": "2026-07-03"
+    },
+    {
+     "drug_class": "anticoagulants-antiplatelets",
+     "severity": "caution",
+     "mechanism": "A woman on warfarin had a raised INR while taking boldo and fenugreek products; it returned to normal within a week of stopping them and rose again when both were restarted (Naranjo probable; the two herbs cannot be separated). Separately, large amounts of fenugreek porridge caused severe clotting failure in a person with cirrhosis, reversed with vitamin K (case reports).",
+     "reference_ids": [
+      "REF-5698",
+      "REF-5697"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-08"
     }
    ],
    "pairings": [
@@ -65715,6 +65877,19 @@
      ],
      "evidence": 5,
      "label": "Memory"
+    },
+    {
+     "condition": "high-blood-pressure",
+     "note": "In a 2020 meta-analysis of RCTs, cranberry lowered systolic blood pressure; a 2026 meta-analysis of 12 RCTs found no significant change",
+     "reference_ids": [
+      "REF-5774"
+     ],
+     "status": "verified",
+     "null_result_ids": [
+      "REF-5775"
+     ],
+     "evidence": 7,
+     "label": "High blood pressure"
     }
    ],
    "contraindications": [
@@ -70384,6 +70559,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Heavy menstrual bleeding"
+    },
+    {
+     "condition": "liver-support",
+     "note": "In a 2023 meta-analysis of 4 RCTs in non-alcoholic fatty liver disease, ginger lowered the liver enzyme ALT and insulin resistance (surrogate markers); AST, cholesterol and BMI did not change",
+     "reference_ids": [
+      "REF-5784"
+     ],
+     "status": "verified",
+     "evidence": 7,
+     "label": "Liver support"
     }
    ],
    "contraindications": [

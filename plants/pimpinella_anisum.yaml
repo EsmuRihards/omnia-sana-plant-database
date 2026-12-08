@@ -178,18 +178,6 @@ indications:
   reference_ids:
   - REF-5578
   status: verified
-- condition: diarrhea
-  note: In a 2024 randomized double-blind add-on trial in 225 adults with COVID-19 and digestive symptoms,
-    aniseed powder for 2 weeks improved diarrhoea more often than placebo
-  reference_ids:
-  - REF-5579
-  status: verified
-- condition: appetite-loss
-  note: In the same 2024 randomized double-blind trial in adults with COVID-19, aniseed powder improved
-    loss of appetite more often than placebo
-  reference_ids:
-  - REF-5579
-  status: verified
 contraindications:
 - note: Generally safe when consumed in food amounts. Doses up to 20g daily considered safe for adults.
     May cause allergic reactions in some people. Caution advised during pregnancy and breastfeeding -
@@ -236,6 +224,7 @@ references:
 - REF-1414
 - REF-1415
 - REF-1416
+- REF-5579
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
@@ -316,4 +305,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (only the one anise trial, already cited), six-herb dyspepsia formula, Thai multi-herb remedies
   (Sahastara, Thatbunjob), Menstrugole (combination), star anise (Illicium) poisoning cases and
   studies (other species), alcohol-free aniseed aperitif pseudohyperaldosteronism cases (caused by
-  liquorice in the drink), feed-additive and insecticide studies.'
+  liquorice in the drink), feed-additive and insecticide studies.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F18 - diarrhea and appetite-loss pairs from the COVID-19 trial REF-5579
+  removed (confusing risk ratios); the study stays in references.'

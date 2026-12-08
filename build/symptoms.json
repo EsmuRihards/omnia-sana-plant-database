@@ -1237,6 +1237,16 @@
      ]
     },
     {
+     "condition": "high-blood-pressure",
+     "label": "High blood pressure",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5774"
+     ]
+    },
+    {
      "condition": "prostate-support",
      "label": "Prostate support",
      "evidence": 6,
@@ -1537,16 +1547,6 @@
    "wp_post_id": null,
    "indications": [
     {
-     "condition": "diarrhea",
-     "label": "Diarrhoea",
-     "evidence": 5,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-5579"
-     ]
-    },
-    {
      "condition": "hot-flashes",
      "label": "Hot flashes",
      "evidence": 5,
@@ -1574,16 +1574,6 @@
      "inferred": false,
      "references": [
       "REF-5574"
-     ]
-    },
-    {
-     "condition": "appetite-loss",
-     "label": "Loss of appetite",
-     "evidence": 5,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-5579"
      ]
     },
     {
@@ -1687,6 +1677,16 @@
      "references": [
       "REF-5173",
       "REF-5183"
+     ]
+    },
+    {
+     "condition": "muscle-soreness",
+     "label": "Muscle soreness",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5782"
      ]
     },
     {
@@ -2671,6 +2671,16 @@
      "inferred": false,
      "references": [
       "REF-3408"
+     ]
+    },
+    {
+     "condition": "depression",
+     "label": "Low mood / depression",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5768"
      ]
     },
     {
@@ -3866,6 +3876,16 @@
      ]
     },
     {
+     "condition": "anxiety",
+     "label": "Anxiety",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5769"
+     ]
+    },
+    {
      "condition": "cardiovascular-support",
      "label": "Cardiovascular / heart health",
      "evidence": 7,
@@ -3889,6 +3909,26 @@
      "references": [
       "REF-0131",
       "REF-3795"
+     ]
+    },
+    {
+     "condition": "high-cholesterol",
+     "label": "High cholesterol",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5670"
+     ]
+    },
+    {
+     "condition": "depression",
+     "label": "Low mood / depression",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5769"
      ]
     },
     {
@@ -7464,6 +7504,17 @@
      ]
     },
     {
+     "condition": "lactation-support",
+     "label": "Lactation support",
+     "evidence": 8,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5776",
+      "REF-5777"
+     ]
+    },
+    {
      "condition": "metabolic-support",
      "label": "Metabolic support",
      "evidence": 8,
@@ -8054,6 +8105,16 @@
      ]
     },
     {
+     "condition": "menopause",
+     "label": "Menopause",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5778"
+     ]
+    },
+    {
      "condition": "menstrual-cramps",
      "label": "Menstrual cramps",
      "evidence": 5,
@@ -8450,6 +8511,16 @@
      ]
     },
     {
+     "condition": "liver-support",
+     "label": "Liver support",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5784"
+     ]
+    },
+    {
      "condition": "migraine",
      "label": "Migraine",
      "evidence": 7,
@@ -8594,17 +8665,6 @@
      ]
     },
     {
-     "condition": "cardiovascular-support",
-     "label": "Cardiovascular / heart health",
-     "evidence": 7,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-3989",
-      "REF-5382"
-     ]
-    },
-    {
      "condition": "inflammation",
      "label": "Inflammation (general)",
      "evidence": 7,
@@ -8632,6 +8692,16 @@
      "inferred": false,
      "references": [
       "REF-5374"
+     ]
+    },
+    {
+     "condition": "cardiovascular-support",
+     "label": "Cardiovascular / heart health",
+     "evidence": 1,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-3989"
      ]
     }
    ]
@@ -9479,16 +9549,6 @@
      ]
     },
     {
-     "condition": "high-blood-pressure",
-     "label": "High blood pressure",
-     "evidence": 7,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-5282"
-     ]
-    },
-    {
      "condition": "cancer",
      "label": "Cancer (anticancer research)",
      "evidence": 2,
@@ -10256,6 +10316,16 @@
    "wp_post_id": null,
    "indications": [
     {
+     "condition": "asthma",
+     "label": "Asthma",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5420"
+     ]
+    },
+    {
      "condition": "cancer",
      "label": "Cancer (anticancer research)",
      "evidence": 2,
@@ -10312,6 +10382,30 @@
    "wp_post_id": null,
    "indications": [
     {
+     "condition": "bronchitis",
+     "label": "Bronchitis",
+     "evidence": 9,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-0472",
+      "REF-0473",
+      "REF-5785"
+     ]
+    },
+    {
+     "condition": "cough",
+     "label": "Cough",
+     "evidence": 9,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-0472",
+      "REF-0473",
+      "REF-5785"
+     ]
+    },
+    {
      "condition": "asthma",
      "label": "Asthma",
      "evidence": 7,
@@ -10319,32 +10413,6 @@
      "inferred": true,
      "references": [
       "REF-3577"
-     ]
-    },
-    {
-     "condition": "bronchitis",
-     "label": "Bronchitis",
-     "evidence": 7,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-0472",
-      "REF-0473",
-      "REF-0575",
-      "REF-5395"
-     ]
-    },
-    {
-     "condition": "cough",
-     "label": "Cough",
-     "evidence": 7,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-0472",
-      "REF-0473",
-      "REF-0575",
-      "REF-5395"
      ]
     },
     {
@@ -14021,6 +14089,16 @@
      ]
     },
     {
+     "condition": "anxiety",
+     "label": "Anxiety",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5771"
+     ]
+    },
+    {
      "condition": "arthritis",
      "label": "Arthritis / joint pain",
      "evidence": 5,
@@ -14029,6 +14107,36 @@
      "references": [
       "REF-2929",
       "REF-5692"
+     ]
+    },
+    {
+     "condition": "high-blood-pressure",
+     "label": "High blood pressure",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5772"
+     ]
+    },
+    {
+     "condition": "low-libido",
+     "label": "Low libido",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5787"
+     ]
+    },
+    {
+     "condition": "depression",
+     "label": "Low mood / depression",
+     "evidence": 5,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5771"
      ]
     },
     {
@@ -14186,6 +14294,16 @@
      "inferred": false,
      "references": [
       "REF-3732"
+     ]
+    },
+    {
+     "condition": "stress",
+     "label": "Stress",
+     "evidence": 3,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-1530"
      ]
     },
     {
@@ -15300,6 +15418,23 @@
      ]
     },
     {
+     "condition": "cancer",
+     "label": "Cancer (anticancer research)",
+     "evidence": 3,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-2922",
+      "REF-2916",
+      "REF-2915",
+      "REF-2879",
+      "REF-2885",
+      "REF-2886",
+      "REF-2888",
+      "REF-5786"
+     ]
+    },
+    {
      "condition": "arthritis",
      "label": "Arthritis / joint pain",
      "evidence": 2,
@@ -15319,22 +15454,6 @@
       "REF-2918",
       "REF-2914",
       "REF-2913"
-     ]
-    },
-    {
-     "condition": "cancer",
-     "label": "Cancer (anticancer research)",
-     "evidence": 2,
-     "status": "needs-review",
-     "inferred": true,
-     "references": [
-      "REF-2922",
-      "REF-2916",
-      "REF-2915",
-      "REF-2879",
-      "REF-2885",
-      "REF-2886",
-      "REF-2888"
      ]
     },
     {

@@ -285,6 +285,17 @@ indications:
   reference_ids:
   - REF-5470
   status: verified
+- condition: menopause
+  note: In a 2024 single-blind placebo-controlled RCT in perimenopausal women in India, 10 g of flaxseed
+    a day for 3 months lowered menopausal symptom scores far more than placebo; earlier placebo-controlled
+    trials, a 2013 systematic review and a 2016 meta-analysis found no clear benefit for hot flushes
+  reference_ids:
+  - REF-5778
+  status: verified
+  null_result_ids:
+  - REF-5779
+  - REF-5780
+  - REF-5781
 contraindications:
 - note: Flaxseeds are safe for most people at recommended food amounts (1–2 tablespoons ground/day). They
     must be ground or milled to be bioavailable - whole seeds largely pass through the gut undigested.
@@ -456,7 +467,10 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   condition, single-arm, or not significant); 2021 OTC constipation SR (only a yogurt + prunes +
   linseed oil combination); 2014 flax and breast cancer SR (re-reviews the trial already on the
   cancer pair); 2018 raw-smoothie cyanide survey (journal of uncertain standing); anaphylaxis,
-  rhinoconjunctivitis and pseudolymphoma reports with no abstract.'
+  rhinoconjunctivitis and pseudolymphoma reports with no abstract.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): B2 - NEW menopause pair (2024 Cureus RCT) with the 2013 systematic review,
+  2012 phase III and 2010 trials as no-effect studies.'
 drug_class_interactions:
 - drug_class: anticoagulants-antiplatelets
   severity: insufficient

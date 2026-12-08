@@ -216,6 +216,26 @@ indications:
   - REF-5670
   - REF-5671
   status: verified
+- condition: depression
+  note: In a 2022 meta-analysis of 9 studies, cocoa-rich products lowered depressive symptoms (medium
+    effect); most studies were single doses or lasted a few days, so long-term effects are unknown
+  reference_ids:
+  - REF-5769
+  status: verified
+- condition: anxiety
+  note: In a 2022 meta-analysis of 9 studies, cocoa-rich products lowered anxiety symptoms (medium effect);
+    most studies were single doses or lasted a few days, so long-term effects are unknown
+  reference_ids:
+  - REF-5769
+  status: verified
+- condition: high-cholesterol
+  note: In a 2022 meta-analysis of 12 RCTs in type 2 diabetes, long-term cocoa products lowered LDL cholesterol;
+    a 2025 dose-response meta-analysis in type 2 diabetes found only triglycerides changed
+  reference_ids:
+  - REF-5670
+  status: verified
+  null_result_ids:
+  - REF-5770
 contraindications:
 - note: '• Stimulant effect (most common issue): cacao naturally contains theobromine (and some caffeine).
     In larger amounts it can feel like a “gentle coffee”: faster heartbeat, restlessness, trouble sleeping.
@@ -329,4 +349,8 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (combinations), COCOA birth-cohort studies (acronym, not cocoa).
   | 2026-12-01: symptom-source audit research-deepening batch 34 - Cross-plant addition from batch
   34 (linden): the 1999 radio-iron study (Hurrell et al.) tested cocoa alongside lime flower and
-  other drinks; added as an iron-absorption note.'
+  other drinks; added as an iron-absorption note.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): B2/F22 - NEW depression and anxiety pairs (2022 mood meta-analysis) and NEW
+  high-cholesterol pair (2022 T2D meta-analysis, REF-5670) with the 2025 dose-response
+  meta-analysis as a no-effect study.'

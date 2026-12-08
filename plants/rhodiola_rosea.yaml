@@ -265,6 +265,12 @@ indications:
   reference_ids:
   - REF-3733
   status: verified
+- condition: stress
+  note: In a 2015 randomized trial in 80 mildly anxious adults, rhodiola reduced self-reported stress
+    and anxiety compared with no treatment (no placebo; the authors could not establish cause and effect)
+  reference_ids:
+  - REF-1530
+  status: verified
 contraindications:
 - note: Generally well tolerated. May cause agitation, insomnia, or vivid dreams in sensitive individuals
     - take in the morning. Avoid in manic episodes or severe anxiety. Theoretical interactions with MAOIs,
@@ -396,4 +402,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   meta-analysis (antioxidant only, no ergogenic effect; no vocabulary condition), caffeine +
   rhodiola, rhodiola + saffron, Cimicifuga + rhodiola, ADAPT-232 and other combinations, Chinese
   "rhodiola" injections and capsules (species not R. rosea or not stated), R. crenulata trials
-  (other species), healthy-volunteer reaction-time study (not padded), preprints.'
+  (other species), healthy-volunteer reaction-time study (not padded), preprints.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F21 - NEW stress pair from the 2015 Cropley trial (REF-1530; vs no
+  treatment).'

@@ -299,7 +299,9 @@ indications:
   - REF-0200
   - REF-0659
 - condition: cancer
-  note: Extracts and compounds slowed several cancer types in cell and animal studies (preclinical)
+  note: Extracts and compounds slowed several cancer types in cell and animal studies (preclinical); a
+    2018 Chinese trial in 424 breast-cancer patients reported better response and survival when a selfheal
+    preparation was added to chemotherapy (randomisation and blinding not described)
   reference_ids:
   - REF-2922
   - REF-2916
@@ -308,7 +310,8 @@ indications:
   - REF-2885
   - REF-2886
   - REF-2888
-  status: needs-review
+  - REF-5786
+  status: verified
   mechanistic_exclude_ids:
   - REF-2878
 - condition: blood-sugar
@@ -440,4 +443,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   described inconsistently, so it was not added. Not added: SKI 306X / SKCPT (Clematis +
   Trichosanthes + Prunella combination) knee OA trials, Xiakucao + methimazole retrospective
   study, 2019 subacute thyroiditis study (no vocabulary condition), 2024 heavy-metal risk
-  assessment (risks within acceptable limits), lab and animal studies.'
+  assessment (risks within acceptable limits), lab and animal studies.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F19 - 2018 breast-cancer trial (PMID 30123125) added to cancer.'

@@ -6754,16 +6754,6 @@
      ]
     },
     {
-     "condition": "skin-irritation",
-     "label": "Skin irritation",
-     "evidence": 7,
-     "status": "needs-review",
-     "inferred": true,
-     "references": [
-      "REF-0051"
-     ]
-    },
-    {
      "condition": "high-blood-pressure",
      "label": "High blood pressure",
      "evidence": 5,
@@ -6812,6 +6802,14 @@
      "references": [
       "REF-3111"
      ]
+    },
+    {
+     "condition": "skin-irritation",
+     "label": "Skin irritation",
+     "evidence": 1,
+     "status": "needs-review",
+     "inferred": true,
+     "references": []
     }
    ]
   },

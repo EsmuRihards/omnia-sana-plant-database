@@ -241,43 +241,46 @@ indications:
   - REF-5357
   status: verified
 contraindications:
-- note: 'When taken by mouth: Fennel is commonly consumed in foods. It is possibly safe when used as medicine
-    at appropriate doses for a short period of time. There isn''t enough reliable information to know
-    whether fennel is safe when used long-term. Although rare, side effects might include stomach upset
-    and seizures.'
-  severity: info
-  reference_ids: []
-  status: needs-review
-- note: 'When applied to the skin: Fennel is possibly safe. Fennel can make skin extra sensitive to the
-    sun and make it easier to get a sunburn. Wear sunblock if you are light-skinned. Special Precautions
-    and Warnings When taken by mouth: Fennel is commonly consumed in foods. It is possibly safe when used
-    as medicine at appropriate doses for a short period of time. There isn''t enough reliable information
-    to know whether fennel is safe when used long-term. Although rare, side effects might include stomach
-    upset and seizures.'
+- note: 'Use as a medicine: the EU herbal monograph for bitter fennel fruit limits use to 2 weeks in adults
+    and adolescents and lists allergic reactions of the skin or airways as possible side effects (frequency
+    not known). It should not be used by people allergic to fennel, to other carrot-family plants (aniseed,
+    caraway, celery, coriander, dill), to anethole or to mugwort pollen.'
   severity: caution
-  reference_ids: []
-  status: needs-review
-- note: 'When applied to the skin: Fennel is possibly safe. Fennel can make skin extra sensitive to the
-    sun and make it easier to get a sunburn. Wear sunblock if you are light-skinned.'
+  reference_ids:
+  - REF-3080
+  status: verified
+- note: 'Sun sensitivity: allergic reactions to fennel taken by mouth or applied to the skin can include
+    sensitivity to sunlight, and LactMed advises avoiding excessive sun or UV light while using it. A
+    2019 lab analysis of 33 fennel fruit samples found that their sun-sensitising furocoumarins stayed
+    below the strictest safety limits, even at the highest EU monograph dose.'
   severity: info
-  reference_ids: []
-  status: needs-review
+  reference_ids:
+  - REF-5794
+  - REF-5795
+  status: verified
 - note: 'Pregnancy: in an observational study of 600 women in southern Italy, regular fennel use during
     pregnancy was linked to a shorter pregnancy (an association, not proof of harm).'
   severity: caution
   reference_ids:
   - REF-5359
   status: verified
-- note: 'Breast-feeding: Fennel is possibly unsafe. There are some reports of breast-feeding infants with
-    damage to their nervous systems after they were exposed to herbal tea containing fennel through breastmilk.'
-  severity: info
-  reference_ids: []
-  status: needs-review
-- note: 'Children: Fennel is possibly safe when used at appropriate doses for up to one week in young
-    infants with colic.'
-  severity: info
-  reference_ids: []
-  status: needs-review
+- note: 'Breast-feeding: anethole, the main component of fennel oil, passes into breast milk, and heavy
+    use by mothers of a herbal tea containing fennel, anise and other herbs appeared to poison two breastfed
+    newborns (LactMed review). The EU herbal monograph does not recommend medicinal fennel during pregnancy
+    or breast-feeding because its safety has not been established.'
+  severity: caution
+  reference_ids:
+  - REF-5794
+  - REF-3080
+  status: verified
+- note: 'Children: fennel has been used alone and with other herbs to treat colic in babies (LactMed review),
+    but the EU herbal monograph does not recommend fennel tea for children under 4 years because of a
+    lack of data, and limits use in children aged 4 to 12 to less than a week, with a low estragole intake.'
+  severity: caution
+  reference_ids:
+  - REF-5794
+  - REF-3080
+  status: verified
 - note: 'Allergy: people allergic to celery, birch or mugwort pollen often react to fennel and other carrot-family
     spices in skin tests (the celery-mugwort-spice syndrome), and a combined fennel and mugwort allergy
     has been traced to a shared allergen (allergy studies).'
@@ -286,17 +289,27 @@ contraindications:
   - REF-5362
   - REF-5363
   status: verified
-- note: 'Bleeding disorders: Fennel might slow blood clotting. Taking fennel might increase the risk of
-    bleeding or bruising in people with bleeding disorders.'
-  severity: info
-  reference_ids: []
-  status: needs-review
-- note: 'Hormone-sensitive condition such as breast cancer, uterine cancer, ovarian cancer, endometriosis,
-    or uterine fibroids: Fennel might act like estrogen. If you have any condition that might be made
-    worse by estrogen, do not use fennel. (WebMD, n.d.b)'
+- note: 'Blood clotting: fennel essential oil and anethole, its main component, reduced platelet clumping
+    in lab tests and prevented blood clots in mice without causing bleeding (lab and animal study). In
+    one case report, a healthy person who took fennel seeds together with bee propolis before eyebrow-lift
+    surgery bled heavily during and after the operation; the report attributes the bleeding to the two
+    products taken together.'
   severity: caution
-  reference_ids: []
-  status: needs-review
+  reference_ids:
+  - REF-5796
+  - REF-5798
+  status: verified
+- note: 'Hormone-sensitive conditions (such as breast, womb or ovarian cancer, endometriosis or fibroids):
+    fennel has been used as an oestrogen-like remedy for thousands of years, and anethole, the main component
+    of its oil, is a plant oestrogen (historical review; LactMed). Long-term fennel use in babies and
+    young girls has been linked to early breast development (case reports).'
+  severity: caution
+  reference_ids:
+  - REF-5797
+  - REF-5794
+  - REF-5360
+  - REF-5361
+  status: verified
 - note: 'Duke (2002) rates fennel as ++ and notes antispasmodic, carminative, and digestive activities
     at experimental levels (score 1). Its estrogenic activity is well-documented, and it is traditionally
     used as a lactagogue. Commission E approves fennel for dyspeptic complaints and upper respiratory
@@ -466,4 +479,15 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (vaginal atrophy, no vocab condition), hirsutism gels, fennel vs dimethicone, mefenamic acid or
   evening primrose (active comparators), fennel + chamomile, saffron, valerian, Rosa damascena,
   Echium, ginger, curcumin and other combinations, the 2020 Cochrane galactagogue review (fennel
-  not separable in the abstract), heated fennel compresses.'
+  not separable in the abstract), heated fennel compresses.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 part 2 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F12 - the seven unsourced (WebMD-derived) safety notes replaced: the
+  duplicate oral-plus-skin note removed; oral use, children, pregnancy and breast-feeding
+  re-sourced to the EU monograph REF-3080 and LactMed REF-5794 (NCBI Bookshelf showed a browser
+  check, so the LactMed text was read from Europe PMC); sun sensitivity to LactMed plus the 2019
+  furocoumarin analysis REF-5795; clotting to the 2007 animal study REF-5796 and the 2021
+  fennel-plus-propolis surgical bleeding case REF-5798 (PubMed fennel/foeniculum AND
+  platelet/thrombosis/anticoagulant/bleeding: 20 hits, no other human clotting data);
+  hormone-sensitive conditions to Albert-Puleo 1980 REF-5797, LactMed and the thelarche cases. The
+  "possibly safe for a week in infant colic" wording was dropped: the EU monograph does not
+  recommend fennel tea under 4 years.'

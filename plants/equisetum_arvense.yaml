@@ -251,6 +251,15 @@ contraindications:
   reference_ids:
   - REF-5345
   status: verified
+- note: 'Low blood sodium: a 70-year-old woman who had taken a field horsetail tablet every day for 10
+    years was admitted with severe hyponatraemia (sodium 113 mmol/L). It was put down mainly to two days
+    of poor eating and drinking with SIADH, possibly made worse by horsetail''s diuretic effect (case
+    report, rated a possible adverse reaction). The same report lists an earlier case of severe hyponatraemia
+    with a seizure in a 32-year-old woman after home-made horsetail juice (species not stated).'
+  severity: caution
+  reference_ids:
+  - REF-5793
+  status: verified
 references:
 - REF-1398
 - REF-0727
@@ -351,7 +360,13 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   E. telmateia, E. hyemale (other species).
   | 2026-11-26: owner approved the batch-12 draft interaction antiretrovirals (two
   virological-breakthrough cases with a horsetail-containing supplement, REF-5344) - status
-  approved.'
+  approved.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 part 2 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F10 - 2021 Can J Hosp Pharm case REF-5793 (no PubMed abstract; read in full)
+  added as a hyponatraemia caution. The 2018 Annals letter (PMID 29809246, home-made horsetail
+  juice, species not stated) and its two 2019 reply letters were not read directly (no abstract);
+  the 2018 case is described only as summarised in REF-5793. The 1996 Spanish letter (PMID
+  8656776) concerns Equisetum telmateia (other species).'
 drug_class_interactions:
 - drug_class: antiretrovirals
   severity: caution

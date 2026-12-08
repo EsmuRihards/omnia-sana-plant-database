@@ -17426,8 +17426,8 @@
      "condition": "memory",
      "label": "Memory",
      "evidence": 10,
-     "status": "needs-review",
-     "inferred": true,
+     "status": "verified",
+     "inferred": false,
      "references": [
       "REF-0740",
       "REF-0283",
@@ -17442,8 +17442,8 @@
      "condition": "cognitive-function",
      "label": "Cognitive function",
      "evidence": 9,
-     "status": "needs-review",
-     "inferred": true,
+     "status": "verified",
+     "inferred": false,
      "references": [
       "REF-0740",
       "REF-0283",

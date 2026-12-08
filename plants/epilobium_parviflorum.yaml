@@ -21,9 +21,7 @@ constituents:
   reference_ids:
   - REF-0403
   - REF-0618
-  - REF-2297
   - REF-2298
-  - REF-2299
   - REF-2300
 - name: Flavonoids (myricetin and quercetin glycosides)
   compounds:
@@ -201,9 +199,7 @@ references:
 - REF-0803
 - REF-0804
 - REF-0618
-- REF-2297
 - REF-2298
-- REF-2299
 - REF-2300
 - REF-2302
 - REF-2303
@@ -263,4 +259,9 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Journal of Ethn
   SAFE hits), Europe PMC, ClinicalTrials.gov (0) and OpenAlex. No human study of E. parviflorum
   alone: prostate products combine Epilobium (often E. angustifolium, another species) with other
   ingredients (PEA + Calendula suppositories, a Solidago phyto-complex, a multi-herb food
-  supplement); the rest is a canine BPH case and lab work. Settled.'
+  supplement); the rest is a canine BPH case and lab work. Settled.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 part 2 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F10 - REF-2297 and REF-2299 (oenothein B isolated from Epilobium
+  angustifolium) removed from the oenothein B constituent and the references list (other species)
+  and moved to Chamerion angustifolium. The constituent keeps REF-0403, REF-0618, REF-2298 and
+  REF-2300.'

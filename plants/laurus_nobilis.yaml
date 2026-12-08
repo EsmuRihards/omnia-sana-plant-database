@@ -222,8 +222,9 @@ contraindications:
   - REF-5434
   status: verified
 - note: 'Identification: an 84-year-old developed complete heart block after drinking a tea of oleander
-    leaves mistaken for bay leaves, and needed an antidote and a pacemaker (case report). Oleander contains
-    heart poisons (cardiac glycosides) in all its parts.'
+    leaves mistaken for bay leaves, and needed an antidote and temporary external pacing (case report).
+    See the oleander lookalike entry for how to tell them apart. Oleander contains heart poisons (cardiac
+    glycosides) in all its parts.'
   severity: warning
   reference_ids:
   - REF-5435
@@ -276,6 +277,45 @@ dangerous_lookalikes:
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-07'
+- dangerous_plant: nerium-oleander
+  severity: fatal
+  confused_part: Leaves picked for cooking or for a herbal tea; a single oleander leaf can pass for a
+    bay leaf.
+  confusion_context: Oleander (Nerium oleander) is an evergreen garden shrub, native to Asia and the Mediterranean
+    region and now widespread; one of its common names is rose bay. Like bay, its leaves are leathery,
+    dark green, glossy and elongated. An 84-year-old developed stomach symptoms about four hours after
+    drinking a tea of oleander leaves mistaken for bay leaves, and later heart tracings showed complete
+    heart block, treated with digoxin antibodies and external pacing. All parts of oleander contain heart
+    poisons (cardiac glycosides, mainly oleandrin); one or a few leaves may be lethal in children, and
+    a home-made oleander leaf infusion has caused a fatal heart-rhythm disturbance.
+  distinguishing_features:
+  - 'Leaf arrangement (most decisive; check the twig): bay leaves grow singly, alternating along the twig.
+    Oleander leaves grow in opposite pairs or in rings (whorls) of 3 or 4 at the same point on the stem.'
+  - 'Leaf shape: oleander leaves are long, narrow and lance-shaped, about 10-18 cm long, with a sharp
+    tip and a prominent midrib. Bay leaves are shorter and broader, oval to oblong, tapering to a point.'
+  - 'Stalk and edge: bay has a red leaf-stalk and a slightly wavy leaf edge. Oleander leaves sit on a
+    short stalk.'
+  - 'Smell: bay leaves are aromatic; oil cells in the leaf give the familiar bay smell when it is crushed.
+    Use smell only as a supporting check, together with the twig.'
+  - 'Flowers: oleander bears showy funnel-shaped flowers in white, pink, salmon or apricot at the branch
+    tips from late spring to late summer.'
+  - 'A loose leaf is not enough: both are leathery, dark green and glossy, so a single picked leaf is
+    hard to identify on its own.'
+  key_test: Look at the twig, not just the leaf. Leaves set singly, alternating along the twig, oval to
+    oblong with a red stalk and a warm bay smell when crushed = bay. Long, narrow, sharply pointed leaves
+    in pairs or rings of 3-4 around the stem, often on a shrub with showy pink or white funnel-shaped
+    flowers = oleander - do not use it; it is a heart poison. If you cannot see how the leaves sit on
+    the twig, do not use them.
+  reference_ids:
+  - REF-5435
+  - REF-5790
+  - REF-5791
+  - REF-2657
+  - REF-5788
+  - REF-5789
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-08'
 provenance: book+pubmed
 status: verified
 last_updated: '2026-08-15'
@@ -329,4 +369,11 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   mixture (combination); Frullania cross-sensitisation chemistry (1975); West Indian bay (Pimenta
   racemosa) GRAS review (other species); 2022 and 2020 uncontrolled tea studies (REF-1682/1683,
   cited for dosage only). Possible follow-up for the owner: oleander as a formal Dangerous
-  Lookalikes entry (needs a sourced toxicology and distinguishing-features write-up).'
+  Lookalikes entry (needs a sourced toxicology and distinguishing-features write-up).
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 part 2 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): D1 - oleander (Nerium oleander) added as an approved fatal Dangerous
+  Lookalike: leaf arrangement (bay alternate, oleander opposite or in whorls of 3-4; NC State
+  Extension REF-5790/REF-5791), shape and size (Mantelli 2023 REF-5435; Malaspina 2022 REF-2657),
+  flowers (REF-5790); fatal leaf-infusion case REF-5789. New vocab term nerium-oleander (REF-5435,
+  REF-5788, REF-5789, REF-5790). The oleander caution now says external pacing (the case report),
+  not a pacemaker, and points to the entry. eFloras returned 403 (not used).'

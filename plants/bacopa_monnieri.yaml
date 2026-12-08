@@ -179,7 +179,7 @@ indications:
   - REF-0283
   - REF-2107
   - REF-5194
-  status: needs-review
+  status: verified
   null_result_ids:
   - REF-5196
 - condition: inflammation
@@ -198,7 +198,7 @@ indications:
   - REF-3458
   - REF-5194
   - REF-5195
-  status: needs-review
+  status: verified
   null_result_ids:
   - REF-5196
 - condition: anxiety
@@ -330,4 +330,9 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   condition); cevimeline toxicity case (supplement also had phosphatidylserine); necrotising
   myopathy letter (no abstract); in vitro CYP screen (negligible inhibition).
   | 2026-11-24: owner approved the research-deepening draft herb-drug interaction(s):
-  antidepressants-serotonergic.'
+  antidepressants-serotonergic.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 part 2 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F5 - memory and cognitive-function status needs-review -> verified: every
+  cited study is a Bacopa-only human RCT, systematic review or meta-analysis (REF-0283, REF-0740,
+  REF-2107, REF-3456..3458, REF-5194, REF-5195; no-effect REF-5196), checked against the
+  abstracts.'

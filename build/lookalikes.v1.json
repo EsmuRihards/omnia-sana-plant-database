@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/lookalikes@1",
- "count": 75,
+ "count": 77,
  "plants_covered": 189,
  "dangerous_plants": [
   {
@@ -354,7 +354,7 @@
     "fairy gloves"
    ],
    "toxic_principle": "Cardiac glycosides (digitoxin, digoxin-like glycosides)",
-   "toxicity": "All parts contain heart poisons; the non-flowering leaf rosette is easily mistaken for comfrey, mullein or borage, and ingestion causes nausea, disturbed colour vision and dangerous, potentially fatal heart-rhythm disturbances.",
+   "toxicity": "All parts contain heart poisons; the non-flowering leaf rosette is easily mistaken for comfrey, mullein, borage or sorrel, and ingestion causes nausea, disturbed colour vision and dangerous, potentially fatal heart-rhythm disturbances.",
    "toxicity_category": "cardiotoxic",
    "onset": "Delayed (several hours)",
    "default_severity": "fatal",
@@ -363,7 +363,9 @@
     "REF-2604",
     "REF-2605",
     "REF-2606",
-    "REF-2607"
+    "REF-2607",
+    "REF-5639",
+    "REF-5668"
    ]
   },
   {
@@ -614,6 +616,30 @@
    "references": [
     "REF-2691",
     "REF-2692"
+   ]
+  },
+  {
+   "id": "nerium-oleander",
+   "label": "Oleander",
+   "scientific_name": "Nerium oleander",
+   "family": "Apocynaceae",
+   "kingdom": "plant",
+   "synonyms": [
+    "rosebay",
+    "rose bay",
+    "rose laurel",
+    "common oleander"
+   ],
+   "toxic_principle": "Cardiac glycosides, mainly oleandrin, with oleandrigenin, adynerin, digitoxigenin and others",
+   "toxicity": "All parts of the plant are poisonous. Ingestion causes stomach upset and digoxin-like heart-rhythm disturbances such as complete heart block; one or a few leaves may be lethal in children, and a home-made oleander leaf infusion has caused a fatal arrhythmia. Its leathery, dark green, glossy leaves have been brewed as a tea in mistake for bay leaves.",
+   "toxicity_category": "cardiotoxic",
+   "onset": "Hours (stomach symptoms about 4 hours after a leaf tea in the bay case); serious heart-rhythm changes can follow later, even in someone who feels well",
+   "default_severity": "fatal",
+   "references": [
+    "REF-5435",
+    "REF-5788",
+    "REF-5789",
+    "REF-5790"
    ]
   },
   {
@@ -1130,6 +1156,32 @@
    "wp_post_id": null,
    "review_outcome": "has-lookalikes",
    "lookalikes": [
+    {
+     "dangerous_plant": "nerium-oleander",
+     "dangerous_plant_label": "Oleander",
+     "kingdom": "plant",
+     "severity": "fatal",
+     "confused_part": "Leaves picked for cooking or for a herbal tea; a single oleander leaf can pass for a bay leaf.",
+     "confusion_context": "Oleander (Nerium oleander) is an evergreen garden shrub, native to Asia and the Mediterranean region and now widespread; one of its common names is rose bay. Like bay, its leaves are leathery, dark green, glossy and elongated. An 84-year-old developed stomach symptoms about four hours after drinking a tea of oleander leaves mistaken for bay leaves, and later heart tracings showed complete heart block, treated with digoxin antibodies and external pacing. All parts of oleander contain heart poisons (cardiac glycosides, mainly oleandrin); one or a few leaves may be lethal in children, and a home-made oleander leaf infusion has caused a fatal heart-rhythm disturbance.",
+     "distinguishing_features": [
+      "Leaf arrangement (most decisive; check the twig): bay leaves grow singly, alternating along the twig. Oleander leaves grow in opposite pairs or in rings (whorls) of 3 or 4 at the same point on the stem.",
+      "Leaf shape: oleander leaves are long, narrow and lance-shaped, about 10-18 cm long, with a sharp tip and a prominent midrib. Bay leaves are shorter and broader, oval to oblong, tapering to a point.",
+      "Stalk and edge: bay has a red leaf-stalk and a slightly wavy leaf edge. Oleander leaves sit on a short stalk.",
+      "Smell: bay leaves are aromatic; oil cells in the leaf give the familiar bay smell when it is crushed. Use smell only as a supporting check, together with the twig.",
+      "Flowers: oleander bears showy funnel-shaped flowers in white, pink, salmon or apricot at the branch tips from late spring to late summer.",
+      "A loose leaf is not enough: both are leathery, dark green and glossy, so a single picked leaf is hard to identify on its own."
+     ],
+     "key_test": "Look at the twig, not just the leaf. Leaves set singly, alternating along the twig, oval to oblong with a red stalk and a warm bay smell when crushed = bay. Long, narrow, sharply pointed leaves in pairs or rings of 3-4 around the stem, often on a shrub with showy pink or white funnel-shaped flowers = oleander - do not use it; it is a heart poison. If you cannot see how the leaves sit on the twig, do not use them.",
+     "references": [
+      "REF-5435",
+      "REF-5790",
+      "REF-5791",
+      "REF-2657",
+      "REF-5788",
+      "REF-5789"
+     ],
+     "status": "approved"
+    },
     {
      "dangerous_plant": "prunus-laurocerasus",
      "dangerous_plant_label": "Cherry laurel",
@@ -1773,7 +1825,7 @@
      "kingdom": "plant",
      "severity": "fatal",
      "confused_part": "Young non-flowering basal-rosette leaves gathered in spring for tea or infusion, before either plant flowers.",
-     "confusion_context": "Comfrey and foxglove both form a ground rosette of large, soft-hairy, grey-green oval leaves, and comfrey leaf is exactly the part harvested for herbal tea. Foxglove leaves contain cardiac glycosides and are potentially fatal; documented poisonings include a woman who developed heart block after an infusion of 'boiled comfrey leaves' that was actually foxglove, and an outbreak of nine people poisoned by 'comfrey' tea that was foxglove. The plants are hardest to tell apart before flowering.",
+     "confusion_context": "Comfrey and foxglove both form a ground rosette of large, soft-hairy, grey-green oval leaves, and comfrey leaf is exactly the part harvested for herbal tea. Foxglove leaves contain cardiac glycosides and are potentially fatal; documented poisonings include a woman who developed heart block after an infusion of 'boiled comfrey leaves' that was actually foxglove, and an outbreak of nine people poisoned by 'comfrey' tea that was foxglove. In a fatal case, a 55-year-old woman developed uncontrollable heart-rhythm disturbances after drinking 'comfrey' tea that a botanist confirmed was foxglove, and died on her seventh day in hospital despite antidote treatment and heart-lung support (ECMO). The plants are hardest to tell apart before flowering.",
      "distinguishing_features": [
       "Leaf margin (most decisive): comfrey leaves are entire - a smooth, unbroken edge. Foxglove leaves are finely toothed or scalloped along the whole margin.",
       "Comfrey leaf bases run down the stem as raised wings (decurrent), so the stem looks winged; foxglove leaves narrow to a stalk and do not wing the stem.",
@@ -1783,7 +1835,8 @@
      "references": [
       "REF-2603",
       "REF-2604",
-      "REF-2608"
+      "REF-2608",
+      "REF-5668"
      ],
      "status": "approved"
     }
@@ -1830,6 +1883,28 @@
    "wp_post_id": null,
    "review_outcome": "has-lookalikes",
    "lookalikes": [
+    {
+     "dangerous_plant": "digitalis-purpurea",
+     "dangerous_plant_label": "Foxglove",
+     "kingdom": "plant",
+     "severity": "fatal",
+     "confused_part": "Young leaves picked from the ground rosette for salads, smoothies or soup, before either plant flowers.",
+     "confusion_context": "Common sorrel grows as a ground rosette of leaves picked for their sharp, citrus taste. First-year foxglove also forms a ground rosette of leaves, and foxglove contains poisonous heart glycosides (digoxin, digitoxin and gitoxin). A 43-year-old woman developed persistent vomiting and ECG changes after drinking a smoothie of wild plants picked in the woods, having mistaken foxglove for common sorrel. A normal digoxin blood test does not rule out foxglove poisoning, because the other foxglove glycosides show up only weakly in that test. Foxglove mistaken for comfrey has caused death.",
+     "distinguishing_features": [
+      "Leaf base (most decisive): every sorrel leaf has two pointed \"tails\" (lobes) at its base, giving an arrow shape; even young sorrel leaves, which are shorter and more rounded, have them. Foxglove leaves are oval, with no tails at the base.",
+      "Surface and edge: foxglove leaves are hairy, with a toothed edge. Sorrel leaves are shiny.",
+      "In flower they are very different: sorrel sends up summer spikes of many small red to yellow flowers; foxglove has a tall spike of pink-purple, tube-shaped flowers with darker spots on the lower lip.",
+      "Do not taste a leaf to identify it; check the leaf base instead."
+     ],
+     "key_test": "Check the base of every leaf you pick. Two pointed tails at the leaf base, giving an arrow shape, on a shiny leaf = sorrel. An oval, hairy leaf with a toothed edge and no tails = foxglove - do not eat it; it is a heart poison. If any leaf in your bunch lacks the tails, throw the whole bunch away.",
+     "references": [
+      "REF-5639",
+      "REF-5792",
+      "REF-2608",
+      "REF-5668"
+     ],
+     "status": "approved"
+    },
     {
      "dangerous_plant": "arum-maculatum",
      "dangerous_plant_label": "Lords-and-ladies (cuckoo-pint)",

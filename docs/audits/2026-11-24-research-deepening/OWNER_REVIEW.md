@@ -194,9 +194,42 @@ Grouped by batch; each item is "keep as is?" unless stated.
   - Symptom-tool pairs 1,543 -> 1,555.
   - Species audit: "did" added as a stop word (prose false positive); 104 suspects.
 
+**Still to apply** (after part 1):
+- B1: whole-database no-effect classification audit.
+- B2/B7: retro sweep of earlier campaigns.
+- E: new conditions.
+
+## Applied, part 2 (2026-12-08, `fix_owner2.py`, change log `batches/owner2_changes.tsv`)
+
+- **Lookalikes (approved, fatal):**
+  - D1: oleander added for bay laurel, with a new vocabulary term `nerium-oleander`.
+    - Key test: how the leaves sit on the twig. Bay leaves grow singly and alternate; oleander leaves grow in pairs or rings of 3-4.
+    - Supporting checks: oleander's long, narrow leaves and showy funnel flowers; bay's red leaf-stalk and smell.
+    - Sources: the 2023 bay case report, NC State Extension profiles of both plants, the 2022 bay/cherry-laurel study, a fatal oleander-tea case and a 2022 oleandrin review.
+    - The bay caution now says "external pacing" (what the case report states) instead of "a pacemaker".
+  - D2: foxglove added for sorrel.
+    - Key test: the pointed "tails" at the sorrel leaf base. Foxglove leaves are oval and hairy, with a toothed edge.
+    - Sources: Wild Food UK, the Woodland Trust, the 2020 sorrel case and the fatal 2017 comfrey case.
+  - D3: the fatal 2017 foxglove-for-comfrey case added to comfrey's approved foxglove entry.
+  - The foxglove vocabulary term now also names sorrel.
+- **F5:**
+  - Bacopa memory 10 and cognition 9 moved from needs-review to verified. Every cited study tests Bacopa alone (human RCTs, a systematic review and meta-analyses).
+  - Birch wounds re-checked and kept. All of its sources concern the licensed bark-extract gel, used on the skin.
+- **F10:**
+  - Horsetail: new low-sodium caution from the 2021 case report, read in full.
+    - The case was a 70-year-old woman with sodium of 113 mmol/L after 10 years of a daily tablet, rated a "possible" reaction.
+    - The 2018 juice letter is mentioned only as that report summarises it.
+  - Willowherb: REF-2297/2299 (oenothein B from fireweed) moved to the fireweed record.
+- **F12:** fennel's seven unsourced safety notes replaced.
+  - The duplicate was removed.
+  - The others were rewritten to what the EU monograph, LactMed, a 2019 furocoumarin analysis, a 2007 animal study, a 2021 surgical-bleeding case (fennel with propolis) and a 1980 review support.
+  - The "possibly safe for a week in infant colic" wording was dropped. The EU monograph does not recommend fennel tea under 4 years.
+- **Totals and checks:**
+  - 11 new references (REF-5788..5798).
+  - Symptom-tool pairs unchanged (1,555); only the two bacopa statuses changed.
+  - Species audit: 104 -> 102 suspects.
+
 **Still to apply:**
 - B1: whole-database no-effect classification audit.
 - B2/B7: retro sweep of earlier campaigns.
-- D1-D3: lookalike entries.
 - E: new conditions.
-- F5, F10, F12.

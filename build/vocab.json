@@ -1596,7 +1596,7 @@
     "fairy gloves"
    ],
    "toxic_principle": "Cardiac glycosides (digitoxin, digoxin-like glycosides)",
-   "toxicity": "All parts contain heart poisons; the non-flowering leaf rosette is easily mistaken for comfrey, mullein or borage, and ingestion causes nausea, disturbed colour vision and dangerous, potentially fatal heart-rhythm disturbances.",
+   "toxicity": "All parts contain heart poisons; the non-flowering leaf rosette is easily mistaken for comfrey, mullein, borage or sorrel, and ingestion causes nausea, disturbed colour vision and dangerous, potentially fatal heart-rhythm disturbances.",
    "toxicity_category": "cardiotoxic",
    "onset": "Delayed (several hours)",
    "default_severity": "fatal",
@@ -1605,7 +1605,9 @@
     "REF-2604",
     "REF-2605",
     "REF-2606",
-    "REF-2607"
+    "REF-2607",
+    "REF-5639",
+    "REF-5668"
    ]
   },
   {
@@ -1856,6 +1858,30 @@
    "references": [
     "REF-2691",
     "REF-2692"
+   ]
+  },
+  {
+   "id": "nerium-oleander",
+   "label": "Oleander",
+   "scientific_name": "Nerium oleander",
+   "family": "Apocynaceae",
+   "kingdom": "plant",
+   "synonyms": [
+    "rosebay",
+    "rose bay",
+    "rose laurel",
+    "common oleander"
+   ],
+   "toxic_principle": "Cardiac glycosides, mainly oleandrin, with oleandrigenin, adynerin, digitoxigenin and others",
+   "toxicity": "All parts of the plant are poisonous. Ingestion causes stomach upset and digoxin-like heart-rhythm disturbances such as complete heart block; one or a few leaves may be lethal in children, and a home-made oleander leaf infusion has caused a fatal arrhythmia. Its leathery, dark green, glossy leaves have been brewed as a tea in mistake for bay leaves.",
+   "toxicity_category": "cardiotoxic",
+   "onset": "Hours (stomach symptoms about 4 hours after a leaf tea in the bay case); serious heart-rhythm changes can follow later, even in someone who feels well",
+   "default_severity": "fatal",
+   "references": [
+    "REF-5435",
+    "REF-5788",
+    "REF-5789",
+    "REF-5790"
    ]
   },
   {

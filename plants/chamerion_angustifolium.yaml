@@ -152,6 +152,8 @@ constituents:
     and prostate-supportive reputation in the related Epilobium species.
   reference_ids:
   - REF-1658
+  - REF-2297
+  - REF-2299
 - name: Flavonoids and phenolic acids
   compounds:
   - flavonoid
@@ -270,6 +272,8 @@ references:
 - REF-1665
 - REF-1666
 - REF-1667
+- REF-2297
+- REF-2299
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
@@ -347,4 +351,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   Europe PMC, ClinicalTrials.gov (0) and OpenAlex. No usable human study: the prostate and
   nocturia products combine Epilobium with other herbs, and the one single-extract nocturia food
   study is in a SCIRP journal (Beall''s list, not used); the rest is lab work, oenothein B from
-  other plants, and fire ecology. Settled.'
+  other plants, and fire ecology. Settled.
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 part 2 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): F10 - REF-2297 and REF-2299 (oenothein B isolated from E. angustifolium)
+  moved here from small-flowered willowherb, on the tannins constituent.'

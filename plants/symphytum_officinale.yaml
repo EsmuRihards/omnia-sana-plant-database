@@ -283,8 +283,10 @@ dangerous_lookalikes:
     oval leaves, and comfrey leaf is exactly the part harvested for herbal tea. Foxglove leaves contain
     cardiac glycosides and are potentially fatal; documented poisonings include a woman who developed
     heart block after an infusion of 'boiled comfrey leaves' that was actually foxglove, and an outbreak
-    of nine people poisoned by 'comfrey' tea that was foxglove. The plants are hardest to tell apart before
-    flowering.
+    of nine people poisoned by 'comfrey' tea that was foxglove. In a fatal case, a 55-year-old woman developed
+    uncontrollable heart-rhythm disturbances after drinking 'comfrey' tea that a botanist confirmed was
+    foxglove, and died on her seventh day in hospital despite antidote treatment and heart-lung support
+    (ECMO). The plants are hardest to tell apart before flowering.
   distinguishing_features:
   - 'Leaf margin (most decisive): comfrey leaves are entire - a smooth, unbroken edge. Foxglove leaves
     are finely toothed or scalloped along the whole margin.'
@@ -294,15 +296,16 @@ dangerous_lookalikes:
     and velvety, with a grey-felted, net-veined underside. Do not rely on hairiness alone - both feel
     hairy.
   key_test: 'Look closely at the leaf edge: a smooth, untoothed margin plus a leaf base that runs down
-    the stem as a wing = comfrey. A continuous line of small teeth or scallops along the edge = foxglove -
-    do not use it. If the margin is not clearly untoothed, do not forage.'
+    the stem as a wing = comfrey. A continuous line of small teeth or scallops along the edge = foxglove
+    - do not use it. If the margin is not clearly untoothed, do not forage.'
   reference_ids:
   - REF-2603
   - REF-2604
   - REF-2608
+  - REF-5668
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-08'
 provenance: book+pubmed
 status: verified
 last_updated: '2026-08-15'
@@ -345,4 +348,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   and 4Jointz (combinations), the 2016 Cochrane back-pain review (same review as the 2014 version
   already cited), PA analytical and rodent toxicity studies, a 2008 general-practice case of a
   non-healing scalp sore packed with comfrey leaves (the abstract does not report a reaction to
-  comfrey).'
+  comfrey).
+  | 2026-12-08: symptom-source audit owner decisions 2026-12-08 part 2 - Owner decision 2026-12-08
+  (OWNER_REVIEW.md): D3 - fatal 2017 foxglove-for-comfrey case REF-5668 added to the approved
+  foxglove entry.'

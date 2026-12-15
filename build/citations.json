@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/knowledge-finder@2",
- "count": 4573,
+ "count": 4574,
  "citations": [
   {
    "ref_id": "REF-5100",
@@ -7193,6 +7193,7 @@
    "abstract": "",
    "tier": "traditional",
    "corpus": [
+    "clinical",
     "practice"
    ],
    "display": "European Union herbal monograph on Zingiber officinale Roscoe, rhizoma",
@@ -9393,6 +9394,36 @@
    ],
    "scientific": [
     "Cuminum cyminum"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-5799",
+   "key": "cot2025ginger",
+   "type": "misc",
+   "title": "Statement on the safety of ginger supplement use in pregnancy",
+   "authors": "Committee on Toxicity of Chemicals in Food, Consumer Products and the Environment",
+   "journal": "",
+   "year": "2025",
+   "doi": "",
+   "url": "https://www.gov.uk/government/publications/ginger/statement-on-the-safety-of-ginger-supplement-use-in-pregnancy",
+   "link": "https://www.gov.uk/government/publications/ginger/statement-on-the-safety-of-ginger-supplement-use-in-pregnancy",
+   "link_type": "url",
+   "citation": "Committee on Toxicity of Chemicals in Food, Consumer Products and the Environment (2025) 'Statement on the safety of ginger supplement use in pregnancy'. Available at: https://www.gov.uk/government/publications/ginger/statement-on-the-safety-of-ginger-supplement-use-in-pregnancy",
+   "abstract": "",
+   "tier": "narrative",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Statement on the safety of ginger supplement use in pregnancy",
+   "plants": [
+    "Ginger",
+    "common ginger",
+    "garden ginger"
+   ],
+   "scientific": [
+    "Zingiber officinale"
    ],
    "actions": [],
    "conditions": []

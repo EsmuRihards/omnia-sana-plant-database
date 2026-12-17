@@ -465,7 +465,9 @@ contraindications:
   - REF-5667
   status: verified
 references:
+- REF-0070
 - REF-0248
+- REF-0264
 - REF-0320
 - REF-0322
 - REF-0323
@@ -474,6 +476,7 @@ references:
 - REF-0327
 - REF-0330
 - REF-0331
+- REF-0333
 - REF-0334
 - REF-0335
 - REF-0336
@@ -512,9 +515,21 @@ references:
 - REF-2966
 - REF-2967
 - REF-2968
-- REF-0070
-- REF-0264
-- REF-0333
+- REF-7845
+- REF-7846
+- REF-7847
+- REF-7848
+- REF-7849
+- REF-7850
+- REF-7851
+- REF-7852
+- REF-7853
+- REF-7854
+- REF-7855
+- REF-7856
+- REF-7857
+- REF-7858
+- REF-7859
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)

@@ -208,16 +208,20 @@ contraindications:
   - REF-5425
   status: verified
 references:
+- REF-0622
 - REF-0854
 - REF-0855
 - REF-0856
-- REF-0622
 - REF-2059
 - REF-2060
 - REF-2061
 - REF-2062
 - REF-2063
 - REF-2064
+- REF-6962
+- REF-6963
+- REF-6964
+- REF-6965
 drug_class_interactions:
 - drug_class: sedatives-cns-depressants
   severity: caution

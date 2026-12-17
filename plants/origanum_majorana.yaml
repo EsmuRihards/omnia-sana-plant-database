@@ -263,6 +263,7 @@ contraindications:
   - REF-5547
   status: verified
 references:
+- REF-0020
 - REF-1223
 - REF-1224
 - REF-1225
@@ -273,7 +274,32 @@ references:
 - REF-1230
 - REF-1231
 - REF-1232
-- REF-0020
+- REF-7285
+- REF-7286
+- REF-7287
+- REF-7288
+- REF-7289
+- REF-7290
+- REF-7291
+- REF-7292
+- REF-7293
+- REF-7294
+- REF-7295
+- REF-7296
+- REF-7297
+- REF-7298
+- REF-7299
+- REF-7300
+- REF-7301
+- REF-7302
+- REF-7303
+- REF-7304
+- REF-7305
+- REF-7306
+- REF-7307
+- REF-7308
+- REF-7309
+- REF-7310
 drug_class_interactions:
 - drug_class: sedatives-cns-depressants
   severity: caution

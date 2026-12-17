@@ -232,6 +232,9 @@ references:
 - REF-1786
 - REF-1787
 - REF-1788
+- REF-6401
+- REF-6402
+- REF-6403
 drug_class_interactions:
 - drug_class: cardiac-glycosides
   severity: caution

@@ -334,13 +334,16 @@ contraindications:
   - REF-3158
   status: verified
 references:
+- REF-3165
 - REF-3174
 - REF-3175
 - REF-3176
 - REF-3178
 - REF-3179
 - REF-3182
-- REF-3165
+- REF-7790
+- REF-7791
+- REF-7792
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)

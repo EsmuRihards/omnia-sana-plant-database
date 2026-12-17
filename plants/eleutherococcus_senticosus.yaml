@@ -257,10 +257,10 @@ contraindications:
   - REF-5341
   status: verified
 references:
+- REF-0587
 - REF-0800
 - REF-0801
 - REF-0802
-- REF-0587
 - REF-2290
 - REF-2291
 - REF-2292
@@ -268,6 +268,16 @@ references:
 - REF-2294
 - REF-2295
 - REF-2296
+- REF-6542
+- REF-6543
+- REF-6544
+- REF-6545
+- REF-6546
+- REF-6547
+- REF-6548
+- REF-6549
+- REF-6550
+- REF-6551
 drug_class_interactions:
 - drug_class: cardiac-glycosides
   severity: caution

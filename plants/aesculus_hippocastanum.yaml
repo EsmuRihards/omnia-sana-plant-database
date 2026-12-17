@@ -294,6 +294,10 @@ references:
 - REF-2406
 - REF-5008
 - REF-5023
+- REF-5846
+- REF-5847
+- REF-5848
+- REF-5849
 drug_class_interactions:
 - drug_class: anticoagulants-antiplatelets
   severity: caution

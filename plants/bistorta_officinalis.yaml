@@ -226,6 +226,7 @@ contraindications:
   reference_ids: []
   status: needs-review
 references:
+- REF-0627
 - REF-0746
 - REF-0747
 - REF-0748
@@ -237,7 +238,11 @@ references:
 - REF-2121
 - REF-2122
 - REF-2123
-- REF-0627
+- REF-6103
+- REF-6104
+- REF-6105
+- REF-6106
+- REF-6107
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)

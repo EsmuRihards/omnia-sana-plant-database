@@ -216,10 +216,10 @@ contraindications:
   - REF-5261
   status: verified
 references:
+- REF-0460
 - REF-0770
 - REF-0771
 - REF-0772
-- REF-0460
 - REF-2264
 - REF-2265
 - REF-2266
@@ -228,6 +228,14 @@ references:
 - REF-2269
 - REF-2270
 - REF-2271
+- REF-6279
+- REF-6280
+- REF-6281
+- REF-6282
+- REF-6283
+- REF-6284
+- REF-6285
+- REF-6286
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)

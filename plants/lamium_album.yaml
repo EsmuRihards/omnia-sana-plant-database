@@ -262,6 +262,7 @@ contraindications:
   - REF-0352
   status: verified
 references:
+- REF-0342
 - REF-1746
 - REF-1747
 - REF-1748
@@ -274,7 +275,10 @@ references:
 - REF-1755
 - REF-1756
 - REF-1757
-- REF-0342
+- REF-6966
+- REF-6967
+- REF-6968
+- REF-6969
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)

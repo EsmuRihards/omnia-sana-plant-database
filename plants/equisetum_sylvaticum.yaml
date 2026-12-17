@@ -103,11 +103,14 @@ contraindications:
   reference_ids: []
   status: needs-review
 references:
-- REF-2363
 - REF-2360
 - REF-2361
+- REF-2363
 - REF-2364
 - REF-2365
+- REF-6579
+- REF-6580
+- REF-6581
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)

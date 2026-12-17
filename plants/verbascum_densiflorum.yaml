@@ -183,15 +183,20 @@ contraindications:
   - REF-0441
   status: verified
 references:
+- REF-0332
+- REF-1130
 - REF-1381
 - REF-1382
 - REF-1383
 - REF-1384
 - REF-1385
 - REF-1386
-- REF-0332
 - REF-1387
-- REF-1130
+- REF-8013
+- REF-8014
+- REF-8015
+- REF-8016
+- REF-8017
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)

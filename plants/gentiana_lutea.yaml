@@ -166,9 +166,9 @@ contraindications:
   - REF-0453
   status: verified
 references:
+- REF-0580
 - REF-1647
 - REF-1648
-- REF-0580
 - REF-1649
 - REF-1650
 - REF-1651
@@ -176,6 +176,12 @@ references:
 - REF-1653
 - REF-1654
 - REF-1655
+- REF-6641
+- REF-6642
+- REF-6643
+- REF-6644
+- REF-6645
+- REF-6646
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)

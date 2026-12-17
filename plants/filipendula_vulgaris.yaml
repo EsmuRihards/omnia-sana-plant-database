@@ -331,13 +331,13 @@ contraindications:
   - REF-2740
   status: verified
 references:
-- REF-2725
 - REF-0815
 - REF-2031
+- REF-2034
+- REF-2725
 - REF-2728
 - REF-2729
 - REF-2730
-- REF-2034
 - REF-2732
 - REF-2733
 - REF-2734
@@ -347,6 +347,7 @@ references:
 - REF-2738
 - REF-2739
 - REF-2740
+- REF-6607
 drug_class_interactions:
 - drug_class: anticoagulants-antiplatelets
   severity: caution

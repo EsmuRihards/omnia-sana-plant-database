@@ -256,10 +256,10 @@ contraindications:
   - REF-0431
   status: verified
 references:
+- REF-0619
 - REF-0767
 - REF-0768
 - REF-0769
-- REF-0619
 - REF-1988
 - REF-1989
 - REF-1990
@@ -267,6 +267,11 @@ references:
 - REF-1992
 - REF-1993
 - REF-1994
+- REF-6231
+- REF-6232
+- REF-6233
+- REF-6234
+- REF-6235
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)

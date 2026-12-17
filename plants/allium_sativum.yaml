@@ -422,6 +422,7 @@ contraindications:
   - REF-0063
   status: verified
 references:
+- REF-0209
 - REF-2426
 - REF-2427
 - REF-2428
@@ -429,7 +430,26 @@ references:
 - REF-2430
 - REF-5099
 - REF-5100
-- REF-0209
+- REF-5861
+- REF-5862
+- REF-5863
+- REF-5864
+- REF-5865
+- REF-5866
+- REF-5867
+- REF-5868
+- REF-5869
+- REF-5870
+- REF-5871
+- REF-5872
+- REF-5873
+- REF-5874
+- REF-5875
+- REF-5876
+- REF-5877
+- REF-5878
+- REF-5879
+- REF-5880
 drug_class_interactions:
 - drug_class: antiretrovirals
   severity: caution

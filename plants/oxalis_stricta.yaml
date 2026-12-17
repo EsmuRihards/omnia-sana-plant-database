@@ -242,6 +242,9 @@ contraindications:
   status: verified
 references:
 - REF-2778
+- REF-7338
+- REF-7339
+- REF-7340
 drug_class_interactions:
 - drug_class: antidiabetics
   severity: caution

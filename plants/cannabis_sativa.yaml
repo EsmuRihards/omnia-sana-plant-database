@@ -292,6 +292,7 @@ contraindications:
   - REF-5240
   status: verified
 references:
+- REF-0058
 - REF-0758
 - REF-0759
 - REF-0760
@@ -305,7 +306,39 @@ references:
 - REF-2139
 - REF-2140
 - REF-2141
-- REF-0058
+- REF-6180
+- REF-6181
+- REF-6182
+- REF-6183
+- REF-6184
+- REF-6185
+- REF-6186
+- REF-6187
+- REF-6188
+- REF-6189
+- REF-6190
+- REF-6191
+- REF-6192
+- REF-6193
+- REF-6194
+- REF-6195
+- REF-6196
+- REF-6197
+- REF-6198
+- REF-6199
+- REF-6200
+- REF-6201
+- REF-6202
+- REF-6203
+- REF-6204
+- REF-6205
+- REF-6206
+- REF-6207
+- REF-6208
+- REF-6209
+- REF-6210
+- REF-6211
+- REF-6212
 drug_class_interactions:
 - drug_class: sedatives-cns-depressants
   severity: caution

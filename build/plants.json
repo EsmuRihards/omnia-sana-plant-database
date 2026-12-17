@@ -701,7 +701,21 @@
     "REF-5025",
     "REF-5027",
     "REF-5028",
-    "REF-5038"
+    "REF-5038",
+    "REF-5811",
+    "REF-5812",
+    "REF-5813",
+    "REF-5814",
+    "REF-5815",
+    "REF-5816",
+    "REF-5817",
+    "REF-5818",
+    "REF-5819",
+    "REF-5820",
+    "REF-5821",
+    "REF-5822",
+    "REF-5823",
+    "REF-5824"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -1062,7 +1076,16 @@
     "REF-2278",
     "REF-2279",
     "REF-2280",
-    "REF-5048"
+    "REF-5048",
+    "REF-5825",
+    "REF-5826",
+    "REF-5827",
+    "REF-5828",
+    "REF-5829",
+    "REF-5830",
+    "REF-5831",
+    "REF-5832",
+    "REF-5833"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -1443,7 +1466,15 @@
     "REF-2589",
     "REF-5074",
     "REF-5081",
-    "REF-5082"
+    "REF-5082",
+    "REF-5834",
+    "REF-5835",
+    "REF-5836",
+    "REF-5837",
+    "REF-5838",
+    "REF-5839",
+    "REF-5840",
+    "REF-5841"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -1836,7 +1867,11 @@
     "REF-1691",
     "REF-2560",
     "REF-2561",
-    "REF-2562"
+    "REF-2562",
+    "REF-5842",
+    "REF-5843",
+    "REF-5844",
+    "REF-5845"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -2259,7 +2294,11 @@
     "REF-2405",
     "REF-2406",
     "REF-5008",
-    "REF-5023"
+    "REF-5023",
+    "REF-5846",
+    "REF-5847",
+    "REF-5848",
+    "REF-5849"
    ],
    "drug_class_interactions": [
     {
@@ -2715,7 +2754,13 @@
     "REF-2334",
     "REF-2335",
     "REF-2336",
-    "REF-2337"
+    "REF-2337",
+    "REF-5850",
+    "REF-5851",
+    "REF-5852",
+    "REF-5853",
+    "REF-5854",
+    "REF-5855"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -2954,17 +2999,22 @@
     }
    ],
    "references": [
+    "REF-0685",
+    "REF-0686",
+    "REF-0687",
     "REF-0688",
     "REF-0689",
     "REF-2226",
     "REF-2227",
-    "REF-0686",
-    "REF-0685",
-    "REF-0687",
     "REF-2231",
     "REF-2232",
     "REF-2233",
-    "REF-5085"
+    "REF-5085",
+    "REF-5856",
+    "REF-5857",
+    "REF-5858",
+    "REF-5859",
+    "REF-5860"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -3492,6 +3542,7 @@
     }
    ],
    "references": [
+    "REF-0209",
     "REF-2426",
     "REF-2427",
     "REF-2428",
@@ -3499,7 +3550,26 @@
     "REF-2430",
     "REF-5099",
     "REF-5100",
-    "REF-0209"
+    "REF-5861",
+    "REF-5862",
+    "REF-5863",
+    "REF-5864",
+    "REF-5865",
+    "REF-5866",
+    "REF-5867",
+    "REF-5868",
+    "REF-5869",
+    "REF-5870",
+    "REF-5871",
+    "REF-5872",
+    "REF-5873",
+    "REF-5874",
+    "REF-5875",
+    "REF-5876",
+    "REF-5877",
+    "REF-5878",
+    "REF-5879",
+    "REF-5880"
    ],
    "drug_class_interactions": [
     {
@@ -4053,7 +4123,57 @@
     "REF-2244",
     "REF-5118",
     "REF-5119",
-    "REF-5120"
+    "REF-5120",
+    "REF-5881",
+    "REF-5882",
+    "REF-5883",
+    "REF-5884",
+    "REF-5885",
+    "REF-5886",
+    "REF-5887",
+    "REF-5888",
+    "REF-5889",
+    "REF-5890",
+    "REF-5891",
+    "REF-5892",
+    "REF-5893",
+    "REF-5894",
+    "REF-5895",
+    "REF-5896",
+    "REF-5897",
+    "REF-5898",
+    "REF-5899",
+    "REF-5900",
+    "REF-5901",
+    "REF-5902",
+    "REF-5903",
+    "REF-5904",
+    "REF-5905",
+    "REF-5906",
+    "REF-5907",
+    "REF-5908",
+    "REF-5909",
+    "REF-5910",
+    "REF-5911",
+    "REF-5912",
+    "REF-5913",
+    "REF-5914",
+    "REF-5915",
+    "REF-5916",
+    "REF-5917",
+    "REF-5918",
+    "REF-5919",
+    "REF-5920",
+    "REF-5921",
+    "REF-5922",
+    "REF-5923",
+    "REF-5924",
+    "REF-5925",
+    "REF-5926",
+    "REF-5927",
+    "REF-5928",
+    "REF-5929",
+    "REF-5930"
    ],
    "drug_class_interactions": [
     {
@@ -4473,7 +4593,15 @@
     "REF-2408",
     "REF-2409",
     "REF-2595",
-    "REF-5128"
+    "REF-5128",
+    "REF-5931",
+    "REF-5932",
+    "REF-5933",
+    "REF-5934",
+    "REF-5935",
+    "REF-5936",
+    "REF-5937",
+    "REF-5938"
    ],
    "drug_class_interactions": [
     {
@@ -4812,7 +4940,11 @@
     "REF-1376",
     "REF-5135",
     "REF-5137",
-    "REF-5138"
+    "REF-5138",
+    "REF-5939",
+    "REF-5940",
+    "REF-5941",
+    "REF-5942"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -5293,7 +5425,36 @@
     "REF-1622",
     "REF-1623",
     "REF-5153",
-    "REF-5154"
+    "REF-5154",
+    "REF-5943",
+    "REF-5944",
+    "REF-5945",
+    "REF-5946",
+    "REF-5947",
+    "REF-5948",
+    "REF-5949",
+    "REF-5950",
+    "REF-5951",
+    "REF-5952",
+    "REF-5953",
+    "REF-5954",
+    "REF-5955",
+    "REF-5956",
+    "REF-5957",
+    "REF-5958",
+    "REF-5959",
+    "REF-5960",
+    "REF-5961",
+    "REF-5962",
+    "REF-5963",
+    "REF-5964",
+    "REF-5965",
+    "REF-5966",
+    "REF-5967",
+    "REF-5968",
+    "REF-5969",
+    "REF-5970",
+    "REF-5971"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -5728,6 +5889,7 @@
     }
    ],
    "references": [
+    "REF-0210",
     "REF-1388",
     "REF-1389",
     "REF-1390",
@@ -5738,9 +5900,19 @@
     "REF-1395",
     "REF-1396",
     "REF-1397",
-    "REF-0210",
     "REF-5160",
-    "REF-5161"
+    "REF-5161",
+    "REF-5972",
+    "REF-5973",
+    "REF-5974",
+    "REF-5975",
+    "REF-5976",
+    "REF-5977",
+    "REF-5978",
+    "REF-5979",
+    "REF-5980",
+    "REF-5981",
+    "REF-5982"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -6247,7 +6419,11 @@
     "REF-0696",
     "REF-2410",
     "REF-2411",
-    "REF-2412"
+    "REF-2412",
+    "REF-5983",
+    "REF-5984",
+    "REF-5985",
+    "REF-5986"
    ],
    "drug_class_interactions": [
     {
@@ -6686,19 +6862,36 @@
     }
    ],
    "references": [
-    "REF-0709",
+    "REF-0211",
     "REF-0705",
-    "REF-2338",
+    "REF-0706",
     "REF-0707",
-    "REF-2339",
+    "REF-0709",
     "REF-0722",
+    "REF-2338",
+    "REF-2339",
     "REF-2340",
     "REF-2341",
     "REF-2342",
     "REF-2343",
-    "REF-0706",
-    "REF-0211",
-    "REF-5168"
+    "REF-5168",
+    "REF-5987",
+    "REF-5988",
+    "REF-5989",
+    "REF-5990",
+    "REF-5991",
+    "REF-5992",
+    "REF-5993",
+    "REF-5994",
+    "REF-5995",
+    "REF-5996",
+    "REF-5997",
+    "REF-5998",
+    "REF-5999",
+    "REF-6000",
+    "REF-6001",
+    "REF-6002",
+    "REF-6003"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -6962,8 +7155,8 @@
     }
    ],
    "references": [
-    "REF-0723",
     "REF-0722",
+    "REF-0723",
     "REF-0724",
     "REF-1924",
     "REF-1925",
@@ -6976,7 +7169,11 @@
     "REF-1932",
     "REF-1933",
     "REF-1934",
-    "REF-5185"
+    "REF-5185",
+    "REF-6004",
+    "REF-6005",
+    "REF-6006",
+    "REF-6007"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -7294,16 +7491,18 @@
     }
    ],
    "references": [
+    "REF-0406",
     "REF-2370",
     "REF-2371",
     "REF-2372",
     "REF-2373",
     "REF-2374",
     "REF-2375",
-    "REF-0406",
     "REF-2376",
     "REF-2377",
-    "REF-2378"
+    "REF-2378",
+    "REF-6008",
+    "REF-6009"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -7714,10 +7913,10 @@
     }
    ],
    "references": [
+    "REF-0398",
     "REF-0725",
     "REF-0726",
     "REF-0727",
-    "REF-0398",
     "REF-2099",
     "REF-2100",
     "REF-2101",
@@ -7725,7 +7924,11 @@
     "REF-2104",
     "REF-2105",
     "REF-2106",
-    "REF-5186"
+    "REF-5186",
+    "REF-6010",
+    "REF-6011",
+    "REF-6012",
+    "REF-6013"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -8176,7 +8379,19 @@
     "REF-1775",
     "REF-1776",
     "REF-1777",
-    "REF-1778"
+    "REF-1778",
+    "REF-6014",
+    "REF-6015",
+    "REF-6016",
+    "REF-6017",
+    "REF-6018",
+    "REF-6019",
+    "REF-6020",
+    "REF-6021",
+    "REF-6022",
+    "REF-6023",
+    "REF-6024",
+    "REF-6025"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -8553,7 +8768,15 @@
     "REF-1940",
     "REF-1941",
     "REF-1942",
-    "REF-1943"
+    "REF-1943",
+    "REF-6026",
+    "REF-6027",
+    "REF-6028",
+    "REF-6029",
+    "REF-6030",
+    "REF-6031",
+    "REF-6032",
+    "REF-6033"
    ],
    "drug_class_interactions": [
     {
@@ -8796,15 +9019,19 @@
     }
    ],
    "references": [
+    "REF-0626",
     "REF-0734",
-    "REF-0738",
     "REF-0735",
+    "REF-0738",
     "REF-1944",
     "REF-1945",
     "REF-1946",
     "REF-1947",
-    "REF-0626",
-    "REF-1948"
+    "REF-1948",
+    "REF-6034",
+    "REF-6035",
+    "REF-6036",
+    "REF-6037"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -9207,21 +9434,55 @@
     }
    ],
    "references": [
-    "REF-0739",
+    "REF-0401",
+    "REF-0402",
+    "REF-0586",
     "REF-0736",
     "REF-0737",
+    "REF-0739",
     "REF-2256",
-    "REF-0402",
     "REF-2257",
     "REF-2258",
     "REF-2259",
     "REF-2260",
     "REF-2261",
-    "REF-0401",
     "REF-2262",
     "REF-2263",
-    "REF-0586",
-    "REF-3451"
+    "REF-3451",
+    "REF-6038",
+    "REF-6039",
+    "REF-6040",
+    "REF-6041",
+    "REF-6042",
+    "REF-6043",
+    "REF-6044",
+    "REF-6045",
+    "REF-6046",
+    "REF-6047",
+    "REF-6048",
+    "REF-6049",
+    "REF-6050",
+    "REF-6051",
+    "REF-6052",
+    "REF-6053",
+    "REF-6054",
+    "REF-6055",
+    "REF-6056",
+    "REF-6057",
+    "REF-6058",
+    "REF-6059",
+    "REF-6060",
+    "REF-6061",
+    "REF-6062",
+    "REF-6063",
+    "REF-6064",
+    "REF-6065",
+    "REF-6066",
+    "REF-6067",
+    "REF-6068",
+    "REF-6069",
+    "REF-6070",
+    "REF-6071"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -9562,7 +9823,33 @@
     "REF-2112",
     "REF-2113",
     "REF-2114",
-    "REF-2115"
+    "REF-2115",
+    "REF-6072",
+    "REF-6073",
+    "REF-6074",
+    "REF-6075",
+    "REF-6076",
+    "REF-6077",
+    "REF-6078",
+    "REF-6079",
+    "REF-6080",
+    "REF-6081",
+    "REF-6082",
+    "REF-6083",
+    "REF-6084",
+    "REF-6085",
+    "REF-6086",
+    "REF-6087",
+    "REF-6088",
+    "REF-6089",
+    "REF-6090",
+    "REF-6091",
+    "REF-6092",
+    "REF-6093",
+    "REF-6094",
+    "REF-6095",
+    "REF-6096",
+    "REF-6097"
    ],
    "drug_class_interactions": [
     {
@@ -9979,7 +10266,12 @@
     "REF-1696",
     "REF-1697",
     "REF-1698",
-    "REF-1699"
+    "REF-1699",
+    "REF-6098",
+    "REF-6099",
+    "REF-6100",
+    "REF-6101",
+    "REF-6102"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -10280,6 +10572,7 @@
     }
    ],
    "references": [
+    "REF-0627",
     "REF-0746",
     "REF-0747",
     "REF-0748",
@@ -10291,7 +10584,11 @@
     "REF-2121",
     "REF-2122",
     "REF-2123",
-    "REF-0627"
+    "REF-6103",
+    "REF-6104",
+    "REF-6105",
+    "REF-6106",
+    "REF-6107"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -10730,7 +11027,11 @@
     "REF-1956",
     "REF-1957",
     "REF-1958",
-    "REF-1959"
+    "REF-1959",
+    "REF-6108",
+    "REF-6109",
+    "REF-6110",
+    "REF-6111"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -11092,8 +11393,9 @@
     }
    ],
    "references": [
-    "REF-1809",
+    "REF-0050",
     "REF-0573",
+    "REF-1809",
     "REF-1810",
     "REF-1811",
     "REF-1812",
@@ -11102,7 +11404,36 @@
     "REF-1815",
     "REF-1816",
     "REF-1818",
-    "REF-0050"
+    "REF-6112",
+    "REF-6113",
+    "REF-6114",
+    "REF-6115",
+    "REF-6116",
+    "REF-6117",
+    "REF-6118",
+    "REF-6119",
+    "REF-6120",
+    "REF-6121",
+    "REF-6122",
+    "REF-6123",
+    "REF-6124",
+    "REF-6125",
+    "REF-6126",
+    "REF-6127",
+    "REF-6128",
+    "REF-6129",
+    "REF-6130",
+    "REF-6131",
+    "REF-6132",
+    "REF-6133",
+    "REF-6134",
+    "REF-6135",
+    "REF-6136",
+    "REF-6137",
+    "REF-6138",
+    "REF-6139",
+    "REF-6140",
+    "REF-6141"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -11510,7 +11841,22 @@
     "REF-2129",
     "REF-2130",
     "REF-2131",
-    "REF-5229"
+    "REF-5229",
+    "REF-6142",
+    "REF-6143",
+    "REF-6144",
+    "REF-6145",
+    "REF-6146",
+    "REF-6147",
+    "REF-6148",
+    "REF-6149",
+    "REF-6150",
+    "REF-6151",
+    "REF-6152",
+    "REF-6153",
+    "REF-6154",
+    "REF-6155",
+    "REF-6156"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -11920,7 +12266,26 @@
     "REF-1967",
     "REF-1968",
     "REF-1969",
-    "REF-1970"
+    "REF-1970",
+    "REF-6157",
+    "REF-6158",
+    "REF-6159",
+    "REF-6160",
+    "REF-6161",
+    "REF-6162",
+    "REF-6163",
+    "REF-6164",
+    "REF-6165",
+    "REF-6166",
+    "REF-6167",
+    "REF-6168",
+    "REF-6169",
+    "REF-6170",
+    "REF-6171",
+    "REF-6172",
+    "REF-6173",
+    "REF-6174",
+    "REF-6175"
    ],
    "drug_class_interactions": [
     {
@@ -12191,7 +12556,11 @@
    ],
    "references": [
     "REF-2816",
-    "REF-2820"
+    "REF-2820",
+    "REF-6176",
+    "REF-6177",
+    "REF-6178",
+    "REF-6179"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -12574,6 +12943,7 @@
     }
    ],
    "references": [
+    "REF-0058",
     "REF-0758",
     "REF-0759",
     "REF-0760",
@@ -12587,7 +12957,39 @@
     "REF-2139",
     "REF-2140",
     "REF-2141",
-    "REF-0058"
+    "REF-6180",
+    "REF-6181",
+    "REF-6182",
+    "REF-6183",
+    "REF-6184",
+    "REF-6185",
+    "REF-6186",
+    "REF-6187",
+    "REF-6188",
+    "REF-6189",
+    "REF-6190",
+    "REF-6191",
+    "REF-6192",
+    "REF-6193",
+    "REF-6194",
+    "REF-6195",
+    "REF-6196",
+    "REF-6197",
+    "REF-6198",
+    "REF-6199",
+    "REF-6200",
+    "REF-6201",
+    "REF-6202",
+    "REF-6203",
+    "REF-6204",
+    "REF-6205",
+    "REF-6206",
+    "REF-6207",
+    "REF-6208",
+    "REF-6209",
+    "REF-6210",
+    "REF-6211",
+    "REF-6212"
    ],
    "drug_class_interactions": [
     {
@@ -12915,7 +13317,13 @@
     "REF-1973",
     "REF-1974",
     "REF-1975",
-    "REF-1976"
+    "REF-1976",
+    "REF-6213",
+    "REF-6214",
+    "REF-6215",
+    "REF-6216",
+    "REF-6217",
+    "REF-6218"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -13264,7 +13672,13 @@
     "REF-2149",
     "REF-2150",
     "REF-2151",
-    "REF-2152"
+    "REF-2152",
+    "REF-6219",
+    "REF-6220",
+    "REF-6221",
+    "REF-6222",
+    "REF-6223",
+    "REF-6224"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -13571,7 +13985,13 @@
     "REF-1984",
     "REF-1985",
     "REF-1986",
-    "REF-1987"
+    "REF-1987",
+    "REF-6225",
+    "REF-6226",
+    "REF-6227",
+    "REF-6228",
+    "REF-6229",
+    "REF-6230"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -13970,17 +14390,22 @@
     }
    ],
    "references": [
+    "REF-0619",
     "REF-0767",
     "REF-0768",
     "REF-0769",
-    "REF-0619",
     "REF-1988",
     "REF-1989",
     "REF-1990",
     "REF-1991",
     "REF-1992",
     "REF-1993",
-    "REF-1994"
+    "REF-1994",
+    "REF-6231",
+    "REF-6232",
+    "REF-6233",
+    "REF-6234",
+    "REF-6235"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -14414,7 +14839,44 @@
     "REF-2094",
     "REF-2095",
     "REF-2096",
-    "REF-2097"
+    "REF-2097",
+    "REF-6236",
+    "REF-6237",
+    "REF-6238",
+    "REF-6239",
+    "REF-6240",
+    "REF-6241",
+    "REF-6242",
+    "REF-6243",
+    "REF-6244",
+    "REF-6245",
+    "REF-6246",
+    "REF-6247",
+    "REF-6248",
+    "REF-6249",
+    "REF-6250",
+    "REF-6251",
+    "REF-6252",
+    "REF-6253",
+    "REF-6254",
+    "REF-6255",
+    "REF-6256",
+    "REF-6257",
+    "REF-6258",
+    "REF-6259",
+    "REF-6260",
+    "REF-6261",
+    "REF-6262",
+    "REF-6263",
+    "REF-6264",
+    "REF-6265",
+    "REF-6266",
+    "REF-6267",
+    "REF-6268",
+    "REF-6269",
+    "REF-6270",
+    "REF-6271",
+    "REF-6272"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -14763,7 +15225,13 @@
     "REF-1666",
     "REF-1667",
     "REF-2297",
-    "REF-2299"
+    "REF-2299",
+    "REF-6273",
+    "REF-6274",
+    "REF-6275",
+    "REF-6276",
+    "REF-6277",
+    "REF-6278"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -15093,10 +15561,10 @@
     }
    ],
    "references": [
+    "REF-0460",
     "REF-0770",
     "REF-0771",
     "REF-0772",
-    "REF-0460",
     "REF-2264",
     "REF-2265",
     "REF-2266",
@@ -15104,7 +15572,15 @@
     "REF-2268",
     "REF-2269",
     "REF-2270",
-    "REF-2271"
+    "REF-2271",
+    "REF-6279",
+    "REF-6280",
+    "REF-6281",
+    "REF-6282",
+    "REF-6283",
+    "REF-6284",
+    "REF-6285",
+    "REF-6286"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -15447,7 +15923,29 @@
     "REF-1825",
     "REF-1826",
     "REF-1827",
-    "REF-1828"
+    "REF-1828",
+    "REF-6287",
+    "REF-6288",
+    "REF-6289",
+    "REF-6290",
+    "REF-6291",
+    "REF-6292",
+    "REF-6293",
+    "REF-6294",
+    "REF-6295",
+    "REF-6296",
+    "REF-6297",
+    "REF-6298",
+    "REF-6299",
+    "REF-6300",
+    "REF-6301",
+    "REF-6302",
+    "REF-6303",
+    "REF-6304",
+    "REF-6305",
+    "REF-6306",
+    "REF-6307",
+    "REF-6308"
    ],
    "drug_class_interactions": [
     {
@@ -15784,7 +16282,28 @@
     "REF-2414",
     "REF-2415",
     "REF-2416",
-    "REF-2417"
+    "REF-2417",
+    "REF-6309",
+    "REF-6310",
+    "REF-6311",
+    "REF-6312",
+    "REF-6313",
+    "REF-6314",
+    "REF-6315",
+    "REF-6316",
+    "REF-6317",
+    "REF-6318",
+    "REF-6319",
+    "REF-6320",
+    "REF-6321",
+    "REF-6322",
+    "REF-6323",
+    "REF-6324",
+    "REF-6325",
+    "REF-6326",
+    "REF-6327",
+    "REF-6328",
+    "REF-6329"
    ],
    "drug_class_interactions": [
     {
@@ -16136,16 +16655,22 @@
     }
    ],
    "references": [
+    "REF-0419",
     "REF-0773",
     "REF-0774",
     "REF-0775",
-    "REF-0419",
     "REF-1995",
     "REF-1996",
     "REF-1997",
     "REF-1998",
     "REF-1999",
-    "REF-2000"
+    "REF-2000",
+    "REF-6330",
+    "REF-6331",
+    "REF-6332",
+    "REF-6333",
+    "REF-6334",
+    "REF-6335"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -16420,6 +16945,9 @@
     }
    ],
    "references": [
+    "REF-0081",
+    "REF-0096",
+    "REF-0121",
     "REF-2379",
     "REF-2380",
     "REF-2381",
@@ -16428,9 +16956,17 @@
     "REF-2384",
     "REF-2385",
     "REF-2386",
-    "REF-0081",
-    "REF-0121",
-    "REF-0096"
+    "REF-6336",
+    "REF-6337",
+    "REF-6338",
+    "REF-6339",
+    "REF-6340",
+    "REF-6341",
+    "REF-6342",
+    "REF-6343",
+    "REF-6344",
+    "REF-6345",
+    "REF-6346"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -16706,7 +17242,39 @@
     "REF-2160",
     "REF-2161",
     "REF-2162",
-    "REF-2163"
+    "REF-2163",
+    "REF-6347",
+    "REF-6348",
+    "REF-6349",
+    "REF-6350",
+    "REF-6351",
+    "REF-6352",
+    "REF-6353",
+    "REF-6354",
+    "REF-6355",
+    "REF-6356",
+    "REF-6357",
+    "REF-6358",
+    "REF-6359",
+    "REF-6360",
+    "REF-6361",
+    "REF-6362",
+    "REF-6363",
+    "REF-6364",
+    "REF-6365",
+    "REF-6366",
+    "REF-6367",
+    "REF-6368",
+    "REF-6369",
+    "REF-6370",
+    "REF-6371",
+    "REF-6372",
+    "REF-6373",
+    "REF-6374",
+    "REF-6375",
+    "REF-6376",
+    "REF-6377",
+    "REF-6378"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -17076,18 +17644,40 @@
     }
    ],
    "references": [
+    "REF-0151",
     "REF-0779",
     "REF-0780",
     "REF-0781",
     "REF-1700",
     "REF-1701",
-    "REF-0151",
     "REF-1703",
     "REF-1704",
     "REF-1705",
     "REF-1706",
     "REF-1707",
-    "REF-1708"
+    "REF-1708",
+    "REF-6379",
+    "REF-6380",
+    "REF-6381",
+    "REF-6382",
+    "REF-6383",
+    "REF-6384",
+    "REF-6385",
+    "REF-6386",
+    "REF-6387",
+    "REF-6388",
+    "REF-6389",
+    "REF-6390",
+    "REF-6391",
+    "REF-6392",
+    "REF-6393",
+    "REF-6394",
+    "REF-6395",
+    "REF-6396",
+    "REF-6397",
+    "REF-6398",
+    "REF-6399",
+    "REF-6400"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -17420,7 +18010,10 @@
     "REF-1785",
     "REF-1786",
     "REF-1787",
-    "REF-1788"
+    "REF-1788",
+    "REF-6401",
+    "REF-6402",
+    "REF-6403"
    ],
    "drug_class_interactions": [
     {
@@ -17769,7 +18362,13 @@
     "REF-1714",
     "REF-1715",
     "REF-1716",
-    "REF-1717"
+    "REF-1717",
+    "REF-6404",
+    "REF-6405",
+    "REF-6406",
+    "REF-6407",
+    "REF-6408",
+    "REF-6409"
    ],
    "drug_class_interactions": [
     {
@@ -18244,7 +18843,34 @@
     "REF-2007",
     "REF-2008",
     "REF-2009",
-    "REF-2010"
+    "REF-2010",
+    "REF-6410",
+    "REF-6411",
+    "REF-6412",
+    "REF-6413",
+    "REF-6414",
+    "REF-6415",
+    "REF-6416",
+    "REF-6417",
+    "REF-6418",
+    "REF-6419",
+    "REF-6420",
+    "REF-6421",
+    "REF-6422",
+    "REF-6423",
+    "REF-6424",
+    "REF-6425",
+    "REF-6426",
+    "REF-6427",
+    "REF-6428",
+    "REF-6429",
+    "REF-6430",
+    "REF-6431",
+    "REF-6432",
+    "REF-6433",
+    "REF-6434",
+    "REF-6435",
+    "REF-6436"
    ],
    "drug_class_interactions": [
     {
@@ -18619,17 +19245,31 @@
    "status": "verified",
    "last_updated": "2026-12-17",
    "references": [
-    "REF-0652",
     "REF-0026",
     "REF-0066",
     "REF-0067",
     "REF-0116",
     "REF-0147",
     "REF-0156",
+    "REF-0171",
     "REF-0175",
     "REF-0267",
     "REF-0307",
-    "REF-0171"
+    "REF-0652",
+    "REF-6437",
+    "REF-6438",
+    "REF-6439",
+    "REF-6440",
+    "REF-6441",
+    "REF-6442",
+    "REF-6443",
+    "REF-6444",
+    "REF-6445",
+    "REF-6446",
+    "REF-6447",
+    "REF-6448",
+    "REF-6449",
+    "REF-6450"
    ],
    "common_slug": "cumin"
   },
@@ -19119,6 +19759,7 @@
     }
    ],
    "references": [
+    "REF-0273",
     "REF-0791",
     "REF-0792",
     "REF-0793",
@@ -19131,7 +19772,40 @@
     "REF-2170",
     "REF-2171",
     "REF-2172",
-    "REF-0273"
+    "REF-6451",
+    "REF-6452",
+    "REF-6453",
+    "REF-6454",
+    "REF-6455",
+    "REF-6456",
+    "REF-6457",
+    "REF-6458",
+    "REF-6459",
+    "REF-6460",
+    "REF-6461",
+    "REF-6462",
+    "REF-6463",
+    "REF-6464",
+    "REF-6465",
+    "REF-6466",
+    "REF-6467",
+    "REF-6468",
+    "REF-6469",
+    "REF-6470",
+    "REF-6471",
+    "REF-6472",
+    "REF-6473",
+    "REF-6474",
+    "REF-6475",
+    "REF-6476",
+    "REF-6477",
+    "REF-6478",
+    "REF-6479",
+    "REF-6480",
+    "REF-6481",
+    "REF-6482",
+    "REF-6483",
+    "REF-6484"
    ],
    "drug_class_interactions": [
     {
@@ -19470,9 +20144,9 @@
     }
    ],
    "references": [
+    "REF-0461",
     "REF-1634",
     "REF-1635",
-    "REF-0461",
     "REF-1636",
     "REF-1637",
     "REF-1638",
@@ -19481,7 +20155,17 @@
     "REF-2566",
     "REF-2567",
     "REF-2568",
-    "REF-2569"
+    "REF-2569",
+    "REF-6485",
+    "REF-6486",
+    "REF-6487",
+    "REF-6488",
+    "REF-6489",
+    "REF-6490",
+    "REF-6491",
+    "REF-6492",
+    "REF-6493",
+    "REF-6494"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -20046,7 +20730,14 @@
     "REF-2721",
     "REF-2722",
     "REF-2723",
-    "REF-2724"
+    "REF-2724",
+    "REF-6495",
+    "REF-6496",
+    "REF-6497",
+    "REF-6498",
+    "REF-6499",
+    "REF-6500",
+    "REF-6501"
    ],
    "drug_class_interactions": [
     {
@@ -20434,6 +21125,7 @@
     }
    ],
    "references": [
+    "REF-0528",
     "REF-0794",
     "REF-0795",
     "REF-0796",
@@ -20443,10 +21135,12 @@
     "REF-2284",
     "REF-2285",
     "REF-2286",
-    "REF-0528",
     "REF-2287",
     "REF-2288",
-    "REF-2289"
+    "REF-2289",
+    "REF-6502",
+    "REF-6503",
+    "REF-6504"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -20834,7 +21528,35 @@
     "REF-2018",
     "REF-2019",
     "REF-2020",
-    "REF-2021"
+    "REF-2021",
+    "REF-6505",
+    "REF-6506",
+    "REF-6507",
+    "REF-6508",
+    "REF-6509",
+    "REF-6510",
+    "REF-6511",
+    "REF-6512",
+    "REF-6513",
+    "REF-6514",
+    "REF-6515",
+    "REF-6516",
+    "REF-6517",
+    "REF-6518",
+    "REF-6519",
+    "REF-6520",
+    "REF-6521",
+    "REF-6522",
+    "REF-6523",
+    "REF-6524",
+    "REF-6525",
+    "REF-6526",
+    "REF-6527",
+    "REF-6528",
+    "REF-6529",
+    "REF-6530",
+    "REF-6531",
+    "REF-6532"
    ],
    "drug_class_interactions": [
     {
@@ -21242,7 +21964,16 @@
     "REF-1674",
     "REF-1675",
     "REF-1676",
-    "REF-1677"
+    "REF-1677",
+    "REF-6533",
+    "REF-6534",
+    "REF-6535",
+    "REF-6536",
+    "REF-6537",
+    "REF-6538",
+    "REF-6539",
+    "REF-6540",
+    "REF-6541"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -21591,17 +22322,27 @@
     }
    ],
    "references": [
+    "REF-0587",
     "REF-0800",
     "REF-0801",
     "REF-0802",
-    "REF-0587",
     "REF-2290",
     "REF-2291",
     "REF-2292",
     "REF-2293",
     "REF-2294",
     "REF-2295",
-    "REF-2296"
+    "REF-2296",
+    "REF-6542",
+    "REF-6543",
+    "REF-6544",
+    "REF-6545",
+    "REF-6546",
+    "REF-6547",
+    "REF-6548",
+    "REF-6549",
+    "REF-6550",
+    "REF-6551"
    ],
    "drug_class_interactions": [
     {
@@ -21848,7 +22589,11 @@
     "REF-0712",
     "REF-2563",
     "REF-2564",
-    "REF-2565"
+    "REF-2565",
+    "REF-6552",
+    "REF-6553",
+    "REF-6554",
+    "REF-6555"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -22129,14 +22874,19 @@
     }
    ],
    "references": [
+    "REF-0618",
     "REF-0803",
     "REF-0804",
-    "REF-0618",
     "REF-2298",
     "REF-2300",
     "REF-2302",
     "REF-2303",
-    "REF-2304"
+    "REF-2304",
+    "REF-6556",
+    "REF-6557",
+    "REF-6558",
+    "REF-6559",
+    "REF-6560"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -22473,8 +23223,8 @@
     }
    ],
    "references": [
-    "REF-1398",
     "REF-0727",
+    "REF-1398",
     "REF-1399",
     "REF-1400",
     "REF-1401",
@@ -22482,7 +23232,20 @@
     "REF-1403",
     "REF-1404",
     "REF-1405",
-    "REF-1406"
+    "REF-1406",
+    "REF-6561",
+    "REF-6562",
+    "REF-6563",
+    "REF-6564",
+    "REF-6565",
+    "REF-6566",
+    "REF-6567",
+    "REF-6568",
+    "REF-6569",
+    "REF-6570",
+    "REF-6571",
+    "REF-6572",
+    "REF-6573"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -22643,7 +23406,12 @@
    "references": [
     "REF-2360",
     "REF-2361",
-    "REF-2362"
+    "REF-2362",
+    "REF-6574",
+    "REF-6575",
+    "REF-6576",
+    "REF-6577",
+    "REF-6578"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -22788,11 +23556,14 @@
     }
    ],
    "references": [
-    "REF-2363",
     "REF-2360",
     "REF-2361",
+    "REF-2363",
     "REF-2364",
-    "REF-2365"
+    "REF-2365",
+    "REF-6579",
+    "REF-6580",
+    "REF-6581"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -23087,14 +23858,18 @@
     }
    ],
    "references": [
+    "REF-0427",
     "REF-0806",
     "REF-0807",
     "REF-0808",
     "REF-2305",
     "REF-2306",
     "REF-2307",
-    "REF-0427",
-    "REF-2316"
+    "REF-2316",
+    "REF-6582",
+    "REF-6583",
+    "REF-6584",
+    "REF-6585"
    ],
    "drug_class_interactions": [
     {
@@ -23524,7 +24299,16 @@
     "REF-2026",
     "REF-2027",
     "REF-2028",
-    "REF-2029"
+    "REF-2029",
+    "REF-6586",
+    "REF-6587",
+    "REF-6588",
+    "REF-6589",
+    "REF-6590",
+    "REF-6591",
+    "REF-6592",
+    "REF-6593",
+    "REF-6594"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -23809,7 +24593,10 @@
     "REF-2176",
     "REF-2177",
     "REF-2178",
-    "REF-2581"
+    "REF-2581",
+    "REF-6595",
+    "REF-6596",
+    "REF-6597"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -24244,7 +25031,16 @@
     "REF-2035",
     "REF-2036",
     "REF-2037",
-    "REF-2038"
+    "REF-2038",
+    "REF-6598",
+    "REF-6599",
+    "REF-6600",
+    "REF-6601",
+    "REF-6602",
+    "REF-6603",
+    "REF-6604",
+    "REF-6605",
+    "REF-6606"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -24706,13 +25502,13 @@
     }
    ],
    "references": [
-    "REF-2725",
     "REF-0815",
     "REF-2031",
+    "REF-2034",
+    "REF-2725",
     "REF-2728",
     "REF-2729",
     "REF-2730",
-    "REF-2034",
     "REF-2732",
     "REF-2733",
     "REF-2734",
@@ -24721,7 +25517,8 @@
     "REF-2737",
     "REF-2738",
     "REF-2739",
-    "REF-2740"
+    "REF-2740",
+    "REF-6607"
    ],
    "drug_class_interactions": [
     {
@@ -25264,17 +26061,33 @@
     }
    ],
    "references": [
+    "REF-0537",
+    "REF-0605",
     "REF-1641",
     "REF-1642",
-    "REF-0537",
     "REF-1643",
     "REF-1644",
-    "REF-0605",
     "REF-1645",
     "REF-1646",
     "REF-1656",
     "REF-1657",
-    "REF-2586"
+    "REF-2586",
+    "REF-6608",
+    "REF-6609",
+    "REF-6610",
+    "REF-6611",
+    "REF-6612",
+    "REF-6613",
+    "REF-6614",
+    "REF-6615",
+    "REF-6616",
+    "REF-6617",
+    "REF-6618",
+    "REF-6619",
+    "REF-6620",
+    "REF-6621",
+    "REF-6622",
+    "REF-6623"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -25730,9 +26543,11 @@
     "REF-3884",
     "REF-3887",
     "REF-3896",
-    "REF-3938",
     "REF-3937",
-    "REF-3939"
+    "REF-3938",
+    "REF-3939",
+    "REF-6624",
+    "REF-6625"
    ],
    "provenance": "pubmed+europepmc+openalex+web",
    "status": "verified",
@@ -25884,7 +26699,11 @@
     "REF-2356",
     "REF-2357",
     "REF-2358",
-    "REF-2359"
+    "REF-2359",
+    "REF-6626",
+    "REF-6627",
+    "REF-6628",
+    "REF-6629"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -26178,7 +26997,11 @@
     "REF-1722",
     "REF-1723",
     "REF-1724",
-    "REF-1725"
+    "REF-1725",
+    "REF-6630",
+    "REF-6631",
+    "REF-6632",
+    "REF-6633"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -26547,7 +27370,14 @@
     "REF-2045",
     "REF-2046",
     "REF-2047",
-    "REF-2048"
+    "REF-2048",
+    "REF-6634",
+    "REF-6635",
+    "REF-6636",
+    "REF-6637",
+    "REF-6638",
+    "REF-6639",
+    "REF-6640"
    ],
    "drug_class_interactions": [
     {
@@ -26818,16 +27648,22 @@
     }
    ],
    "references": [
+    "REF-0580",
     "REF-1647",
     "REF-1648",
-    "REF-0580",
     "REF-1649",
     "REF-1650",
     "REF-1651",
     "REF-1652",
     "REF-1653",
     "REF-1654",
-    "REF-1655"
+    "REF-1655",
+    "REF-6641",
+    "REF-6642",
+    "REF-6643",
+    "REF-6644",
+    "REF-6645",
+    "REF-6646"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -27238,7 +28074,10 @@
     "REF-2768",
     "REF-2769",
     "REF-2770",
-    "REF-2776"
+    "REF-2776",
+    "REF-6647",
+    "REF-6648",
+    "REF-6649"
    ],
    "drug_class_interactions": [
     {
@@ -27632,10 +28471,10 @@
     }
    ],
    "references": [
-    "REF-0829",
+    "REF-0056",
     "REF-0824",
     "REF-0825",
-    "REF-0056",
+    "REF-0829",
     "REF-2179",
     "REF-2180",
     "REF-2181",
@@ -27644,7 +28483,63 @@
     "REF-2184",
     "REF-2185",
     "REF-2186",
-    "REF-5382"
+    "REF-5382",
+    "REF-6650",
+    "REF-6651",
+    "REF-6652",
+    "REF-6653",
+    "REF-6654",
+    "REF-6655",
+    "REF-6656",
+    "REF-6657",
+    "REF-6658",
+    "REF-6659",
+    "REF-6660",
+    "REF-6661",
+    "REF-6662",
+    "REF-6663",
+    "REF-6664",
+    "REF-6665",
+    "REF-6666",
+    "REF-6667",
+    "REF-6668",
+    "REF-6669",
+    "REF-6670",
+    "REF-6671",
+    "REF-6672",
+    "REF-6673",
+    "REF-6674",
+    "REF-6675",
+    "REF-6676",
+    "REF-6677",
+    "REF-6678",
+    "REF-6679",
+    "REF-6680",
+    "REF-6681",
+    "REF-6682",
+    "REF-6683",
+    "REF-6684",
+    "REF-6685",
+    "REF-6686",
+    "REF-6687",
+    "REF-6688",
+    "REF-6689",
+    "REF-6690",
+    "REF-6691",
+    "REF-6692",
+    "REF-6693",
+    "REF-6694",
+    "REF-6695",
+    "REF-6696",
+    "REF-6697",
+    "REF-6698",
+    "REF-6699",
+    "REF-6700",
+    "REF-6701",
+    "REF-6702",
+    "REF-6703",
+    "REF-6704",
+    "REF-6705"
    ],
    "drug_class_interactions": [
     {
@@ -28170,7 +29065,40 @@
     "REF-2191",
     "REF-2192",
     "REF-2193",
-    "REF-2194"
+    "REF-2194",
+    "REF-6706",
+    "REF-6707",
+    "REF-6708",
+    "REF-6709",
+    "REF-6710",
+    "REF-6711",
+    "REF-6712",
+    "REF-6713",
+    "REF-6714",
+    "REF-6715",
+    "REF-6716",
+    "REF-6717",
+    "REF-6718",
+    "REF-6719",
+    "REF-6720",
+    "REF-6721",
+    "REF-6722",
+    "REF-6723",
+    "REF-6724",
+    "REF-6725",
+    "REF-6726",
+    "REF-6727",
+    "REF-6728",
+    "REF-6729",
+    "REF-6730",
+    "REF-6731",
+    "REF-6732",
+    "REF-6733",
+    "REF-6734",
+    "REF-6735",
+    "REF-6736",
+    "REF-6737",
+    "REF-6738"
    ],
    "drug_class_interactions": [
     {
@@ -28520,7 +29448,30 @@
     "REF-2540",
     "REF-2541",
     "REF-2542",
-    "REF-2543"
+    "REF-2543",
+    "REF-6739",
+    "REF-6740",
+    "REF-6741",
+    "REF-6742",
+    "REF-6743",
+    "REF-6744",
+    "REF-6745",
+    "REF-6746",
+    "REF-6747",
+    "REF-6748",
+    "REF-6749",
+    "REF-6750",
+    "REF-6751",
+    "REF-6752",
+    "REF-6753",
+    "REF-6754",
+    "REF-6755",
+    "REF-6756",
+    "REF-6757",
+    "REF-6758",
+    "REF-6759",
+    "REF-6760",
+    "REF-6761"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -28883,7 +29834,12 @@
     "REF-2055",
     "REF-2056",
     "REF-2057",
-    "REF-2058"
+    "REF-2058",
+    "REF-6762",
+    "REF-6763",
+    "REF-6764",
+    "REF-6765",
+    "REF-6766"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -29209,7 +30165,14 @@
     "REF-1836",
     "REF-1837",
     "REF-1838",
-    "REF-1839"
+    "REF-1839",
+    "REF-6767",
+    "REF-6768",
+    "REF-6769",
+    "REF-6770",
+    "REF-6771",
+    "REF-6772",
+    "REF-6773"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -29476,6 +30439,7 @@
     }
    ],
    "references": [
+    "REF-0575",
     "REF-0833",
     "REF-0834",
     "REF-2308",
@@ -29486,8 +30450,14 @@
     "REF-2313",
     "REF-2314",
     "REF-2315",
-    "REF-0575",
-    "REF-5395"
+    "REF-5395",
+    "REF-6774",
+    "REF-6775",
+    "REF-6776",
+    "REF-6777",
+    "REF-6778",
+    "REF-6779",
+    "REF-6780"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -29792,7 +30762,42 @@
     "REF-2418",
     "REF-2419",
     "REF-2420",
-    "REF-2421"
+    "REF-2421",
+    "REF-6781",
+    "REF-6782",
+    "REF-6783",
+    "REF-6784",
+    "REF-6785",
+    "REF-6786",
+    "REF-6787",
+    "REF-6788",
+    "REF-6789",
+    "REF-6790",
+    "REF-6791",
+    "REF-6792",
+    "REF-6793",
+    "REF-6794",
+    "REF-6795",
+    "REF-6796",
+    "REF-6797",
+    "REF-6798",
+    "REF-6799",
+    "REF-6800",
+    "REF-6801",
+    "REF-6802",
+    "REF-6803",
+    "REF-6804",
+    "REF-6805",
+    "REF-6806",
+    "REF-6807",
+    "REF-6808",
+    "REF-6809",
+    "REF-6810",
+    "REF-6811",
+    "REF-6812",
+    "REF-6813",
+    "REF-6814",
+    "REF-6815"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -30096,17 +31101,61 @@
     }
    ],
    "references": [
+    "REF-0464",
+    "REF-0566",
     "REF-1840",
     "REF-1841",
-    "REF-0566",
-    "REF-0464",
     "REF-1842",
     "REF-1843",
     "REF-1844",
     "REF-1845",
     "REF-1846",
     "REF-1847",
-    "REF-1848"
+    "REF-1848",
+    "REF-6816",
+    "REF-6817",
+    "REF-6818",
+    "REF-6819",
+    "REF-6820",
+    "REF-6821",
+    "REF-6822",
+    "REF-6823",
+    "REF-6824",
+    "REF-6825",
+    "REF-6826",
+    "REF-6827",
+    "REF-6828",
+    "REF-6829",
+    "REF-6830",
+    "REF-6831",
+    "REF-6832",
+    "REF-6833",
+    "REF-6834",
+    "REF-6835",
+    "REF-6836",
+    "REF-6837",
+    "REF-6838",
+    "REF-6839",
+    "REF-6840",
+    "REF-6841",
+    "REF-6842",
+    "REF-6843",
+    "REF-6844",
+    "REF-6845",
+    "REF-6846",
+    "REF-6847",
+    "REF-6848",
+    "REF-6849",
+    "REF-6850",
+    "REF-6851",
+    "REF-6852",
+    "REF-6853",
+    "REF-6854",
+    "REF-6855",
+    "REF-6856",
+    "REF-6857",
+    "REF-6858",
+    "REF-6859"
    ],
    "drug_class_interactions": [
     {
@@ -30540,6 +31589,7 @@
     }
    ],
    "references": [
+    "REF-0206",
     "REF-0836",
     "REF-0837",
     "REF-0838",
@@ -30554,7 +31604,24 @@
     "REF-2325",
     "REF-2326",
     "REF-2327",
-    "REF-0206"
+    "REF-6860",
+    "REF-6861",
+    "REF-6862",
+    "REF-6863",
+    "REF-6864",
+    "REF-6865",
+    "REF-6866",
+    "REF-6867",
+    "REF-6868",
+    "REF-6869",
+    "REF-6870",
+    "REF-6871",
+    "REF-6872",
+    "REF-6873",
+    "REF-6874",
+    "REF-6875",
+    "REF-6876",
+    "REF-6877"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -30902,7 +31969,17 @@
     "REF-1730",
     "REF-1731",
     "REF-1732",
-    "REF-1733"
+    "REF-1733",
+    "REF-6878",
+    "REF-6879",
+    "REF-6880",
+    "REF-6881",
+    "REF-6882",
+    "REF-6883",
+    "REF-6884",
+    "REF-6885",
+    "REF-6886",
+    "REF-6887"
    ],
    "drug_class_interactions": [
     {
@@ -31258,16 +32335,19 @@
    ],
    "references": [
     "REF-0455",
+    "REF-0588",
     "REF-1849",
     "REF-1850",
-    "REF-0588",
     "REF-1851",
     "REF-1852",
     "REF-1853",
     "REF-1854",
     "REF-1855",
     "REF-1856",
-    "REF-1857"
+    "REF-1857",
+    "REF-6888",
+    "REF-6889",
+    "REF-6890"
    ],
    "drug_class_interactions": [
     {
@@ -31806,7 +32886,33 @@
     "REF-1796",
     "REF-1797",
     "REF-1798",
-    "REF-1799"
+    "REF-1799",
+    "REF-6891",
+    "REF-6892",
+    "REF-6893",
+    "REF-6894",
+    "REF-6895",
+    "REF-6896",
+    "REF-6897",
+    "REF-6898",
+    "REF-6899",
+    "REF-6900",
+    "REF-6901",
+    "REF-6902",
+    "REF-6903",
+    "REF-6904",
+    "REF-6905",
+    "REF-6906",
+    "REF-6907",
+    "REF-6908",
+    "REF-6909",
+    "REF-6910",
+    "REF-6911",
+    "REF-6912",
+    "REF-6913",
+    "REF-6914",
+    "REF-6915",
+    "REF-6916"
    ],
    "pairings": [
     {
@@ -32152,7 +33258,12 @@
     "REF-1805",
     "REF-1806",
     "REF-1807",
-    "REF-1808"
+    "REF-1808",
+    "REF-6917",
+    "REF-6918",
+    "REF-6919",
+    "REF-6920",
+    "REF-6921"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -32589,7 +33700,29 @@
     "REF-2989",
     "REF-2990",
     "REF-2991",
-    "REF-2992"
+    "REF-2992",
+    "REF-6922",
+    "REF-6923",
+    "REF-6924",
+    "REF-6925",
+    "REF-6926",
+    "REF-6927",
+    "REF-6928",
+    "REF-6929",
+    "REF-6930",
+    "REF-6931",
+    "REF-6932",
+    "REF-6933",
+    "REF-6934",
+    "REF-6935",
+    "REF-6936",
+    "REF-6937",
+    "REF-6938",
+    "REF-6939",
+    "REF-6940",
+    "REF-6941",
+    "REF-6942",
+    "REF-6943"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -32898,8 +34031,8 @@
     }
    ],
    "references": [
-    "REF-1858",
     "REF-0538",
+    "REF-1858",
     "REF-1859",
     "REF-1860",
     "REF-1861",
@@ -32908,7 +34041,12 @@
     "REF-1864",
     "REF-1865",
     "REF-1866",
-    "REF-1867"
+    "REF-1867",
+    "REF-6944",
+    "REF-6945",
+    "REF-6946",
+    "REF-6947",
+    "REF-6948"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -33265,7 +34403,16 @@
     "REF-1742",
     "REF-1743",
     "REF-1744",
-    "REF-1745"
+    "REF-1745",
+    "REF-6949",
+    "REF-6950",
+    "REF-6951",
+    "REF-6952",
+    "REF-6953",
+    "REF-6954",
+    "REF-6955",
+    "REF-6956",
+    "REF-6957"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -33520,7 +34667,11 @@
     "REF-2808",
     "REF-2809",
     "REF-2810",
-    "REF-2812"
+    "REF-2812",
+    "REF-6958",
+    "REF-6959",
+    "REF-6960",
+    "REF-6961"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -33809,16 +34960,20 @@
     }
    ],
    "references": [
+    "REF-0622",
     "REF-0854",
     "REF-0855",
     "REF-0856",
-    "REF-0622",
     "REF-2059",
     "REF-2060",
     "REF-2061",
     "REF-2062",
     "REF-2063",
-    "REF-2064"
+    "REF-2064",
+    "REF-6962",
+    "REF-6963",
+    "REF-6964",
+    "REF-6965"
    ],
    "drug_class_interactions": [
     {
@@ -34196,6 +35351,7 @@
     }
    ],
    "references": [
+    "REF-0342",
     "REF-1746",
     "REF-1747",
     "REF-1748",
@@ -34208,7 +35364,10 @@
     "REF-1755",
     "REF-1756",
     "REF-1757",
-    "REF-0342"
+    "REF-6966",
+    "REF-6967",
+    "REF-6968",
+    "REF-6969"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -34525,7 +35684,20 @@
     "REF-1684",
     "REF-1685",
     "REF-1686",
-    "REF-1687"
+    "REF-1687",
+    "REF-6970",
+    "REF-6971",
+    "REF-6972",
+    "REF-6973",
+    "REF-6974",
+    "REF-6975",
+    "REF-6976",
+    "REF-6977",
+    "REF-6978",
+    "REF-6979",
+    "REF-6980",
+    "REF-6981",
+    "REF-6982"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -35059,9 +36231,9 @@
     }
    ],
    "references": [
+    "REF-0173",
     "REF-0857",
     "REF-0858",
-    "REF-0173",
     "REF-2205",
     "REF-2206",
     "REF-2207",
@@ -35072,7 +36244,22 @@
     "REF-2212",
     "REF-2213",
     "REF-2214",
-    "REF-2215"
+    "REF-2215",
+    "REF-6983",
+    "REF-6984",
+    "REF-6985",
+    "REF-6986",
+    "REF-6987",
+    "REF-6988",
+    "REF-6989",
+    "REF-6990",
+    "REF-6991",
+    "REF-6992",
+    "REF-6993",
+    "REF-6994",
+    "REF-6995",
+    "REF-6996",
+    "REF-6997"
    ],
    "drug_class_interactions": [
     {
@@ -35403,7 +36590,22 @@
     "REF-1169",
     "REF-1170",
     "REF-1171",
-    "REF-1172"
+    "REF-1172",
+    "REF-6998",
+    "REF-6999",
+    "REF-7000",
+    "REF-7001",
+    "REF-7002",
+    "REF-7003",
+    "REF-7004",
+    "REF-7005",
+    "REF-7006",
+    "REF-7007",
+    "REF-7008",
+    "REF-7009",
+    "REF-7010",
+    "REF-7011",
+    "REF-7012"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -35736,7 +36938,12 @@
     "REF-0866",
     "REF-0867",
     "REF-0868",
-    "REF-0869"
+    "REF-0869",
+    "REF-7013",
+    "REF-7014",
+    "REF-7015",
+    "REF-7016",
+    "REF-7017"
    ],
    "drug_class_interactions": [
     {
@@ -36260,6 +37467,7 @@
     }
    ],
    "references": [
+    "REF-0288",
     "REF-2216",
     "REF-2217",
     "REF-2218",
@@ -36270,7 +37478,14 @@
     "REF-2223",
     "REF-2224",
     "REF-2225",
-    "REF-0288"
+    "REF-7018",
+    "REF-7019",
+    "REF-7020",
+    "REF-7021",
+    "REF-7022",
+    "REF-7023",
+    "REF-7024",
+    "REF-7025"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -36691,7 +37906,11 @@
     "REF-2800",
     "REF-2801",
     "REF-2802",
-    "REF-2804"
+    "REF-2804",
+    "REF-7026",
+    "REF-7027",
+    "REF-7028",
+    "REF-7029"
    ],
    "drug_class_interactions": [
     {
@@ -37003,7 +38222,12 @@
     "REF-1179",
     "REF-1180",
     "REF-1181",
-    "REF-1182"
+    "REF-1182",
+    "REF-7030",
+    "REF-7031",
+    "REF-7032",
+    "REF-7033",
+    "REF-7034"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -37448,7 +38672,19 @@
     "REF-1189",
     "REF-1190",
     "REF-1191",
-    "REF-1192"
+    "REF-1192",
+    "REF-7035",
+    "REF-7036",
+    "REF-7037",
+    "REF-7038",
+    "REF-7039",
+    "REF-7040",
+    "REF-7041",
+    "REF-7042",
+    "REF-7043",
+    "REF-7044",
+    "REF-7045",
+    "REF-7046"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -37771,7 +39007,14 @@
     "REF-0926",
     "REF-0927",
     "REF-0928",
-    "REF-0929"
+    "REF-0929",
+    "REF-7047",
+    "REF-7048",
+    "REF-7049",
+    "REF-7050",
+    "REF-7051",
+    "REF-7052",
+    "REF-7053"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -38465,7 +39708,29 @@
     "REF-2348",
     "REF-2349",
     "REF-2350",
-    "REF-2351"
+    "REF-2351",
+    "REF-7054",
+    "REF-7055",
+    "REF-7056",
+    "REF-7057",
+    "REF-7058",
+    "REF-7059",
+    "REF-7060",
+    "REF-7061",
+    "REF-7062",
+    "REF-7063",
+    "REF-7064",
+    "REF-7065",
+    "REF-7066",
+    "REF-7067",
+    "REF-7068",
+    "REF-7069",
+    "REF-7070",
+    "REF-7071",
+    "REF-7072",
+    "REF-7073",
+    "REF-7074",
+    "REF-7075"
    ],
    "drug_class_interactions": [
     {
@@ -39075,7 +40340,37 @@
     "REF-1199",
     "REF-1200",
     "REF-1201",
-    "REF-1202"
+    "REF-1202",
+    "REF-7076",
+    "REF-7077",
+    "REF-7078",
+    "REF-7079",
+    "REF-7080",
+    "REF-7081",
+    "REF-7082",
+    "REF-7083",
+    "REF-7084",
+    "REF-7085",
+    "REF-7086",
+    "REF-7087",
+    "REF-7088",
+    "REF-7089",
+    "REF-7090",
+    "REF-7091",
+    "REF-7092",
+    "REF-7093",
+    "REF-7094",
+    "REF-7095",
+    "REF-7096",
+    "REF-7097",
+    "REF-7098",
+    "REF-7099",
+    "REF-7100",
+    "REF-7101",
+    "REF-7102",
+    "REF-7103",
+    "REF-7104",
+    "REF-7105"
    ],
    "drug_class_interactions": [
     {
@@ -39657,6 +40952,7 @@
     }
    ],
    "references": [
+    "REF-0004",
     "REF-1203",
     "REF-1204",
     "REF-1205",
@@ -39689,7 +40985,22 @@
     "REF-3056",
     "REF-3057",
     "REF-3058",
-    "REF-0004"
+    "REF-7106",
+    "REF-7107",
+    "REF-7108",
+    "REF-7109",
+    "REF-7110",
+    "REF-7111",
+    "REF-7112",
+    "REF-7113",
+    "REF-7114",
+    "REF-7115",
+    "REF-7116",
+    "REF-7117",
+    "REF-7118",
+    "REF-7119",
+    "REF-7120",
+    "REF-7121"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -40073,7 +41384,36 @@
     "REF-1219",
     "REF-1220",
     "REF-1221",
-    "REF-1222"
+    "REF-1222",
+    "REF-7122",
+    "REF-7123",
+    "REF-7124",
+    "REF-7125",
+    "REF-7126",
+    "REF-7127",
+    "REF-7128",
+    "REF-7129",
+    "REF-7130",
+    "REF-7131",
+    "REF-7132",
+    "REF-7133",
+    "REF-7134",
+    "REF-7135",
+    "REF-7136",
+    "REF-7137",
+    "REF-7138",
+    "REF-7139",
+    "REF-7140",
+    "REF-7141",
+    "REF-7142",
+    "REF-7143",
+    "REF-7144",
+    "REF-7145",
+    "REF-7146",
+    "REF-7147",
+    "REF-7148",
+    "REF-7149",
+    "REF-7150"
    ],
    "drug_class_interactions": [
     {
@@ -40510,6 +41850,7 @@
    ],
    "references": [
     "REF-0197",
+    "REF-0303",
     "REF-1418",
     "REF-1419",
     "REF-1420",
@@ -40519,7 +41860,30 @@
     "REF-1424",
     "REF-1425",
     "REF-1426",
-    "REF-0303"
+    "REF-7151",
+    "REF-7152",
+    "REF-7153",
+    "REF-7154",
+    "REF-7155",
+    "REF-7156",
+    "REF-7157",
+    "REF-7158",
+    "REF-7159",
+    "REF-7160",
+    "REF-7161",
+    "REF-7162",
+    "REF-7163",
+    "REF-7164",
+    "REF-7165",
+    "REF-7166",
+    "REF-7167",
+    "REF-7168",
+    "REF-7169",
+    "REF-7170",
+    "REF-7171",
+    "REF-7172",
+    "REF-7173",
+    "REF-7174"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -40830,7 +42194,11 @@
     "REF-0936",
     "REF-0937",
     "REF-0938",
-    "REF-0939"
+    "REF-0939",
+    "REF-7175",
+    "REF-7176",
+    "REF-7177",
+    "REF-7178"
    ],
    "drug_class_interactions": [
     {
@@ -41391,7 +42759,54 @@
     "REF-2072",
     "REF-2073",
     "REF-2074",
-    "REF-2075"
+    "REF-2075",
+    "REF-7179",
+    "REF-7180",
+    "REF-7181",
+    "REF-7182",
+    "REF-7183",
+    "REF-7184",
+    "REF-7185",
+    "REF-7186",
+    "REF-7187",
+    "REF-7188",
+    "REF-7189",
+    "REF-7190",
+    "REF-7191",
+    "REF-7192",
+    "REF-7193",
+    "REF-7194",
+    "REF-7195",
+    "REF-7196",
+    "REF-7197",
+    "REF-7198",
+    "REF-7199",
+    "REF-7200",
+    "REF-7201",
+    "REF-7202",
+    "REF-7203",
+    "REF-7204",
+    "REF-7205",
+    "REF-7206",
+    "REF-7207",
+    "REF-7208",
+    "REF-7209",
+    "REF-7210",
+    "REF-7211",
+    "REF-7212",
+    "REF-7213",
+    "REF-7214",
+    "REF-7215",
+    "REF-7216",
+    "REF-7217",
+    "REF-7218",
+    "REF-7219",
+    "REF-7220",
+    "REF-7221",
+    "REF-7222",
+    "REF-7223",
+    "REF-7224",
+    "REF-7225"
    ],
    "drug_class_interactions": [
     {
@@ -41831,7 +43246,40 @@
     "REF-1433",
     "REF-1434",
     "REF-1435",
-    "REF-1436"
+    "REF-1436",
+    "REF-7226",
+    "REF-7227",
+    "REF-7228",
+    "REF-7229",
+    "REF-7230",
+    "REF-7231",
+    "REF-7232",
+    "REF-7233",
+    "REF-7234",
+    "REF-7235",
+    "REF-7236",
+    "REF-7237",
+    "REF-7238",
+    "REF-7239",
+    "REF-7240",
+    "REF-7241",
+    "REF-7242",
+    "REF-7243",
+    "REF-7244",
+    "REF-7245",
+    "REF-7246",
+    "REF-7247",
+    "REF-7248",
+    "REF-7249",
+    "REF-7250",
+    "REF-7251",
+    "REF-7252",
+    "REF-7253",
+    "REF-7254",
+    "REF-7255",
+    "REF-7256",
+    "REF-7257",
+    "REF-7258"
    ],
    "drug_class_interactions": [
     {
@@ -42181,7 +43629,12 @@
     "REF-1463",
     "REF-1464",
     "REF-1465",
-    "REF-2587"
+    "REF-2587",
+    "REF-7259",
+    "REF-7260",
+    "REF-7261",
+    "REF-7262",
+    "REF-7263"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -42661,7 +44114,23 @@
     "REF-1443",
     "REF-1444",
     "REF-1445",
-    "REF-1446"
+    "REF-1446",
+    "REF-7264",
+    "REF-7265",
+    "REF-7266",
+    "REF-7267",
+    "REF-7268",
+    "REF-7269",
+    "REF-7270",
+    "REF-7271",
+    "REF-7272",
+    "REF-7273",
+    "REF-7274",
+    "REF-7275",
+    "REF-7276",
+    "REF-7277",
+    "REF-7278",
+    "REF-7279"
    ],
    "drug_class_interactions": [
     {
@@ -43069,7 +44538,12 @@
     "REF-3029",
     "REF-3030",
     "REF-3031",
-    "REF-3032"
+    "REF-3032",
+    "REF-7280",
+    "REF-7281",
+    "REF-7282",
+    "REF-7283",
+    "REF-7284"
    ],
    "drug_class_interactions": [
     {
@@ -43505,6 +44979,7 @@
     }
    ],
    "references": [
+    "REF-0020",
     "REF-1223",
     "REF-1224",
     "REF-1225",
@@ -43515,7 +44990,32 @@
     "REF-1230",
     "REF-1231",
     "REF-1232",
-    "REF-0020"
+    "REF-7285",
+    "REF-7286",
+    "REF-7287",
+    "REF-7288",
+    "REF-7289",
+    "REF-7290",
+    "REF-7291",
+    "REF-7292",
+    "REF-7293",
+    "REF-7294",
+    "REF-7295",
+    "REF-7296",
+    "REF-7297",
+    "REF-7298",
+    "REF-7299",
+    "REF-7300",
+    "REF-7301",
+    "REF-7302",
+    "REF-7303",
+    "REF-7304",
+    "REF-7305",
+    "REF-7306",
+    "REF-7307",
+    "REF-7308",
+    "REF-7309",
+    "REF-7310"
    ],
    "drug_class_interactions": [
     {
@@ -43869,7 +45369,34 @@
     "REF-1453",
     "REF-1454",
     "REF-1455",
-    "REF-1456"
+    "REF-1456",
+    "REF-7311",
+    "REF-7312",
+    "REF-7313",
+    "REF-7314",
+    "REF-7315",
+    "REF-7316",
+    "REF-7317",
+    "REF-7318",
+    "REF-7319",
+    "REF-7320",
+    "REF-7321",
+    "REF-7322",
+    "REF-7323",
+    "REF-7324",
+    "REF-7325",
+    "REF-7326",
+    "REF-7327",
+    "REF-7328",
+    "REF-7329",
+    "REF-7330",
+    "REF-7331",
+    "REF-7332",
+    "REF-7333",
+    "REF-7334",
+    "REF-7335",
+    "REF-7336",
+    "REF-7337"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -44173,7 +45700,10 @@
     }
    ],
    "references": [
-    "REF-2778"
+    "REF-2778",
+    "REF-7338",
+    "REF-7339",
+    "REF-7340"
    ],
    "drug_class_interactions": [
     {
@@ -44455,7 +45985,11 @@
     "REF-0946",
     "REF-0947",
     "REF-0948",
-    "REF-0949"
+    "REF-0949",
+    "REF-7341",
+    "REF-7342",
+    "REF-7343",
+    "REF-7344"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -44946,7 +46480,35 @@
     "REF-1472",
     "REF-1473",
     "REF-1474",
-    "REF-1475"
+    "REF-1475",
+    "REF-7345",
+    "REF-7346",
+    "REF-7347",
+    "REF-7348",
+    "REF-7349",
+    "REF-7350",
+    "REF-7351",
+    "REF-7352",
+    "REF-7353",
+    "REF-7354",
+    "REF-7355",
+    "REF-7356",
+    "REF-7357",
+    "REF-7358",
+    "REF-7359",
+    "REF-7360",
+    "REF-7361",
+    "REF-7362",
+    "REF-7363",
+    "REF-7364",
+    "REF-7365",
+    "REF-7366",
+    "REF-7367",
+    "REF-7368",
+    "REF-7369",
+    "REF-7370",
+    "REF-7371",
+    "REF-7372"
    ],
    "drug_class_interactions": [
     {
@@ -45270,16 +46832,28 @@
    ],
    "references": [
     "REF-0490",
-    "REF-1907",
+    "REF-0563",
     "REF-0564",
     "REF-0565",
+    "REF-1907",
     "REF-1908",
     "REF-1909",
     "REF-1910",
     "REF-1911",
     "REF-1912",
-    "REF-0563",
-    "REF-1913"
+    "REF-1913",
+    "REF-7373",
+    "REF-7374",
+    "REF-7375",
+    "REF-7376",
+    "REF-7377",
+    "REF-7378",
+    "REF-7379",
+    "REF-7380",
+    "REF-7381",
+    "REF-7382",
+    "REF-7383",
+    "REF-7384"
    ],
    "drug_class_interactions": [
     {
@@ -45567,7 +47141,13 @@
     "REF-0956",
     "REF-0957",
     "REF-0958",
-    "REF-0959"
+    "REF-0959",
+    "REF-7385",
+    "REF-7386",
+    "REF-7387",
+    "REF-7388",
+    "REF-7389",
+    "REF-7390"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -45853,16 +47433,31 @@
     }
    ],
    "references": [
-    "REF-1868",
     "REF-0492",
-    "REF-1870",
     "REF-0576",
+    "REF-1868",
+    "REF-1870",
     "REF-1871",
     "REF-1872",
     "REF-1873",
     "REF-1874",
     "REF-1875",
-    "REF-1876"
+    "REF-1876",
+    "REF-7391",
+    "REF-7392",
+    "REF-7393",
+    "REF-7394",
+    "REF-7395",
+    "REF-7396",
+    "REF-7397",
+    "REF-7398",
+    "REF-7399",
+    "REF-7400",
+    "REF-7401",
+    "REF-7402",
+    "REF-7403",
+    "REF-7404",
+    "REF-7405"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -46175,7 +47770,11 @@
     "REF-1482",
     "REF-1483",
     "REF-1484",
-    "REF-1485"
+    "REF-1485",
+    "REF-7406",
+    "REF-7407",
+    "REF-7408",
+    "REF-7409"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -46569,7 +48168,20 @@
     "REF-1492",
     "REF-1493",
     "REF-1494",
-    "REF-1495"
+    "REF-1495",
+    "REF-7410",
+    "REF-7411",
+    "REF-7412",
+    "REF-7413",
+    "REF-7414",
+    "REF-7415",
+    "REF-7416",
+    "REF-7417",
+    "REF-7418",
+    "REF-7419",
+    "REF-7420",
+    "REF-7421",
+    "REF-7422"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -46918,7 +48530,17 @@
     "REF-1414",
     "REF-1415",
     "REF-1416",
-    "REF-5579"
+    "REF-5579",
+    "REF-7423",
+    "REF-7424",
+    "REF-7425",
+    "REF-7426",
+    "REF-7427",
+    "REF-7428",
+    "REF-7429",
+    "REF-7430",
+    "REF-7431",
+    "REF-7432"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -47296,7 +48918,11 @@
     "REF-1238",
     "REF-1239",
     "REF-1240",
-    "REF-1241"
+    "REF-1241",
+    "REF-7433",
+    "REF-7434",
+    "REF-7435",
+    "REF-7436"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -47670,7 +49296,11 @@
     "REF-2462",
     "REF-2545",
     "REF-2546",
-    "REF-2547"
+    "REF-2547",
+    "REF-7437",
+    "REF-7438",
+    "REF-7439",
+    "REF-7440"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -48042,7 +49672,16 @@
     "REF-0964",
     "REF-0965",
     "REF-0966",
-    "REF-0969"
+    "REF-0969",
+    "REF-7441",
+    "REF-7442",
+    "REF-7443",
+    "REF-7444",
+    "REF-7445",
+    "REF-7446",
+    "REF-7447",
+    "REF-7448",
+    "REF-7449"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -48676,7 +50315,18 @@
     "REF-3011",
     "REF-3012",
     "REF-3013",
-    "REF-3014"
+    "REF-3014",
+    "REF-7450",
+    "REF-7451",
+    "REF-7452",
+    "REF-7453",
+    "REF-7454",
+    "REF-7455",
+    "REF-7456",
+    "REF-7457",
+    "REF-7458",
+    "REF-7459",
+    "REF-7460"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -49025,7 +50675,24 @@
     "REF-1505",
     "REF-2596",
     "REF-2597",
-    "REF-2598"
+    "REF-2598",
+    "REF-7461",
+    "REF-7462",
+    "REF-7463",
+    "REF-7464",
+    "REF-7465",
+    "REF-7466",
+    "REF-7467",
+    "REF-7468",
+    "REF-7469",
+    "REF-7470",
+    "REF-7471",
+    "REF-7472",
+    "REF-7473",
+    "REF-7474",
+    "REF-7475",
+    "REF-7476",
+    "REF-7477"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -49369,6 +51036,7 @@
     }
    ],
    "references": [
+    "REF-0602",
     "REF-0970",
     "REF-0971",
     "REF-0972",
@@ -49376,12 +51044,16 @@
     "REF-0974",
     "REF-0975",
     "REF-0976",
-    "REF-0602",
     "REF-0977",
     "REF-0978",
-    "REF-3402",
     "REF-2593",
-    "REF-2594"
+    "REF-2594",
+    "REF-3402",
+    "REF-7478",
+    "REF-7479",
+    "REF-7480",
+    "REF-7481",
+    "REF-7482"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -49632,7 +51304,11 @@
     "REF-0876",
     "REF-0877",
     "REF-0878",
-    "REF-0879"
+    "REF-0879",
+    "REF-7483",
+    "REF-7484",
+    "REF-7485",
+    "REF-7486"
    ],
    "drug_class_interactions": [
     {
@@ -50168,7 +51844,24 @@
     "REF-2919",
     "REF-2920",
     "REF-2921",
-    "REF-2922"
+    "REF-2922",
+    "REF-7487",
+    "REF-7488",
+    "REF-7489",
+    "REF-7490",
+    "REF-7491",
+    "REF-7492",
+    "REF-7493",
+    "REF-7494",
+    "REF-7495",
+    "REF-7496",
+    "REF-7497",
+    "REF-7498",
+    "REF-7499",
+    "REF-7500",
+    "REF-7501",
+    "REF-7502",
+    "REF-7503"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -50418,7 +52111,12 @@
     "REF-1512",
     "REF-1513",
     "REF-1514",
-    "REF-1515"
+    "REF-1515",
+    "REF-7504",
+    "REF-7505",
+    "REF-7506",
+    "REF-7507",
+    "REF-7508"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -50655,9 +52353,9 @@
     }
    ],
    "references": [
+    "REF-0628",
     "REF-0999",
     "REF-1000",
-    "REF-0628",
     "REF-1001",
     "REF-1002",
     "REF-1003",
@@ -50665,7 +52363,12 @@
     "REF-2556",
     "REF-2557",
     "REF-2558",
-    "REF-2559"
+    "REF-2559",
+    "REF-7509",
+    "REF-7510",
+    "REF-7511",
+    "REF-7512",
+    "REF-7513"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -50939,7 +52642,11 @@
     "REF-2582",
     "REF-2583",
     "REF-2584",
-    "REF-2585"
+    "REF-2585",
+    "REF-7514",
+    "REF-7515",
+    "REF-7516",
+    "REF-7517"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -51204,7 +52911,9 @@
     "REF-1549",
     "REF-1550",
     "REF-1551",
-    "REF-1552"
+    "REF-1552",
+    "REF-7518",
+    "REF-7519"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -51487,7 +53196,31 @@
     "REF-0984",
     "REF-0986",
     "REF-0987",
-    "REF-0988"
+    "REF-0988",
+    "REF-7520",
+    "REF-7521",
+    "REF-7522",
+    "REF-7523",
+    "REF-7524",
+    "REF-7525",
+    "REF-7526",
+    "REF-7527",
+    "REF-7528",
+    "REF-7529",
+    "REF-7530",
+    "REF-7531",
+    "REF-7532",
+    "REF-7533",
+    "REF-7534",
+    "REF-7535",
+    "REF-7536",
+    "REF-7537",
+    "REF-7538",
+    "REF-7539",
+    "REF-7540",
+    "REF-7541",
+    "REF-7542",
+    "REF-7543"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -51930,7 +53663,41 @@
     "REF-1532",
     "REF-1533",
     "REF-1534",
-    "REF-1535"
+    "REF-1535",
+    "REF-7544",
+    "REF-7545",
+    "REF-7546",
+    "REF-7547",
+    "REF-7548",
+    "REF-7549",
+    "REF-7550",
+    "REF-7551",
+    "REF-7552",
+    "REF-7553",
+    "REF-7554",
+    "REF-7555",
+    "REF-7556",
+    "REF-7557",
+    "REF-7558",
+    "REF-7559",
+    "REF-7560",
+    "REF-7561",
+    "REF-7562",
+    "REF-7563",
+    "REF-7564",
+    "REF-7565",
+    "REF-7566",
+    "REF-7567",
+    "REF-7568",
+    "REF-7569",
+    "REF-7570",
+    "REF-7571",
+    "REF-7572",
+    "REF-7573",
+    "REF-7574",
+    "REF-7575",
+    "REF-7576",
+    "REF-7577"
    ],
    "drug_class_interactions": [
     {
@@ -52246,7 +54013,12 @@
     "REF-0886",
     "REF-0887",
     "REF-0888",
-    "REF-0889"
+    "REF-0889",
+    "REF-7578",
+    "REF-7579",
+    "REF-7580",
+    "REF-7581",
+    "REF-7582"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -52626,6 +54398,7 @@
     }
    ],
    "references": [
+    "REF-0302",
     "REF-1243",
     "REF-1244",
     "REF-1245",
@@ -52636,7 +54409,16 @@
     "REF-1250",
     "REF-1251",
     "REF-1252",
-    "REF-0302"
+    "REF-7583",
+    "REF-7584",
+    "REF-7585",
+    "REF-7586",
+    "REF-7587",
+    "REF-7588",
+    "REF-7589",
+    "REF-7590",
+    "REF-7591",
+    "REF-7592"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -52984,7 +54766,19 @@
     "REF-0997",
     "REF-0998",
     "REF-3108",
-    "REF-3109"
+    "REF-3109",
+    "REF-7593",
+    "REF-7594",
+    "REF-7595",
+    "REF-7596",
+    "REF-7597",
+    "REF-7598",
+    "REF-7599",
+    "REF-7600",
+    "REF-7601",
+    "REF-7602",
+    "REF-7603",
+    "REF-7604"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -53298,7 +55092,14 @@
     "REF-1011",
     "REF-1012",
     "REF-1013",
-    "REF-1014"
+    "REF-1014",
+    "REF-7605",
+    "REF-7606",
+    "REF-7607",
+    "REF-7608",
+    "REF-7609",
+    "REF-7610",
+    "REF-7611"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -53619,7 +55420,14 @@
     "REF-2548",
     "REF-2549",
     "REF-2550",
-    "REF-2551"
+    "REF-2551",
+    "REF-7612",
+    "REF-7613",
+    "REF-7614",
+    "REF-7615",
+    "REF-7616",
+    "REF-7617",
+    "REF-7618"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -53832,6 +55640,7 @@
    ],
    "references": [
     "REF-0497",
+    "REF-0498",
     "REF-1536",
     "REF-1537",
     "REF-1538",
@@ -53843,7 +55652,14 @@
     "REF-2574",
     "REF-2575",
     "REF-2576",
-    "REF-0498"
+    "REF-7619",
+    "REF-7620",
+    "REF-7621",
+    "REF-7622",
+    "REF-7623",
+    "REF-7624",
+    "REF-7625",
+    "REF-7626"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -54138,7 +55954,13 @@
     "REF-0895",
     "REF-0896",
     "REF-0897",
-    "REF-0898"
+    "REF-0898",
+    "REF-7627",
+    "REF-7628",
+    "REF-7629",
+    "REF-7630",
+    "REF-7631",
+    "REF-7632"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -54432,11 +56254,12 @@
     }
    ],
    "references": [
+    "REF-0424",
+    "REF-0595",
     "REF-1553",
     "REF-1554",
     "REF-1555",
     "REF-1556",
-    "REF-0424",
     "REF-1557",
     "REF-1558",
     "REF-1559",
@@ -54444,7 +56267,11 @@
     "REF-1561",
     "REF-2590",
     "REF-2591",
-    "REF-0595"
+    "REF-7633",
+    "REF-7634",
+    "REF-7635",
+    "REF-7636",
+    "REF-7637"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -54760,7 +56587,11 @@
     "REF-1258",
     "REF-1259",
     "REF-1261",
-    "REF-1262"
+    "REF-1262",
+    "REF-7638",
+    "REF-7639",
+    "REF-7640",
+    "REF-7641"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -55058,7 +56889,18 @@
     "REF-1269",
     "REF-1270",
     "REF-1271",
-    "REF-1272"
+    "REF-1272",
+    "REF-7642",
+    "REF-7643",
+    "REF-7644",
+    "REF-7645",
+    "REF-7646",
+    "REF-7647",
+    "REF-7648",
+    "REF-7649",
+    "REF-7650",
+    "REF-7651",
+    "REF-7652"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -55421,7 +57263,29 @@
     "REF-1279",
     "REF-1280",
     "REF-1281",
-    "REF-1282"
+    "REF-1282",
+    "REF-7653",
+    "REF-7654",
+    "REF-7655",
+    "REF-7656",
+    "REF-7657",
+    "REF-7658",
+    "REF-7659",
+    "REF-7660",
+    "REF-7661",
+    "REF-7662",
+    "REF-7663",
+    "REF-7664",
+    "REF-7665",
+    "REF-7666",
+    "REF-7667",
+    "REF-7668",
+    "REF-7669",
+    "REF-7670",
+    "REF-7671",
+    "REF-7672",
+    "REF-7673",
+    "REF-7674"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -55892,7 +57756,26 @@
     "REF-1289",
     "REF-1290",
     "REF-1291",
-    "REF-1292"
+    "REF-1292",
+    "REF-7675",
+    "REF-7676",
+    "REF-7677",
+    "REF-7678",
+    "REF-7679",
+    "REF-7680",
+    "REF-7681",
+    "REF-7682",
+    "REF-7683",
+    "REF-7684",
+    "REF-7685",
+    "REF-7686",
+    "REF-7687",
+    "REF-7688",
+    "REF-7689",
+    "REF-7690",
+    "REF-7691",
+    "REF-7692",
+    "REF-7693"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -56247,7 +58130,26 @@
     "REF-1021",
     "REF-1022",
     "REF-1023",
-    "REF-1024"
+    "REF-1024",
+    "REF-7694",
+    "REF-7695",
+    "REF-7696",
+    "REF-7697",
+    "REF-7698",
+    "REF-7699",
+    "REF-7700",
+    "REF-7701",
+    "REF-7702",
+    "REF-7703",
+    "REF-7704",
+    "REF-7705",
+    "REF-7706",
+    "REF-7707",
+    "REF-7708",
+    "REF-7709",
+    "REF-7710",
+    "REF-7711",
+    "REF-7712"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -56507,7 +58409,13 @@
     "REF-1031",
     "REF-1032",
     "REF-1033",
-    "REF-1034"
+    "REF-1034",
+    "REF-7713",
+    "REF-7714",
+    "REF-7715",
+    "REF-7716",
+    "REF-7717",
+    "REF-7718"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -56860,9 +58768,9 @@
     }
    ],
    "references": [
+    "REF-0505",
     "REF-1877",
     "REF-1878",
-    "REF-0505",
     "REF-1879",
     "REF-1880",
     "REF-1881",
@@ -56870,7 +58778,39 @@
     "REF-1883",
     "REF-1884",
     "REF-1885",
-    "REF-1886"
+    "REF-1886",
+    "REF-7719",
+    "REF-7720",
+    "REF-7721",
+    "REF-7722",
+    "REF-7723",
+    "REF-7724",
+    "REF-7725",
+    "REF-7726",
+    "REF-7727",
+    "REF-7728",
+    "REF-7729",
+    "REF-7730",
+    "REF-7731",
+    "REF-7732",
+    "REF-7733",
+    "REF-7734",
+    "REF-7735",
+    "REF-7736",
+    "REF-7737",
+    "REF-7738",
+    "REF-7739",
+    "REF-7740",
+    "REF-7741",
+    "REF-7742",
+    "REF-7743",
+    "REF-7744",
+    "REF-7745",
+    "REF-7746",
+    "REF-7747",
+    "REF-7748",
+    "REF-7749",
+    "REF-7750"
    ],
    "drug_class_interactions": [
     {
@@ -57229,7 +59169,10 @@
     "REF-1041",
     "REF-1042",
     "REF-1043",
-    "REF-1044"
+    "REF-1044",
+    "REF-7751",
+    "REF-7752",
+    "REF-7753"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -57496,7 +59439,13 @@
     "REF-1568",
     "REF-1569",
     "REF-1570",
-    "REF-1571"
+    "REF-1571",
+    "REF-7754",
+    "REF-7755",
+    "REF-7756",
+    "REF-7757",
+    "REF-7758",
+    "REF-7759"
    ],
    "drug_class_interactions": [
     {
@@ -57712,7 +59661,19 @@
     "REF-1891",
     "REF-1893",
     "REF-1894",
-    "REF-1895"
+    "REF-1895",
+    "REF-7760",
+    "REF-7761",
+    "REF-7762",
+    "REF-7763",
+    "REF-7764",
+    "REF-7765",
+    "REF-7766",
+    "REF-7767",
+    "REF-7768",
+    "REF-7769",
+    "REF-7770",
+    "REF-7771"
    ],
    "drug_class_interactions": [
     {
@@ -58162,7 +60123,25 @@
     "REF-1903",
     "REF-1904",
     "REF-1905",
-    "REF-1906"
+    "REF-1906",
+    "REF-7772",
+    "REF-7773",
+    "REF-7774",
+    "REF-7775",
+    "REF-7776",
+    "REF-7777",
+    "REF-7778",
+    "REF-7779",
+    "REF-7780",
+    "REF-7781",
+    "REF-7782",
+    "REF-7783",
+    "REF-7784",
+    "REF-7785",
+    "REF-7786",
+    "REF-7787",
+    "REF-7788",
+    "REF-7789"
    ],
    "drug_class_interactions": [
     {
@@ -58626,13 +60605,16 @@
     }
    ],
    "references": [
+    "REF-3165",
     "REF-3174",
     "REF-3175",
     "REF-3176",
     "REF-3178",
     "REF-3179",
     "REF-3182",
-    "REF-3165"
+    "REF-7790",
+    "REF-7791",
+    "REF-7792"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -58993,7 +60975,11 @@
     "REF-1051",
     "REF-1052",
     "REF-1053",
-    "REF-1054"
+    "REF-1054",
+    "REF-7793",
+    "REF-7794",
+    "REF-7795",
+    "REF-7796"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -59308,16 +61294,19 @@
     }
    ],
    "references": [
+    "REF-1042",
     "REF-1055",
     "REF-1056",
     "REF-1057",
     "REF-1058",
     "REF-1059",
-    "REF-1042",
     "REF-1060",
     "REF-1061",
     "REF-1062",
-    "REF-1063"
+    "REF-1063",
+    "REF-7797",
+    "REF-7798",
+    "REF-7799"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -59609,7 +61598,11 @@
     "REF-0906",
     "REF-0907",
     "REF-0908",
-    "REF-0909"
+    "REF-0909",
+    "REF-7800",
+    "REF-7801",
+    "REF-7802",
+    "REF-7803"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -59995,7 +61988,13 @@
     "REF-1070",
     "REF-1071",
     "REF-1072",
-    "REF-1073"
+    "REF-1073",
+    "REF-7804",
+    "REF-7805",
+    "REF-7806",
+    "REF-7807",
+    "REF-7808",
+    "REF-7809"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -60429,7 +62428,30 @@
     "REF-1080",
     "REF-1081",
     "REF-1082",
-    "REF-1083"
+    "REF-1083",
+    "REF-7810",
+    "REF-7811",
+    "REF-7812",
+    "REF-7813",
+    "REF-7814",
+    "REF-7815",
+    "REF-7816",
+    "REF-7817",
+    "REF-7818",
+    "REF-7819",
+    "REF-7820",
+    "REF-7821",
+    "REF-7822",
+    "REF-7823",
+    "REF-7824",
+    "REF-7825",
+    "REF-7826",
+    "REF-7827",
+    "REF-7828",
+    "REF-7829",
+    "REF-7830",
+    "REF-7831",
+    "REF-7832"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -60712,7 +62734,11 @@
     "REF-1578",
     "REF-1579",
     "REF-1580",
-    "REF-1581"
+    "REF-1581",
+    "REF-7833",
+    "REF-7834",
+    "REF-7835",
+    "REF-7836"
    ],
    "drug_class_interactions": [
     {
@@ -61043,7 +63069,15 @@
     "REF-1299",
     "REF-1300",
     "REF-1301",
-    "REF-1302"
+    "REF-1302",
+    "REF-7837",
+    "REF-7838",
+    "REF-7839",
+    "REF-7840",
+    "REF-7841",
+    "REF-7842",
+    "REF-7843",
+    "REF-7844"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -61724,7 +63758,9 @@
     }
    ],
    "references": [
+    "REF-0070",
     "REF-0248",
+    "REF-0264",
     "REF-0320",
     "REF-0322",
     "REF-0323",
@@ -61733,6 +63769,7 @@
     "REF-0327",
     "REF-0330",
     "REF-0331",
+    "REF-0333",
     "REF-0334",
     "REF-0335",
     "REF-0336",
@@ -61771,9 +63808,21 @@
     "REF-2966",
     "REF-2967",
     "REF-2968",
-    "REF-0070",
-    "REF-0264",
-    "REF-0333"
+    "REF-7845",
+    "REF-7846",
+    "REF-7847",
+    "REF-7848",
+    "REF-7849",
+    "REF-7850",
+    "REF-7851",
+    "REF-7852",
+    "REF-7853",
+    "REF-7854",
+    "REF-7855",
+    "REF-7856",
+    "REF-7857",
+    "REF-7858",
+    "REF-7859"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -62153,7 +64202,21 @@
     "REF-1090",
     "REF-1091",
     "REF-1092",
-    "REF-1093"
+    "REF-1093",
+    "REF-7860",
+    "REF-7861",
+    "REF-7862",
+    "REF-7863",
+    "REF-7864",
+    "REF-7865",
+    "REF-7866",
+    "REF-7867",
+    "REF-7868",
+    "REF-7869",
+    "REF-7870",
+    "REF-7871",
+    "REF-7872",
+    "REF-7873"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -62430,7 +64493,13 @@
     "REF-1100",
     "REF-1101",
     "REF-1102",
-    "REF-1103"
+    "REF-1103",
+    "REF-7874",
+    "REF-7875",
+    "REF-7876",
+    "REF-7877",
+    "REF-7878",
+    "REF-7879"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -62814,7 +64883,22 @@
     "REF-1309",
     "REF-1310",
     "REF-1311",
-    "REF-1312"
+    "REF-1312",
+    "REF-7880",
+    "REF-7881",
+    "REF-7882",
+    "REF-7883",
+    "REF-7884",
+    "REF-7885",
+    "REF-7886",
+    "REF-7887",
+    "REF-7888",
+    "REF-7889",
+    "REF-7890",
+    "REF-7891",
+    "REF-7892",
+    "REF-7893",
+    "REF-7894"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -63126,7 +65210,9 @@
     "REF-1316",
     "REF-1317",
     "REF-1319",
-    "REF-1320"
+    "REF-1320",
+    "REF-7895",
+    "REF-7896"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -63369,6 +65455,7 @@
    ],
    "references": [
     "REF-0017",
+    "REF-0275",
     "REF-1914",
     "REF-1915",
     "REF-1916",
@@ -63379,7 +65466,22 @@
     "REF-1921",
     "REF-1922",
     "REF-1923",
-    "REF-0275"
+    "REF-7897",
+    "REF-7898",
+    "REF-7899",
+    "REF-7900",
+    "REF-7901",
+    "REF-7902",
+    "REF-7903",
+    "REF-7904",
+    "REF-7905",
+    "REF-7906",
+    "REF-7907",
+    "REF-7908",
+    "REF-7909",
+    "REF-7910",
+    "REF-7911",
+    "REF-7912"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -63690,7 +65792,22 @@
     "REF-1588",
     "REF-1589",
     "REF-1590",
-    "REF-1591"
+    "REF-1591",
+    "REF-7913",
+    "REF-7914",
+    "REF-7915",
+    "REF-7916",
+    "REF-7917",
+    "REF-7918",
+    "REF-7919",
+    "REF-7920",
+    "REF-7921",
+    "REF-7922",
+    "REF-7923",
+    "REF-7924",
+    "REF-7925",
+    "REF-7926",
+    "REF-7927"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -64254,6 +66371,7 @@
     }
    ],
    "references": [
+    "REF-0013",
     "REF-1104",
     "REF-1105",
     "REF-1106",
@@ -64266,7 +66384,6 @@
     "REF-1113",
     "REF-2344",
     "REF-2346",
-    "REF-0013",
     "REF-2347",
     "REF-2889",
     "REF-2890",
@@ -64291,7 +66408,11 @@
     "REF-2931",
     "REF-2932",
     "REF-2933",
-    "REF-2934"
+    "REF-2934",
+    "REF-7928",
+    "REF-7929",
+    "REF-7930",
+    "REF-7931"
    ],
    "drug_class_interactions": [
     {
@@ -64741,7 +66862,10 @@
     "REF-2941",
     "REF-2942",
     "REF-2943",
-    "REF-2944"
+    "REF-2944",
+    "REF-7932",
+    "REF-7933",
+    "REF-7934"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -65146,7 +67270,27 @@
     "REF-1119",
     "REF-1120",
     "REF-1121",
-    "REF-1122"
+    "REF-1122",
+    "REF-7935",
+    "REF-7936",
+    "REF-7937",
+    "REF-7938",
+    "REF-7939",
+    "REF-7940",
+    "REF-7941",
+    "REF-7942",
+    "REF-7943",
+    "REF-7944",
+    "REF-7945",
+    "REF-7946",
+    "REF-7947",
+    "REF-7948",
+    "REF-7949",
+    "REF-7950",
+    "REF-7951",
+    "REF-7952",
+    "REF-7953",
+    "REF-7954"
    ],
    "drug_class_interactions": [
     {
@@ -65526,7 +67670,10 @@
     "REF-0916",
     "REF-0917",
     "REF-0918",
-    "REF-0919"
+    "REF-0919",
+    "REF-7955",
+    "REF-7956",
+    "REF-7957"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -65984,7 +68131,35 @@
     "REF-1334",
     "REF-1335",
     "REF-1336",
-    "REF-1337"
+    "REF-1337",
+    "REF-7958",
+    "REF-7959",
+    "REF-7960",
+    "REF-7961",
+    "REF-7962",
+    "REF-7963",
+    "REF-7964",
+    "REF-7965",
+    "REF-7966",
+    "REF-7967",
+    "REF-7968",
+    "REF-7969",
+    "REF-7970",
+    "REF-7971",
+    "REF-7972",
+    "REF-7973",
+    "REF-7974",
+    "REF-7975",
+    "REF-7976",
+    "REF-7977",
+    "REF-7978",
+    "REF-7979",
+    "REF-7980",
+    "REF-7981",
+    "REF-7982",
+    "REF-7983",
+    "REF-7984",
+    "REF-7985"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -66331,7 +68506,17 @@
     "REF-1344",
     "REF-1345",
     "REF-1346",
-    "REF-1347"
+    "REF-1347",
+    "REF-7986",
+    "REF-7987",
+    "REF-7988",
+    "REF-7989",
+    "REF-7990",
+    "REF-7991",
+    "REF-7992",
+    "REF-7993",
+    "REF-7994",
+    "REF-7995"
    ],
    "drug_class_interactions": [
     {
@@ -66653,7 +68838,18 @@
     "REF-2570",
     "REF-2571",
     "REF-2572",
-    "REF-2573"
+    "REF-2573",
+    "REF-7996",
+    "REF-7997",
+    "REF-7998",
+    "REF-7999",
+    "REF-8000",
+    "REF-8001",
+    "REF-8002",
+    "REF-8003",
+    "REF-8004",
+    "REF-8005",
+    "REF-8006"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -67033,6 +69229,8 @@
     }
    ],
    "references": [
+    "REF-0024",
+    "REF-0092",
     "REF-1348",
     "REF-1349",
     "REF-1350",
@@ -67043,8 +69241,12 @@
     "REF-1355",
     "REF-1356",
     "REF-1357",
-    "REF-0092",
-    "REF-0024"
+    "REF-8007",
+    "REF-8008",
+    "REF-8009",
+    "REF-8010",
+    "REF-8011",
+    "REF-8012"
    ],
    "drug_class_interactions": [
     {
@@ -67375,15 +69577,20 @@
     }
    ],
    "references": [
+    "REF-0332",
+    "REF-1130",
     "REF-1381",
     "REF-1382",
     "REF-1383",
     "REF-1384",
     "REF-1385",
     "REF-1386",
-    "REF-0332",
     "REF-1387",
-    "REF-1130"
+    "REF-8013",
+    "REF-8014",
+    "REF-8015",
+    "REF-8016",
+    "REF-8017"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -67732,7 +69939,11 @@
     "REF-1129",
     "REF-1130",
     "REF-1131",
-    "REF-1132"
+    "REF-1132",
+    "REF-8018",
+    "REF-8019",
+    "REF-8020",
+    "REF-8021"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -68138,7 +70349,12 @@
     "REF-1364",
     "REF-1365",
     "REF-1366",
-    "REF-1367"
+    "REF-1367",
+    "REF-8022",
+    "REF-8023",
+    "REF-8024",
+    "REF-8025",
+    "REF-8026"
    ],
    "drug_class_interactions": [
     {
@@ -68390,6 +70606,7 @@
     }
    ],
    "references": [
+    "REF-0513",
     "REF-1378",
     "REF-1379",
     "REF-1380",
@@ -68397,7 +70614,8 @@
     "REF-2554",
     "REF-2555",
     "REF-3123",
-    "REF-0513"
+    "REF-8027",
+    "REF-8028"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -68656,7 +70874,12 @@
     "REF-1139",
     "REF-1140",
     "REF-1141",
-    "REF-1142"
+    "REF-1142",
+    "REF-8029",
+    "REF-8030",
+    "REF-8031",
+    "REF-8032",
+    "REF-8033"
    ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
@@ -69077,7 +71300,13 @@
     "REF-1149",
     "REF-1150",
     "REF-1151",
-    "REF-1152"
+    "REF-1152",
+    "REF-8034",
+    "REF-8035",
+    "REF-8036",
+    "REF-8037",
+    "REF-8038",
+    "REF-8039"
    ],
    "drug_class_interactions": [
     {
@@ -69409,6 +71638,7 @@
     }
    ],
    "references": [
+    "REF-0463",
     "REF-0617",
     "REF-1600",
     "REF-1601",
@@ -69417,10 +71647,13 @@
     "REF-1604",
     "REF-1605",
     "REF-1606",
-    "REF-0463",
     "REF-2577",
     "REF-2578",
-    "REF-2579"
+    "REF-2579",
+    "REF-8040",
+    "REF-8041",
+    "REF-8042",
+    "REF-8043"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -69680,19 +71913,31 @@
    ],
    "references": [
     "REF-0433",
+    "REF-0434",
+    "REF-0435",
     "REF-1607",
     "REF-1608",
     "REF-1609",
     "REF-1610",
     "REF-1611",
     "REF-1612",
-    "REF-0434",
     "REF-1613",
     "REF-1614",
     "REF-2580",
     "REF-3115",
     "REF-3120",
-    "REF-0435"
+    "REF-8044",
+    "REF-8045",
+    "REF-8046",
+    "REF-8047",
+    "REF-8048",
+    "REF-8049",
+    "REF-8050",
+    "REF-8051",
+    "REF-8052",
+    "REF-8053",
+    "REF-8054",
+    "REF-8055"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -70115,7 +72360,46 @@
     "REF-2253",
     "REF-2254",
     "REF-2255",
-    "REF-3878"
+    "REF-3878",
+    "REF-8056",
+    "REF-8057",
+    "REF-8058",
+    "REF-8059",
+    "REF-8060",
+    "REF-8061",
+    "REF-8062",
+    "REF-8063",
+    "REF-8064",
+    "REF-8065",
+    "REF-8066",
+    "REF-8067",
+    "REF-8068",
+    "REF-8069",
+    "REF-8070",
+    "REF-8071",
+    "REF-8072",
+    "REF-8073",
+    "REF-8074",
+    "REF-8075",
+    "REF-8076",
+    "REF-8077",
+    "REF-8078",
+    "REF-8079",
+    "REF-8080",
+    "REF-8081",
+    "REF-8082",
+    "REF-8083",
+    "REF-8084",
+    "REF-8085",
+    "REF-8086",
+    "REF-8087",
+    "REF-8088",
+    "REF-8089",
+    "REF-8090",
+    "REF-8091",
+    "REF-8092",
+    "REF-8093",
+    "REF-8094"
    ],
    "drug_class_interactions": [
     {
@@ -70495,7 +72779,12 @@
     "REF-1630",
     "REF-1631",
     "REF-1632",
-    "REF-1633"
+    "REF-1633",
+    "REF-8095",
+    "REF-8096",
+    "REF-8097",
+    "REF-8098",
+    "REF-8099"
    ],
    "lookalikes_review": {
     "outcome": "none-known",
@@ -71049,9 +73338,35 @@
    "status": "verified",
    "last_updated": "2026-12-17",
    "references": [
+    "REF-0050",
     "REF-0269",
     "REF-0639",
-    "REF-0050"
+    "REF-8100",
+    "REF-8101",
+    "REF-8102",
+    "REF-8103",
+    "REF-8104",
+    "REF-8105",
+    "REF-8106",
+    "REF-8107",
+    "REF-8108",
+    "REF-8109",
+    "REF-8110",
+    "REF-8111",
+    "REF-8112",
+    "REF-8113",
+    "REF-8114",
+    "REF-8115",
+    "REF-8116",
+    "REF-8117",
+    "REF-8118",
+    "REF-8119",
+    "REF-8120",
+    "REF-8121",
+    "REF-8122",
+    "REF-8123",
+    "REF-8124",
+    "REF-8125"
    ],
    "common_slug": "ginger"
   }

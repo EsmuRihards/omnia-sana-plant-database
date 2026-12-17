@@ -311,6 +311,10 @@ references:
 - REF-2801
 - REF-2802
 - REF-2804
+- REF-7026
+- REF-7027
+- REF-7028
+- REF-7029
 drug_class_interactions:
 - drug_class: statins
   severity: caution

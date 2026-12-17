@@ -401,6 +401,7 @@ contraindications:
   - REF-5695
   status: verified
 references:
+- REF-0013
 - REF-1104
 - REF-1105
 - REF-1106
@@ -413,7 +414,6 @@ references:
 - REF-1113
 - REF-2344
 - REF-2346
-- REF-0013
 - REF-2347
 - REF-2889
 - REF-2890
@@ -439,6 +439,10 @@ references:
 - REF-2932
 - REF-2933
 - REF-2934
+- REF-7928
+- REF-7929
+- REF-7930
+- REF-7931
 drug_class_interactions:
 - drug_class: hormonal-therapies
   severity: caution

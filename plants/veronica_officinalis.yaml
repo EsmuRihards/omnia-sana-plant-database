@@ -176,6 +176,7 @@ contraindications:
   - REF-1379
   status: verified
 references:
+- REF-0513
 - REF-1378
 - REF-1379
 - REF-1380
@@ -183,7 +184,8 @@ references:
 - REF-2554
 - REF-2555
 - REF-3123
-- REF-0513
+- REF-8027
+- REF-8028
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)

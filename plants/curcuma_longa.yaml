@@ -367,6 +367,7 @@ contraindications:
   - REF-5297
   status: verified
 references:
+- REF-0273
 - REF-0791
 - REF-0792
 - REF-0793
@@ -379,7 +380,40 @@ references:
 - REF-2170
 - REF-2171
 - REF-2172
-- REF-0273
+- REF-6451
+- REF-6452
+- REF-6453
+- REF-6454
+- REF-6455
+- REF-6456
+- REF-6457
+- REF-6458
+- REF-6459
+- REF-6460
+- REF-6461
+- REF-6462
+- REF-6463
+- REF-6464
+- REF-6465
+- REF-6466
+- REF-6467
+- REF-6468
+- REF-6469
+- REF-6470
+- REF-6471
+- REF-6472
+- REF-6473
+- REF-6474
+- REF-6475
+- REF-6476
+- REF-6477
+- REF-6478
+- REF-6479
+- REF-6480
+- REF-6481
+- REF-6482
+- REF-6483
+- REF-6484
 drug_class_interactions:
 - drug_class: anticoagulants-antiplatelets
   severity: caution

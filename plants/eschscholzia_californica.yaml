@@ -200,14 +200,18 @@ contraindications:
   - REF-0428
   status: verified
 references:
+- REF-0427
 - REF-0806
 - REF-0807
 - REF-0808
 - REF-2305
 - REF-2306
 - REF-2307
-- REF-0427
 - REF-2316
+- REF-6582
+- REF-6583
+- REF-6584
+- REF-6585
 drug_class_interactions:
 - drug_class: sedatives-cns-depressants
   severity: caution

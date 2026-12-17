@@ -196,8 +196,8 @@ contraindications:
   reference_ids: []
   status: needs-review
 references:
-- REF-0723
 - REF-0722
+- REF-0723
 - REF-0724
 - REF-1924
 - REF-1925
@@ -211,6 +211,10 @@ references:
 - REF-1933
 - REF-1934
 - REF-5185
+- REF-6004
+- REF-6005
+- REF-6006
+- REF-6007
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)

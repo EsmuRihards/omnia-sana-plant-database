@@ -188,11 +188,12 @@ contraindications:
   - REF-5638
   status: verified
 references:
+- REF-0424
+- REF-0595
 - REF-1553
 - REF-1554
 - REF-1555
 - REF-1556
-- REF-0424
 - REF-1557
 - REF-1558
 - REF-1559
@@ -200,7 +201,11 @@ references:
 - REF-1561
 - REF-2590
 - REF-2591
-- REF-0595
+- REF-7633
+- REF-7634
+- REF-7635
+- REF-7636
+- REF-7637
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)

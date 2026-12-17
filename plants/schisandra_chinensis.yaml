@@ -251,9 +251,9 @@ contraindications:
   - REF-0506
   status: needs-review
 references:
+- REF-0505
 - REF-1877
 - REF-1878
-- REF-0505
 - REF-1879
 - REF-1880
 - REF-1881
@@ -262,6 +262,38 @@ references:
 - REF-1884
 - REF-1885
 - REF-1886
+- REF-7719
+- REF-7720
+- REF-7721
+- REF-7722
+- REF-7723
+- REF-7724
+- REF-7725
+- REF-7726
+- REF-7727
+- REF-7728
+- REF-7729
+- REF-7730
+- REF-7731
+- REF-7732
+- REF-7733
+- REF-7734
+- REF-7735
+- REF-7736
+- REF-7737
+- REF-7738
+- REF-7739
+- REF-7740
+- REF-7741
+- REF-7742
+- REF-7743
+- REF-7744
+- REF-7745
+- REF-7746
+- REF-7747
+- REF-7748
+- REF-7749
+- REF-7750
 drug_class_interactions:
 - drug_class: immunosuppressants
   severity: caution

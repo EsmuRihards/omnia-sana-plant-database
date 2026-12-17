@@ -283,10 +283,10 @@ contraindications:
   - REF-5186
   status: verified
 references:
+- REF-0398
 - REF-0725
 - REF-0726
 - REF-0727
-- REF-0398
 - REF-2099
 - REF-2100
 - REF-2101
@@ -295,6 +295,10 @@ references:
 - REF-2105
 - REF-2106
 - REF-5186
+- REF-6010
+- REF-6011
+- REF-6012
+- REF-6013
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)

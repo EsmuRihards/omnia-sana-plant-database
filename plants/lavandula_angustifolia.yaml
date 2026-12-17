@@ -361,9 +361,9 @@ contraindications:
   - REF-5460
   status: verified
 references:
+- REF-0173
 - REF-0857
 - REF-0858
-- REF-0173
 - REF-2205
 - REF-2206
 - REF-2207
@@ -375,6 +375,21 @@ references:
 - REF-2213
 - REF-2214
 - REF-2215
+- REF-6983
+- REF-6984
+- REF-6985
+- REF-6986
+- REF-6987
+- REF-6988
+- REF-6989
+- REF-6990
+- REF-6991
+- REF-6992
+- REF-6993
+- REF-6994
+- REF-6995
+- REF-6996
+- REF-6997
 drug_class_interactions:
 - drug_class: sedatives-cns-depressants
   severity: caution

@@ -210,6 +210,7 @@ contraindications:
   - REF-0472
   status: needs-review
 references:
+- REF-0575
 - REF-0833
 - REF-0834
 - REF-2308
@@ -220,8 +221,14 @@ references:
 - REF-2313
 - REF-2314
 - REF-2315
-- REF-0575
 - REF-5395
+- REF-6774
+- REF-6775
+- REF-6776
+- REF-6777
+- REF-6778
+- REF-6779
+- REF-6780
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)

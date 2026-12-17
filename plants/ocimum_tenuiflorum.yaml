@@ -18,9 +18,12 @@ constituents:
   compounds:
   - essential-oil
   - eugenol
-  note: The principal aromatic constituent, with anti-inflammatory and antimicrobial activity.
+  note: 'The principal aromatic constituent, with anti-inflammatory and antimicrobial activity. Its composition
+    varies with the origin and variety of the plant: eugenol can make up as much as 62% of the oil and
+    methyl eugenol as much as 86% (WHO monograph).'
   reference_ids:
   - REF-0467
+  - REF-3096
 - name: Ursolic acid, rosmarinic acid, apigenin and luteolin
   compounds:
   - rosmarinic-acid
@@ -254,13 +257,51 @@ contraindications:
   reference_ids:
   - REF-0466
   status: verified
-- note: Animal studies suggest mild anti-fertility and antiplatelet effects, so avoid medicinal doses
-    when pregnant or trying to conceive, and before surgery.
+- note: 'Pregnancy, breastfeeding and trying to conceive: the WHO monograph rules out holy basil leaf
+    as a medicine during pregnancy and breastfeeding, because studies on harm to embryos conflict. In
+    animals, the leaves prevented embryos from implanting and reduced sperm production. It is not known
+    whether they affect pregnancy in people, but the MSD Manual advises anyone who is trying to conceive
+    to avoid holy basil.'
   severity: caution
   reference_ids:
-  - REF-0466
-  - REF-0467
-  status: needs-review
+  - REF-3096
+  - REF-5802
+  status: verified
+- note: 'Children: holy basil leaf should not be given to children without medical supervision, because
+    no information on its use in children is available (WHO monograph).'
+  severity: caution
+  reference_ids:
+  - REF-3096
+  status: verified
+- note: 'Surgery and underactive thyroid: holy basil may increase bleeding during and after an operation,
+    and it might make an underactive thyroid worse (MSD Manual). In laboratory tests, a leaf extract reduced
+    the clumping of human blood platelets. In male mice, a leaf extract lowered the thyroid hormone thyroxine.
+    People with a planned operation or a thyroid condition should ask a doctor first.'
+  severity: caution
+  reference_ids:
+  - REF-5802
+  - REF-5808
+  - REF-5805
+  status: verified
+- note: 'Paracetamol: the WHO monograph advises caution with medicines that use up glutathione, a protective
+    substance in the liver, such as paracetamol. In mice whose livers were low in glutathione, eugenol,
+    a compound in holy basil, damaged the liver.'
+  severity: caution
+  reference_ids:
+  - REF-3096
+  status: verified
+- note: 'Methyl eugenol: this compound can make up as much as 86% of the essential oil of the leaves,
+    depending on the origin and variety of the plant (WHO monograph). In 2023 the International Agency
+    for Research on Cancer classified it as probably carcinogenic to humans, mainly on the basis of animal
+    and laboratory studies. In 2005 the EU herbal committee concluded that herbal medicines containing
+    it do not pose a significant cancer risk to adults when used for a short time in recommended amounts.
+    It advised keeping the exposure of young children and of pregnant and breastfeeding women to a minimum.'
+  severity: caution
+  reference_ids:
+  - REF-3096
+  - REF-5803
+  - REF-5804
+  status: verified
 references:
 - REF-1427
 - REF-1428
@@ -283,6 +324,41 @@ drug_class_interactions:
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-03'
+- drug_class: anticoagulants-antiplatelets
+  severity: caution
+  mechanism: Holy basil may slow blood clotting, so it may increase the risk of bleeding with blood-thinning
+    medicines (MSD Manual). In laboratory tests, a leaf extract reduced the clumping of human blood platelets,
+    and in animals the fatty oil of the plant lengthened clotting time. No study in people was found.
+  reference_ids:
+  - REF-5802
+  - REF-5808
+  - REF-5807
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-17'
+- drug_class: thyroid-medicines
+  severity: caution
+  mechanism: Holy basil may make thyroid hormone medicines, such as levothyroxine, less effective (MSD
+    Manual). In male mice, a leaf extract lowered the thyroid hormone thyroxine. No study in people was
+    found.
+  reference_ids:
+  - REF-5802
+  - REF-5805
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-17'
+- drug_class: sedatives-cns-depressants
+  severity: caution
+  mechanism: Holy basil may strengthen the sedating effect of barbiturates, such as phenobarbital (MSD
+    Manual, based on animal data). A leaf extract in mice and the fatty oil of the plant in rats both
+    prolonged the effect of the barbiturate pentobarbital. No study in people was found.
+  reference_ids:
+  - REF-5802
+  - REF-5806
+  - REF-5807
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-17'
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)
@@ -348,4 +424,18 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Evidence-Based 
   (within-group changes; only HDL differed), halitosis and other mouthwash trials vs chlorhexidine
   only (active comparators), turmeric/aloe/calendula combinations, Ayurvedic multi-herb COVID
   regimens, genotoxicity and toxicology studies of Holixer and OciBest (lab and animal; no concern
-  found), antiepileptic interaction studies (rodents).'
+  found), antiepileptic interaction studies (rodents).
+  | 2026-12-17: SAFETY NOTES CORRECTED. The needs-review note (anti-fertility and antiplatelet
+  effects, cited to REF-0466 and REF-0467) is replaced by sourced notes. Pregnancy, breastfeeding
+  and children: WHO REF-3096 (Folium Ocimi Sancti, vol. 2, Contraindications and Precautions, read
+  from the archive.org text) and the MSD Manual REF-5802 (new). Surgery and underactive thyroid:
+  REF-5802 with REF-5808 (human platelets, laboratory) and REF-5805 (mice), new. Paracetamol: WHO.
+  Methyl eugenol, missing before: WHO, IARC REF-5803 and the EU statement REF-5804, both new and
+  read in full. Three drug-class interactions added (anticoagulants-antiplatelets,
+  thyroid-medicines, sedatives-cns-depressants). They rest on REF-5802 and on laboratory and animal
+  studies read as PubMed abstracts (REF-5805, REF-5806, REF-5807, REF-5808). The fixed oil in
+  REF-5807 is the fatty oil of the seeds (PMID 17569280), not the essential oil of the leaf. PubMed
+  search of 2026-12-16 (tulsi, holy basil or Ocimum tenuiflorum with warfarin, anticoagulant,
+  barbiturate, levothyroxine or drug interaction): no study in people. There is no drug class for
+  paracetamol, so it is a note only. Not changed, for the owner: ''Modern clinical trials support''
+  in traditional_uses is stronger than the sources. Wording approved by the owner 2026-12-17.'

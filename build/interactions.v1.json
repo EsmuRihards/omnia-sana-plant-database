@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/interactions@1",
- "count": 134,
+ "count": 137,
  "drug_classes": [
   {
    "id": "antibiotics",
@@ -1102,6 +1102,23 @@
    "scientific": "Ocimum tenuiflorum",
    "common_slug": "holy-basil",
    "wp_post_id": 154,
+   "drug_class": "anticoagulants-antiplatelets",
+   "drug_class_label": "Anticoagulants / antiplatelets",
+   "severity": "caution",
+   "mechanism": "Holy basil may slow blood clotting, so it may increase the risk of bleeding with blood-thinning medicines (MSD Manual). In laboratory tests, a leaf extract reduced the clumping of human blood platelets, and in animals the fatty oil of the plant lengthened clotting time. No study in people was found.",
+   "references": [
+    "REF-5802",
+    "REF-5808",
+    "REF-5807"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "ocimum-tenuiflorum",
+   "plant": "Holy Basil",
+   "scientific": "Ocimum tenuiflorum",
+   "common_slug": "holy-basil",
+   "wp_post_id": 154,
    "drug_class": "antidiabetics",
    "drug_class_label": "Antidiabetic medicines",
    "severity": "caution",
@@ -1109,6 +1126,39 @@
    "references": [
     "REF-0466",
     "REF-2498"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "ocimum-tenuiflorum",
+   "plant": "Holy Basil",
+   "scientific": "Ocimum tenuiflorum",
+   "common_slug": "holy-basil",
+   "wp_post_id": 154,
+   "drug_class": "sedatives-cns-depressants",
+   "drug_class_label": "Sedatives / CNS depressants",
+   "severity": "caution",
+   "mechanism": "Holy basil may strengthen the sedating effect of barbiturates, such as phenobarbital (MSD Manual, based on animal data). A leaf extract in mice and the fatty oil of the plant in rats both prolonged the effect of the barbiturate pentobarbital. No study in people was found.",
+   "references": [
+    "REF-5802",
+    "REF-5806",
+    "REF-5807"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "ocimum-tenuiflorum",
+   "plant": "Holy Basil",
+   "scientific": "Ocimum tenuiflorum",
+   "common_slug": "holy-basil",
+   "wp_post_id": 154,
+   "drug_class": "thyroid-medicines",
+   "drug_class_label": "Thyroid medicines",
+   "severity": "caution",
+   "mechanism": "Holy basil may make thyroid hormone medicines, such as levothyroxine, less effective (MSD Manual). In male mice, a leaf extract lowered the thyroid hormone thyroxine. No study in people was found.",
+   "references": [
+    "REF-5802",
+    "REF-5805"
    ],
    "status": "approved"
   },

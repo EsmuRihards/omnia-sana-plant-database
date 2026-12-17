@@ -95,10 +95,13 @@ preparations:
   text: Dried root or aerial parts infused in hot water as a traditional immune-supporting tea.
   status: draft
 dosage:
-- name: Expressed juice (WHO monograph)
-  text: The WHO monograph gives 6-9 ml of the expressed juice of the aerial parts a day, for no more than
-    8 weeks in a row; it has no dosage information for children. Educational reference only, not a prescription.
+- name: Pressed juice (EU and WHO monographs)
+  text: The EU herbal monograph gives 6-9 ml of the pressed juice of the fresh herb a day, in single doses
+    of 1.5-4.5 ml, for people aged 12 and over. It should not be used for more than 10 days, and to treat
+    a cold, use should start at the first signs. The older WHO monograph (1999) gives the same daily amount
+    for up to 8 weeks in a row. Educational reference only, not a prescription.
   reference_ids:
+  - REF-5809
   - REF-3988
   status: verified
 constituents:
@@ -225,20 +228,40 @@ indications:
   - REF-3544
   status: verified
 contraindications:
-- note: Generally considered safe, but caution advised for those with autoimmune conditions. Not recommended
-    for long-term use (more than 8 weeks continuously).
+- note: 'Length of use: echinacea is generally considered safe, and in a 2026 meta-analysis of 48 clinical
+    studies side effects were no more common with echinacea than in the comparison groups. However, it
+    is meant for short-term use. For colds, the EU herbal monograph on the herb limits the pressed juice
+    to 10 days, and it limits the ointment for small wounds to one week. People who take the root and
+    still have cold symptoms after 10 days should see a doctor or another qualified practitioner. An older
+    WHO monograph (1999) allowed the juice for up to 8 weeks.'
   severity: caution
   reference_ids:
+  - REF-5809
+  - REF-5810
   - REF-3988
   - REF-5326
   status: verified
-- note: 'Duke (2002) rates echinacea as +++ - among the most thoroughly documented herbal immunostimulants.
+- note: 'Who should avoid it: the EU herbal monographs do not recommend echinacea for people with autoimmune
+    diseases, immunodeficiency, suppressed immunity, diseases of the white blood cells or progressive
+    disorders that affect the whole body.'
+  severity: caution
+  reference_ids:
+  - REF-5809
+  - REF-5810
+  status: verified
+- note: 'Children: the EU herbal monographs do not recommend echinacea for children under 12, because
+    there are not enough data.'
+  severity: caution
+  reference_ids:
+  - REF-5809
+  - REF-5810
+  status: verified
+- note: Duke (2002) rates echinacea as +++ - among the most thoroughly documented herbal immunostimulants.
     It notes experimental and clinical evidence for immunostimulant, antiviral, and anti-inflammatory
     activities. Multiple species have been studied (E. purpurea, E. angustifolia, E. pallida), and Duke
     emphasizes that species identification in commercial products is often unreliable. Commission E approves
-    E. purpurea for supporting immune function during colds and flu. Dose: 900 mg standardized extract
-    daily in acute use; use should be limited to 8 weeks continuous. Contraindicated in autoimmune diseases
-    (MS, lupus, HIV/AIDS), tuberculosis, and with immunosuppressive drugs (cyclosporine) (Duke, 2002).'
+    E. purpurea for supporting immune function during colds and flu. Contraindicated in autoimmune diseases
+    (MS, lupus, HIV/AIDS), tuberculosis, and with immunosuppressive drugs (cyclosporine) (Duke, 2002).
   severity: caution
   reference_ids:
   - REF-0063
@@ -353,4 +376,14 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   lichen planus RCT 2022, tonsillitis add-on study 2020 and COVID syrup RCT 2024 (species not
   stated); warfarin and digoxin interaction studies (species not stated in the abstract); athletic
   VO2max/EPO trials and MA (no vocab condition); combinations (Kan Jang, Imupret, echinacea + zinc
-  / propolis / ginger / sage); homeopathic products.'
+  / propolis / ginger / sage); homeopathic products.
+  | 2026-12-17: SAFETY NOTE AND DOSE CORRECTED from the two EU herbal monographs, both read in full:
+  herb REF-5809 (2015, new) and root REF-5810 (2017, new). The note allowed up to 8 weeks of use
+  (WHO 1999, REF-3988). The EU monograph on the herb limits the pressed juice to 10 days and the
+  wound ointment to 1 week. The root monograph sets no limit but sends people to a doctor when a
+  cold lasts longer than 10 days. Added: not recommended under 12 years, and the full list of people
+  who should avoid echinacea. The daily amount of juice is the same in both monographs (6-9 ml). The
+  sentence ''Dose: 900 mg standardized extract daily in acute use; use should be limited to 8 weeks
+  continuous'' was cut from the Duke note: the 8 weeks contradict the EU limit, and WHO vol. 1 gives
+  900 mg of root a day for E. pallida, not for this species. Not changed, for the owner: the Duke
+  note lists HIV/AIDS among the autoimmune diseases. Wording approved by the owner 2026-12-17.'

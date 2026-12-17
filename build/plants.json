@@ -20513,9 +20513,10 @@
    ],
    "dosage": [
     {
-     "name": "Expressed juice (WHO monograph)",
-     "text": "The WHO monograph gives 6-9 ml of the expressed juice of the aerial parts a day, for no more than 8 weeks in a row; it has no dosage information for children. Educational reference only, not a prescription.",
+     "name": "Pressed juice (EU and WHO monographs)",
+     "text": "The EU herbal monograph gives 6-9 ml of the pressed juice of the fresh herb a day, in single doses of 1.5-4.5 ml, for people aged 12 and over. It should not be used for more than 10 days, and to treat a cold, use should start at the first signs. The older WHO monograph (1999) gives the same daily amount for up to 8 weeks in a row. Educational reference only, not a prescription.",
      "reference_ids": [
+      "REF-5809",
       "REF-3988"
      ],
      "status": "verified"
@@ -20701,16 +20702,36 @@
    ],
    "contraindications": [
     {
-     "note": "Generally considered safe, but caution advised for those with autoimmune conditions. Not recommended for long-term use (more than 8 weeks continuously).",
+     "note": "Length of use: echinacea is generally considered safe, and in a 2026 meta-analysis of 48 clinical studies side effects were no more common with echinacea than in the comparison groups. However, it is meant for short-term use. For colds, the EU herbal monograph on the herb limits the pressed juice to 10 days, and it limits the ointment for small wounds to one week. People who take the root and still have cold symptoms after 10 days should see a doctor or another qualified practitioner. An older WHO monograph (1999) allowed the juice for up to 8 weeks.",
      "severity": "caution",
      "reference_ids": [
+      "REF-5809",
+      "REF-5810",
       "REF-3988",
       "REF-5326"
      ],
      "status": "verified"
     },
     {
-     "note": "Duke (2002) rates echinacea as +++ - among the most thoroughly documented herbal immunostimulants. It notes experimental and clinical evidence for immunostimulant, antiviral, and anti-inflammatory activities. Multiple species have been studied (E. purpurea, E. angustifolia, E. pallida), and Duke emphasizes that species identification in commercial products is often unreliable. Commission E approves E. purpurea for supporting immune function during colds and flu. Dose: 900 mg standardized extract daily in acute use; use should be limited to 8 weeks continuous. Contraindicated in autoimmune diseases (MS, lupus, HIV/AIDS), tuberculosis, and with immunosuppressive drugs (cyclosporine) (Duke, 2002).",
+     "note": "Who should avoid it: the EU herbal monographs do not recommend echinacea for people with autoimmune diseases, immunodeficiency, suppressed immunity, diseases of the white blood cells or progressive disorders that affect the whole body.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5809",
+      "REF-5810"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Children: the EU herbal monographs do not recommend echinacea for children under 12, because there are not enough data.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5809",
+      "REF-5810"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Duke (2002) rates echinacea as +++ - among the most thoroughly documented herbal immunostimulants. It notes experimental and clinical evidence for immunostimulant, antiviral, and anti-inflammatory activities. Multiple species have been studied (E. purpurea, E. angustifolia, E. pallida), and Duke emphasizes that species identification in commercial products is often unreliable. Commission E approves E. purpurea for supporting immune function during colds and flu. Contraindicated in autoimmune diseases (MS, lupus, HIV/AIDS), tuberculosis, and with immunosuppressive drugs (cyclosporine) (Duke, 2002).",
      "severity": "caution",
      "reference_ids": [
       "REF-0063"
@@ -39116,17 +39137,17 @@
    "dosage": [
     {
      "name": "Enteric-coated oil capsules",
-     "text": "Duke (2002) and Commission E guidance: about 0.6 mL enteric-coated oil two to three times daily between meals for IBS-type digestive complaints. Educational reference only, not a prescription.",
+     "text": "For cramps, wind and abdominal pain, especially in irritable bowel syndrome, the EU herbal monograph gives 0.2-0.4 ml of peppermint oil per dose and 0.6-1.2 ml a day in total, divided into two or three doses, for people aged 12 and over. The capsules are swallowed whole 30 minutes before meals, for no longer than three months at a time. The amount is lower for children aged 8-11, and the capsules are not recommended under 8. Educational reference only, not a prescription.",
      "reference_ids": [
-      "REF-0100"
+      "REF-5800"
      ],
      "status": "verified"
     },
     {
      "name": "Dried leaf infusion",
-     "text": "Traditional guidance: about 1.5-3 g dried leaf as a tea, up to three times daily for digestive complaints. Educational reference only, not a prescription.",
+     "text": "The EU herbal monograph gives 1.5-3 g of dried leaf in 100-150 ml of boiling water, three times a day, for adults with digestive complaints. The amount is lower for adolescents and for children aged 4-11, and the tea is not recommended under 4. Educational reference only, not a prescription.",
      "reference_ids": [
-      "REF-0100"
+      "REF-5801"
      ],
      "status": "verified"
     }
@@ -39455,15 +39476,42 @@
    ],
    "contraindications": [
     {
-     "note": "Generally very safe. Essential oil should not be applied to the face or chest of infants or children - menthol can cause respiratory depression. Avoid enteric-coated capsules if taking antacids or acid-suppressing drugs. May worsen GERD by relaxing the lower oesophageal sphincter. Avoid in bile duct obstruction and gallstones.",
-     "severity": "caution",
+     "note": "Children: peppermint oil must not be used in children under 2, whether it is inhaled, taken by mouth or applied to the skin, because menthol can make them stop breathing or cause a spasm of the voice box. It must not be used in children who have had seizures either, with or without fever. The EU herbal monographs also do not recommend leaf tea or oil on the skin under 4, capsules under 8, inhaling the oil or using it in the mouth or nose under 12, or the headache solution under 18.",
+     "severity": "warning",
      "reference_ids": [
-      "REF-0100"
+      "REF-5800",
+      "REF-5801"
      ],
      "status": "verified"
     },
     {
-     "note": "Duke (2002) rates peppermint as +++ with clinical evidence (score 2) for antispasmodic activity, consistent with Commission E approval for IBS (irritable bowel syndrome) using enteric-coated peppermint oil capsules. Enteric-coated peppermint oil is one of the most clinically validated herbal treatments for IBS, reducing abdominal pain and spasm. Dose: 0.6 ml enteric-coated oil two to three times daily between meals (for IBS); 1.5–3 g dried leaf as tea three times daily for digestive complaints. Peppermint should not be applied near the face or nostrils of infants and small children (risk of laryngospasm from menthol). Contraindicated in cholelithiasis (gallstones) (Duke, 2002).",
+     "note": "Pregnancy and breastfeeding: the EU herbal monographs do not recommend peppermint leaf or oil as a medicine during pregnancy or breastfeeding, because its safety has not been established. The only exception is the headache solution, if a doctor decides that the benefit is greater than the possible risk.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5800",
+      "REF-5801"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Liver, bile ducts and stomach: people with liver disease, gallstones, other gallbladder or bile duct disorders, or a lack of stomach acid must not take peppermint oil capsules. People with gallstones or other gallbladder or bile duct disorders should also be cautious with the leaf. People with reflux should avoid the leaf, because heartburn may increase. The oil can make heartburn worse too, and anyone who notices this should stop taking it (EU herbal monographs).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5800",
+      "REF-5801"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Capsules with other medicines: food or antacids taken at the same time can make the capsules dissolve too early. Medicines that reduce stomach acid, such as H2 blockers and proton pump inhibitors, can do the same and should be avoided with the capsules (EU herbal monograph).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5800"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Duke (2002) rates peppermint as +++ with clinical evidence (score 2) for antispasmodic activity, consistent with Commission E approval for IBS (irritable bowel syndrome) using enteric-coated peppermint oil capsules. Enteric-coated peppermint oil is one of the most clinically validated herbal treatments for IBS, reducing abdominal pain and spasm. Contraindicated in cholelithiasis (gallstones) (Duke, 2002).",
      "severity": "caution",
      "reference_ids": [
       "REF-0100",
@@ -41302,9 +41350,10 @@
       "essential-oil",
       "eugenol"
      ],
-     "note": "The principal aromatic constituent, with anti-inflammatory and antimicrobial activity.",
+     "note": "The principal aromatic constituent, with anti-inflammatory and antimicrobial activity. Its composition varies with the origin and variety of the plant: eugenol can make up as much as 62% of the oil and methyl eugenol as much as 86% (WHO monograph).",
      "reference_ids": [
-      "REF-0467"
+      "REF-0467",
+      "REF-3096"
      ]
     },
     {
@@ -41619,13 +41668,49 @@
      "status": "verified"
     },
     {
-     "note": "Animal studies suggest mild anti-fertility and antiplatelet effects, so avoid medicinal doses when pregnant or trying to conceive, and before surgery.",
+     "note": "Pregnancy, breastfeeding and trying to conceive: the WHO monograph rules out holy basil leaf as a medicine during pregnancy and breastfeeding, because studies on harm to embryos conflict. In animals, the leaves prevented embryos from implanting and reduced sperm production. It is not known whether they affect pregnancy in people, but the MSD Manual advises anyone who is trying to conceive to avoid holy basil.",
      "severity": "caution",
      "reference_ids": [
-      "REF-0466",
-      "REF-0467"
+      "REF-3096",
+      "REF-5802"
      ],
-     "status": "needs-review"
+     "status": "verified"
+    },
+    {
+     "note": "Children: holy basil leaf should not be given to children without medical supervision, because no information on its use in children is available (WHO monograph).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-3096"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Surgery and underactive thyroid: holy basil may increase bleeding during and after an operation, and it might make an underactive thyroid worse (MSD Manual). In laboratory tests, a leaf extract reduced the clumping of human blood platelets. In male mice, a leaf extract lowered the thyroid hormone thyroxine. People with a planned operation or a thyroid condition should ask a doctor first.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-5802",
+      "REF-5808",
+      "REF-5805"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Paracetamol: the WHO monograph advises caution with medicines that use up glutathione, a protective substance in the liver, such as paracetamol. In mice whose livers were low in glutathione, eugenol, a compound in holy basil, damaged the liver.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-3096"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Methyl eugenol: this compound can make up as much as 86% of the essential oil of the leaves, depending on the origin and variety of the plant (WHO monograph). In 2023 the International Agency for Research on Cancer classified it as probably carcinogenic to humans, mainly on the basis of animal and laboratory studies. In 2005 the EU herbal committee concluded that herbal medicines containing it do not pose a significant cancer risk to adults when used for a short time in recommended amounts. It advised keeping the exposure of young children and of pregnant and breastfeeding women to a minimum.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-3096",
+      "REF-5803",
+      "REF-5804"
+     ],
+     "status": "verified"
     }
    ],
    "references": [
@@ -41652,6 +41737,44 @@
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
      "reviewed_date": "2026-07-03"
+    },
+    {
+     "drug_class": "anticoagulants-antiplatelets",
+     "severity": "caution",
+     "mechanism": "Holy basil may slow blood clotting, so it may increase the risk of bleeding with blood-thinning medicines (MSD Manual). In laboratory tests, a leaf extract reduced the clumping of human blood platelets, and in animals the fatty oil of the plant lengthened clotting time. No study in people was found.",
+     "reference_ids": [
+      "REF-5802",
+      "REF-5808",
+      "REF-5807"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-17"
+    },
+    {
+     "drug_class": "thyroid-medicines",
+     "severity": "caution",
+     "mechanism": "Holy basil may make thyroid hormone medicines, such as levothyroxine, less effective (MSD Manual). In male mice, a leaf extract lowered the thyroid hormone thyroxine. No study in people was found.",
+     "reference_ids": [
+      "REF-5802",
+      "REF-5805"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-17"
+    },
+    {
+     "drug_class": "sedatives-cns-depressants",
+     "severity": "caution",
+     "mechanism": "Holy basil may strengthen the sedating effect of barbiturates, such as phenobarbital (MSD Manual, based on animal data). A leaf extract in mice and the fatty oil of the plant in rats both prolonged the effect of the barbiturate pentobarbital. No study in people was found.",
+     "reference_ids": [
+      "REF-5802",
+      "REF-5806",
+      "REF-5807"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-17"
     }
    ],
    "lookalikes_review": {

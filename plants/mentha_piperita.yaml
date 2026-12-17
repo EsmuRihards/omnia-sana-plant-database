@@ -101,16 +101,20 @@ preparations:
   status: draft
 dosage:
 - name: Enteric-coated oil capsules
-  text: 'Duke (2002) and Commission E guidance: about 0.6 mL enteric-coated oil two to three times daily
-    between meals for IBS-type digestive complaints. Educational reference only, not a prescription.'
+  text: For cramps, wind and abdominal pain, especially in irritable bowel syndrome, the EU herbal monograph
+    gives 0.2-0.4 ml of peppermint oil per dose and 0.6-1.2 ml a day in total, divided into two or three
+    doses, for people aged 12 and over. The capsules are swallowed whole 30 minutes before meals, for
+    no longer than three months at a time. The amount is lower for children aged 8-11, and the capsules
+    are not recommended under 8. Educational reference only, not a prescription.
   reference_ids:
-  - REF-0100
+  - REF-5800
   status: verified
 - name: Dried leaf infusion
-  text: 'Traditional guidance: about 1.5-3 g dried leaf as a tea, up to three times daily for digestive
-    complaints. Educational reference only, not a prescription.'
+  text: The EU herbal monograph gives 1.5-3 g of dried leaf in 100-150 ml of boiling water, three times
+    a day, for adults with digestive complaints. The amount is lower for adolescents and for children
+    aged 4-11, and the tea is not recommended under 4. Educational reference only, not a prescription.
   reference_ids:
-  - REF-0100
+  - REF-5801
   status: verified
 constituents:
 - name: Essential oil (menthol, menthone)
@@ -326,21 +330,47 @@ indications:
   null_result_ids:
   - REF-5501
 contraindications:
-- note: Generally very safe. Essential oil should not be applied to the face or chest of infants or children
-    - menthol can cause respiratory depression. Avoid enteric-coated capsules if taking antacids or acid-suppressing
-    drugs. May worsen GERD by relaxing the lower oesophageal sphincter. Avoid in bile duct obstruction
-    and gallstones.
+- note: 'Children: peppermint oil must not be used in children under 2, whether it is inhaled, taken by
+    mouth or applied to the skin, because menthol can make them stop breathing or cause a spasm of the
+    voice box. It must not be used in children who have had seizures either, with or without fever. The
+    EU herbal monographs also do not recommend leaf tea or oil on the skin under 4, capsules under 8,
+    inhaling the oil or using it in the mouth or nose under 12, or the headache solution under 18.'
+  severity: warning
+  reference_ids:
+  - REF-5800
+  - REF-5801
+  status: verified
+- note: 'Pregnancy and breastfeeding: the EU herbal monographs do not recommend peppermint leaf or oil
+    as a medicine during pregnancy or breastfeeding, because its safety has not been established. The
+    only exception is the headache solution, if a doctor decides that the benefit is greater than the
+    possible risk.'
   severity: caution
   reference_ids:
-  - REF-0100
+  - REF-5800
+  - REF-5801
   status: verified
-- note: 'Duke (2002) rates peppermint as +++ with clinical evidence (score 2) for antispasmodic activity,
+- note: 'Liver, bile ducts and stomach: people with liver disease, gallstones, other gallbladder or bile
+    duct disorders, or a lack of stomach acid must not take peppermint oil capsules. People with gallstones
+    or other gallbladder or bile duct disorders should also be cautious with the leaf. People with reflux
+    should avoid the leaf, because heartburn may increase. The oil can make heartburn worse too, and anyone
+    who notices this should stop taking it (EU herbal monographs).'
+  severity: caution
+  reference_ids:
+  - REF-5800
+  - REF-5801
+  status: verified
+- note: 'Capsules with other medicines: food or antacids taken at the same time can make the capsules
+    dissolve too early. Medicines that reduce stomach acid, such as H2 blockers and proton pump inhibitors,
+    can do the same and should be avoided with the capsules (EU herbal monograph).'
+  severity: caution
+  reference_ids:
+  - REF-5800
+  status: verified
+- note: Duke (2002) rates peppermint as +++ with clinical evidence (score 2) for antispasmodic activity,
     consistent with Commission E approval for IBS (irritable bowel syndrome) using enteric-coated peppermint
     oil capsules. Enteric-coated peppermint oil is one of the most clinically validated herbal treatments
-    for IBS, reducing abdominal pain and spasm. Dose: 0.6 ml enteric-coated oil two to three times daily
-    between meals (for IBS); 1.5–3 g dried leaf as tea three times daily for digestive complaints. Peppermint
-    should not be applied near the face or nostrils of infants and small children (risk of laryngospasm
-    from menthol). Contraindicated in cholelithiasis (gallstones) (Duke, 2002).'
+    for IBS, reducing abdominal pain and spasm. Contraindicated in cholelithiasis (gallstones) (Duke,
+    2002).
   severity: caution
   reference_ids:
   - REF-0100
@@ -490,4 +520,19 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   letter, 2005 chemical-burn report and cheilitis letters (no abstract).
   | 2026-12-01: symptom-source audit research-deepening batch 34 - Cross-plant addition from batch
   34 (linden): the 1999 radio-iron study (Hurrell et al.) tested peppermint alongside lime flower
-  and other drinks; added as an iron-absorption note.'
+  and other drinks; added as an iron-absorption note.
+  | 2026-12-17: SAFETY NOTES AND DOSE CORRECTED from the two EU herbal monographs of 2020, both read
+  in full: oil REF-5800 (new) and leaf REF-5801 (new). The first safety note limited the warning for
+  children to the face and chest. The EU rules out the oil under 2 years and in children with a
+  history of seizures (section 4.3, traditional uses: inhaled, oral or oromucosal, cutaneous). The
+  note is replaced by four: children; pregnancy and breastfeeding (missing before); liver, bile
+  ducts and stomach (liver disease missing before); capsules with other medicines. ''Generally very
+  safe'' was dropped as unsourced. Capsule dose: 0.6 ml two to three times daily, so up to 1.8 ml a
+  day, was credited to Duke and Commission E but cited REF-0100, a review of trials with 180-200 mg
+  capsules. The EU monograph gives 0.2-0.4 ml per dose and 0.6-1.2 ml a day. The tea amount is
+  unchanged (1.5-3 g three times a day) but now cites REF-5801 instead of REF-0100, with the age
+  limit. The dose sentence and the infant sentence were cut from the Duke note. Not changed, for the
+  owner: ''among the most clinically validated herbal treatments'' for IBS (traditional_uses, Duke
+  note) does not fit the very low quality of evidence reported by the 2022 meta-analysis of Ingrosso
+  et al.; the vocabulary has no drug class for acid-reducing medicines, so the interaction checker
+  cannot show the capsule warning. Wording approved by the owner 2026-12-17.'

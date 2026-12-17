@@ -263,7 +263,9 @@ that drives both the source-card ordering and the 1–10 evidence scoring above:
 2. For every claim, add or reuse references in `bibliography.bibtex` and cite
    them by `REF-XXXX` id.
 3. Set each claim's `status` (`verified` / `draft` / `needs-review`).
-4. Set `last_updated` to today and the top-level `status`.
+4. Set `last_updated` to today and the top-level `status`. When editing an existing
+   plant, `python scripts/stamp_dates.py` does this for every record you changed;
+   `validate.py` fails if a public edit leaves the old date.
 5. Run the validator:
    ```bash
    python scripts/validate.py

@@ -46,6 +46,7 @@ must exit 0. It is the last gate before data reaches the public site.
 ## Before you commit
 
 ```bash
+python scripts/stamp_dates.py  # today's date on every plant whose public content changed
 python scripts/validate.py     # exit 0 required — hard gate
 python scripts/build.py        # regenerate build/*.json; commit them too
 ```

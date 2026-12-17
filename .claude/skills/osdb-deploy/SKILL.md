@@ -12,6 +12,7 @@ Verify at the end; do not assume.
 ## 1. Validate and build
 
 ```bash
+python scripts/stamp_dates.py  # today's date on every plant whose public content changed
 python scripts/validate.py     # exit 0 required — hard gate
 python scripts/build.py
 ```

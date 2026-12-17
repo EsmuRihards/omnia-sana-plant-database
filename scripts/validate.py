@@ -14,6 +14,8 @@ Supersedes the old validate_references.py. Run: python scripts/validate.py
 """
 import os, re, sys, glob, hashlib, yaml
 
+import stamp_dates
+
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 except Exception:
@@ -834,6 +836,12 @@ def main():
             errors.append(f"compounds/{_cid}.yaml: resolution 'ambiguous' needs >=2 "
                           f"extraction_class (got {len(_xcs)}) — one class is 'exact', none is "
                           f"'unresolvable'")
+
+    # A plant's public content changed but its date did not: the page, its schema.org
+    # dateModified and its sitemap <lastmod> would all tell search engines nothing is new.
+    for _p, _d in stamp_dates.stale():
+        errors.append(f"{os.path.basename(_p)}: public content changed but last_updated is still {_d} "
+                      f"(run: python scripts/stamp_dates.py)")
 
     cited, seen_ids, pair_refs = set(), {}, []
     former_slugs_all, current_slugs = {}, {}

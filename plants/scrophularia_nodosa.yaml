@@ -6,6 +6,11 @@ common_names:
 - Common figwort
 - Scrofula plant
 family: Scrophulariaceae
+summary: >-
+  Common figwort is a tall, square-stemmed perennial of damp woods and shady ditches with small,
+  brownish flowers. It was used for swollen glands and skin complaints under the doctrine of
+  signatures, and modern evidence is limited to laboratory studies. It may stimulate the heart, so
+  people with heart conditions should avoid it. Deadly nightshade is a dangerous lookalike.
 external_ids:
   gbif: 3170886
   wikidata: Q159115
@@ -260,7 +265,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-13'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from general literature (WebMD and herbal monographs); Scrophularia
   nodosa is not covered by clinical trials, so efficacy actions are needs-review. Originally a skeleton
   imported from the omniasana.bio Symptom-to-Plant Lookup tool (eczema, psoriasis, skin-irritation); associations

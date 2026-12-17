@@ -4,6 +4,11 @@ common_names:
 - Shady horsetail
 - meadow horsetail
 family: Equisetaceae
+summary: >-
+  Shady horsetail is a delicate, finely branched horsetail of woodland edges and damp meadows in
+  cooler parts of the northern hemisphere. It shares the traditional reputation of horsetails as a
+  diuretic and wound herb, but the species has hardly been studied. The poisonous marsh horsetail
+  looks similar, so it should be gathered only with certain identification.
 external_ids:
   gbif: 2687942
   wikidata: Q1123127
@@ -144,7 +149,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: pubmed
 status: draft
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Created 2026-06-27 (companion to the "How to correctly identify Shady Horsetail" blog post).
   SETTLED-INCOMPLETE at 3 @article sources: Equisetum pratense is an extremely sparse-literature species
   (only ~4 PubMed records exist in total, one of which is an environmental chlorpyrifos-sorption study that

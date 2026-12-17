@@ -6,6 +6,11 @@ common_names:
 - Brahmi
 - Asiatic pennywort
 family: Apiaceae
+summary: >-
+  Gotu kola is a creeping herb of damp, shaded ground in tropical Asia. Randomized trials give
+  strong evidence that it reduces leg swelling in venous insufficiency and helps wounds heal. It may
+  add to the effect of sedatives, can rarely affect the liver with prolonged high doses, and can be
+  confused with poisonous creeping buttercup.
 external_ids:
   gbif: 3034128
   wikidata: Q324714
@@ -357,7 +362,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (J Cell Mol Med review of asiaticoside/madecassoside;
   Panminerva Medica status paper on titrated Centella extract). Originally a skeleton imported from the
   omniasana.bio Symptom-to-Plant Lookup tool (wounds, anxiety, memory, varicose-veins, cognitive-function);

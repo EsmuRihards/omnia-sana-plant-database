@@ -5,6 +5,11 @@ common_names:
 - burdock
 - gobo
 family: Asteraceae
+summary: >-
+  Greater burdock is a robust biennial weed of roadsides and riverbanks, eaten as a root vegetable
+  and used in herbal medicine. Randomized trials found that the root lowers markers of inflammation,
+  although not joint pain, and it has slowed cancer only in laboratory and animal studies. Allergic
+  reactions occur, and deadly nightshade is a dangerous lookalike.
 external_ids:
   gbif: 7353729
   wikidata: Q26932
@@ -325,7 +330,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

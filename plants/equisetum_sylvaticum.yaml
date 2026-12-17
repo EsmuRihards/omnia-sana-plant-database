@@ -4,6 +4,11 @@ common_names:
 - Wood horsetail
 - woodland horsetail
 family: Equisetaceae
+summary: >-
+  Wood horsetail has feathery, repeatedly branched stems and grows in damp woodland and shaded,
+  boggy ground in northern regions. It shares the traditional reputation of horsetails as a diuretic
+  and wound herb, but no clinical evidence exists for this species. The poisonous marsh horsetail
+  looks similar, so careful identification is essential.
 external_ids:
   gbif: 2687929
   wikidata: Q1355107
@@ -143,7 +148,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: pubmed
 status: draft
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Created 2026-06-27 (companion to the "How to correctly identify Wood Horsetail" blog post).
   SETTLED-INCOMPLETE at 5 @article sources: Equisetum sylvaticum is a sparse-literature species (only ~7
   PubMed records exist; a silver-nanoparticle dental-composite study and a fungal-taxonomy paper were

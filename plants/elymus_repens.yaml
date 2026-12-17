@@ -6,6 +6,11 @@ common_names:
 - Quack grass
 - Dog grass
 family: Poaceae
+summary: >-
+  Couch grass is a persistent perennial grass and common garden weed whose creeping rhizome is an
+  official EU herbal remedy. It is traditionally used to flush the urinary tract in minor
+  complaints, a use that rests on tradition rather than clinical trials. It must not be used when
+  swelling is caused by heart or kidney disease.
 external_ids:
   gbif: 5290299
   wikidata: Q276262
@@ -165,7 +170,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC monograph;
   ESCOP monograph). Elymus repens = Agropyron repens = Elytrigia repens. Originally a skeleton imported
   from the omniasana.bio Symptom-to-Plant Lookup tool (uti, swelling, kidney-support); associations retained

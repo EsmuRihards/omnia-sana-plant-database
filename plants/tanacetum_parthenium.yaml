@@ -6,6 +6,11 @@ common_names:
 - Bachelor's buttons
 - Midsummer daisy
 family: Asteraceae
+summary: >-
+  Feverfew is a bitter, daisy-like perennial from south-east Europe, common in gardens. A Cochrane
+  review found that it modestly reduces the frequency of migraine, although the evidence is of low
+  quality, and a trial in rheumatoid arthritis showed no benefit. It is avoided in pregnancy, and
+  stopping suddenly after long use can cause rebound headaches.
 external_ids:
   gbif: 3118430
   wikidata: Q818481
@@ -250,7 +255,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Cochrane systematic review of feverfew
   for migraine prevention). Further enriched 2026-06-13 with two PubMed studies - a parthenolide mechanism-of-action
   study in an animal migraine model (REF-0552, Tassorelli et al. 2005) and a parthenolide biosynthesis/localization

@@ -6,6 +6,11 @@ common_names:
 - varnished conk
 - mushroom of immortality
 family: Ganodermataceae
+summary: >-
+  Lingzhi, or reishi, is a glossy bracket fungus that grows on hardwood trees in East Asia. A
+  Cochrane review found that it may improve tumour response and immune markers when added to cancer
+  treatment, but the evidence was of low quality and showed no survival benefit. It can increase the
+  effect of blood thinners, and poison fire coral is a deadly lookalike.
 external_ids:
   gbif: 7690471
   wikidata: Q97958947
@@ -337,7 +342,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

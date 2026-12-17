@@ -5,6 +5,11 @@ common_names:
 - Conker tree
 - Buckeye
 family: Sapindaceae
+summary: >-
+  Horse chestnut is a large tree native to the Balkans and planted across Europe. A standardised
+  extract of its seed is used for chronic venous insufficiency, where randomized trials give strong
+  evidence that it reduces leg swelling and pain. People with heart or kidney failure, leg ulcers or
+  sudden swelling should see a doctor first.
 external_ids:
   gbif: 3189815
   wikidata: Q26899
@@ -318,7 +323,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Cochrane review of horse chestnut seed extract for CVI;
   Cancer Letters review of escin). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (varicose-veins, swelling, hemorrhoids, inflammation); associations retained and now

@@ -5,6 +5,11 @@ common_names:
 - Euphrasy
 - Red eyebright
 family: Orobanchaceae
+summary: >-
+  Eyebright is a small, semi-parasitic annual of short grassland, named after its centuries-old
+  European use for sore, red eyes. Clinical evidence for this is lacking, and its antibacterial and
+  anticancer effects have been seen only in the laboratory. Homemade preparations should not be put
+  into the eye, because they can cause serious infection.
 external_ids:
   gbif: 8106874
   powo: urn:lsid:ipni.org:names:802732-1
@@ -215,7 +220,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (in-vitro corneal-cell study;
   Herbal Reality monograph). Euphrasia is now placed in Orobanchaceae (formerly Scrophulariaceae). Originally
   a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (eye-strain, allergy, infection);

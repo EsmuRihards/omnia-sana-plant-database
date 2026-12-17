@@ -6,6 +6,11 @@ common_names:
 - Butterfly milkweed
 - Orange milkweed
 family: Apocynaceae
+summary: >-
+  Pleurisy root is a hairy perennial of dry prairies and roadsides in eastern and central North
+  America. Its name reflects a traditional use for chest complaints, but no clinical trials have
+  tested it. The root contains cardiac glycosides, so it must not be used in pregnancy, with heart
+  conditions or alongside heart medicines such as digoxin.
 external_ids:
   gbif: 3170305
   wikidata: Q311131
@@ -197,7 +202,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: needs-review
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from general herbal literature (traditional monographs). Record status
   set to needs-review because Asclepias tuberosa contains cardiac glycosides and has essentially no modern
   clinical evidence. Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool

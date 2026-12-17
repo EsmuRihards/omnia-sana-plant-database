@@ -4,6 +4,11 @@ common_names:
 - Ajwain
 - Ajowan
 family: Apiaceae
+summary: >-
+  Ajwain is an annual of the carrot family, grown in India, Iran and Egypt for its seeds, which are
+  rich in thymol. A randomized trial found that an ajwain cream eased burning pain in the feet, and
+  it is a traditional remedy for indigestion. It is safe in cooking, but the concentrated essential
+  oil should not be swallowed in large amounts.
 external_ids:
   gbif: 3034241
   wikidata: Q413254
@@ -203,7 +208,7 @@ lookalikes_review:
   reviewed_date: '2026-07-06'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-01'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

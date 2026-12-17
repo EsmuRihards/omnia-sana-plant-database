@@ -5,6 +5,11 @@ common_names:
 - English lavender
 - true lavender
 family: Lamiaceae
+summary: >-
+  Lavender is an aromatic, evergreen subshrub from the mountains of the western Mediterranean.
+  Meta-analyses of randomized trials give strong evidence that an oral lavender oil preparation
+  reduces anxiety and that aromatherapy eases menopausal symptoms. Essential oil should not be
+  swallowed in large amounts, and lavender can add to the effect of sedatives.
 external_ids:
   gbif: 2927305
   wikidata: Q42081
@@ -424,7 +429,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

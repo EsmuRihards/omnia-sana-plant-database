@@ -5,6 +5,11 @@ common_names:
 - Clove bud
 - aromatic clove
 family: Myrtaceae
+summary: >-
+  Clove is the dried flower bud of an evergreen tree from the Maluku Islands of Indonesia. A
+  randomized trial found that clove gel numbs the gums as well as benzocaine, in line with its
+  traditional use for toothache. Undiluted clove oil burns the mouth and skin, and it may add to the
+  effect of blood thinners.
 external_ids:
   gbif: 3183002
   wikidata: Q26736
@@ -301,7 +306,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

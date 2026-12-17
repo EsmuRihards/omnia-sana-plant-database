@@ -6,6 +6,11 @@ common_names:
 - Jerusalem cowslip
 - Spotted dog
 family: Boraginaceae
+summary: >-
+  Lungwort is a low spring perennial of damp woods, with white-spotted leaves that were once thought
+  to resemble lungs. For that reason, it was used for coughs and lung disease. Evidence is limited
+  to tradition and laboratory studies. Plants of its family can contain alkaloids that harm the
+  liver, so long or high-dose use is a serious concern.
 external_ids:
   gbif: 5341204
   wikidata: Q324331
@@ -179,7 +184,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-19'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Molecules study of Pulmonaria antioxidant
   and COX-2-inhibitory activity). Further enriched 2026-06-13 with a PubMed LC-MS/MS phenolic-constituents
   profiling study (REF-0549, Krzyzanowska-Kowalczyk et al. 2018). Lungwort is poorly covered by clinical

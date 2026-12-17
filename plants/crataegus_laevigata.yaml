@@ -5,6 +5,11 @@ common_names:
 - woodland hawthorn
 - may tree
 family: Rosaceae
+summary: >-
+  Midland hawthorn is a small thorny tree of European woodland and hedgerows, used in the same way
+  as common hawthorn. A Cochrane review found that hawthorn extract eases symptoms of chronic heart
+  failure as an addition to standard treatment, but two large trials found no benefit on their main
+  outcomes. It can interact with digoxin and blood pressure medicines.
 external_ids:
   gbif: 8252683
   wikidata: Q159553
@@ -267,7 +272,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

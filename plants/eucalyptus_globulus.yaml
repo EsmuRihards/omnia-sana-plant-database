@@ -6,6 +6,11 @@ common_names:
 - southern blue gum
 - blue gum
 family: Myrtaceae
+summary: >-
+  Blue gum is a fast-growing evergreen tree from Tasmania and south-eastern Australia, and a main
+  source of eucalyptus oil. Placebo-controlled trials suggest that its main compound, cineole, helps
+  in asthma as an addition to usual treatment, and that the oil may ease hay fever. Swallowing the
+  undiluted oil is dangerous and is a common cause of poisoning in young children.
 external_ids:
   gbif: 3176787
   wikidata: Q159528
@@ -307,7 +312,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

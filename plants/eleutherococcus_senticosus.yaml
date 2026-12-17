@@ -6,6 +6,11 @@ common_names:
 - Devil's bush
 - Touch-me-not
 family: Araliaceae
+summary: >-
+  Siberian ginseng, or eleuthero, is a spiny shrub from the forests of the Russian Far East, China,
+  Korea and Japan. It is a traditional remedy for fatigue, but a randomized trial and a review of
+  endurance studies found no overall benefit. Russian studies report better mental performance.
+  Caution is needed with high blood pressure, digoxin and blood thinners.
 external_ids:
   gbif: 3035369
   wikidata: Q894245
@@ -293,7 +298,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Holistic Nursing Practice review; Nutrients
   adaptogens review). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool
   (fatigue, stress, cognitive-function, immune-support); associations retained and now part-mapped and

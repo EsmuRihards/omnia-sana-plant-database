@@ -12,6 +12,7 @@
     "soldiers' woundwort"
    ],
    "family": "Asteraceae",
+   "summary": "Yarrow is a mat-forming perennial herb of meadows, roadsides and pastures across Europe and temperate Asia. Randomized trials support moderate benefits for heavy menstrual bleeding, minor wounds and sore mouths during chemotherapy. It can trigger allergy in people sensitive to the daisy family, medicinal use is avoided in pregnancy, and poison hemlock is a deadly lookalike.",
    "external_ids": {
     "gbif": 3120060,
     "wikidata": "Q25408"
@@ -731,7 +732,7 @@
    ],
    "provenance": "book+website+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "yarrow"
   },
   {
@@ -744,6 +745,7 @@
     "Sweet root"
    ],
    "family": "Acoraceae",
+   "summary": "Sweet flag is a reed-like perennial of ditches, marshes and lake margins with an aromatic rhizome, traditionally taken to stimulate appetite and ease digestion. Evidence for its effects comes from laboratory and animal studies. The rhizome contains asarones, which damage DNA and cause liver cancer in rodents, so medicinal use carries a serious safety warning. Yellow flag iris is a poisonous lookalike.",
    "external_ids": {
     "gbif": 2873769,
     "powo": "urn:lsid:ipni.org:names:84009-1",
@@ -1090,7 +1092,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "needs-review",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "cyp3a4-substrates",
@@ -1116,6 +1118,7 @@
     "Rattleweed"
    ],
    "family": "Ranunculaceae",
+   "summary": "Black cohosh is a tall woodland perennial from eastern North America whose root and rhizome are used for menopausal symptoms. Meta-analyses of randomized trials show fewer hot flushes than with placebo, although a Cochrane review and several trials found no benefit. Rare cases of liver injury have been reported, and it is not recommended in pregnancy or breastfeeding.",
    "external_ids": {
     "gbif": 6376106,
     "wikidata": "Q682257"
@@ -1470,7 +1473,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "cyp3a4-substrates",
@@ -1535,6 +1538,7 @@
     "snow-in-the-mountain"
    ],
    "family": "Apiaceae",
+   "summary": "Ground elder is a creeping perennial weed of gardens and hedgerows, also known as goutweed because it was a European folk remedy for gout and aching joints. These uses rest on tradition alone. The young leaves are eaten as a vegetable, but hemlock, hemlock water-dropwort and fool's parsley are poisonous lookalikes.",
    "external_ids": {
     "gbif": 3034620,
     "wikidata": "Q217778"
@@ -1898,7 +1902,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "ground-elder"
   },
   {
@@ -1910,6 +1914,7 @@
     "Buckeye"
    ],
    "family": "Sapindaceae",
+   "summary": "Horse chestnut is a large tree native to the Balkans and planted across Europe. A standardised extract of its seed is used for chronic venous insufficiency, where randomized trials give strong evidence that it reduces leg swelling and pain. People with heart or kidney failure, leg ulcers or sudden swelling should see a doctor first.",
    "external_ids": {
     "gbif": 3189815,
     "wikidata": "Q26899"
@@ -2289,7 +2294,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "horse-chestnut"
   },
   {
@@ -2302,6 +2307,7 @@
     "Sticklewort"
    ],
    "family": "Rosaceae",
+   "summary": "Agrimony is an erect, downy perennial of dry grassland, hedgerows and field margins. It is traditionally used as a gargle for mild mouth and throat inflammation and for diarrhoea. One randomized trial found that it lowered a raised liver enzyme, while effects on cancer cells have been seen only in the laboratory. It is not recommended in pregnancy.",
    "external_ids": {
     "gbif": 3001956,
     "wikidata": "Q156865"
@@ -2718,7 +2724,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "agrimony"
   },
   {
@@ -2730,6 +2736,7 @@
     "lion's foot"
    ],
    "family": "Rosaceae",
+   "summary": "Lady's mantle is a low, clump-forming perennial of moist hill pastures and stream banks in northern Europe. Its tannin-rich leaves were once considered one of the best wound herbs and were used to check bleeding. Modern evidence is limited to laboratory and animal studies, including effects on cancer cells. High doses of tannin should be avoided.",
    "external_ids": {
     "gbif": 7890713,
     "wikidata": "Q160189"
@@ -2966,7 +2973,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "lady-s-mantle"
   },
   {
@@ -2978,6 +2985,7 @@
     "common garlic"
    ],
    "family": "Amaryllidaceae",
+   "summary": "Garlic is a bulbous herb believed to come from Central Asia and now grown worldwide as food and medicine. Meta-analyses of randomized trials show that it lowers blood pressure, cholesterol and blood sugar, although the quality of the trials varies. It can increase the effect of blood-thinning medicines, and wild lookalikes such as autumn crocus and lily of the valley are poisonous.",
    "external_ids": {
     "gbif": 2856681,
     "wikidata": "Q23400"
@@ -3658,7 +3666,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "garlic"
   },
   {
@@ -3673,6 +3681,7 @@
     "First Aid Plant"
    ],
    "family": "Asphodelaceae",
+   "summary": "Aloe vera is a succulent of dry, warm regions, believed to come from the Arabian Peninsula. Meta-analyses of randomized trials show that its leaf gel helps second-degree burns and mouth ulcers heal faster, although a Cochrane review found no high-quality evidence for wounds in general. The bitter latex taken by mouth can cause abdominal pain and cramps.",
    "external_ids": {
     "gbif": 2777724,
     "powo": "urn:lsid:ipni.org:names:530017-1",
@@ -4099,7 +4108,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "synonyms": [
     "Aloe barbadensis"
    ],
@@ -4114,6 +4123,7 @@
     "Lippia citriodora"
    ],
    "family": "Verbenaceae",
+   "summary": "Lemon verbena is an aromatic, lemon-scented shrub from South America, widely grown for tea and cooking. Randomized trials give good evidence that it improves sleep quality and moderate evidence that it eases anxiety and muscle soreness after exercise. It can add to the effect of alcohol and sedatives, and its safety in pregnancy is not established.",
    "external_ids": {
     "gbif": 5667503,
     "wikidata": "Q206532"
@@ -4486,7 +4496,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "lemon-verbena"
   },
   {
@@ -4498,6 +4508,7 @@
     "White mallow"
    ],
    "family": "Malvaceae",
+   "summary": "Marshmallow is a downy perennial of salt marshes, ditches and riverbanks, valued for the soothing mucilage in its root. Small randomized trials suggest a moderate benefit for eczema and irritated skin. It is very well tolerated, but the mucilage can slow the absorption of medicines, which are best taken about an hour before or after it.",
    "external_ids": {
     "gbif": 3152520,
     "wikidata": "Q158496"
@@ -4810,7 +4821,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "marshmallow-root"
   },
   {
@@ -4824,6 +4835,7 @@
     "Chuan xin lian"
    ],
    "family": "Acanthaceae",
+   "summary": "Andrographis is a bitter annual herb from India and Sri Lanka, used across South and Southeast Asia. Systematic reviews and placebo-controlled trials give strong evidence that it eases the symptoms of colds and sore throats. It should be avoided in pregnancy and when trying to conceive, and prolonged high doses have caused kidney toxicity in studies.",
    "external_ids": {
     "gbif": 3173178,
     "powo": "urn:lsid:ipni.org:names:45226-1",
@@ -5290,7 +5302,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "andrographis"
   },
   {
@@ -5302,6 +5314,7 @@
     "European dill"
    ],
    "family": "Apiaceae",
+   "summary": "Dill is an aromatic annual herb of the carrot family, grown for its leaves and seeds. Meta-analyses of trials give good evidence that it lowers LDL cholesterol and improves insulin resistance, although one trial in people with high blood lipids found no effect. It is widely used as food, but wild plants can be confused with poison hemlock.",
    "external_ids": {
     "gbif": 3034646,
     "wikidata": "Q26686"
@@ -5759,7 +5772,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "dill"
   },
   {
@@ -5773,6 +5786,7 @@
     "Angel plant"
    ],
    "family": "Apiaceae",
+   "summary": "Angelica is a tall, robust herb of damp meadows and riverbanks in northern and eastern Europe. A leaf extract reduced symptoms of an overactive bladder in a pilot trial, but a larger trial found no overall benefit. Effects on cancer cells are known only from the laboratory. It makes skin sensitive to sunlight and resembles deadly hemlocks and giant hogweed.",
    "external_ids": {
     "gbif": 5371808,
     "wikidata": "Q207745"
@@ -6328,7 +6342,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-19",
+   "last_updated": "2026-12-17",
    "common_slug": "angelica"
   },
   {
@@ -6340,6 +6354,7 @@
     "gobo"
    ],
    "family": "Asteraceae",
+   "summary": "Greater burdock is a robust biennial weed of roadsides and riverbanks, eaten as a root vegetable and used in herbal medicine. Randomized trials found that the root lowers markers of inflammation, although not joint pain, and it has slowed cancer only in laboratory and animal studies. Allergic reactions occur, and deadly nightshade is a dangerous lookalike.",
    "external_ids": {
     "gbif": 7353729,
     "wikidata": "Q26932"
@@ -6714,7 +6729,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "greater-burdock"
   },
   {
@@ -6726,6 +6741,7 @@
     "Wild rhubarb"
    ],
    "family": "Asteraceae",
+   "summary": "Lesser burdock is a common biennial weed of waste ground and roadsides, used in the same way as the better-studied greater burdock. Anti-inflammatory, pain-relieving and anticancer effects have been reported only in laboratory and animal studies. It may lower blood sugar, medicinal doses are avoided in pregnancy, and deadly nightshade is a dangerous lookalike.",
    "external_ids": {
     "gbif": 5393103,
     "wikidata": "Q20996"
@@ -6991,7 +7007,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "lesser-burdock"
   },
   {
@@ -7004,6 +7020,7 @@
     "Bear's grape"
    ],
    "family": "Ericaceae",
+   "summary": "Bearberry is a trailing evergreen shrub of heaths, moors and open woodland across the northern hemisphere. Its leaf is an official EU herbal remedy for mild bladder infections, but two randomized trials found no benefit for symptoms, and effects on cancer cells are from the laboratory. It is not for use in pregnancy, breastfeeding or under 18 years.",
    "external_ids": {
     "gbif": 2882580,
     "wikidata": "Q208032"
@@ -7316,7 +7333,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "cyp3a4-substrates",
@@ -7343,6 +7360,7 @@
     "Mountain tobacco"
    ],
    "family": "Asteraceae",
+   "summary": "Arnica is an aromatic perennial of nutrient-poor mountain meadows in central and northern Europe, used on the skin for bruises and swelling. Trial results for bruises are mixed, while an arnica gel matched ibuprofen gel for hand osteoarthritis in one randomized trial. It must not be applied to broken skin, eyes or mucous membranes.",
    "external_ids": {
     "gbif": 5405976,
     "wikidata": "Q207848"
@@ -7716,7 +7734,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "anticoagulants-antiplatelets",
@@ -7741,6 +7759,7 @@
     "grand wormwood"
    ],
    "family": "Asteraceae",
+   "summary": "Wormwood is a silvery, intensely bitter perennial of dry, stony ground. Small placebo-controlled trials suggest a moderate benefit in Crohn's disease, while effects on cancer cells have been seen only in the laboratory. Its oil contains thujone, which can cause convulsions in excess. It is not suitable for babies or children.",
    "external_ids": {
     "gbif": 3121319,
     "wikidata": "Q25686"
@@ -8166,7 +8185,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "anticoagulants-antiplatelets",
@@ -8191,6 +8210,7 @@
     "sailor's tobacco"
    ],
    "family": "Asteraceae",
+   "summary": "Mugwort is a tall, aromatic perennial of waste ground, roadsides and riverbanks. It is traditionally used as a bitter digestive tonic and for menstrual complaints, and effects on leukaemia cells have been reported only in the laboratory. It should not be used in pregnancy or breastfeeding, large amounts can cause thujone poisoning, and monkshood is a deadly lookalike.",
    "external_ids": {
     "gbif": 3120946,
     "wikidata": "Q26663"
@@ -8577,7 +8597,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "mugwort"
   },
   {
@@ -8590,6 +8610,7 @@
     "Orange milkweed"
    ],
    "family": "Apocynaceae",
+   "summary": "Pleurisy root is a hairy perennial of dry prairies and roadsides in eastern and central North America. Its name reflects a traditional use for chest complaints, but no clinical trials have tested it. The root contains cardiac glycosides, so it must not be used in pregnancy, with heart conditions or alongside heart medicines such as digoxin.",
    "external_ids": {
     "gbif": 3170305,
     "wikidata": "Q311131"
@@ -8813,7 +8834,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "needs-review",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "pleurisy-root"
   },
   {
@@ -8826,6 +8847,7 @@
     "Mongolian milkvetch"
    ],
    "family": "Fabaceae",
+   "summary": "Astragalus is a perennial of the pea family from northern China, Mongolia and Korea, whose root is used in traditional Chinese medicine. Meta-analyses suggest that it reduces fatigue after stroke and in people with cancer, although the quality of the trials is low. It may stimulate the immune system, so caution is advised in autoimmune disease.",
    "external_ids": {
     "gbif": 2933951,
     "powo": "urn:lsid:ipni.org:names:478610-1",
@@ -9208,7 +9230,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "cyp3a4-substrates",
@@ -9237,6 +9259,7 @@
     "herb of grace"
    ],
    "family": "Plantaginaceae",
+   "summary": "Water hyssop, better known as bacopa or brahmi, is a creeping herb of tropical marshes. Randomized trials in healthy and older adults show that it improves memory, while results for attention and processing speed are mixed. Nausea, cramps and loose bowels are the most common side effects, and its safety in pregnancy is not established.",
    "external_ids": {
     "gbif": 3171169,
     "wikidata": "Q1366575"
@@ -9573,7 +9596,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "water-hyssop"
   },
   {
@@ -9587,6 +9610,7 @@
     "East Asian White Birch"
    ],
    "family": "Betulaceae",
+   "summary": "Silver birch is a slender pioneer tree of poor, acidic soils across Europe, used for its leaves, bark and sap. A licensed gel made from birch bark helps the wounds of epidermolysis bullosa, a rare skin disease, to close. Uses for joints rest on laboratory studies, as do effects of birch buds on cancer cells.",
    "external_ids": {
     "gbif": 5331916,
     "powo": "urn:lsid:ipni.org:names:295174-1",
@@ -9964,7 +9988,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "birch"
   },
   {
@@ -9978,6 +10002,7 @@
     "Adderwort"
    ],
    "family": "Polygonaceae",
+   "summary": "Bistort is a perennial of temperate Europe and Asia with an S-shaped root that contains about 20% tannin, making it one of the strongest astringent herbs. It was used to stop bleeding and for mild diarrhoea. Antibacterial and anticancer effects have been shown only in the laboratory. High or prolonged intake can upset the stomach and reduce iron absorption.",
    "external_ids": {
     "gbif": 7925535,
     "wikidata": "Q112917"
@@ -10275,7 +10300,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-19",
+   "last_updated": "2026-12-17",
    "common_slug": "bistort"
   },
   {
@@ -10289,6 +10314,7 @@
     "Bee bread"
    ],
    "family": "Boraginaceae",
+   "summary": "Borage is a bristly, blue-flowered annual from the Mediterranean, grown for its flowers, leaves and seed oil. Randomized trials give good evidence that the seed oil reduces symptoms of rheumatoid arthritis. The plant can contain pyrrolizidine alkaloids, which damage the liver, so regular use is a serious concern. Foxglove leaves are a poisonous lookalike.",
    "external_ids": {
     "gbif": 2926110,
     "powo": "urn:lsid:ipni.org:names:113618-1",
@@ -10734,7 +10760,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "anticoagulants-antiplatelets",
@@ -10760,6 +10786,7 @@
     "Shallaki"
    ],
    "family": "Burseraceae",
+   "summary": "Boswellia is a tree of dry, rocky hills in India, tapped for a resin related to frankincense. Meta-analyses of randomized trials give strong evidence that the resin extract reduces pain and stiffness in osteoarthritis, usually from about four weeks of use. It may interact with medicines broken down by the liver, and its safety in pregnancy is not established.",
    "external_ids": {
     "gbif": 5421354,
     "powo": "urn:lsid:ipni.org:names:127067-1",
@@ -11084,7 +11111,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "cyp3a4-substrates",
@@ -11121,6 +11148,7 @@
     "common marigold"
    ],
    "family": "Asteraceae",
+   "summary": "Pot marigold, or calendula, is an aromatic garden annual that is not known in the wild. Randomized trials show that it helps surgical and childbirth wounds heal, while results for burns, diabetic ulcers and skin care during radiotherapy are mixed. Effects on cancer come from cell and animal studies only. People allergic to the daisy family should not use it.",
    "external_ids": {
     "gbif": 5391480,
     "wikidata": "Q145930"
@@ -11491,7 +11519,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "pot-marigold"
   },
   {
@@ -11505,6 +11533,7 @@
     "oolong"
    ],
    "family": "Theaceae",
+   "summary": "Tea is an evergreen shrub from the forests of East and South Asia, and green, black, white and oolong tea all come from its leaves. Meta-analyses show that green tea lowers cholesterol and fasting blood sugar, although results in type 2 diabetes are mixed. Concentrated green tea extracts taken as tablets or capsules have caused liver injury.",
    "external_ids": {
     "gbif": 3189635,
     "wikidata": "Q101815"
@@ -11959,7 +11988,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-17",
    "common_slug": "tea"
   },
   {
@@ -11972,6 +12001,7 @@
    ],
    "common_slug": "peach-leaved-bellflower",
    "family": "Campanulaceae",
+   "summary": "Peach-leaved bellflower is a slender woodland perennial with an evergreen leaf rosette, grown widely in gardens. It is chiefly an edible and ornamental plant: the young leaves and roots have long been eaten as a wild green. Very little is known about medicinal use or safety of this species, and the available studies concern related bellflowers.",
    "external_ids": {
     "gbif": 5411475,
     "wikidata": "Q790170"
@@ -12173,7 +12203,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-12"
+   "last_updated": "2026-12-17"
   },
   {
    "id": "cannabis-sativa",
@@ -12184,6 +12214,7 @@
     "cannabis"
    ],
    "family": "Cannabaceae",
+   "summary": "Hemp is a fast-growing annual believed to come from Central Asia, grown for fibre, seed and cannabinoids. Trials support cannabis medicines for chronic low back pain and for muscle spasms in multiple sclerosis, but not for cancer pain when added to opioids. Hemp seed is generally safe as food, CBD can interact with medicines, and regular cannabis use can cause severe vomiting.",
    "external_ids": {
     "gbif": 5361880,
     "wikidata": "Q26726"
@@ -12624,7 +12655,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "hemp"
   },
   {
@@ -12636,6 +12667,7 @@
     "Mother's heart"
    ],
    "family": "Brassicaceae",
+   "summary": "Shepherd's purse is a small weed of gardens and roadsides worldwide, named after its purse-shaped seed pods. A randomized trial suggests a moderate benefit for heavy menstrual bleeding, its main traditional use. It stimulates the womb and must be avoided in pregnancy, and heavy or unusual bleeding always needs a medical check first.",
    "external_ids": {
     "gbif": 5375388,
     "powo": "urn:lsid:ipni.org:names:30092589-2",
@@ -12892,7 +12924,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "shepherd-s-purse"
   },
   {
@@ -12906,6 +12938,7 @@
     "jalapeño"
    ],
    "family": "Solanaceae",
+   "summary": "Chili pepper is a shrubby plant of the nightshade family from the Americas, domesticated about 6,000 years ago. Its hot compound, capsaicin, gives good evidence of relief in nerve pain as a high-strength patch and may ease osteoarthritis as a cream. Capsaicin burns the eyes and mucous membranes, and large amounts irritate the stomach.",
    "external_ids": {
     "gbif": 2932944,
     "wikidata": "Q1380"
@@ -13240,7 +13273,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "chili-pepper"
   },
   {
@@ -13252,6 +13285,7 @@
     "meridian fennel"
    ],
    "family": "Apiaceae",
+   "summary": "Caraway is a biennial of meadows and grassy roadsides, grown as a spice and traditionally taken for bloating and wind. Single randomized trials suggest a moderate benefit for irritable bowel syndrome, using warm oil poultices, and for weight loss. Anticancer effects have been studied only in rats. It is safe as food, but poison hemlock is a deadly lookalike.",
    "external_ids": {
     "gbif": 3034714,
     "wikidata": "Q26811"
@@ -13569,7 +13603,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "antibiotics",
@@ -13595,6 +13629,7 @@
     "Feverwort"
    ],
    "family": "Gentianaceae",
+   "summary": "Centaury is a slender, pink-flowered herb of dry grassland, dunes and open woodland. It is one of the classic European bitter herbs, traditionally taken for poor appetite and mild indigestion. This use rests on tradition and laboratory studies. Because bitters increase stomach acid, it is not suitable for people with stomach or duodenal ulcers.",
    "external_ids": {
     "gbif": 5414457,
     "wikidata": "Q156870"
@@ -13954,7 +13989,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "centaury"
   },
   {
@@ -13967,6 +14002,7 @@
     "Asiatic pennywort"
    ],
    "family": "Apiaceae",
+   "summary": "Gotu kola is a creeping herb of damp, shaded ground in tropical Asia. Randomized trials give strong evidence that it reduces leg swelling in venous insufficiency and helps wounds heal. It may add to the effect of sedatives, can rarely affect the liver with prolonged high doses, and can be confused with poisonous creeping buttercup.",
    "external_ids": {
     "gbif": 3034128,
     "wikidata": "Q324714"
@@ -14408,7 +14444,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "gotu-kola"
   },
   {
@@ -14423,6 +14459,7 @@
     "epilobium"
    ],
    "family": "Onagraceae",
+   "summary": "Fireweed is a tall, pink-flowered perennial that spreads quickly over open ground across the northern hemisphere. Its leaves and shoots are used as food and tea, and the plant was a domestic remedy for its soothing and astringent effects. Evidence is limited to laboratory studies. Young plants can be confused with white hellebore, which is highly poisonous.",
    "external_ids": {
     "gbif": 3188783,
     "powo": "urn:lsid:ipni.org:names:55479-2"
@@ -14758,7 +14795,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "fireweed"
   },
   {
@@ -14771,6 +14808,7 @@
     "Nipplewort"
    ],
    "family": "Papaveraceae",
+   "summary": "Greater celandine is a brittle perennial of walls, hedgerows and waste ground, known for its caustic orange sap. The sap is a European folk remedy for warts. Effects on cancer cells and microbes are known only from laboratory and animal studies. Taken by mouth, it can cause serious liver injury, and it must be avoided in pregnancy.",
    "external_ids": {
     "gbif": 5334186,
     "wikidata": "Q156807"
@@ -15075,7 +15113,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "needs-review",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "greater-celandine"
   },
   {
@@ -15088,6 +15126,7 @@
     "Rou gui"
    ],
    "family": "Lauraceae",
+   "summary": "Cassia cinnamon is the bark of an evergreen tree from southern China and Southeast Asia, and the type of cinnamon used in most studies. Meta-analyses find that it can lower blood sugar and cholesterol, mostly in type 2 diabetes, although a Cochrane review judged the evidence insufficient. It can add to the effect of diabetes medicines.",
    "external_ids": {
     "gbif": 6688,
     "powo": "urn:lsid:ipni.org:names:77109079-1",
@@ -15430,7 +15469,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "cassia-cinnamon"
   },
   {
@@ -15442,6 +15481,7 @@
     "Sri Lanka cinnamon"
    ],
    "family": "Lauraceae",
+   "summary": "True cinnamon, or Ceylon cinnamon, is the bark of an evergreen tree from Sri Lanka and southern India. A randomized trial gives good evidence that its extract lowers blood sugar in type 2 diabetes, while effects on cancer cells are known only from laboratory and animal studies. It contains far less coumarin, a liver toxin, than cassia cinnamon.",
    "external_ids": {
     "gbif": 3033987,
     "powo": "urn:lsid:ipni.org:names:463752-1",
@@ -15788,7 +15828,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "synonyms": [
     "Cinnamomum zeylanicum"
    ],
@@ -15804,6 +15844,7 @@
     "Spotted thistle"
    ],
    "family": "Asteraceae",
+   "summary": "Blessed thistle is a hairy, branching annual from the Mediterranean, long used in Europe as a bitter tonic for poor appetite and indigestion. This use rests on tradition, and effects on cancer cells have been seen only in the laboratory. It is avoided in pregnancy and can cause reactions in people allergic to the daisy family.",
    "external_ids": {
     "gbif": 3127698,
     "powo": "urn:lsid:ipni.org:names:61760-2",
@@ -16113,7 +16154,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "blessed-thistle"
   },
   {
@@ -16124,6 +16165,7 @@
     "Coffee"
    ],
    "family": "Rubiaceae",
+   "summary": "Coffee is the roasted seed of an evergreen shrub from the highlands of Ethiopia and South Sudan. Trials and large population studies give good evidence for effects on weight, alertness and heart health at moderate intakes of about 3 to 5 cups a day. Too much caffeine can cause anxiety, poor sleep and palpitations, and pregnancy calls for a lower limit.",
    "external_ids": {
     "gbif": 2895345,
     "powo": "urn:lsid:ipni.org:names:747038-1",
@@ -16397,7 +16439,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "thyroid-medicines",
@@ -16446,6 +16488,7 @@
     "Yartsa gunbu"
    ],
    "family": "Cordycipitaceae",
+   "summary": "Cordyceps is a fungus that grows on insect larvae and pupae in cool, moist soils of East Asia and is now cultivated. One randomized trial in healthy men suggests a moderate effect on immune cells, while most other uses have not been confirmed in people. Wild fruiting bodies can be confused with the deadly poison fire coral.",
    "external_ids": {
     "gbif": 7567077,
     "wikidata": "Q2118699"
@@ -16694,7 +16737,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "cordyceps"
   },
   {
@@ -16708,6 +16751,7 @@
     "pak chee"
    ],
    "family": "Apiaceae",
+   "summary": "Coriander is a slender annual of the carrot family, grown worldwide for its leaves and seeds. Small randomized trials suggest a moderate benefit for migraine, using a fruit syrup, and for athlete's foot, using an ointment. It is safe as food for most people, although allergies occur. Wild plants can be confused with hemlock and fool's parsley.",
    "external_ids": {
     "gbif": 3034871,
     "wikidata": "Q41611"
@@ -17094,7 +17138,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "coriander"
   },
   {
@@ -17106,6 +17150,7 @@
     "may tree"
    ],
    "family": "Rosaceae",
+   "summary": "Midland hawthorn is a small thorny tree of European woodland and hedgerows, used in the same way as common hawthorn. A Cochrane review found that hawthorn extract eases symptoms of chronic heart failure as an addition to standard treatment, but two large trials found no benefit on their main outcomes. It can interact with digoxin and blood pressure medicines.",
    "external_ids": {
     "gbif": 8252683,
     "wikidata": "Q159553"
@@ -17421,7 +17466,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "synonyms": [
     "Crataegus oxyacantha"
    ],
@@ -17437,6 +17482,7 @@
     "whitethorn"
    ],
    "family": "Rosaceae",
+   "summary": "Hawthorn is a thorny tree, one of the most common in European hedgerows, whose flowers, leaves and berries are used for the heart. A Cochrane review found that the extract eases symptoms of chronic heart failure alongside standard treatment, but two large trials did not confirm a clear benefit. Effects on cancer cells are from the laboratory. It can interact with digoxin.",
    "external_ids": {
     "gbif": 9220780,
     "wikidata": "Q161511"
@@ -17769,7 +17815,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "hawthorn"
   },
   {
@@ -17781,6 +17827,7 @@
     "autumn crocus"
    ],
    "family": "Iridaceae",
+   "summary": "Saffron is the dried stigma of an autumn-flowering crocus, grown mainly in Iran, Kashmir and the Mediterranean. Randomized trials and a meta-analysis give strong evidence that it improves mild to moderate depression. It is safe in cooking, but very high doses are toxic and medicinal doses are avoided in pregnancy. Autumn crocus is a deadly lookalike.",
    "external_ids": {
     "gbif": 2747430,
     "powo": "urn:lsid:ipni.org:names:436688-1",
@@ -18278,7 +18325,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "saffron"
   },
   {
@@ -18291,6 +18338,7 @@
     "zira"
    ],
    "family": "Apiaceae",
+   "summary": "Cumin is a slender annual of the carrot family, grown for its aromatic seeds in warm, dry climates. Meta-analyses of randomized trials show that it lowers cholesterol, and several also found better blood sugar and a smaller waist, although others did not. It is safe in food amounts, but it can trigger allergic reactions in sensitive people.",
    "external_ids": {
     "gbif": 3034775,
     "powo": "urn:lsid:ipni.org:names:840882-1",
@@ -18569,7 +18617,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "references": [
     "REF-0652",
     "REF-0026",
@@ -18595,6 +18643,7 @@
     "Indian saffron"
    ],
    "family": "Zingiberaceae",
+   "summary": "Turmeric is a tropical plant of the ginger family from South and Southeast Asia, used for its orange rhizome. Meta-analyses of randomized trials show that its extracts ease arthritis symptoms and the mouth sores of radiotherapy, although many trials are of low quality. It is very safe in food, but high-dose supplements have caused rare, serious liver injury.",
    "external_ids": {
     "gbif": 2757624,
     "wikidata": "L1370439-S1"
@@ -19118,7 +19167,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "turmeric"
   },
   {
@@ -19130,6 +19179,7 @@
     "Garden artichoke"
    ],
    "family": "Asteraceae",
+   "summary": "Artichoke is a tall, thistle-like perennial from the Mediterranean, grown as a vegetable, while its leaf is used in herbal medicine. Meta-analyses of randomized trials give strong evidence that the leaf extract lowers cholesterol and raised liver enzymes. It should not be used with blocked bile ducts, and people with gallstones need medical advice first.",
    "external_ids": {
     "gbif": 3112361,
     "powo": "urn:lsid:ipni.org:names:200902-1",
@@ -19440,7 +19490,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "artichoke"
   },
   {
@@ -19454,6 +19504,7 @@
    ],
    "common_slug": "wild-carrot",
    "family": "Apiaceae",
+   "summary": "Wild carrot is a biennial of dry grassland and roadsides and the wild relative of the cultivated carrot. In one randomized trial, carrot seed improved low sexual desire in women, while effects on cancer cells are from the laboratory. Gathering it is dangerous, because it closely resembles deadly plants, including poison hemlock, water hemlock and hemlock water-dropwort.",
    "external_ids": {
     "gbif": 3034742,
     "wikidata": "Q30056"
@@ -20153,7 +20204,7 @@
    ],
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25"
+   "last_updated": "2026-12-17"
   },
   {
    "id": "dioscorea-villosa",
@@ -20165,6 +20216,7 @@
     "Mexican wild yam"
    ],
    "family": "Dioscoreaceae",
+   "summary": "Wild yam is a twining vine from eastern North America whose root was traditionally used for colic and rheumatism. Pain-relieving, anti-inflammatory and anticancer effects have been seen only in laboratory and animal studies. Contrary to a common claim, the body does not convert wild yam into progesterone. Large doses can cause nausea, and it is avoided in pregnancy.",
    "external_ids": {
     "gbif": 2754553,
     "wikidata": "Q309632"
@@ -20403,7 +20455,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "wild-yam"
   },
   {
@@ -20415,6 +20467,7 @@
     "Black Sampson"
    ],
    "family": "Asteraceae",
+   "summary": "Purple coneflower, or echinacea, is a prairie perennial from North America and one of the best-known herbs for colds. Many randomized trials have tested it, with mixed results: some show fewer or milder colds and others show no effect. It is not recommended for people with autoimmune diseases or a weakened immune system.",
    "external_ids": {
     "gbif": 3150935,
     "powo": "urn:lsid:ipni.org:names:1174497-2",
@@ -20817,6 +20870,7 @@
     "“elaichi” Note: Not the same as black cardamom  - that one is smokier and used differently in cooking"
    ],
    "family": "Zingiberaceae",
+   "summary": "Cardamom is a reed-like perennial of the ginger family from the moist forests of southern India and Sri Lanka, grown for its aromatic seed pods. Meta-analyses of small randomized trials show lower markers of inflammation and a very small fall in blood pressure. It is considered safe in food amounts, and supplements occasionally cause mild digestive discomfort.",
    "external_ids": {
     "gbif": 2759871,
     "wikidata": "Q33466"
@@ -21197,7 +21251,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "cardamom"
   },
   {
@@ -21210,6 +21264,7 @@
     "Touch-me-not"
    ],
    "family": "Araliaceae",
+   "summary": "Siberian ginseng, or eleuthero, is a spiny shrub from the forests of the Russian Far East, China, Korea and Japan. It is a traditional remedy for fatigue, but a randomized trial and a review of endurance studies found no overall benefit. Russian studies report better mental performance. Caution is needed with high blood pressure, digoxin and blood thinners.",
    "external_ids": {
     "gbif": 3035369,
     "wikidata": "Q894245"
@@ -21583,7 +21638,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "siberian-ginseng"
   },
   {
@@ -21596,6 +21651,7 @@
     "Dog grass"
    ],
    "family": "Poaceae",
+   "summary": "Couch grass is a persistent perennial grass and common garden weed whose creeping rhizome is an official EU herbal remedy. It is traditionally used to flush the urinary tract in minor complaints, a use that rests on tradition rather than clinical trials. It must not be used when swelling is caused by heart or kidney disease.",
    "external_ids": {
     "gbif": 5290299,
     "wikidata": "Q276262"
@@ -21801,7 +21857,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "couch-grass"
   },
   {
@@ -21813,6 +21869,7 @@
     "Hoary willowherb"
    ],
    "family": "Onagraceae",
+   "summary": "This small-flowered willowherb is a perennial of stream banks, marshes and fens in Europe and western Asia. The EU herbal monograph accepts its traditional use as a tea for urinary symptoms of an enlarged prostate, once a doctor has excluded serious disease. Other effects have been shown only in the laboratory. Longer-term safety data are limited.",
    "external_ids": {
     "gbif": 3189157,
     "wikidata": "Q159094"
@@ -22088,7 +22145,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "bay-leaf-willowherb"
   },
   {
@@ -22102,6 +22159,7 @@
     "scouring rush"
    ],
    "family": "Equisetaceae",
+   "summary": "Field horsetail is a spore-bearing perennial, common on damp and disturbed ground across the northern hemisphere. Single randomized trials suggest a moderate effect as a diuretic and, as an ointment, on healing wounds. Long or excessive use can cause vitamin B1 deficiency, and the similar marsh horsetail is poisonous, so correct identification is essential.",
    "external_ids": {
     "gbif": 7924597,
     "wikidata": "Q107592"
@@ -22455,7 +22513,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "antiretrovirals",
@@ -22479,6 +22537,7 @@
     "meadow horsetail"
    ],
    "family": "Equisetaceae",
+   "summary": "Shady horsetail is a delicate, finely branched horsetail of woodland edges and damp meadows in cooler parts of the northern hemisphere. It shares the traditional reputation of horsetails as a diuretic and wound herb, but the species has hardly been studied. The poisonous marsh horsetail looks similar, so it should be gathered only with certain identification.",
    "external_ids": {
     "gbif": 2687942,
     "wikidata": "Q1123127"
@@ -22615,7 +22674,7 @@
    ],
    "provenance": "pubmed",
    "status": "draft",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "shady-horsetail"
   },
   {
@@ -22626,6 +22685,7 @@
     "woodland horsetail"
    ],
    "family": "Equisetaceae",
+   "summary": "Wood horsetail has feathery, repeatedly branched stems and grows in damp woodland and shaded, boggy ground in northern regions. It shares the traditional reputation of horsetails as a diuretic and wound herb, but no clinical evidence exists for this species. The poisonous marsh horsetail looks similar, so careful identification is essential.",
    "external_ids": {
     "gbif": 2687929,
     "wikidata": "Q1355107"
@@ -22763,7 +22823,7 @@
    ],
    "provenance": "pubmed",
    "status": "draft",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "indications": [],
    "common_slug": "wood-horsetail"
   },
@@ -22776,6 +22836,7 @@
     "Cup of gold"
    ],
    "family": "Papaveraceae",
+   "summary": "California poppy is an orange-flowered herb of open grassland and hillsides in the western United States and Mexico, used as a medicine by indigenous peoples of California. The EU accepts its traditional use as a mild aid to sleep, supported by laboratory studies rather than trials. It can add to the effect of alcohol and sedatives.",
    "external_ids": {
     "gbif": 2888380,
     "wikidata": "Q158795"
@@ -23056,7 +23117,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-20",
+   "last_updated": "2026-12-17",
    "common_slug": "california-poppy"
   },
   {
@@ -23069,6 +23130,7 @@
     "blue gum"
    ],
    "family": "Myrtaceae",
+   "summary": "Blue gum is a fast-growing evergreen tree from Tasmania and south-eastern Australia, and a main source of eucalyptus oil. Placebo-controlled trials suggest that its main compound, cineole, helps in asthma as an addition to usual treatment, and that the oil may ease hay fever. Swallowing the undiluted oil is dangerous and is a common cause of poisoning in young children.",
    "external_ids": {
     "gbif": 3176787,
     "wikidata": "Q159528"
@@ -23471,7 +23533,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "common_slug": "blue-gum-eucalyptus"
   },
   {
@@ -23483,6 +23545,7 @@
     "Red eyebright"
    ],
    "family": "Orobanchaceae",
+   "summary": "Eyebright is a small, semi-parasitic annual of short grassland, named after its centuries-old European use for sore, red eyes. Clinical evidence for this is lacking, and its antibacterial and anticancer effects have been seen only in the laboratory. Homemade preparations should not be put into the eye, because they can cause serious infection.",
    "external_ids": {
     "gbif": 8106874,
     "powo": "urn:lsid:ipni.org:names:802732-1",
@@ -23755,7 +23818,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "eyebright"
   },
   {
@@ -23767,6 +23830,7 @@
     "mead wort"
    ],
    "family": "Rosaceae",
+   "summary": "Meadowsweet is a fragrant perennial of wet meadows, marshes and riverbanks, traditionally used for pain, fever and stomach complaints. Anti-inflammatory and anticancer effects have been shown in laboratory and animal studies rather than clinical trials. It contains salicylates, related to aspirin, so people sensitive to aspirin should avoid it.",
    "external_ids": {
     "gbif": 2987999,
     "wikidata": "Q147176"
@@ -24189,7 +24253,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "meadowsweet"
   },
   {
@@ -24202,6 +24266,7 @@
    ],
    "common_slug": "dropwort",
    "family": "Rosaceae",
+   "summary": "Dropwort is a perennial of dry, chalky pastures with small swellings on its roots, related to meadowsweet. Folk medicine used it for rheumatism, fever and ulcers, and effects on inflammation, pain and cancer cells are known only from laboratory and animal studies. It contains salicylates, and its roots can be confused with deadly hemlock water-dropwort.",
    "external_ids": {
     "gbif": 2988069,
     "wikidata": "Q148961"
@@ -24757,7 +24822,7 @@
    ],
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-19"
+   "last_updated": "2026-12-17"
   },
   {
    "id": "foeniculum-vulgare",
@@ -24768,6 +24833,7 @@
     "Florence Fennel"
    ],
    "family": "Apiaceae",
+   "summary": "Fennel is an aromatic perennial of the carrot family from the Mediterranean, grown for its leaves, bulbs and seeds. Meta-analyses of small randomized trials give strong evidence that it relieves period pain. The EU advises limiting medicinal use of bitter fennel to two weeks, and wild plants can be confused with poison hemlock.",
    "external_ids": {
     "gbif": 3034922,
     "wikidata": "Q43511"
@@ -25259,7 +25325,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "fennel"
   },
   {
@@ -25272,6 +25338,7 @@
    ],
    "common_slug": "birch-polypore",
    "family": "Fomitopsidaceae",
+   "summary": "Birch polypore is a bracket fungus that grows only on birch trees. Ötzi, the man preserved in the ice about 5,300 years ago, carried two pieces, possibly as medicine. Traditional uses include teas for stomach complaints and parasites, but no clinical trials have tested the fungus. Its safety in pregnancy is unknown, and it can accumulate arsenic from polluted ground.",
    "synonyms": [
     "Piptoporus betulinus",
     "Polyporus betulinus",
@@ -25669,7 +25736,7 @@
    ],
    "provenance": "pubmed+europepmc+openalex+web",
    "status": "verified",
-   "last_updated": "2026-11-25",
+   "last_updated": "2026-12-17",
    "indications": []
   },
   {
@@ -25681,6 +25748,7 @@
     "white lady's bedstraw"
    ],
    "family": "Rubiaceae",
+   "summary": "White bedstraw, also called hedge bedstraw, is a sprawling perennial of meadows, hedgerows and roadsides in Europe and temperate Asia. Its relatives have a folk reputation as mild diuretics and remedies for minor skin complaints, but written records of medicinal use for this species are sparse. It is above all a common grassland plant.",
    "external_ids": {
     "gbif": 2913931,
     "wikidata": "Q160265"
@@ -25825,7 +25893,7 @@
    },
    "provenance": "pubmed",
    "status": "draft",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "indications": [],
    "common_slug": "white-bedstraw"
   },
@@ -25841,6 +25909,7 @@
     "catchweed bedstraw"
    ],
    "family": "Rubiaceae",
+   "summary": "Cleavers is a common annual that scrambles up hedges by tiny hooked bristles. Old herbals praised it as a spring drink and \"blood purifier\", and it was used as a diuretic and on skin ulcers. Effects on wounds, microbes and cancer cells have been seen only in the laboratory.",
    "external_ids": {
     "gbif": 2913548,
     "wikidata": "Q161581"
@@ -26118,7 +26187,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-19",
+   "last_updated": "2026-12-17",
    "common_slug": "cleavers"
   },
   {
@@ -26131,6 +26200,7 @@
     "mushroom of immortality"
    ],
    "family": "Ganodermataceae",
+   "summary": "Lingzhi, or reishi, is a glossy bracket fungus that grows on hardwood trees in East Asia. A Cochrane review found that it may improve tumour response and immune markers when added to cancer treatment, but the evidence was of low quality and showed no survival benefit. It can increase the effect of blood thinners, and poison fire coral is a deadly lookalike.",
    "external_ids": {
     "gbif": 7690471,
     "wikidata": "Q97958947"
@@ -26532,7 +26602,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "lingzhi"
   },
   {
@@ -26545,6 +26615,7 @@
     "Great yellow gentian"
    ],
    "family": "Gentianaceae",
+   "summary": "Yellow gentian is a tall perennial of mountain meadows in central and southern Europe, whose root contains some of the bitterest natural compounds known. It is traditionally taken to stimulate appetite and ease indigestion. People with stomach ulcers should avoid it, and it is easily confused with white hellebore, which is highly poisonous.",
    "external_ids": {
     "gbif": 3170040,
     "wikidata": "Q158572"
@@ -26788,7 +26859,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "gentian"
   },
   {
@@ -26802,6 +26873,7 @@
    ],
    "common_slug": "water-avens",
    "family": "Rosaceae",
+   "summary": "Water avens is a perennial of damp woods and streamsides, with nodding, purplish, bell-shaped flowers. Its astringent root was traditionally used for diarrhoea and stomach complaints, and anti-inflammatory and antibacterial effects have been seen only in the laboratory. The high tannin content can upset digestion and reduce the absorption of iron and some medicines.",
    "external_ids": {
     "gbif": 5369701,
     "powo": "urn:lsid:ipni.org:names:725355-1",
@@ -27227,7 +27299,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24"
+   "last_updated": "2026-12-17"
   },
   {
    "id": "ginkgo-biloba",
@@ -27241,6 +27313,7 @@
     "ginko"
    ],
    "family": "Ginkgoaceae",
+   "summary": "Ginkgo is a long-lived tree native to China and planted worldwide for its tolerance of pollution. A 2026 Cochrane review found that a standardised leaf extract brings small to moderate improvements in dementia, but little or none in milder memory problems, and it did not prevent dementia. It should not be combined with warfarin or aspirin without advice.",
    "external_ids": {
     "gbif": 2687885,
     "wikidata": "Q43284"
@@ -27689,7 +27762,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "ginkgo"
   },
   {
@@ -27701,6 +27774,7 @@
     "sweet root"
    ],
    "family": "Fabaceae",
+   "summary": "Licorice is a perennial of the pea family from the Mediterranean and western Asia, grown for its sweet root. Trials give good evidence that gargles prevent sore throat after surgery and that topical forms help mouth ulcers heal. Regular use of whole licorice can raise blood pressure and lower potassium, so it should be avoided with heart disorders and heart medicines.",
    "external_ids": {
     "gbif": 2965732,
     "wikidata": "Q257106"
@@ -28144,7 +28218,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "constituents": [
     {
      "name": "Triterpenoid saponins (glycyrrhizin/glycyrrhizic acid)",
@@ -28188,6 +28262,7 @@
     "Meshasringi"
    ],
    "family": "Apocynaceae",
+   "summary": "Gymnema is a woody climber from the tropical forests of India whose leaf is a traditional remedy for diabetes. Meta-analyses show lower blood sugar, cholesterol and triglycerides in type 2 diabetes, although most trials were small and of low quality. It can add to the effect of diabetes medicines and cause low blood sugar.",
    "external_ids": {
     "gbif": 8040540,
     "powo": "urn:lsid:ipni.org:names:60454719-2",
@@ -28454,7 +28529,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "gymnema"
   },
   {
@@ -28467,6 +28542,7 @@
     "Snapping hazelnut"
    ],
    "family": "Hamamelidaceae",
+   "summary": "Witch hazel is a large woodland shrub from eastern North America whose astringent bark and leaves are used on the skin. The EU accepts its traditional use for minor skin inflammation, while results of small trials on sunburn are mixed. Effects on cancer cells are from the laboratory only. It should not be put on deep wounds or burns.",
    "external_ids": {
     "gbif": 3152827,
     "powo": "urn:lsid:ipni.org:names:430697-1",
@@ -28816,7 +28892,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "witch-hazel"
   },
   {
@@ -28828,6 +28904,7 @@
     "Wood spider"
    ],
    "family": "Pedaliaceae",
+   "summary": "Devil's claw is a trailing perennial of the Kalahari, named after its hooked fruits and used for its root tubers. Randomized trials and a Cochrane review give good evidence that it eases low back pain and osteoarthritis. It is not suitable for people with stomach ulcers, and it may add to the effect of blood thinners.",
    "external_ids": {
     "gbif": 3585335,
     "powo": "urn:lsid:ipni.org:names:675824-1",
@@ -29141,7 +29218,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [],
    "common_slug": "devil-s-claw"
   },
@@ -29154,6 +29231,7 @@
     "English ivy"
    ],
    "family": "Araliaceae",
+   "summary": "Common ivy is an evergreen climber of woods and walls across Europe, and a standardised extract of its leaf is used in cough medicines. Placebo-controlled trials show that one extract eases acute cough and bronchitis, although a review of all ivy products rated the effect as minimal. Only standardised products are suitable, because the fresh plant contains irritant saponins.",
    "external_ids": {
     "gbif": 8351737,
     "wikidata": "Q26354"
@@ -29418,7 +29496,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "ivy-leaf"
   },
   {
@@ -29429,6 +29507,7 @@
     "Lauvas krēpes"
    ],
    "family": "Hericiaceae",
+   "summary": "Lion's mane is a white, spine-covered fungus that grows on old oak and beech trees and is widely cultivated. Small placebo-controlled trials suggest improved thinking in mild cognitive impairment and early Alzheimer's disease. Effects on cancer cells are known only from the laboratory. Mild stomach upset is the most common side effect, and allergic reactions are rare.",
    "external_ids": {
     "gbif": 5248508,
     "wikidata": "Q19737"
@@ -29722,7 +29801,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "lions-mane"
   },
   {
@@ -29735,6 +29814,7 @@
     "Karkade"
    ],
    "family": "Malvaceae",
+   "summary": "Hibiscus, or roselle, is a tropical shrub grown for its red flower calyces, which make a tart tea. Meta-analyses of randomized trials give strong evidence that it lowers blood pressure, mostly when it is raised, although a Cochrane review was more cautious. It can add to the effect of blood pressure medicines, and medicinal doses are avoided in pregnancy.",
    "external_ids": {
     "gbif": 3152582,
     "wikidata": "Q319390"
@@ -30075,7 +30155,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "hibiscus"
   },
   {
@@ -30087,6 +30167,7 @@
     "seaberry"
    ],
    "family": "Elaeagnaceae",
+   "summary": "Sea buckthorn is a thorny shrub of coastal dunes and riverbanks with bright orange, sour berries. Meta-analyses give good evidence that it lowers cholesterol and triglycerides, mainly in people with abnormal blood lipids, and one trial found that the oil eases dry eyes. Eating large amounts for months can harmlessly turn the skin yellow.",
    "external_ids": {
     "gbif": 3039285,
     "powo": "urn:lsid:ipni.org:names:323851-1",
@@ -30482,7 +30563,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "sea-buckthorn"
   },
   {
@@ -30495,6 +30576,7 @@
     "hop vine"
    ],
    "family": "Cannabaceae",
+   "summary": "Hop is a climbing perennial of hedgerows and damp thickets, best known for its use in brewing. Two randomized trials suggest that hop extracts reduce hot flushes and other menopausal symptoms, and a hop toothpaste reduced morning breath. It can increase the effect of alcohol and sedatives, and white bryony is a poisonous climbing lookalike.",
    "external_ids": {
     "gbif": 2984535,
     "powo": "urn:lsid:ipni.org:names:303502-2",
@@ -30891,7 +30973,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "hop"
   },
   {
@@ -30904,6 +30986,7 @@
     "Ground raspberry"
    ],
    "family": "Ranunculaceae",
+   "summary": "Goldenseal is a small woodland perennial from eastern North America, now scarce in the wild because of overharvesting. Its yellow root has a long tradition as a bitter tonic and antimicrobial remedy, supported by laboratory studies only. It must not be used in pregnancy or given to infants, and it can raise the blood levels of many medicines. Bloodroot and mayapple are poisonous lookalikes.",
    "external_ids": {
     "gbif": 3033110,
     "wikidata": "Q1051710"
@@ -31258,7 +31341,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "goldenseal"
   },
   {
@@ -31271,6 +31354,7 @@
     "perforate St John's wort"
    ],
    "family": "Hypericaceae",
+   "summary": "St John's wort is a yellow-flowered perennial of grassland and roadsides in Europe. A Cochrane review found that its extracts relieve major depression better than placebo and about as well as standard antidepressants, although two large US trials found no benefit in more severe depression. It interacts with many medicines, including contraceptive pills, making them less effective.",
    "external_ids": {
     "gbif": 3189486,
     "powo": "urn:lsid:ipni.org:names:433719-1",
@@ -31779,7 +31863,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "perforate-st-john-s-wort"
   },
   {
@@ -31790,6 +31874,7 @@
     "common hyssop"
    ],
    "family": "Lamiaceae",
+   "summary": "Hyssop is an aromatic, blue-flowered subshrub of dry, rocky slopes in southern Europe and Central Asia, traditionally used for coughs. One small trial in asthma gave mixed results, and effects on inflammation and tumours are known only from animal studies. The essential oil is toxic to the nervous system in high doses and should not be swallowed.",
    "external_ids": {
     "gbif": 5341387,
     "wikidata": "Q137931"
@@ -32076,7 +32161,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "hyssop"
   },
   {
@@ -32089,6 +32174,7 @@
     "birch conk"
    ],
    "family": "Hymenochaetaceae",
+   "summary": "Chaga is a fungus that grows as a black, crusty mass on living birch trees in cold northern forests. It is a folk remedy in Russia, the Baltic countries and Scandinavia. Effects on tumours, immunity and memory are known only from laboratory and animal studies. It is very high in oxalate, and daily use for months has caused kidney failure.",
    "external_ids": {
     "gbif": 2521089,
     "wikidata": "Q1956937"
@@ -32512,7 +32598,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "chaga"
   },
   {
@@ -32525,6 +32611,7 @@
     "Scabwort"
    ],
    "family": "Asteraceae",
+   "summary": "Elecampane is a large, downy perennial of damp pastures, with yellow flowers and an aromatic root used since Roman times as medicine and flavouring. Effects on microbes, arthritis and cancer cells are known only from laboratory and animal studies. Large doses cause vomiting, and the root can trigger skin allergy, especially in people sensitive to daisies.",
    "external_ids": {
     "gbif": 3148340,
     "wikidata": "Q697416"
@@ -32830,7 +32917,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "elecampane"
   },
   {
@@ -32844,6 +32931,7 @@
     "Jeneverbes"
    ],
    "family": "Cupressaceae",
+   "summary": "Common juniper is an evergreen conifer of heaths, moors and rocky hillsides, and its berry-like cones flavour gin. Single randomized trials suggest a moderate benefit for indigestion and period pain, while effects on cancers are known only from laboratory and animal studies. It is avoided in pregnancy and kidney disease, and savin juniper is poisonous.",
    "external_ids": {
     "gbif": 2684709,
     "wikidata": "Q26325"
@@ -33207,7 +33295,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-19",
+   "last_updated": "2026-12-17",
    "common_slug": "common-juniper"
   },
   {
@@ -33220,6 +33308,7 @@
    ],
    "common_slug": "field-scabious",
    "family": "Caprifoliaceae",
+   "summary": "Field scabious is a mauve-flowered perennial of meadows and grassy hills, usually on dry, chalky soils. Its name is thought to come from its old use against scabies-like skin diseases. It was also taken for coughs and applied to cuts and bruises. There are no clinical studies, and most laboratory research concerns related plants.",
    "external_ids": {
     "gbif": 2888808,
     "wikidata": "Q27648"
@@ -33443,7 +33532,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24"
+   "last_updated": "2026-12-17"
   },
   {
    "id": "lactuca-virosa",
@@ -33455,6 +33544,7 @@
     "Lactucarium"
    ],
    "family": "Asteraceae",
+   "summary": "Wild lettuce is a tall, bristly biennial of dry waste ground whose bitter milky sap gave it the name opium lettuce. It is a folk remedy for sleeplessness and pain, and its compounds were sedative and pain-relieving in mice, but clinical evidence is lacking. It can add to the effect of alcohol and sedatives.",
    "external_ids": {
     "gbif": 3140346,
     "wikidata": "Q578927"
@@ -33751,7 +33841,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "needs-review",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "wild-lettuce"
   },
   {
@@ -33764,6 +33854,7 @@
     "Dumb nettle"
    ],
    "family": "Lamiaceae",
+   "summary": "White dead nettle looks like a stinging nettle but has no stinging hairs, and it carries white, hooded flowers. It grows in hedgerows and gardens across Europe. Folk medicine used the flowers for catarrh, skin inflammation and heavy discharge. Laboratory studies show a calming effect on immune cells, but clinical evidence is limited.",
    "external_ids": {
     "gbif": 2926683,
     "wikidata": "Q157626"
@@ -34126,7 +34217,7 @@
    },
    "provenance": "book+website+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-19",
+   "last_updated": "2026-12-17",
    "common_slug": "white-dead-nettle"
   },
   {
@@ -34140,6 +34231,7 @@
     "Laurel Leaf"
    ],
    "family": "Lauraceae",
+   "summary": "Bay leaf comes from the bay laurel, an evergreen Mediterranean tree grown as a kitchen herb. Small placebo-controlled trials suggest a moderate effect on cholesterol and blood sugar in type 2 diabetes, and on stress. It is safe in food amounts, but large amounts of tea have been linked to liver injury. Oleander and cherry laurel are poisonous lookalikes.",
    "external_ids": {
     "gbif": 3034015,
     "wikidata": "Q26006"
@@ -34490,7 +34582,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "bay-leaf"
   },
   {
@@ -34502,6 +34594,7 @@
     "true lavender"
    ],
    "family": "Lamiaceae",
+   "summary": "Lavender is an aromatic, evergreen subshrub from the mountains of the western Mediterranean. Meta-analyses of randomized trials give strong evidence that an oral lavender oil preparation reduces anxiety and that aromatherapy eases menopausal symptoms. Essential oil should not be swallowed in large amounts, and lavender can add to the effect of sedatives.",
    "external_ids": {
     "gbif": 2927305,
     "wikidata": "Q42081"
@@ -35041,7 +35134,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "lavender"
   },
   {
@@ -35054,6 +35147,7 @@
     "black mushroom"
    ],
    "family": "Omphalotaceae",
+   "summary": "Shiitake is an edible fungus that grows on fallen broadleaf trees in East Asia and is cultivated worldwide. Clinical studies give good evidence that its extract lentinan improves tumour response and quality of life alongside chemotherapy, without a proven survival benefit. Raw or undercooked shiitake can cause a distinctive itchy, streaky rash.",
    "external_ids": {
     "gbif": 2537743,
     "wikidata": "Q320999"
@@ -35318,7 +35412,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "shiitake-mushroom"
   },
   {
@@ -35330,6 +35424,7 @@
     "lion's tail"
    ],
    "family": "Lamiaceae",
+   "summary": "Motherwort is a tall perennial of roadsides and waste ground, long used in Europe and Asia for nervous heart complaints and menstrual problems. Its use rests mainly on tradition, with few good clinical studies. It stimulates the womb and must not be used in pregnancy, and it may add to the effect of blood thinners and blood pressure medicines.",
    "external_ids": {
     "gbif": 5341389,
     "wikidata": "Q161130"
@@ -35664,7 +35759,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "motherwort"
   },
   {
@@ -35677,6 +35772,7 @@
     "flax"
    ],
    "family": "Linaceae",
+   "summary": "Flaxseed is the seed of common flax, an annual grown since prehistory for fibre and oil. Meta-analyses of trials give strong evidence that it lowers blood pressure and improves blood sugar control, with whole or ground seed working better than the oil. It can reduce the absorption of medicines, which should be taken 1 to 2 hours apart.",
    "external_ids": {
     "gbif": 2873861,
     "wikidata": "Q45108"
@@ -36183,7 +36279,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [],
    "common_slug": "flaxseed"
   },
@@ -36197,6 +36293,7 @@
    ],
    "common_slug": "yellow-loosestrife",
    "family": "Primulaceae",
+   "summary": "Yellow loosestrife is a tall, yellow-flowered perennial of marshes, stream banks and reed swamps in Europe and Asia. It is an astringent herb, used in the past for diarrhoea and to stop bleeding. Effects on tumours, liver fat and cholesterol are known only from laboratory and animal studies. There are no human trials, so medicinal doses are avoided in pregnancy.",
    "external_ids": {
     "gbif": 3169386,
     "powo": "urn:lsid:ipni.org:names:701414-1",
@@ -36633,7 +36730,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-19"
+   "last_updated": "2026-12-17"
   },
   {
    "id": "mahonia-aquifolium",
@@ -36645,6 +36742,7 @@
     "Berberis aquifolium"
    ],
    "family": "Berberidaceae",
+   "summary": "Oregon grape is an evergreen shrub with holly-like leaves from the Pacific Northwest of North America. Trials give strong evidence that a cream made from it reduces mild to moderate psoriasis, and good evidence that it helps eczema. Its root contains berberine, so it should not be taken by mouth in pregnancy or breastfeeding and can interact with medicines.",
    "external_ids": {
     "gbif": 3033865,
     "wikidata": "Q158303"
@@ -36914,7 +37012,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "oregon-grape"
   },
   {
@@ -36927,6 +37025,7 @@
     "Blue mallow"
    ],
    "family": "Malvaceae",
+   "summary": "Common mallow is a pink-flowered herb of roadsides and waste ground, valued for the soothing mucilage in its leaves and flowers. Single randomized trials suggest a moderate benefit for sore mouths during chemotherapy, as a mouthwash, and for eczema in children, as a cream. It is generally well tolerated, but data for pregnancy are lacking.",
    "external_ids": {
     "gbif": 3152374,
     "wikidata": "Q156835"
@@ -37358,7 +37457,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "mallow"
   },
   {
@@ -37370,6 +37469,7 @@
     "Common horehound"
    ],
    "family": "Lamiaceae",
+   "summary": "White horehound is a woolly, bitter perennial of dry, sunny ground in Europe, North Africa and Asia. It is a traditional remedy for coughs with phlegm, poor appetite and indigestion, accepted in the EU on the basis of long use. Effects on cancer cells are from the laboratory only. Large amounts may affect heart rhythm, and it is not recommended in pregnancy.",
    "external_ids": {
     "gbif": 2927069,
     "wikidata": "Q157631"
@@ -37680,7 +37780,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "horehound"
   },
   {
@@ -37694,6 +37794,7 @@
     "Scented Mayweed"
    ],
    "family": "Asteraceae",
+   "summary": "Chamomile is an aromatic annual with small daisy-like flowers, used worldwide as a calming tea. Randomized trials show that its extract reduces anxiety and that a mouthwash helps inflamed gums, although one network analysis found no clear effect on anxiety. Sleep quality also improved in trials. It is very safe for most people, but those allergic to ragweed or daisies may react.",
    "external_ids": {
     "gbif": 8370958,
     "wikidata": "Q28437"
@@ -38448,7 +38549,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "synonyms": [
     "Matricaria recutita",
     "Chamomilla recutita"
@@ -38464,6 +38565,7 @@
     "sweet balm"
    ],
    "family": "Lamiaceae",
+   "summary": "Lemon balm is a lemon-scented perennial of the mint family from southern Europe, widely grown in gardens. Meta-analyses of clinical trials give strong evidence that it reduces symptoms of anxiety and depression and lowers cholesterol. It is generally very safe, but it may interact with sedatives and thyroid medicines, and high doses are avoided in pregnancy.",
    "external_ids": {
     "gbif": 5341501,
     "wikidata": "Q148396"
@@ -39011,7 +39113,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "lemon-balm"
   },
   {
@@ -39023,6 +39125,7 @@
     "balm mint"
    ],
    "family": "Lamiaceae",
+   "summary": "Peppermint is a sterile hybrid mint grown worldwide for its menthol-rich leaves. Meta-analyses show that enteric-coated peppermint oil relieves irritable bowel syndrome and abdominal pain, although two recent trials found no significant benefit. Oil capsules are not suitable for people with gallstones or liver disease, and pennyroyal is a toxic lookalike.",
    "external_ids": {
     "gbif": 8707933
    },
@@ -39631,6 +39734,7 @@
     "Balsam pear"
    ],
    "family": "Cucurbitaceae",
+   "summary": "Bitter melon is a tropical climbing vine whose very bitter unripe fruit is eaten as a vegetable. Results for type 2 diabetes are mixed: some trials found lower blood sugar, while a Cochrane review found no clear effect. It can stimulate the womb and must be avoided in pregnancy, and people with G6PD deficiency should not eat the seeds.",
    "external_ids": {
     "gbif": 2874581,
     "wikidata": "Q428750"
@@ -39992,7 +40096,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "bitter-melon"
   },
   {
@@ -40004,6 +40108,7 @@
     "great morinda"
    ],
    "family": "Rubiaceae",
+   "summary": "Noni is a small evergreen tree of Southeast Asia and the Pacific islands, known for its strong-smelling fruit and juice. Its reputation against cancer rests on laboratory and animal studies, not on trials in people. Single trials suggest effects on cholesterol in smokers and nausea after surgery. Acute hepatitis has been reported in several people who drank the juice.",
    "external_ids": {
     "gbif": 5339879,
     "wikidata": "Q234238"
@@ -40423,7 +40528,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [],
    "common_slug": "noni"
   },
@@ -40436,6 +40541,7 @@
     "catnep"
    ],
    "family": "Lamiaceae",
+   "summary": "Catnip is a greyish, downy perennial of the mint family, famous for its effect on cats. In people it is a traditional remedy for restlessness, colic and fevers, but the evidence is limited to tradition and laboratory studies. It should not be used in pregnancy, and a toddler who ate a large amount became very drowsy.",
    "external_ids": {
     "gbif": 5341499,
     "wikidata": "Q161139"
@@ -40747,7 +40853,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "catnip"
   },
   {
@@ -40762,6 +40868,7 @@
     "Habbatul Barakah"
    ],
    "family": "Ranunculaceae",
+   "summary": "Black cumin, or black seed, is an annual of the buttercup family grown for its black seeds. Meta-analyses of randomized trials give good evidence that it lowers blood sugar, while results for knee osteoarthritis are mixed. Side effects are usually mild, although muscle, kidney and liver injury has been reported in one person taking the oil.",
    "external_ids": {
     "gbif": 5371700,
     "wikidata": "Q160575"
@@ -41320,7 +41427,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "black-cumin"
   },
   {
@@ -41332,6 +41439,7 @@
     "Sacred basil"
    ],
    "family": "Lamiaceae",
+   "summary": "Holy basil, or tulsi, is an aromatic subshrub native to the Indian subcontinent and sacred in Hinduism. Small randomized trials and reviews give good evidence that it reduces stress and lowers blood sugar in type 2 diabetes. The World Health Organization advises against medicinal use in pregnancy and breastfeeding, and it can add to the effect of diabetes medicines.",
    "external_ids": {
     "gbif": 2927100,
     "wikidata": "Q960124"
@@ -41797,6 +41905,7 @@
     "Fever plant"
    ],
    "family": "Onagraceae",
+   "summary": "Evening primrose is a tall biennial with yellow flowers that open in the evening, grown for the oil in its seeds. A randomized trial found fewer severe hot flushes with the oil, but results for breast pain are mixed, with one meta-analysis showing no benefit. It may increase bleeding with warfarin, and foxglove leaves are a poisonous lookalike.",
    "external_ids": {
     "gbif": 3188924,
     "wikidata": "Q157353"
@@ -42102,7 +42211,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "evening-primrose"
   },
   {
@@ -42114,6 +42223,7 @@
     "European olive"
    ],
    "family": "Oleaceae",
+   "summary": "Olive is an evergreen Mediterranean tree, grown for its fruit, oil and leaves. Meta-analyses of randomized trials give good evidence that olive leaf extract lowers blood pressure slightly and that olive oil rich in polyphenols improves markers of heart health. The leaf extract can add to the effect of blood pressure medicines.",
    "external_ids": {
     "gbif": 5415040,
     "wikidata": "Q37083"
@@ -42599,7 +42709,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "olive"
   },
   {
@@ -42612,6 +42722,7 @@
    ],
    "common_slug": "field-restharrow",
    "family": "Fabaceae",
+   "summary": "Field restharrow is a strong-smelling, pink-flowered subshrub of the pea family from central Europe and Asia. Its root is a folk remedy for urinary infections and skin diseases. Effects on microbes, platelets and cancer cells have been shown only in the laboratory, and no safety assessment exists for this species. Its plant oestrogens call for caution in hormone-sensitive conditions.",
    "external_ids": {
     "gbif": 2977171,
     "wikidata": "Q164263"
@@ -43035,7 +43146,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-20"
+   "last_updated": "2026-12-17"
   },
   {
    "id": "origanum-majorana",
@@ -43046,6 +43157,7 @@
     "knotted marjoram"
    ],
    "family": "Lamiaceae",
+   "summary": "Marjoram is a downy, sweet-scented herb from the eastern Mediterranean, used in cooking and as a traditional remedy for indigestion, cramps and poor sleep. The evidence is limited to tradition and laboratory or animal studies. It is very safe as a kitchen herb, but the essential oil should not be swallowed in large amounts or used in pregnancy.",
    "external_ids": {
     "gbif": 2926615,
     "wikidata": "Q22694"
@@ -43426,7 +43538,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "marjoram"
   },
   {
@@ -43438,6 +43550,7 @@
     "Origanum"
    ],
    "family": "Lamiaceae",
+   "summary": "Oregano is an aromatic perennial of dry, sunny banks in Europe and temperate Asia. A network meta-analysis ranked it among the most helpful herbal medicines for sinus inflammation, although with low certainty, and an oregano ointment reduced infection of surgical wounds in a randomized trial. Food amounts are safe, but the undiluted essential oil is a strong irritant.",
    "external_ids": {
     "gbif": 2926612,
     "wikidata": "Q134283"
@@ -43765,7 +43878,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "oregano"
   },
   {
@@ -43779,6 +43892,7 @@
    ],
    "common_slug": "yellow-woodsorrel",
    "family": "Oxalidaceae",
+   "summary": "Common yellow woodsorrel is a small weed of gardens and fields with clover-like leaves and a sour taste. In South and East Asian folk medicine it was used to cool fevers and quench thirst, and its leaves are eaten raw in small amounts. It is rich in oxalic acid, so people prone to kidney stones should avoid it.",
    "external_ids": {
     "gbif": 9823072,
     "wikidata": "Q158332"
@@ -44084,7 +44198,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-13",
+   "last_updated": "2026-12-17",
    "indications": []
   },
   {
@@ -44098,6 +44212,7 @@
     "European cranberry"
    ],
    "family": "Ericaceae",
+   "summary": "Small cranberry is a creeping evergreen of cold northern bogs, with tart red berries picked as food across northern Europe. It is a folk remedy for urinary complaints, but the evidence for this species comes from laboratory and animal studies. Most clinical research concerns the larger American cranberry. It is safe in food amounts.",
    "external_ids": {
     "gbif": 11104128
    },
@@ -44349,7 +44464,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-20",
+   "last_updated": "2026-12-17",
    "common_slug": "cranberry"
   },
   {
@@ -44362,6 +44477,7 @@
     "Chinese ginseng"
    ],
    "family": "Araliaceae",
+   "summary": "Asian ginseng is a slow-growing perennial from the mountain forests of Korea, northeast China and the Russian Far East, valued for its root. Meta-analyses of randomized trials suggest that it lowers raised blood pressure slightly and eases fatigue in chronic illness. High doses can cause insomnia and headaches, and it is avoided in pregnancy.",
    "external_ids": {
     "gbif": 5372262,
     "wikidata": "Q182881"
@@ -44902,7 +45018,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "panax-ginseng"
   },
   {
@@ -44915,6 +45031,7 @@
     "Passion vine"
    ],
    "family": "Passifloraceae",
+   "summary": "Passionflower is a climbing vine from the south-eastern United States. Randomized trials show that it reduces anxiety before surgery and dental treatment and improves sleep, although a network meta-analysis found no clear effect on anxiety overall. It adds to the effect of alcohol, sedatives and sleep medicines, and is not recommended in pregnancy or breastfeeding.",
    "external_ids": {
     "gbif": 2874218,
     "wikidata": "Q128939"
@@ -45187,7 +45304,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "passionflower"
   },
   {
@@ -45199,6 +45316,7 @@
     "zoom"
    ],
    "family": "Sapindaceae",
+   "summary": "Guarana is a climbing shrub from the Amazon whose seeds contain two to four times as much caffeine as coffee beans. Trials suggest that it improves attention and may reduce fatigue, although results are mixed and the caffeine may explain the effect. It is not suitable for people with heart rhythm problems, high blood pressure or anxiety disorders.",
    "external_ids": {
     "gbif": 3189949,
     "wikidata": "Q209089"
@@ -45458,7 +45576,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "guarana"
   },
   {
@@ -45471,6 +45589,7 @@
     "Black geranium"
    ],
    "family": "Geraniaceae",
+   "summary": "Pelargonium is a low perennial from the grasslands of South Africa and Lesotho, with dark red flowers. Randomized trials and meta-analyses show that a root extract shortens acute bronchitis and eases its symptoms, although a Cochrane review rated the quality of the evidence as low. Allergic reactions are possible, and caution is advised with blood-thinning medicines and in pregnancy.",
    "external_ids": {
     "gbif": 3827581,
     "wikidata": "Q900994"
@@ -45752,7 +45871,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "pelargonium"
   },
   {
@@ -45765,6 +45884,7 @@
     "Umbrella plant"
    ],
    "family": "Asteraceae",
+   "summary": "Butterbur is a perennial of riverbanks and wet meadows with very large leaves. Randomized trials suggest that a purified extract helps hay fever and prevents migraine attacks. The raw plant contains pyrrolizidine alkaloids, which are toxic to the liver and may cause cancer, so only certified alkaloid-free extracts should ever be used.",
    "external_ids": {
     "gbif": 9490132,
     "wikidata": "Q375620"
@@ -46084,7 +46204,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-26",
+   "last_updated": "2026-12-17",
    "common_slug": "butterbur"
   },
   {
@@ -46096,6 +46216,7 @@
     "Curly parsley"
    ],
    "family": "Apiaceae",
+   "summary": "Parsley is a biennial of the carrot family from the central Mediterranean, grown worldwide as a kitchen herb. It is a traditional digestive and mild diuretic, and protective effects on the liver and kidneys are known only from animal studies. Medicinal doses must be avoided in pregnancy, and wild plants can be confused with deadly hemlock and fool's parsley.",
    "external_ids": {
     "gbif": 7828157,
     "wikidata": "Q25284"
@@ -46497,7 +46618,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "immunosuppressants",
@@ -46522,6 +46643,7 @@
     "Anise seed"
    ],
    "family": "Apiaceae",
+   "summary": "Anise is an annual of the carrot family from the eastern Mediterranean, grown for its sweet, liquorice-scented seeds. Single randomized trials suggest a moderate benefit for indigestion and, as oil capsules, for irritable bowel syndrome and low mood. It is safe in food amounts but can cause allergy. Wild plants can be confused with poison hemlock.",
    "external_ids": {
     "gbif": 8080300,
     "wikidata": "Q28692"
@@ -46827,7 +46949,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "anise"
   },
   {
@@ -46839,6 +46961,7 @@
     "Baltic pine"
    ],
    "family": "Pinaceae",
+   "summary": "Scots pine is the only pine native to northern Europe, with orange upper bark and paired needles. Needles, buds and resin are traditional remedies for coughs and for antiseptic use. Effects on inflammation and cancer cells have been seen only in the laboratory. The essential oil should not be swallowed, and yew is a deadly lookalike.",
    "external_ids": {
     "gbif": 5285637,
     "wikidata": "Q133128"
@@ -47204,7 +47327,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "scots-pine"
   },
   {
@@ -47218,6 +47341,7 @@
     "Yaqona"
    ],
    "family": "Piperaceae",
+   "summary": "Kava is a shrub of the South Pacific islands whose root is made into a traditional, relaxing drink. Meta-analyses of short trials show that its extract reduces anxiety, although a larger 16-week trial did not confirm this. Rare but serious liver failure has been reported, so it is unsuitable for people with liver disease and interacts with many medicines.",
    "external_ids": {
     "gbif": 6678,
     "powo": "urn:lsid:ipni.org:names:198437-2",
@@ -47555,7 +47679,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "kava"
   },
   {
@@ -47568,6 +47692,7 @@
     "Lamb's tongue"
    ],
    "family": "Plantaginaceae",
+   "summary": "Ribwort plantain is a common perennial of meadows and lawns, with narrow, ribbed leaves. The EU accepts its traditional use for dry cough and irritation of the mouth and throat, and the crushed leaf is a folk remedy for small wounds and insect bites. Antibacterial and anti-inflammatory effects have been shown in the laboratory. It is generally well tolerated.",
    "external_ids": {
     "gbif": 8208358,
     "wikidata": "Q157408"
@@ -47926,7 +48051,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "ribwort-plantain"
   },
   {
@@ -47939,6 +48064,7 @@
     "waybread"
    ],
    "family": "Plantaginaceae",
+   "summary": "Greater plantain, or broadleaf plantain, is one of the most widespread wild plants in the world, growing on paths and in lawns. Small randomized trials suggest a moderate benefit for cough in acute bronchitis and for sore mouths during radiotherapy. The leaf is also a folk remedy for wounds. It is considered very safe, and allergic reactions are uncommon.",
    "external_ids": {
     "gbif": 3189767,
     "wikidata": "Q157154"
@@ -48559,7 +48685,7 @@
    },
    "provenance": "book+website+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "greater-plantain"
   },
   {
@@ -48570,6 +48696,7 @@
     "tree oyster mushroom"
    ],
    "family": "Pleurotaceae",
+   "summary": "Oyster mushroom is an edible, shelf-shaped fungus that grows in clusters on dead broadleaf trees. Clinical trials suggest that eating it lowers blood sugar and blood lipids, and its beta-glucan reduced respiratory infections in athletes and children. It is very safe as food, although allergy occurs. Angel wing and jack-o'-lantern mushrooms are poisonous lookalikes.",
    "external_ids": {
     "gbif": 2526530,
     "wikidata": "Q186451"
@@ -48949,7 +49076,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "oyster-mushroom"
   },
   {
@@ -48962,6 +49089,7 @@
     "Bloodroot"
    ],
    "family": "Rosaceae",
+   "summary": "Tormentil is a small yellow-flowered perennial of heaths, moors and acidic grassland, with a root very rich in tannins. A randomized trial in children suggests that the root extract shortens rotavirus diarrhoea. It is also used as a gargle for sore throats. Diarrhoea that lasts more than 3 to 4 days, or comes with fever or blood, needs medical care.",
    "external_ids": {
     "gbif": 5365576,
     "wikidata": "Q160098"
@@ -49262,7 +49390,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-12",
+   "last_updated": "2026-12-17",
    "common_slug": "tormentil"
   },
   {
@@ -49275,6 +49403,7 @@
     "keyflower"
    ],
    "family": "Primulaceae",
+   "summary": "Cowslip is a spring perennial of chalky meadows, with clusters of yellow flowers. The EU accepts its traditional use to loosen phlegm in coughs caused by colds, a use based on long experience rather than clinical trials. People allergic to primulas should avoid it, and it can irritate the stomach.",
    "external_ids": {
     "gbif": 8377689,
     "wikidata": "Q157552"
@@ -49526,7 +49655,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "cowslip"
   },
   {
@@ -49538,6 +49667,7 @@
     "woundwort"
    ],
    "family": "Lamiaceae",
+   "summary": "Selfheal, or heal-all, is a low, purple-flowered perennial of lawns and meadows across the northern hemisphere. In a randomized trial, its extract reduced urinary symptoms in men with an enlarged prostate. Its activity against cancer is known mainly from laboratory and animal studies. It is a traditional wound herb and is generally well tolerated.",
    "external_ids": {
     "gbif": 5341297,
     "wikidata": "Q158469"
@@ -50047,7 +50177,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "selfheal"
   },
   {
@@ -50060,6 +50190,7 @@
     "African plum"
    ],
    "family": "Rosaceae",
+   "summary": "Pygeum is an evergreen tree from the mountain forests of Africa, harvested for its bark. A Cochrane review of 18 trials found that the bark extract gives modest relief from urinary symptoms of an enlarged prostate, although most trials were small and short. Prostate symptoms should always be checked by a doctor first.",
    "external_ids": {
     "gbif": 3022853,
     "wikidata": "Q959738"
@@ -50296,7 +50427,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "pygeum"
   },
   {
@@ -50309,6 +50440,7 @@
     "Rum cherry"
    ],
    "family": "Rosaceae",
+   "summary": "Wild cherry bark comes from the black cherry, a tree of eastern North American woodland. It is a traditional remedy for dry, irritating coughs among Native Americans and European settlers, while effects on cancer cells are from the laboratory. The bark contains compounds that release cyanide, so only dried bark is used, in small amounts, and it is avoided in pregnancy.",
    "external_ids": {
     "gbif": 3021850,
     "wikidata": "Q158987"
@@ -50542,7 +50674,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-13",
+   "last_updated": "2026-12-17",
    "common_slug": "wild-cherry-bark"
   },
   {
@@ -50555,6 +50687,7 @@
     "golden teacher"
    ],
    "family": "Hymenogastraceae",
+   "summary": "Psilocybe cubensis is a dung-loving mushroom of warm regions that contains the psychedelic compound psilocybin. In clinical trials, purified psilocybin given with psychological support, not the raw mushroom, reduced depression and anxiety. The mushroom is illegal in many countries, and serious physical reactions have been reported. The deadly funeral bell, Galerina marginata, is a lookalike.",
    "external_ids": {
     "gbif": 5242510,
     "wikidata": "Q690450"
@@ -50836,7 +50969,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [
     {
      "drug_class": "antidepressants-serotonergic",
@@ -50862,6 +50995,7 @@
     "Spotted dog"
    ],
    "family": "Boraginaceae",
+   "summary": "Lungwort is a low spring perennial of damp woods, with white-spotted leaves that were once thought to resemble lungs. For that reason, it was used for coughs and lung disease. Evidence is limited to tradition and laboratory studies. Plants of its family can contain alkaloids that harm the liver, so long or high-dose use is a serious concern.",
    "external_ids": {
     "gbif": 5341204,
     "wikidata": "Q324331"
@@ -51079,7 +51213,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-19",
+   "last_updated": "2026-12-17",
    "common_slug": "lungwort"
   },
   {
@@ -51091,6 +51225,7 @@
     "Hu Zhang"
    ],
    "family": "Polygonaceae",
+   "summary": "Japanese knotweed is a vigorous East Asian perennial, now one of the most invasive plants in Europe and North America. Its root, known as Hu Zhang, is used in traditional Chinese medicine and is a source of resveratrol. Effects on the heart, joints and cancer cells rest on tradition and laboratory studies. It can loosen the bowels and is avoided in pregnancy.",
    "external_ids": {
     "gbif": 2889173,
     "wikidata": "Q18421053"
@@ -51361,7 +51496,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [],
    "common_slug": "japanese-knotweed"
   },
@@ -51376,6 +51511,7 @@
     "Arctic root"
    ],
    "family": "Crassulaceae",
+   "summary": "Rhodiola, or roseroot, is a succulent perennial of cold, rocky places in arctic and mountain regions. Randomized trials suggest that its root extract reduces fatigue from stress and improves mental performance when tired, although one trial found that fatigue became worse. It can cause restlessness or insomnia, so it is best taken in the morning.",
    "external_ids": {
     "gbif": 2985688,
     "wikidata": "Q161665"
@@ -51843,7 +51979,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "rhodiola-rosea"
   },
   {
@@ -51857,6 +51993,7 @@
     "marsh tea"
    ],
    "family": "Ericaceae",
+   "summary": "Labrador tea is a low evergreen shrub of peat bogs and wet coniferous forest in the north, with leathery leaves and a strong scent. It is a folk remedy for coughs and rheumatism, supported only by laboratory and animal studies. It contains ledol, which is toxic, and too much tea can cause dizziness, vomiting and worse. Bog rosemary is a poisonous lookalike.",
    "external_ids": {
     "gbif": 6400569,
     "wikidata": "Q247714"
@@ -52139,7 +52276,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [],
    "common_slug": "labrador-tea"
   },
@@ -52152,6 +52289,7 @@
     "Cassis"
    ],
    "family": "Grossulariaceae",
+   "summary": "Blackcurrant is a northern European shrub grown for its dark, vitamin-rich berries, while its leaves are used for tea. Small trials suggest a moderate effect on cholesterol and on the rise in blood sugar after sweet drinks, while results for muscle soreness after exercise are mixed. The berries are safe as food for most people, with only occasional stomach upset or allergy.",
    "external_ids": {
     "gbif": 2986192,
     "wikidata": "Q146604"
@@ -52507,7 +52645,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "blackcurrant"
   },
   {
@@ -52520,6 +52658,7 @@
     "wild rose"
    ],
    "family": "Rosaceae",
+   "summary": "Dog rose is an arching, thorny shrub of hedges and woodland edges in Europe, known for its red hips. Placebo-controlled trials and a meta-analysis give strong evidence that a standardised rose hip powder reduces pain in osteoarthritis. The hips are widely used in teas and jams and are safe as food, with only minor digestive side effects.",
    "external_ids": {
     "gbif": 3002461,
     "wikidata": "Q146066"
@@ -52854,7 +52993,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "dog-rose"
   },
   {
@@ -52866,6 +53005,7 @@
     "beach rose"
    ],
    "family": "Rosaceae",
+   "summary": "Japanese rose is a dense, thorny shrub of sandy coasts in eastern Asia, widely planted and naturalised elsewhere. Its flowers are used in traditional Chinese medicine, and its large hips are eaten. Effects on blood fats, skin inflammation and tumours are known only from laboratory and animal studies. The irritating hairs inside the hips should be removed.",
    "external_ids": {
     "gbif": 3003979,
     "wikidata": "Q634975"
@@ -53167,7 +53307,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-13",
+   "last_updated": "2026-12-17",
    "common_slug": "japanese-rose"
   },
   {
@@ -53179,6 +53319,7 @@
     "European blackberry"
    ],
    "family": "Rosaceae",
+   "summary": "Blackberry is a thorny, scrambling shrub of hedgerows and woodland edges whose leaves are rich in tannins. The leaf is a folk remedy for mild diarrhoea, sore throats and mouth ulcers. Effects on wounds and cancer cells have been seen only in the laboratory. High or prolonged intake can upset the stomach and reduce iron absorption.",
    "external_ids": {
     "gbif": 8436459,
     "wikidata": "Q13541716"
@@ -53487,7 +53628,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-13",
+   "last_updated": "2026-12-17",
    "common_slug": "blackberry-leaf"
   },
   {
@@ -53499,6 +53640,7 @@
     "Garden raspberry"
    ],
    "family": "Rosaceae",
+   "summary": "Raspberry leaf comes from the wild and garden raspberry and is best known as a tea taken to prepare for childbirth. A randomized trial did not confirm that it shortens labour, and its safety in pregnancy is not well studied, so a midwife or doctor should be asked first. Another trial suggests a moderate effect on knee osteoarthritis pain.",
    "external_ids": {
     "gbif": 2993094,
     "wikidata": "Q12252383"
@@ -53710,7 +53852,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-19",
+   "last_updated": "2026-12-17",
    "common_slug": "raspberry-leaf"
   },
   {
@@ -53723,6 +53865,7 @@
     "oseille"
    ],
    "family": "Polygonaceae",
+   "summary": "Common sorrel is a sour-leaved perennial of meadows and pastures across Europe, eaten in spring soups and salads. It is a traditional remedy for indigestion and skin complaints, supported only by laboratory studies. It is high in oxalates, which matters for people with kidney stones, and poisonous lookalikes include lords-and-ladies and foxglove.",
    "external_ids": {
     "gbif": 2888951,
     "wikidata": "Q26297"
@@ -54047,7 +54190,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "common-sorrel"
   },
   {
@@ -54060,6 +54203,7 @@
     "Sweet broom"
    ],
    "family": "Asparagaceae",
+   "summary": "Butcher's broom is a stiff evergreen subshrub of dry woodland in western Europe and the Mediterranean, with spiny, leaf-like stems and red berries. Randomized trials suggest a moderate benefit for swollen, heavy legs caused by poor vein function. It narrows blood vessels, so caution is advised with high blood pressure, and its safety in pregnancy is not established.",
    "external_ids": {
     "gbif": 2769766,
     "wikidata": "Q161425"
@@ -54309,7 +54453,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "butcher-s-broom"
   },
   {
@@ -54321,6 +54465,7 @@
     "European willow"
    ],
    "family": "Salicaceae",
+   "summary": "Willow bark comes from the white willow, a large tree of riverbanks, and contains salicin, a natural relative of aspirin. Randomized trials give strong evidence that the extract relieves low back pain, while results for osteoarthritis are mixed. It is not suitable for people allergic to aspirin, children with a viral illness or anyone taking blood thinners.",
    "external_ids": {
     "wikidata": "Q156918"
    },
@@ -54624,7 +54769,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "willow-bark"
   },
   {
@@ -54637,6 +54782,7 @@
     "Salba"
    ],
    "family": "Lamiaceae",
+   "summary": "Chia is an annual of the mint family from Mexico and Guatemala, whose seeds were a staple food of the Aztecs. Meta-analyses of randomized trials give strong evidence that it lowers blood pressure, although it has not reduced body weight. Dry seeds swell fast in liquid and should not be swallowed dry, and serious allergic reactions have been reported.",
    "external_ids": {
     "gbif": 2926992,
     "wikidata": "Q1071585"
@@ -54921,7 +55067,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "chia"
   },
   {
@@ -54934,6 +55080,7 @@
     "True sage"
    ],
    "family": "Lamiaceae",
+   "summary": "Sage is a grey-leaved, aromatic subshrub from the northern Mediterranean, used in cooking and medicine. Randomized trials give strong evidence that its extracts improve memory and attention, including in mild to moderate Alzheimer's disease, and lower cholesterol. The essential oil contains thujone, which can cause seizures, and medicinal doses are avoided in pregnancy and breastfeeding.",
    "external_ids": {
     "gbif": 2927004,
     "wikidata": "Q1111359"
@@ -55283,7 +55430,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "sage"
   },
   {
@@ -55294,6 +55441,7 @@
     "garden rosemary"
    ],
    "family": "Lamiaceae",
+   "summary": "Rosemary is an evergreen shrub of dry, sunny Mediterranean coasts, known for its needle-like, fragrant leaves. Randomized trials give strong evidence for effects on memory and thinking, and good evidence that it reduces anxiety. It is safe in cooking, but the essential oil should not be swallowed in large amounts and may trigger seizures in people with epilepsy.",
    "external_ids": {
     "gbif": 10902460,
     "wikidata": "Q102240169"
@@ -55753,7 +55901,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "rosemary"
   },
   {
@@ -55768,6 +55916,7 @@
     "elderflower"
    ],
    "family": "Adoxaceae",
+   "summary": "Elder is a shrub of hedgerows and woodland edges across Europe, with creamy flower heads and black berries. Small trials show that elderberry shortens colds, but a larger influenza trial found no benefit. Raw or unripe berries, leaves and stems can cause vomiting and diarrhoea, so berries must be cooked. Dwarf elder is a poisonous lookalike.",
    "external_ids": {
     "gbif": 2888728,
     "wikidata": "Q22701"
@@ -56129,7 +56278,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [],
    "common_slug": "elder"
   },
@@ -56143,6 +56292,7 @@
     "Fuller's herb"
    ],
    "family": "Caryophyllaceae",
+   "summary": "Soapwort is a pink-flowered perennial of riverbanks and roadsides whose root lathers in water and was once used as soap. It was also an expectorant and a wash for eczema, but these uses are outdated and no studies support them. Its saponins irritate the gut and can destroy red blood cells, so it should not be taken without professional supervision.",
    "external_ids": {
     "gbif": 3085360,
     "wikidata": "Q156841"
@@ -56366,7 +56516,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "needs-review",
-   "last_updated": "2026-11-13",
+   "last_updated": "2026-12-17",
    "common_slug": "soapwort"
   },
   {
@@ -56379,6 +56529,7 @@
     "Magnolia berry"
    ],
    "family": "Schisandraceae",
+   "summary": "Schisandra is a woody vine from northeast China, Korea and the Russian Far East, known in Chinese as the five-flavour berry. Reviews of adaptogens, including schisandra, report good evidence for effects on stress, fatigue and concentration, although much of this research covers groups of herbs or older Russian studies. It affects how the body handles many medicines and is avoided in pregnancy.",
    "external_ids": {
     "gbif": 7696841,
     "wikidata": "Q900986"
@@ -56758,7 +56909,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "schisandra"
   },
   {
@@ -56771,6 +56922,7 @@
     "Scrofula plant"
    ],
    "family": "Scrophulariaceae",
+   "summary": "Common figwort is a tall, square-stemmed perennial of damp woods and shady ditches with small, brownish flowers. It was used for swollen glands and skin complaints under the doctrine of signatures, and modern evidence is limited to laboratory studies. It may stimulate the heart, so people with heart conditions should avoid it. Deadly nightshade is a dangerous lookalike.",
    "external_ids": {
     "gbif": 3170886,
     "wikidata": "Q159115"
@@ -57108,7 +57260,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-13",
+   "last_updated": "2026-12-17",
    "common_slug": "figwort"
   },
   {
@@ -57121,6 +57273,7 @@
     "Mad-dog skullcap"
    ],
    "family": "Lamiaceae",
+   "summary": "American skullcap is a blue-flowered perennial of the mint family from North American wetlands. Small placebo-controlled trials suggest that it improves sleep and mood, while results for anxiety are mixed. It can add to the effect of alcohol and sedatives. Products have been adulterated with germander, a plant that harms the liver, so a reliable supplier matters.",
    "external_ids": {
     "gbif": 5341325,
     "wikidata": "Q2701473"
@@ -57387,7 +57540,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-19",
+   "last_updated": "2026-12-17",
    "common_slug": "skullcap"
   },
   {
@@ -57399,6 +57552,7 @@
     "Dwarf palmetto"
    ],
    "family": "Arecaceae",
+   "summary": "Saw palmetto is a low fan palm from the south-eastern United States, whose berries are taken for an enlarged prostate. The large 2023 Cochrane review found little to no benefit over placebo when it is used alone, although small trials reported less frequent urination. Prostate symptoms should be checked by a doctor first, and it may affect bleeding.",
    "external_ids": {
     "gbif": 2735055,
     "wikidata": "Q927607"
@@ -57582,7 +57736,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "botanical_description": {
     "text": "Low, clump-forming fan-palm shrub (Arecaceae), usually with a creeping or short, often prostrate trunk. Leaves are fan-shaped (palmate) on long, spiny-edged stalks. Small, creamy-white flowers are borne in branched clusters among the leaves, followed by large, dark blue-black, olive-sized berries - the part used.",
     "height": "Low, spreading; trunk often prostrate or short",
@@ -57675,6 +57829,7 @@
     "Silybum"
    ],
    "family": "Asteraceae",
+   "summary": "Milk thistle is a robust Mediterranean thistle with white-veined leaves, grown for seeds that contain silymarin. Meta-analyses show that silymarin lowers liver enzymes in non-alcoholic fatty liver disease, although a 2025 Cochrane review rated the certainty as low to very low. It is very well tolerated, with occasional mild stomach upset and allergy in people sensitive to daisies.",
    "external_ids": {
     "gbif": 3145214,
     "wikidata": "Q193798"
@@ -58041,7 +58196,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "milk-thistle"
   },
   {
@@ -58052,6 +58207,7 @@
     "Canada goldenrod"
    ],
    "family": "Asteraceae",
+   "summary": "Canadian goldenrod is a tall, yellow-flowered perennial from North America, now invasive in much of Europe. Indigenous peoples used it as a medicine, and it is a traditional remedy for the urinary tract. Anti-inflammatory and antibacterial effects have been shown only in laboratory and animal studies. Ragwort, which is toxic to the liver, is a lookalike.",
    "external_ids": {
     "gbif": 5389029,
     "powo": "urn:lsid:ipni.org:names:249454-1",
@@ -58507,7 +58663,7 @@
    ],
    "provenance": "pubmed+web",
    "status": "verified",
-   "last_updated": "2026-11-20",
+   "last_updated": "2026-12-17",
    "common_slug": "canadian-goldenrod"
   },
   {
@@ -58520,6 +58676,7 @@
    ],
    "common_slug": "european-goldenrod",
    "family": "Asteraceae",
+   "summary": "European goldenrod is a yellow-flowered perennial of heaths, clearings and dry grassland. The EU accepts its traditional use to flush the urinary tract in minor complaints, while effects on inflammation and prostate tumours are known only from animal studies. It is not suitable when swelling is caused by heart or kidney disease. Ragwort is a poisonous lookalike.",
    "external_ids": {
     "gbif": 6446462,
     "wikidata": "Q599435"
@@ -58867,7 +59024,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24"
+   "last_updated": "2026-12-17"
   },
   {
    "id": "stachys-officinalis",
@@ -58879,6 +59036,7 @@
     "Purple betony"
    ],
    "family": "Lamiaceae",
+   "summary": "Wood betony is a purple-flowered perennial of open woodland and heath, praised as a cure-all in Anglo-Saxon and medieval herbals. It is a traditional remedy for nervousness, headaches and rheumatism, but scientific evidence is minimal and comes mainly from animal studies. It is generally well tolerated, although its safety in pregnancy is unknown.",
    "external_ids": {
     "gbif": 7777194,
     "wikidata": "Q157297"
@@ -59168,7 +59326,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-13",
+   "last_updated": "2026-12-17",
    "common_slug": "wood-betony"
   },
   {
@@ -59181,6 +59339,7 @@
     "chickenwort"
    ],
    "family": "Caryophyllaceae",
+   "summary": "Chickweed is a low, sprawling annual found in gardens worldwide, with tiny white, star-like flowers and edible shoots. It is a traditional cooling ointment or poultice for itchy, inflamed skin, supported only by laboratory studies. It is safe in normal food amounts. Petty spurge and scarlet pimpernel are poisonous lookalikes.",
    "external_ids": {
     "gbif": 5384604,
     "wikidata": "Q158711"
@@ -59503,7 +59662,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "chickweed"
   },
   {
@@ -59517,6 +59676,7 @@
     "boneset"
    ],
    "family": "Boraginaceae",
+   "summary": "Comfrey is a bristly perennial of riverbanks and damp meadows, traditionally used on sprains and bruises. Randomized trials give good evidence that a root ointment relieves acute back pain and ankle sprains. It must not be taken by mouth or put on broken skin, because its alkaloids can seriously harm the liver. Foxglove is a deadly lookalike.",
    "external_ids": {
     "gbif": 7558421,
     "wikidata": "Q157561"
@@ -59867,7 +60027,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "common-comfrey"
   },
   {
@@ -59879,6 +60039,7 @@
     "aromatic clove"
    ],
    "family": "Myrtaceae",
+   "summary": "Clove is the dried flower bud of an evergreen tree from the Maluku Islands of Indonesia. A randomized trial found that clove gel numbs the gums as well as benzocaine, in line with its traditional use for toothache. Undiluted clove oil burns the mouth and skin, and it may add to the effect of blood thinners.",
    "external_ids": {
     "gbif": 3183002,
     "wikidata": "Q26736"
@@ -60277,7 +60438,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "clove"
   },
   {
@@ -60290,6 +60451,7 @@
     "Midsummer daisy"
    ],
    "family": "Asteraceae",
+   "summary": "Feverfew is a bitter, daisy-like perennial from south-east Europe, common in gardens. A Cochrane review found that it modestly reduces the frequency of migraine, although the evidence is of low quality, and a trial in rheumatoid arthritis showed no benefit. It is avoided in pregnancy, and stopping suddenly after long use can cause rebound headaches.",
    "external_ids": {
     "gbif": 3118430,
     "wikidata": "Q818481"
@@ -60588,7 +60750,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-12-17",
    "common_slug": "feverfew"
   },
   {
@@ -60600,6 +60762,7 @@
     "bitter buttons"
    ],
    "family": "Asteraceae",
+   "summary": "Tansy is a strong-smelling perennial with yellow, button-like flowers, common on roadsides and waste ground in Europe. It was once used to expel worms and to keep flies away, and antibacterial effects of its oil are known only from the laboratory. The oil is mostly thujone and large doses have caused seizures, so tansy is not recommended for internal use.",
    "external_ids": {
     "gbif": 3118274,
     "wikidata": "Q27079"
@@ -60910,7 +61073,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "tansy"
   },
   {
@@ -60929,6 +61092,7 @@
     "Monk's head"
    ],
    "family": "Asteraceae",
+   "summary": "Dandelion is a deep-rooted perennial of lawns and meadows, found on every continent except Antarctica and eaten as a bitter salad. It is a traditional digestive and diuretic, and a small human study of the leaf extract gives limited support for the latter. Effects on cancer cells are from laboratory and animal studies. It is not suitable for people with gallstones.",
    "external_ids": {
     "gbif": 5394163,
     "wikidata": "Q131219"
@@ -61618,7 +61782,7 @@
    },
    "provenance": "website+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-17",
    "common_slug": "dandelion"
   },
   {
@@ -61631,6 +61795,7 @@
     "Cocoa bean"
    ],
    "family": "Malvaceae",
+   "summary": "Cacao is a small tropical tree whose seeds are made into cocoa and chocolate. A Cochrane review and later meta-analyses give good evidence that its flavanols slightly lower blood pressure, although a large trial found no drop in total cardiovascular events. Cacao is a mild stimulant, and large amounts can cause a fast heartbeat or restlessness.",
    "external_ids": {
     "gbif": 3152205,
     "wikidata": "Q42385"
@@ -61997,7 +62162,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "cacao"
   },
   {
@@ -62010,6 +62175,7 @@
     "elfin thyme"
    ],
    "family": "Lamiaceae",
+   "summary": "Breckland thyme, or wild thyme, is a creeping, aromatic subshrub of dry heaths and sandy grassland across Europe. One randomized trial suggests that its extract eases persistent digestive discomfort, while effects on cancer cells are from the laboratory. It is safe in cooking, but the essential oil must be diluted before it touches the skin.",
    "external_ids": {
     "gbif": 6409622,
     "wikidata": "Q147251"
@@ -62273,7 +62439,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-17",
    "common_slug": "breckland-thyme"
   },
   {
@@ -62285,6 +62451,7 @@
     "Garden thyme"
    ],
    "family": "Lamiaceae",
+   "summary": "Thyme is a low, aromatic subshrub from the western Mediterranean, used in cooking and in cough remedies. Randomized trials suggest a moderate benefit for coughs in children with asthma and for period pain, where it matched ibuprofen in one trial. Food amounts are safe, but undiluted thyme oil is a strong irritant and should not be swallowed.",
    "external_ids": {
     "gbif": 5341442,
     "powo": "urn:lsid:ipni.org:names:461765-1",
@@ -62656,7 +62823,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-17",
    "common_slug": "thyme"
   },
   {
@@ -62669,6 +62836,7 @@
     "Basswood"
    ],
    "family": "Malvaceae",
+   "summary": "Small-leaved linden is a large European tree whose fragrant flowers are made into tea. The EU accepts its traditional use for the symptoms of colds and mild stress, a use based on long experience. Extracts have killed pancreatic cancer cells only in the laboratory. It is very well tolerated, and a high or lasting fever needs medical attention.",
    "external_ids": {
     "gbif": 3152047,
     "wikidata": "Q158746"
@@ -62967,7 +63135,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-17",
    "common_slug": "linden"
   },
   {
@@ -62978,6 +63146,7 @@
     "Ajowan"
    ],
    "family": "Apiaceae",
+   "summary": "Ajwain is an annual of the carrot family, grown in India, Iran and Egypt for its seeds, which are rich in thymol. A randomized trial found that an ajwain cream eased burning pain in the feet, and it is a traditional remedy for indigestion. It is safe in cooking, but the concentrated essential oil should not be swallowed in large amounts.",
    "external_ids": {
     "gbif": 3034241,
     "wikidata": "Q413254"
@@ -63219,7 +63388,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-17",
    "common_slug": "ajwain"
   },
   {
@@ -63232,6 +63401,7 @@
     "yun zhi"
    ],
    "family": "Polyporaceae",
+   "summary": "Turkey tail is a thin, banded bracket fungus that grows in tiers on dead hardwood worldwide. Meta-analyses give strong evidence that its extracts, PSK and PSP, improve survival when added to standard cancer treatment, mainly in gastric, breast and colorectal cancer, although a Cochrane review rated the certainty as low. It is an addition to treatment, not a replacement.",
    "external_ids": {
     "gbif": 2548311,
     "wikidata": "Q753833"
@@ -63551,7 +63721,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-17",
    "drug_class_interactions": [],
    "common_slug": "turkey-tail"
   },
@@ -63564,6 +63734,7 @@
     "cow clover"
    ],
    "family": "Fabaceae",
+   "summary": "Red clover is a short-lived perennial of meadows and pastures, with round pink flower heads rich in isoflavones. Meta-analyses suggest that it modestly reduces hot flushes and cholesterol after menopause, although a 2013 Cochrane review found no clear benefit. Because isoflavones act like weak oestrogens, people with hormone-sensitive cancer should seek medical advice.",
    "external_ids": {
     "gbif": 8324121,
     "wikidata": "Q156635"
@@ -64143,7 +64314,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "red-clover"
   },
   {
@@ -64155,6 +64326,7 @@
     "shamrock"
    ],
    "family": "Fabaceae",
+   "summary": "White clover is a low, creeping perennial of lawns and grassland, grown worldwide as fodder. It has been used as a traditional medicine and leafy vegetable, but effects on inflammation, wounds and leukaemia cells are known only from laboratory and animal studies. Some plants release small amounts of cyanide, and skin allergy has been reported in a gardener.",
    "external_ids": {
     "gbif": 5358748,
     "wikidata": "Q148675"
@@ -64578,7 +64750,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-17",
    "common_slug": "white-clover"
   },
   {
@@ -64592,6 +64764,7 @@
     "and alholva"
    ],
    "family": "Fabaceae",
+   "summary": "Fenugreek is an annual of the pea family grown for its bitter, maple-scented seeds, used as a spice and a medicine. Meta-analyses of trials give strong evidence that it lowers blood sugar in type 2 diabetes and improves cholesterol. It stimulates the womb and must be avoided in pregnancy, and diabetes medicines may need adjusting by a doctor.",
    "external_ids": {
     "gbif": 5360475,
     "wikidata": "Q133205"
@@ -65034,7 +65207,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "fenugreek"
   },
   {
@@ -65050,6 +65223,7 @@
     "Farfarae Flos"
    ],
    "family": "Asteraceae",
+   "summary": "Coltsfoot is a low perennial of damp clay and bare ground whose yellow flowers appear before the hoof-shaped leaves. Its Latin name refers to its ancient use for coughs, a use that rests on tradition and laboratory studies. The plant contains pyrrolizidine alkaloids, which damage the liver, so homemade teas and other internal use are not advised.",
    "external_ids": {
     "gbif": 3149879,
     "wikidata": "Q26302"
@@ -65381,7 +65555,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-17",
    "common_slug": "common-coltsfoot"
   },
   {
@@ -65392,6 +65566,7 @@
     "common nettle"
    ],
    "family": "Urticaceae",
+   "summary": "Stinging nettle is a common perennial of disturbed ground near people, which loses its sting when heated or dried. Meta-analyses give good evidence that it lowers fasting blood sugar in type 2 diabetes, and trials show that the root eases urinary symptoms of an enlarged prostate. It may add to the effect of diabetes and blood pressure medicines.",
    "external_ids": {
     "gbif": 7960979,
     "powo": "urn:lsid:ipni.org:names:260630-2",
@@ -65818,7 +65993,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-17",
    "common_slug": "stinging-nettle"
   },
   {
@@ -65831,6 +66006,7 @@
     "Bearberry"
    ],
    "family": "Ericaceae",
+   "summary": "American cranberry is a trailing evergreen of acidic bogs in North America, grown for its tart red berries. A Cochrane review gives strong evidence that it helps to prevent repeated urinary tract infections in women and children. It prevents infections rather than treating them. People taking warfarin or prone to kidney stones should seek advice first.",
    "external_ids": {
     "gbif": 2882841,
     "wikidata": "Q149397"
@@ -66183,7 +66359,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-17",
    "common_slug": "american-cranberry"
   },
   {
@@ -66196,6 +66372,7 @@
     "Huckleberry"
    ],
    "family": "Ericaceae",
+   "summary": "Bilberry is a low shrub of heaths, moors and woods on acid soils, with dark blue berries whose flesh stains. Randomized trials suggest a moderate effect on eye fatigue from screen work and on low-grade inflammation. It is safe as food, although it may add to the effect of diabetes medicines and blood thinners. Wild privet berries are poisonous.",
    "external_ids": {
     "gbif": 2882833,
     "wikidata": "Q5413585"
@@ -66505,7 +66682,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-17",
    "common_slug": "bilberry"
   },
   {
@@ -66517,6 +66694,7 @@
     "garden valerian"
    ],
    "family": "Caprifoliaceae",
+   "summary": "Valerian is a tall perennial of damp meadows and riverbanks in Europe and Asia, with a strong-smelling root taken for sleep. Some trials show better sleep quality as people judge it themselves, but others found no benefit, and a 2024 review concluded that firm support is lacking. It should not be combined with alcohol or sedatives, and poison hemlock is a deadly lookalike.",
    "external_ids": {
     "gbif": 2888763,
     "wikidata": "Q157819"
@@ -66948,7 +67126,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-17",
    "common_slug": "valerian"
   },
   {
@@ -66961,6 +67139,7 @@
     "Denseflower mullein"
    ],
    "family": "Scrophulariaceae",
+   "summary": "Dense-flowered mullein is a tall, woolly biennial of dry, sunny ground with a spike of large yellow flowers. The EU accepts the traditional use of its flowers for a sore throat with a dry cough and cold, a use based on experience rather than trials. Tea must be strained to remove the irritating hairs. Foxglove is a poisonous lookalike.",
    "external_ids": {
     "gbif": 3171939,
     "wikidata": "Q163927"
@@ -67234,7 +67413,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-13",
+   "last_updated": "2026-12-17",
    "common_slug": "dense-flowered-mullein"
   },
   {
@@ -67248,6 +67427,7 @@
     "velvet plant"
    ],
    "family": "Scrophulariaceae",
+   "summary": "Great mullein is a tall biennial with soft, felt-like leaves and a single yellow flower spike. One randomized trial suggests that a cream helps wounds to heal, while its traditional use is for coughs and sore throats. Anticancer effects are from the laboratory only. Tea must be strained to remove fine hairs, and foxglove is a poisonous lookalike.",
    "external_ids": {
     "gbif": 3171949,
     "wikidata": "Q160095"
@@ -67583,7 +67763,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-17",
    "common_slug": "great-mullein"
   },
   {
@@ -67596,6 +67776,7 @@
     "Herb of the cross"
    ],
    "family": "Verbenaceae",
+   "summary": "Vervain is a wiry perennial of roadsides and waste ground with slender spikes of pale lilac flowers and an ancient reputation as a medicinal herb. A randomized trial suggests that a mouth rinse helps inflamed gums, while calming effects are known only from animal studies. It should be avoided in pregnancy, where animal studies have shown harm.",
    "external_ids": {
     "gbif": 2925529,
     "powo": "urn:lsid:ipni.org:names:330554-2",
@@ -67980,7 +68161,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-17",
    "common_slug": "vervain"
   },
   {
@@ -67993,6 +68174,7 @@
     "Gypsyweed"
    ],
    "family": "Plantaginaceae",
+   "summary": "Common speedwell is a creeping perennial of heaths and open woodland with small lilac-blue flowers. It is a European folk remedy for coughs and stomach complaints, supported only by laboratory and animal studies. Products are often mixed with a related species, so a reliable source matters, and its safety in pregnancy is not established.",
    "external_ids": {
     "gbif": 3172049,
     "wikidata": "Q156402"
@@ -68224,7 +68406,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-13",
+   "last_updated": "2026-12-17",
    "common_slug": "speedwell"
   },
   {
@@ -68237,6 +68419,7 @@
     "High cranberry"
    ],
    "family": "Adoxaceae",
+   "summary": "Cramp bark comes from the guelder rose, a shrub of damp hedgerows with white flowers and red berries. As its name suggests, it is a traditional remedy for muscle and menstrual cramps, although no clinical trials have tested this. Effects on cancer cells are from the laboratory. The raw berries are toxic, and bittersweet nightshade is a lookalike.",
    "external_ids": {
     "gbif": 2888605,
     "wikidata": "Q156928"
@@ -68503,7 +68686,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-17",
    "common_slug": "cramp-bark"
   },
   {
@@ -68516,6 +68699,7 @@
     "Banafsha"
    ],
    "family": "Violaceae",
+   "summary": "Sweet violet is a low perennial of hedge banks and woodland edges, with fragrant purple flowers in early spring. Randomized trials give strong evidence that violet extract improves sleep, and moderate evidence that violet syrup eases coughs in children with asthma. It contains salicylates, related to aspirin, and large doses of the root cause vomiting.",
    "external_ids": {
     "gbif": 5331181,
     "wikidata": "Q108684"
@@ -68936,7 +69120,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-17",
    "common_slug": "sweet-violet"
   },
   {
@@ -68949,6 +69133,7 @@
     "Love-in-idleness"
    ],
    "family": "Violaceae",
+   "summary": "Heartsease, or wild pansy, is a small three-coloured violet of fields, gardens and short grassland. It is a traditional remedy for eczema and other skin complaints. Effects on immune cells, cancer cells and viruses have been seen only in the laboratory. It contains salicylates, related to aspirin, so sensitive people should take care.",
    "external_ids": {
     "gbif": 5331347,
     "wikidata": "Q190326"
@@ -69244,7 +69429,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-11-19",
+   "last_updated": "2026-12-17",
    "common_slug": "heartsease"
   },
   {
@@ -69257,6 +69442,7 @@
     "Agnus castus"
    ],
    "family": "Lamiaceae",
+   "summary": "Chasteberry is an aromatic Mediterranean shrub whose berries are also known as monk's pepper. Randomized trials and meta-analyses show that it relieves premenstrual syndrome and cyclical breast pain, although reviews point to weaknesses in many of the trials. It acts on hormones, so it is avoided in pregnancy and alongside hormonal or antipsychotic medicines.",
    "external_ids": {
     "gbif": 2925562,
     "wikidata": "Q259318"
@@ -69515,7 +69701,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-17",
    "common_slug": "chasteberry"
   },
   {
@@ -69531,6 +69717,7 @@
     "Asgand"
    ],
    "family": "Solanaceae",
+   "summary": "Ashwagandha is a shrub of the nightshade family from India, the Middle East and Africa, whose root is central to Ayurvedic medicine. Meta-analyses of randomized trials show less anxiety and stress, but the certainty of the evidence is low and results for stress are mixed. It is avoided in pregnancy, its long-term safety is unknown, and rare liver injury has been reported.",
    "external_ids": {
     "gbif": 2928840,
     "wikidata": "Q852660"
@@ -70000,7 +70187,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-17",
    "common_slug": "ashwagandha"
   },
   {
@@ -70012,6 +70199,7 @@
     "Stigma maydis"
    ],
    "family": "Poaceae",
+   "summary": "Corn silk is the bundle of fine threads at the tip of a maize cob, dried for tea. A meta-analysis of five trials gives good evidence that it improves blood pressure control when added to medicines, and one trial suggests lower blood sugar. Effects on cancer cells are from the laboratory. It can add to the effect of diuretics and diabetes medicines.",
    "external_ids": {
     "gbif": 5290052,
     "wikidata": "Q11575"
@@ -70316,7 +70504,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-17",
    "common_slug": "corn-silk"
   },
   {
@@ -70328,6 +70516,7 @@
     "common ginger"
    ],
    "family": "Zingiberaceae",
+   "summary": "Ginger is a tropical perennial whose aromatic rhizome is used worldwide as a spice and a remedy. Meta-analyses of randomized trials show that it relieves nausea in pregnancy and period pain, while results for osteoarthritis are mixed. The EU advises avoiding medicinal doses in pregnancy as a precaution, and high doses can cause heartburn. Wild ginger is a poisonous lookalike.",
    "external_ids": {
     "gbif": 2757280,
     "wikidata": "Q35625"
@@ -70858,7 +71047,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-15",
+   "last_updated": "2026-12-17",
    "references": [
     "REF-0269",
     "REF-0639",

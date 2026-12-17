@@ -6,6 +6,11 @@ common_names:
 - Holy herb
 - Herb of the cross
 family: Verbenaceae
+summary: >-
+  Vervain is a wiry perennial of roadsides and waste ground with slender spikes of pale lilac
+  flowers and an ancient reputation as a medicinal herb. A randomized trial suggests that a mouth
+  rinse helps inflamed gums, while calming effects are known only from animal studies. It should be
+  avoided in pregnancy, where animal studies have shown harm.
 external_ids:
   gbif: 2925529
   powo: 'urn:lsid:ipni.org:names:330554-2'
@@ -279,7 +284,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-07'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (EMA HMPC monograph for Verbenae herba; Planta
   Medica review). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool
   (anxiety, insomnia, nervous-tension, inflammation, depression); associations retained and now part-mapped

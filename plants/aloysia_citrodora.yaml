@@ -5,6 +5,11 @@ common_names:
 - Lemon beebrush
 - Lippia citriodora
 family: Verbenaceae
+summary: >-
+  Lemon verbena is an aromatic, lemon-scented shrub from South America, widely grown for tea and
+  cooking. Randomized trials give good evidence that it improves sleep quality and moderate evidence
+  that it eases anxiety and muscle soreness after exercise. It can add to the effect of alcohol and
+  sedatives, and its safety in pregnancy is not established.
 external_ids:
   gbif: 5667503
   wikidata: Q206532
@@ -285,7 +290,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Journal of Ethnopharmacology review of
   A. citrodora; congeneric anxiety RCT of A. polystachya). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (insomnia, anxiety, indigestion, muscle-soreness, inflammation); associations

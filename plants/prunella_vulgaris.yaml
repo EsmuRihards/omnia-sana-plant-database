@@ -5,6 +5,11 @@ common_names:
 - heal-all
 - woundwort
 family: Lamiaceae
+summary: >-
+  Selfheal, or heal-all, is a low, purple-flowered perennial of lawns and meadows across the
+  northern hemisphere. In a randomized trial, its extract reduced urinary symptoms in men with an
+  enlarged prostate. Its activity against cancer is known mainly from laboratory and animal studies.
+  It is a traditional wound herb and is generally well tolerated.
 external_ids:
   gbif: 5341297
   wikidata: Q158469
@@ -397,7 +402,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

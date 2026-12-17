@@ -6,6 +6,11 @@ common_names:
 - Common soapwort
 - Fuller's herb
 family: Caryophyllaceae
+summary: >-
+  Soapwort is a pink-flowered perennial of riverbanks and roadsides whose root lathers in water and
+  was once used as soap. It was also an expectorant and a wash for eczema, but these uses are
+  outdated and no studies support them. Its saponins irritate the gut and can destroy red blood
+  cells, so it should not be taken without professional supervision.
 external_ids:
   gbif: 3085360
   wikidata: Q156841
@@ -180,7 +185,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: needs-review
-last_updated: '2026-11-13'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from general literature (Drugs.com and MedicineNet monographs). Record
   status set to needs-review because the saponins carry a real haemolysis/irritation risk and the internal
   use is largely outdated. Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup

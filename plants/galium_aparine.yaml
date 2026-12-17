@@ -8,6 +8,10 @@ common_names:
 - stickywilly
 - catchweed bedstraw
 family: Rubiaceae
+summary: >-
+  Cleavers is a common annual that scrambles up hedges by tiny hooked bristles. Old herbals praised
+  it as a spring drink and "blood purifier", and it was used as a diuretic and on skin ulcers.
+  Effects on wounds, microbes and cancer cells have been seen only in the laboratory.
 external_ids:
   gbif: 2913548
   wikidata: Q161581
@@ -229,7 +233,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-19'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

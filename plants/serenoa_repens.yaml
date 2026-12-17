@@ -5,6 +5,11 @@ common_names:
 - Sabal
 - Dwarf palmetto
 family: Arecaceae
+summary: >-
+  Saw palmetto is a low fan palm from the south-eastern United States, whose berries are taken for
+  an enlarged prostate. The large 2023 Cochrane review found little to no benefit over placebo when
+  it is used alone, although small trials reported less frequent urination. Prostate symptoms should
+  be checked by a doctor first, and it may affect bleeding.
 external_ids:
   gbif: 2735055
   wikidata: Q927607
@@ -155,7 +160,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Cochrane systematic review/meta-analysis;
   Canadian Journal of Urology review). High-quality evidence finds no benefit over placebo, reflected
   in needs-review action statuses. Originally a skeleton imported from the omniasana.bio Symptom-to-Plant

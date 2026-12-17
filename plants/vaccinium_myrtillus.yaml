@@ -6,6 +6,11 @@ common_names:
 - Whortleberry
 - Huckleberry
 family: Ericaceae
+summary: >-
+  Bilberry is a low shrub of heaths, moors and woods on acid soils, with dark blue berries whose
+  flesh stains. Randomized trials suggest a moderate effect on eye fatigue from screen work and on
+  low-grade inflammation. It is safe as food, although it may add to the effect of diabetes
+  medicines and blood thinners. Wild privet berries are poisonous.
 external_ids:
   gbif: 2882833
   wikidata: Q5413585
@@ -261,7 +266,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-07'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Survey of Ophthalmology systematic review;
   Molecules review of metabolic/cardiovascular effects). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (eye-strain, varicose-veins, high-cholesterol, inflammation); associations

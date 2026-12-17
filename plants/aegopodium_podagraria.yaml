@@ -7,6 +7,11 @@ common_names:
 - gout wort
 - snow-in-the-mountain
 family: Apiaceae
+summary: >-
+  Ground elder is a creeping perennial weed of gardens and hedgerows, also known as goutweed because
+  it was a European folk remedy for gout and aching joints. These uses rest on tradition alone. The
+  young leaves are eaten as a vegetable, but hemlock, hemlock water-dropwort and fool's parsley are
+  poisonous lookalikes.
 external_ids:
   gbif: 3034620
   wikidata: Q217778
@@ -293,7 +298,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

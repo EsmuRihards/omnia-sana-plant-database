@@ -6,6 +6,12 @@ common_names:
 - Sweet sedge
 - Sweet root
 family: Acoraceae
+summary: >-
+  Sweet flag is a reed-like perennial of ditches, marshes and lake margins with an aromatic rhizome,
+  traditionally taken to stimulate appetite and ease digestion. Evidence for its effects comes from
+  laboratory and animal studies. The rhizome contains asarones, which damage DNA and cause liver
+  cancer in rodents, so medicinal use carries a serious safety warning. Yellow flag iris is a
+  poisonous lookalike.
 external_ids:
   gbif: 2873769
   powo: 'urn:lsid:ipni.org:names:84009-1'
@@ -303,7 +309,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: needs-review
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Journal of Applied Toxicology asarone
   toxicology review; Phytochemistry systematic review). Record status set to needs-review because beta-asarone
   carries documented carcinogenicity and regulatory restrictions. Originally a skeleton imported from

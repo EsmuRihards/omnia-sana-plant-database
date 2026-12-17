@@ -6,6 +6,11 @@ common_names:
 - Small-leaved lime
 - Basswood
 family: Malvaceae
+summary: >-
+  Small-leaved linden is a large European tree whose fragrant flowers are made into tea. The EU
+  accepts its traditional use for the symptoms of colds and mild stress, a use based on long
+  experience. Extracts have killed pancreatic cancer cells only in the laboratory. It is very well
+  tolerated, and a high or lasting fever needs medical attention.
 external_ids:
   gbif: 3152047
   wikidata: Q158746
@@ -220,7 +225,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-01'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory literature (EMA HMPC monograph for Tiliae flos, covering
   T. cordata with T. platyphyllos and T. x vulgaris). Further enriched 2026-06-13 with two PubMed studies
   - an in-vitro antioxidant/acetylcholinesterase-inhibition study of T. cordata flowers (REF-0554, Guller

@@ -6,6 +6,11 @@ common_names:
 - Winterbloom
 - Snapping hazelnut
 family: Hamamelidaceae
+summary: >-
+  Witch hazel is a large woodland shrub from eastern North America whose astringent bark and leaves
+  are used on the skin. The EU accepts its traditional use for minor skin inflammation, while
+  results of small trials on sunburn are mixed. Effects on cancer cells are from the laboratory
+  only. It should not be put on deep wounds or burns.
 external_ids:
   gbif: 3152827
   powo: 'urn:lsid:ipni.org:names:430697-1'
@@ -263,7 +268,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (EMA HMPC monograph for Hamamelidis cortex;
   Molecules skin-care review; Herbal Reality monograph). Originally a skeleton imported from the
   omniasana.bio Symptom-to-Plant Lookup tool (skin-irritation, inflammation, hemorrhoids, wounds);

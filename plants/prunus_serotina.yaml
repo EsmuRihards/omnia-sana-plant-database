@@ -6,6 +6,11 @@ common_names:
 - Wild black cherry
 - Rum cherry
 family: Rosaceae
+summary: >-
+  Wild cherry bark comes from the black cherry, a tree of eastern North American woodland. It is a
+  traditional remedy for dry, irritating coughs among Native Americans and European settlers, while
+  effects on cancer cells are from the laboratory. The bark contains compounds that release cyanide,
+  so only dried bark is used, in small amounts, and it is avoided in pregnancy.
 external_ids:
   gbif: 3021850
   wikidata: Q158987
@@ -183,7 +188,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-13'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herbal Reality and The Herbal
   Medic monographs). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool
   (cough, bronchitis, sore-throat); associations retained and now part-mapped and cited. Further enriched

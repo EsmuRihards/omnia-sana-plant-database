@@ -6,6 +6,12 @@ common_names:
 - Garden sage
 - True sage
 family: Lamiaceae
+summary: >-
+  Sage is a grey-leaved, aromatic subshrub from the northern Mediterranean, used in cooking and
+  medicine. Randomized trials give strong evidence that its extracts improve memory and attention,
+  including in mild to moderate Alzheimer's disease, and lower cholesterol. The essential oil
+  contains thujone, which can cause seizures, and medicinal doses are avoided in pregnancy and
+  breastfeeding.
 external_ids:
   gbif: 2927004
   wikidata: Q1111359
@@ -262,7 +268,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (EMA HMPC monograph; CNS
   Neuroscience & Therapeutics systematic review and dementia review). Note: this is Salvia officinalis,
   distinct from the book''s Salvia hispanica (chia) and Salvia rosmarinus (rosemary). Originally a skeleton

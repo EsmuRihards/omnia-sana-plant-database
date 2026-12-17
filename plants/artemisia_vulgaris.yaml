@@ -5,6 +5,11 @@ common_names:
 - common mugwort
 - sailor's tobacco
 family: Asteraceae
+summary: >-
+  Mugwort is a tall, aromatic perennial of waste ground, roadsides and riverbanks. It is
+  traditionally used as a bitter digestive tonic and for menstrual complaints, and effects on
+  leukaemia cells have been reported only in the laboratory. It should not be used in pregnancy or
+  breastfeeding, large amounts can cause thujone poisoning, and monkshood is a deadly lookalike.
 external_ids:
   gbif: 3120946
   wikidata: Q26663
@@ -304,7 +309,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

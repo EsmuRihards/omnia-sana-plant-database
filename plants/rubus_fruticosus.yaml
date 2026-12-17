@@ -5,6 +5,11 @@ common_names:
 - Bramble
 - European blackberry
 family: Rosaceae
+summary: >-
+  Blackberry is a thorny, scrambling shrub of hedgerows and woodland edges whose leaves are rich in
+  tannins. The leaf is a folk remedy for mild diarrhoea, sore throats and mouth ulcers. Effects on
+  wounds and cancer cells have been seen only in the laboratory. High or prolonged intake can upset
+  the stomach and reduce iron absorption.
 external_ids:
   gbif: 8436459
   wikidata: Q13541716
@@ -218,7 +223,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-11-13'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Pharmacognosy Reviews herbal-medicine
   review; Molecules antioxidant/antibacterial study). Note: Rubus fruticosus is an aggregate of many microspecies.
   Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (diarrhea, sore-throat,

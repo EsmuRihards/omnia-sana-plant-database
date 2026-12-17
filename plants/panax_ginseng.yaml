@@ -6,6 +6,11 @@ common_names:
 - Korean ginseng
 - Chinese ginseng
 family: Araliaceae
+summary: >-
+  Asian ginseng is a slow-growing perennial from the mountain forests of Korea, northeast China and
+  the Russian Far East, valued for its root. Meta-analyses of randomized trials suggest that it
+  lowers raised blood pressure slightly and eases fatigue in chronic illness. High doses can cause
+  insomnia and headaches, and it is avoided in pregnancy.
 external_ids:
   gbif: 5372262
   wikidata: Q182881
@@ -422,7 +427,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

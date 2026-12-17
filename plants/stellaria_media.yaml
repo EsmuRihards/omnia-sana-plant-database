@@ -6,6 +6,11 @@ common_names:
 - starweed
 - chickenwort
 family: Caryophyllaceae
+summary: >-
+  Chickweed is a low, sprawling annual found in gardens worldwide, with tiny white, star-like
+  flowers and edible shoots. It is a traditional cooling ointment or poultice for itchy, inflamed
+  skin, supported only by laboratory studies. It is safe in normal food amounts. Petty spurge and
+  scarlet pimpernel are poisonous lookalikes.
 external_ids:
   gbif: 5384604
   wikidata: Q158711
@@ -293,7 +298,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

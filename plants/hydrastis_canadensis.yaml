@@ -6,6 +6,12 @@ common_names:
 - Yellow root
 - Ground raspberry
 family: Ranunculaceae
+summary: >-
+  Goldenseal is a small woodland perennial from eastern North America, now scarce in the wild
+  because of overharvesting. Its yellow root has a long tradition as a bitter tonic and
+  antimicrobial remedy, supported by laboratory studies only. It must not be used in pregnancy or
+  given to infants, and it can raise the blood levels of many medicines. Bloodroot and mayapple are
+  poisonous lookalikes.
 external_ids:
   gbif: 3033110
   wikidata: Q1051710
@@ -304,7 +310,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Pharmacological Research critical review;
   European Journal of Medicinal Chemistry berberine review). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (infection, sore-throat, indigestion, skin-irritation); associations retained

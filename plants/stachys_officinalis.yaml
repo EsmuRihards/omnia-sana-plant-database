@@ -6,6 +6,11 @@ common_names:
 - Bishopwort
 - Purple betony
 family: Lamiaceae
+summary: >-
+  Wood betony is a purple-flowered perennial of open woodland and heath, praised as a cure-all in
+  Anglo-Saxon and medieval herbals. It is a traditional remedy for nervousness, headaches and
+  rheumatism, but scientific evidence is minimal and comes mainly from animal studies. It is
+  generally well tolerated, although its safety in pregnancy is unknown.
 external_ids:
   gbif: 7777194
   wikidata: Q157297
@@ -217,7 +222,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-13'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (PeaceHealth and Naturopathic
   Herbalist monographs). Stachys officinalis = Betonica officinalis. Originally a skeleton imported from
   the omniasana.bio Symptom-to-Plant Lookup tool (headache, anxiety, nervous-tension, indigestion); associations

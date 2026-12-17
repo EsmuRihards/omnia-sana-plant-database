@@ -6,6 +6,11 @@ common_names:
 - Kinnikinnick
 - Bear's grape
 family: Ericaceae
+summary: >-
+  Bearberry is a trailing evergreen shrub of heaths, moors and open woodland across the northern
+  hemisphere. Its leaf is an official EU herbal remedy for mild bladder infections, but two
+  randomized trials found no benefit for symptoms, and effects on cancer cells are from the
+  laboratory. It is not for use in pregnancy, breastfeeding or under 18 years.
 external_ids:
   gbif: 2882580
   wikidata: Q208032
@@ -265,7 +270,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and regulatory literature (EMA HMPC monograph, ESCOP
   monograph, Journal of Ethnopharmacology toxicology study). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (uti, infection); associations retained and now part-mapped and cited.

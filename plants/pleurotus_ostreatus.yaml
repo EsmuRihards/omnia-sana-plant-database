@@ -4,6 +4,11 @@ common_names:
 - Oyster mushroom
 - tree oyster mushroom
 family: Pleurotaceae
+summary: >-
+  Oyster mushroom is an edible, shelf-shaped fungus that grows in clusters on dead broadleaf trees.
+  Clinical trials suggest that eating it lowers blood sugar and blood lipids, and its beta-glucan
+  reduced respiratory infections in athletes and children. It is very safe as food, although allergy
+  occurs. Angel wing and jack-o'-lantern mushrooms are poisonous lookalikes.
 external_ids:
   gbif: 2526530
   wikidata: Q186451
@@ -311,7 +316,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

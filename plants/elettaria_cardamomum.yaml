@@ -7,6 +7,11 @@ common_names:
 - small cardamom
 - '“elaichi” Note: Not the same as black cardamom  - that one is smokier and used differently in cooking'
 family: Zingiberaceae
+summary: >-
+  Cardamom is a reed-like perennial of the ginger family from the moist forests of southern India
+  and Sri Lanka, grown for its aromatic seed pods. Meta-analyses of small randomized trials show
+  lower markers of inflammation and a very small fall in blood pressure. It is considered safe in
+  food amounts, and supplements occasionally cause mild digestive discomfort.
 external_ids:
   gbif: 2759871
   wikidata: Q33466
@@ -293,7 +298,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

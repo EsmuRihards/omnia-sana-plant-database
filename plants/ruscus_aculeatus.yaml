@@ -6,6 +6,11 @@ common_names:
 - Box holly
 - Sweet broom
 family: Asparagaceae
+summary: >-
+  Butcher's broom is a stiff evergreen subshrub of dry woodland in western Europe and the
+  Mediterranean, with spiny, leaf-like stems and red berries. Randomized trials suggest a moderate
+  benefit for swollen, heavy legs caused by poor vein function. It narrows blood vessels, so caution
+  is advised with high blood pressure, and its safety in pregnancy is not established.
 external_ids:
   gbif: 2769766
   wikidata: Q161425
@@ -202,7 +207,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Planta Medica phytochemical review; Polski
   Merkuriusz Lekarski venous-insufficiency review). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (varicose-veins, swelling, hemorrhoids); associations retained and now

@@ -5,6 +5,11 @@ common_names:
 - meadow clover
 - cow clover
 family: Fabaceae
+summary: >-
+  Red clover is a short-lived perennial of meadows and pastures, with round pink flower heads rich
+  in isoflavones. Meta-analyses suggest that it modestly reduces hot flushes and cholesterol after
+  menopause, although a 2013 Cochrane review found no clear benefit. Because isoflavones act like
+  weak oestrogens, people with hormone-sensitive cancer should seek medical advice.
 external_ids:
   gbif: 8324121
   wikidata: Q156635
@@ -453,7 +458,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

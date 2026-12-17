@@ -7,6 +7,11 @@ common_names:
 - white tea
 - oolong
 family: Theaceae
+summary: >-
+  Tea is an evergreen shrub from the forests of East and South Asia, and green, black, white and
+  oolong tea all come from its leaves. Meta-analyses show that green tea lowers cholesterol and
+  fasting blood sugar, although results in type 2 diabetes are mixed. Concentrated green tea
+  extracts taken as tablets or capsules have caused liver injury.
 external_ids:
   gbif: 3189635
   wikidata: Q101815
@@ -360,7 +365,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-01'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

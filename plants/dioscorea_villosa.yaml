@@ -6,6 +6,11 @@ common_names:
 - Rheumatism root
 - Mexican wild yam
 family: Dioscoreaceae
+summary: >-
+  Wild yam is a twining vine from eastern North America whose root was traditionally used for colic
+  and rheumatism. Pain-relieving, anti-inflammatory and anticancer effects have been seen only in
+  laboratory and animal studies. Contrary to a common claim, the body does not convert wild yam into
+  progesterone. Large doses can cause nausea, and it is avoided in pregnancy.
 external_ids:
   gbif: 2754553
   wikidata: Q309632
@@ -200,7 +205,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (BMC Complementary and Alternative Medicine bioassay/toxicity
   study). Further enriched 2026-06-13 with an additional diosgenin pharmacokinetic/pharmacology study
   (REF-0536, Okawara et al. 2013) sourced from PubMed. Originally a skeleton imported from the omniasana.bio

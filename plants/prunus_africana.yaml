@@ -6,6 +6,11 @@ common_names:
 - Red stinkwood
 - African plum
 family: Rosaceae
+summary: >-
+  Pygeum is an evergreen tree from the mountain forests of Africa, harvested for its bark. A
+  Cochrane review of 18 trials found that the bark extract gives modest relief from urinary symptoms
+  of an enlarged prostate, although most trials were small and short. Prostate symptoms should
+  always be checked by a doctor first.
 external_ids:
   gbif: 3022853
   wikidata: Q959738
@@ -191,7 +196,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Canadian Journal of Urology review of
   phytotherapy for BPH). Further enriched 2026-06-13 with two PubMed systematic reviews - the Cochrane
   review of Pygeum africanum for BPH (REF-0547, Wilt et al. 2002) and a J Urol phytotherapy review (REF-0548,

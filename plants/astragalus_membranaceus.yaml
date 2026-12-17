@@ -6,6 +6,11 @@ common_names:
 - Milkvetch root
 - Mongolian milkvetch
 family: Fabaceae
+summary: >-
+  Astragalus is a perennial of the pea family from northern China, Mongolia and Korea, whose root is
+  used in traditional Chinese medicine. Meta-analyses suggest that it reduces fatigue after stroke
+  and in people with cancer, although the quality of the trials is low. It may stimulate the immune
+  system, so caution is advised in autoimmune disease.
 external_ids:
   gbif: 2933951
   powo: urn:lsid:ipni.org:names:478610-1
@@ -290,7 +295,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Archives of Pharmacal Research review
   of Astragalus polysaccharide; Advances in Pharmacology review of astragaloside IV). Originally a skeleton
   imported from the omniasana.bio Symptom-to-Plant Lookup tool (immune-support, fatigue, cold, kidney-support);

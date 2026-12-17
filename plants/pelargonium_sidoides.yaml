@@ -6,6 +6,12 @@ common_names:
 - South African geranium
 - Black geranium
 family: Geraniaceae
+summary: >-
+  Pelargonium is a low perennial from the grasslands of South Africa and Lesotho, with dark red
+  flowers. Randomized trials and meta-analyses show that a root extract shortens acute bronchitis
+  and eases its symptoms, although a Cochrane review rated the quality of the evidence as low.
+  Allergic reactions are possible, and caution is advised with blood-thinning medicines and in
+  pregnancy.
 external_ids:
   gbif: 3827581
   wikidata: Q900994
@@ -219,7 +225,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Int J Gen Med and Wien Med Wochenschr
   reviews of the standardised root extract EPs 7630). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (bronchitis, cold, sore-throat, sinusitis); associations retained and now

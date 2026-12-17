@@ -7,6 +7,11 @@ common_names:
 - Ziemas tārps – vasaras zāle
 - Yartsa gunbu
 family: Cordycipitaceae
+summary: >-
+  Cordyceps is a fungus that grows on insect larvae and pupae in cool, moist soils of East Asia and
+  is now cultivated. One randomized trial in healthy men suggests a moderate effect on immune cells,
+  while most other uses have not been confirmed in people. Wild fruiting bodies can be confused with
+  the deadly poison fire coral.
 external_ids:
   gbif: 7567077
   wikidata: Q2118699
@@ -219,7 +224,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

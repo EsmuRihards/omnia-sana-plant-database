@@ -5,6 +5,11 @@ common_names:
 - Wild marjoram
 - Origanum
 family: Lamiaceae
+summary: >-
+  Oregano is an aromatic perennial of dry, sunny banks in Europe and temperate Asia. A network
+  meta-analysis ranked it among the most helpful herbal medicines for sinus inflammation, although
+  with low certainty, and an oregano ointment reduced infection of surgical wounds in a randomized
+  trial. Food amounts are safe, but the undiluted essential oil is a strong irritant.
 external_ids:
   gbif: 2926612
   wikidata: Q134283
@@ -258,7 +263,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Iranian Journal of Pharmaceutical Research
   phytochemistry/antimicrobial review; Phytotherapy Research carvacrol review). Note: this is Origanum
   vulgare (wild marjoram), distinct from the book''s Origanum majorana (sweet marjoram). Originally a

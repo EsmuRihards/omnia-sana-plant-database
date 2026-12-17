@@ -5,6 +5,11 @@ common_names:
 - Scotch pine
 - Baltic pine
 family: Pinaceae
+summary: >-
+  Scots pine is the only pine native to northern Europe, with orange upper bark and paired needles.
+  Needles, buds and resin are traditional remedies for coughs and for antiseptic use. Effects on
+  inflammation and cancer cells have been seen only in the laboratory. The essential oil should not
+  be swallowed, and yew is a deadly lookalike.
 external_ids:
   gbif: 5285637
   wikidata: Q133128
@@ -300,7 +305,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

@@ -5,6 +5,11 @@ common_names:
 - White horehound
 - Common horehound
 family: Lamiaceae
+summary: >-
+  White horehound is a woolly, bitter perennial of dry, sunny ground in Europe, North Africa and
+  Asia. It is a traditional remedy for coughs with phlegm, poor appetite and indigestion, accepted
+  in the EU on the basis of long use. Effects on cancer cells are from the laboratory only. Large
+  amounts may affect heart rhythm, and it is not recommended in pregnancy.
 external_ids:
   gbif: 2927069
   wikidata: Q157631
@@ -232,7 +237,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC monograph for
   Marrubii herba; ESCOP monograph). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (cough, sore-throat, indigestion, bloating); associations retained and now part-mapped and

@@ -6,6 +6,11 @@ common_names:
 - Pestilence wort
 - Umbrella plant
 family: Asteraceae
+summary: >-
+  Butterbur is a perennial of riverbanks and wet meadows with very large leaves. Randomized trials
+  suggest that a purified extract helps hay fever and prevents migraine attacks. The raw plant
+  contains pyrrolizidine alkaloids, which are toxic to the liver and may cause cancer, so only
+  certified alkaloid-free extracts should ever be used.
 external_ids:
   gbif: 9490132
   wikidata: Q375620
@@ -259,7 +264,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Pediatrics in Review integrative-medicine
   review). Further enriched 2026-06-13 with two PubMed sources: a randomised placebo-controlled migraine-prophylaxis
   trial (REF-0543, Grossmann & Schmidramsl 2000) and a systematic review of herbal medicines for allergic

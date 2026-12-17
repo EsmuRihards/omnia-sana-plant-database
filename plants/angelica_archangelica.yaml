@@ -7,6 +7,11 @@ common_names:
 - Norwegian angelica
 - Angel plant
 family: Apiaceae
+summary: >-
+  Angelica is a tall, robust herb of damp meadows and riverbanks in northern and eastern Europe. A
+  leaf extract reduced symptoms of an overactive bladder in a pilot trial, but a larger trial found
+  no overall benefit. Effects on cancer cells are known only from the laboratory. It makes skin
+  sensitive to sunlight and resembles deadly hemlocks and giant hogweed.
 external_ids:
   gbif: 5371808
   wikidata: Q207745
@@ -439,7 +444,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-19'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Phytotherapy Research review of A. archangelica;
   review of its coumarin columbianetin). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (indigestion, bloating, anxiety, cold); associations retained and now part-mapped and cited.

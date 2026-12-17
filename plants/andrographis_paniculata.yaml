@@ -7,6 +7,11 @@ common_names:
 - Kalmegh
 - Chuan xin lian
 family: Acanthaceae
+summary: >-
+  Andrographis is a bitter annual herb from India and Sri Lanka, used across South and Southeast
+  Asia. Systematic reviews and placebo-controlled trials give strong evidence that it eases the
+  symptoms of colds and sore throats. It should be avoided in pregnancy and when trying to conceive,
+  and prolonged high doses have caused kidney toxicity in studies.
 external_ids:
   gbif: 3173178
   powo: urn:lsid:ipni.org:names:45226-1
@@ -365,7 +370,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (PLoS ONE meta-analysis, Phytotherapy
   Research and Annales Pharmaceutiques Francaises reviews, MSKCC About Herbs). Originally a skeleton imported
   from the omniasana.bio Symptom-to-Plant Lookup tool (cold, sore-throat, fever, immune-support); associations

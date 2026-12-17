@@ -5,6 +5,11 @@ common_names:
 - industrial hemp
 - cannabis
 family: Cannabaceae
+summary: >-
+  Hemp is a fast-growing annual believed to come from Central Asia, grown for fibre, seed and
+  cannabinoids. Trials support cannabis medicines for chronic low back pain and for muscle spasms in
+  multiple sclerosis, but not for cancer pain when added to opioids. Hemp seed is generally safe as
+  food, CBD can interact with medicines, and regular cannabis use can cause severe vomiting.
 external_ids:
   gbif: 5361880
   wikidata: Q26726
@@ -357,7 +362,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

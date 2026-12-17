@@ -5,6 +5,11 @@ common_names:
 - Grapple plant
 - Wood spider
 family: Pedaliaceae
+summary: >-
+  Devil's claw is a trailing perennial of the Kalahari, named after its hooked fruits and used for
+  its root tubers. Randomized trials and a Cochrane review give good evidence that it eases low back
+  pain and osteoarthritis. It is not suitable for people with stomach ulcers, and it may add to the
+  effect of blood thinners.
 external_ids:
   gbif: 3585335
   powo: 'urn:lsid:ipni.org:names:675824-1'
@@ -263,7 +268,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Natural Standard evidence-based systematic
   review; Der Orthopade review of herbal analgesia). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (pain, arthritis, back-pain, inflammation); associations retained and now

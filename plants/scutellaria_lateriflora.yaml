@@ -6,6 +6,11 @@ common_names:
 - Blue skullcap
 - Mad-dog skullcap
 family: Lamiaceae
+summary: >-
+  American skullcap is a blue-flowered perennial of the mint family from North American wetlands.
+  Small placebo-controlled trials suggest that it improves sleep and mood, while results for anxiety
+  are mixed. It can add to the effect of alcohol and sedatives. Products have been adulterated with
+  germander, a plant that harms the liver, so a reliable supplier matters.
 external_ids:
   gbif: 5341325
   wikidata: Q2701473
@@ -236,7 +241,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-19'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Phytomedicine phytochemical/anxiolytic
   study). Further enriched 2026-06-13 with two PubMed sources - a randomised, double-blind, placebo-controlled
   crossover mood trial (REF-0551, Brock et al. 2014) and an HPLC study of flavonoid-marker variability

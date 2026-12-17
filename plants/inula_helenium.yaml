@@ -6,6 +6,11 @@ common_names:
 - Elf dock
 - Scabwort
 family: Asteraceae
+summary: >-
+  Elecampane is a large, downy perennial of damp pastures, with yellow flowers and an aromatic root
+  used since Roman times as medicine and flavouring. Effects on microbes, arthritis and cancer cells
+  are known only from laboratory and animal studies. Large doses cause vomiting, and the root can
+  trigger skin allergy, especially in people sensitive to daisies.
 external_ids:
   gbif: 3148340
   wikidata: Q697416
@@ -245,7 +250,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Molecules antimicrobial/ethnobotanical study). Further
   enriched 2026-06-13 with three PubMed studies - a total-sesquiterpene-lactone
   anti-inflammatory/anti-arthritic study (REF-0538), an antistaphylococcal essential-oil study (REF-0539)

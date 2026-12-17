@@ -6,6 +6,11 @@ common_names:
 - Snowball tree
 - High cranberry
 family: Adoxaceae
+summary: >-
+  Cramp bark comes from the guelder rose, a shrub of damp hedgerows with white flowers and red
+  berries. As its name suggests, it is a traditional remedy for muscle and menstrual cramps,
+  although no clinical trials have tested this. Effects on cancer cells are from the laboratory. The
+  raw berries are toxic, and bittersweet nightshade is a lookalike.
 external_ids:
   gbif: 2888605
   wikidata: Q156928
@@ -220,7 +225,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-07'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herbal Reality monograph; ScienceDirect overview).
   Viburnum opulus is poorly covered by clinical trials, so some actions remain needs-review. Originally a
   skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (menstrual-cramps, muscle-spasm,

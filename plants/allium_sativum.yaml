@@ -5,6 +5,12 @@ common_names:
 - cultivated garlic
 - common garlic
 family: Amaryllidaceae
+summary: >-
+  Garlic is a bulbous herb believed to come from Central Asia and now grown worldwide as food and
+  medicine. Meta-analyses of randomized trials show that it lowers blood pressure, cholesterol and
+  blood sugar, although the quality of the trials varies. It can increase the effect of
+  blood-thinning medicines, and wild lookalikes such as autumn crocus and lily of the valley are
+  poisonous.
 external_ids:
   gbif: 2856681
   wikidata: Q23400
@@ -587,7 +593,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

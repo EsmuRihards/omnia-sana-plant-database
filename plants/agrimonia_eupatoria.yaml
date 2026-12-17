@@ -6,6 +6,11 @@ common_names:
 - Church steeples
 - Sticklewort
 family: Rosaceae
+summary: >-
+  Agrimony is an erect, downy perennial of dry grassland, hedgerows and field margins. It is
+  traditionally used as a gargle for mild mouth and throat inflammation and for diarrhoea. One
+  randomized trial found that it lowered a raised liver enzyme, while effects on cancer cells have
+  been seen only in the laboratory. It is not recommended in pregnancy.
 external_ids:
   gbif: 3001956
   wikidata: Q156865
@@ -314,7 +319,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (EMA monograph, Herbal Reality, peer-reviewed
   review). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (diarrhea,
   sore-throat, indigestion, wounds); symptom associations retained and now part-mapped and cited. Further

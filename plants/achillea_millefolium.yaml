@@ -6,6 +6,11 @@ common_names:
 - milfoil
 - soldiers' woundwort
 family: Asteraceae
+summary: >-
+  Yarrow is a mat-forming perennial herb of meadows, roadsides and pastures across Europe and
+  temperate Asia. Randomized trials support moderate benefits for heavy menstrual bleeding, minor
+  wounds and sore mouths during chemotherapy. It can trigger allergy in people sensitive to the
+  daisy family, medicinal use is avoided in pregnancy, and poison hemlock is a deadly lookalike.
 external_ids:
   gbif: 3120060
   wikidata: Q25408
@@ -563,7 +568,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+website+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

@@ -7,6 +7,11 @@ common_names:
 - bishop's lace
 common_slug: wild-carrot
 family: Apiaceae
+summary: >-
+  Wild carrot is a biennial of dry grassland and roadsides and the wild relative of the cultivated
+  carrot. In one randomized trial, carrot seed improved low sexual desire in women, while effects on
+  cancer cells are from the laboratory. Gathering it is dangerous, because it closely resembles
+  deadly plants, including poison hemlock, water hemlock and hemlock water-dropwort.
 external_ids:
   gbif: 3034742
   wikidata: Q30056
@@ -576,7 +581,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-10'
 provenance: pubmed
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Created 2026-07-10 as a new medicinal-plant record (wild carrot, Daucus carota). 17 PubMed-verified @article
   sources (REF-2708..REF-2724), each adversarially checked to be genuinely Daucus carota (rejected
   wrong-species Daucus gracilis, parsnip, Panax panaxydol papers, a retracted CVD review, and

@@ -860,6 +860,14 @@ def main():
             if d["id"] in seen_ids:
                 errors.append(f"{name}: duplicate id '{d['id']}' (also {seen_ids[d['id']]})")
             seen_ids[d["id"]] = name
+        # The opening paragraph of the plant page. Only its form can be checked here; that
+        # every statement is backed by the record is the editor's job (schema description).
+        sm = d.get("summary")
+        if sm is not None:
+            if not isinstance(sm, str) or not 35 <= len(sm.split()) <= 75:
+                errors.append(f"{name}: summary must be a text of 40-70 words")
+            elif re.search(r"[\u2013\u2014]", sm) or not sm.rstrip().endswith("."):
+                errors.append(f"{name}: summary uses a long dash or does not end with a full stop")
         if "Unknown" in str(d.get("family", "")):
             warnings.append(f"{name}: family is '{d.get('family')}'")
         for a in d.get("actions", []):

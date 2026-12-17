@@ -7,6 +7,11 @@ common_names:
 - wild chamomile
 - Scented Mayweed
 family: Asteraceae
+summary: >-
+  Chamomile is an aromatic annual with small daisy-like flowers, used worldwide as a calming tea.
+  Randomized trials show that its extract reduces anxiety and that a mouthwash helps inflamed gums,
+  although one network analysis found no clear effect on anxiety. Sleep quality also improved in
+  trials. It is very safe for most people, but those allergic to ragweed or daisies may react.
 external_ids:
   gbif: 8370958
   wikidata: Q28437
@@ -597,7 +602,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

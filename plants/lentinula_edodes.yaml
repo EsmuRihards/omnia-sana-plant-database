@@ -6,6 +6,11 @@ common_names:
 - Chinese forest mushroom
 - black mushroom
 family: Omphalotaceae
+summary: >-
+  Shiitake is an edible fungus that grows on fallen broadleaf trees in East Asia and is cultivated
+  worldwide. Clinical studies give good evidence that its extract lentinan improves tumour response
+  and quality of life alongside chemotherapy, without a proven survival benefit. Raw or undercooked
+  shiitake can cause a distinctive itchy, streaky rash.
 external_ids:
   gbif: 2537743
   wikidata: Q320999
@@ -218,7 +223,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

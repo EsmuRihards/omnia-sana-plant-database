@@ -5,6 +5,11 @@ common_names:
 - common tansy
 - bitter buttons
 family: Asteraceae
+summary: >-
+  Tansy is a strong-smelling perennial with yellow, button-like flowers, common on roadsides and
+  waste ground in Europe. It was once used to expel worms and to keep flies away, and antibacterial
+  effects of its oil are known only from the laboratory. The oil is mostly thujone and large doses
+  have caused seizures, so tansy is not recommended for internal use.
 external_ids:
   gbif: 3118274
   wikidata: Q27079
@@ -247,7 +252,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

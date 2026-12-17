@@ -6,6 +6,11 @@ common_names:
 - Sundrop
 - Fever plant
 family: Onagraceae
+summary: >-
+  Evening primrose is a tall biennial with yellow flowers that open in the evening, grown for the
+  oil in its seeds. A randomized trial found fewer severe hot flushes with the oil, but results for
+  breast pain are mixed, with one meta-analysis showing no benefit. It may increase bleeding with
+  warfarin, and foxglove leaves are a poisonous lookalike.
 external_ids:
   gbif: 3188924
   wikidata: Q157353
@@ -257,7 +262,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (BMC Complementary Medicine and Therapies
   systematic review; Cochrane review of EPO/borage oil for eczema). Evidence for most symptom claims is
   weak or negative, reflected in needs-review action statuses. Originally a skeleton imported from the

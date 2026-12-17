@@ -5,6 +5,11 @@ common_names:
 - bee balm
 - sweet balm
 family: Lamiaceae
+summary: >-
+  Lemon balm is a lemon-scented perennial of the mint family from southern Europe, widely grown in
+  gardens. Meta-analyses of clinical trials give strong evidence that it reduces symptoms of anxiety
+  and depression and lowers cholesterol. It is generally very safe, but it may interact with
+  sedatives and thyroid medicines, and high doses are avoided in pregnancy.
 external_ids:
   gbif: 5341501
   wikidata: Q148396
@@ -400,7 +405,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

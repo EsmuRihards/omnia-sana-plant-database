@@ -6,6 +6,11 @@ common_names:
 - Holy thistle
 - Silybum
 family: Asteraceae
+summary: >-
+  Milk thistle is a robust Mediterranean thistle with white-veined leaves, grown for seeds that
+  contain silymarin. Meta-analyses show that silymarin lowers liver enzymes in non-alcoholic fatty
+  liver disease, although a 2025 Cochrane review rated the certainty as low to very low. It is very
+  well tolerated, with occasional mild stomach upset and allergy in people sensitive to daisies.
 external_ids:
   gbif: 3145214
   wikidata: Q193798
@@ -280,7 +285,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Phytotherapy Research safety/toxicity
   review; Biomedicine & Pharmacotherapy review). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (liver-support, detox, indigestion, inflammation); associations retained

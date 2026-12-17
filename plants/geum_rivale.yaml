@@ -7,6 +7,11 @@ common_names:
 - nodding avens
 common_slug: water-avens
 family: Rosaceae
+summary: >-
+  Water avens is a perennial of damp woods and streamsides, with nodding, purplish, bell-shaped
+  flowers. Its astringent root was traditionally used for diarrhoea and stomach complaints, and
+  anti-inflammatory and antibacterial effects have been seen only in the laboratory. The high tannin
+  content can upset digestion and reduce the absorption of iron and some medicines.
 external_ids:
   gbif: 5369701
   powo: urn:lsid:ipni.org:names:725355-1
@@ -340,7 +345,7 @@ lookalikes_review:
   - REF-2769
 provenance: pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Created 2026-07-10. 17 refs REF-2761..REF-2777: 9 genuine Geum rivale (its species-specific
   literature is thin - phytochem-heavy) + 8 clearly-labelled Geum urbanum (wood avens) congener refs supplying
   the antimicrobial/anticancer/antiviral/antidiabetic pharmacology. >=15 total met via genuine + labelled

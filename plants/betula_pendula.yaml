@@ -7,6 +7,11 @@ common_names:
 - European White Birch
 - East Asian White Birch
 family: Betulaceae
+summary: >-
+  Silver birch is a slender pioneer tree of poor, acidic soils across Europe, used for its leaves,
+  bark and sap. A licensed gel made from birch bark helps the wounds of epidermolysis bullosa, a
+  rare skin disease, to close. Uses for joints rest on laboratory studies, as do effects of birch
+  buds on cancer cells.
 external_ids:
   gbif: 5331916
   powo: urn:lsid:ipni.org:names:295174-1
@@ -285,7 +290,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

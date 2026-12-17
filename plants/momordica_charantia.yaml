@@ -6,6 +6,11 @@ common_names:
 - Karela
 - Balsam pear
 family: Cucurbitaceae
+summary: >-
+  Bitter melon is a tropical climbing vine whose very bitter unripe fruit is eaten as a vegetable.
+  Results for type 2 diabetes are mixed: some trials found lower blood sugar, while a Cochrane
+  review found no clear effect. It can stimulate the womb and must be avoided in pregnancy, and
+  people with G6PD deficiency should not eat the seeds.
 external_ids:
   gbif: 2874581
   wikidata: Q428750
@@ -288,7 +293,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Frontiers in Pharmacology
   and Int J Mol Sci reviews; WebMD safety monograph). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (blood-sugar, indigestion); associations retained and now part-mapped and

@@ -5,6 +5,11 @@ common_names:
 - Garden parsley
 - Curly parsley
 family: Apiaceae
+summary: >-
+  Parsley is a biennial of the carrot family from the central Mediterranean, grown worldwide as a
+  kitchen herb. It is a traditional digestive and mild diuretic, and protective effects on the liver
+  and kidneys are known only from animal studies. Medicinal doses must be avoided in pregnancy, and
+  wild plants can be confused with deadly hemlock and fool's parsley.
 external_ids:
   gbif: 7828157
   wikidata: Q25284
@@ -318,7 +323,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (J Agric Food Chem updated review of parsley).
   Further enriched 2026-06-13 with two PubMed studies - a diuretic mechanism-of-action study (REF-0545,
   Kreydiyyeh & Usta 2002) and a constituents/medicinal review (REF-0546, Mahmood et al. 2014); a furanocoumarins

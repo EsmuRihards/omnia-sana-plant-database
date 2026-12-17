@@ -5,6 +5,11 @@ common_names:
 - White willow
 - European willow
 family: Salicaceae
+summary: >-
+  Willow bark comes from the white willow, a large tree of riverbanks, and contains salicin, a
+  natural relative of aspirin. Randomized trials give strong evidence that the extract relieves low
+  back pain, while results for osteoarthritis are mixed. It is not suitable for people allergic to
+  aspirin, children with a viral illness or anyone taking blood thinners.
 external_ids:
   wikidata: Q156918
 parts_used:
@@ -238,7 +243,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and regulatory literature (Phytotherapy Research
   systematic review; EMA HMPC monograph for Salicis cortex). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (pain, headache, inflammation, arthritis, fever, back-pain); associations

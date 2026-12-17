@@ -6,6 +6,11 @@ common_names:
 - English plantain
 - Lamb's tongue
 family: Plantaginaceae
+summary: >-
+  Ribwort plantain is a common perennial of meadows and lawns, with narrow, ribbed leaves. The EU
+  accepts its traditional use for dry cough and irritation of the mouth and throat, and the crushed
+  leaf is a folk remedy for small wounds and insect bites. Antibacterial and anti-inflammatory
+  effects have been shown in the laboratory. It is generally well tolerated.
 external_ids:
   gbif: 8208358
   wikidata: Q157408
@@ -266,7 +271,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC and ESCOP monographs).
   Note: distinct from the book''s Plantago major (greater plantain). Originally a skeleton imported from
   the omniasana.bio Symptom-to-Plant Lookup tool (cough, sore-throat, wounds, inflammation, bronchitis);

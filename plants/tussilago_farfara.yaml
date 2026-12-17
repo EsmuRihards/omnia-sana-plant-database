@@ -9,6 +9,11 @@ common_names:
 - Kuan Dong Hua
 - Farfarae Flos
 family: Asteraceae
+summary: >-
+  Coltsfoot is a low perennial of damp clay and bare ground whose yellow flowers appear before the
+  hoof-shaped leaves. Its Latin name refers to its ancient use for coughs, a use that rests on
+  tradition and laboratory studies. The plant contains pyrrolizidine alkaloids, which damage the
+  liver, so homemade teas and other internal use are not advised.
 external_ids:
   gbif: 3149879
   wikidata: Q26302
@@ -291,7 +296,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-01'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

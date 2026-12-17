@@ -6,6 +6,12 @@ common_names:
 - Wu wei zi
 - Magnolia berry
 family: Schisandraceae
+summary: >-
+  Schisandra is a woody vine from northeast China, Korea and the Russian Far East, known in Chinese
+  as the five-flavour berry. Reviews of adaptogens, including schisandra, report good evidence for
+  effects on stress, fatigue and concentration, although much of this research covers groups of
+  herbs or older Russian studies. It affects how the body handles many medicines and is avoided in
+  pregnancy.
 external_ids:
   gbif: 7696841
   wikidata: Q900986
@@ -290,7 +296,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Antioxidants review of Schisandra; Nutrients
   adaptogens review/meta-analysis). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (fatigue, stress, liver-support, cognitive-function); associations retained and now part-mapped

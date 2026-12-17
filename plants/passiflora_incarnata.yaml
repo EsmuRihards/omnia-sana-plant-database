@@ -6,6 +6,11 @@ common_names:
 - Purple passionflower
 - Passion vine
 family: Passifloraceae
+summary: >-
+  Passionflower is a climbing vine from the south-eastern United States. Randomized trials show that
+  it reduces anxiety before surgery and dental treatment and improves sleep, although a network
+  meta-analysis found no clear effect on anxiety overall. It adds to the effect of alcohol,
+  sedatives and sleep medicines, and is not recommended in pregnancy or breastfeeding.
 external_ids:
   gbif: 2874218
   wikidata: Q128939
@@ -225,7 +230,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and regulatory literature (Nutrients systematic review;
   EMA HMPC monograph for Passiflorae herba). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (anxiety, insomnia, stress, nervous-tension); associations retained and now part-mapped

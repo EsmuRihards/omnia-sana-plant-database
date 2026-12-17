@@ -7,6 +7,11 @@ common_names:
 - flannel leaf
 - velvet plant
 family: Scrophulariaceae
+summary: >-
+  Great mullein is a tall biennial with soft, felt-like leaves and a single yellow flower spike. One
+  randomized trial suggests that a cream helps wounds to heal, while its traditional use is for
+  coughs and sore throats. Anticancer effects are from the laboratory only. Tea must be strained to
+  remove fine hairs, and foxglove is a poisonous lookalike.
 external_ids:
   gbif: 3171949
   wikidata: Q160095
@@ -272,7 +277,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-07'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

@@ -5,6 +5,11 @@ common_names:
 - garden dill
 - European dill
 family: Apiaceae
+summary: >-
+  Dill is an aromatic annual herb of the carrot family, grown for its leaves and seeds.
+  Meta-analyses of trials give good evidence that it lowers LDL cholesterol and improves insulin
+  resistance, although one trial in people with high blood lipids found no effect. It is widely used
+  as food, but wild plants can be confused with poison hemlock.
 external_ids:
   gbif: 3034646
   wikidata: Q26686
@@ -361,7 +366,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

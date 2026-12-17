@@ -7,6 +7,11 @@ common_names:
 former_slugs:
 - ginko
 family: Ginkgoaceae
+summary: >-
+  Ginkgo is a long-lived tree native to China and planted worldwide for its tolerance of pollution.
+  A 2026 Cochrane review found that a standardised leaf extract brings small to moderate
+  improvements in dementia, but little or none in milder memory problems, and it did not prevent
+  dementia. It should not be combined with warfarin or aspirin without advice.
 external_ids:
   gbif: 2687885
   wikidata: Q43284
@@ -375,7 +380,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

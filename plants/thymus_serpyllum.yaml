@@ -6,6 +6,11 @@ common_names:
 - creeping thyme
 - elfin thyme
 family: Lamiaceae
+summary: >-
+  Breckland thyme, or wild thyme, is a creeping, aromatic subshrub of dry heaths and sandy grassland
+  across Europe. One randomized trial suggests that its extract eases persistent digestive
+  discomfort, while effects on cancer cells are from the laboratory. It is safe in cooking, but the
+  essential oil must be diluted before it touches the skin.
 external_ids:
   gbif: 6409622
   wikidata: Q147251
@@ -207,7 +212,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

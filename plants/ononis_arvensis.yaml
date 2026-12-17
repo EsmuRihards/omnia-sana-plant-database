@@ -6,6 +6,12 @@ common_names:
 - cammock
 common_slug: field-restharrow
 family: Fabaceae
+summary: >-
+  Field restharrow is a strong-smelling, pink-flowered subshrub of the pea family from central
+  Europe and Asia. Its root is a folk remedy for urinary infections and skin diseases. Effects on
+  microbes, platelets and cancer cells have been shown only in the laboratory, and no safety
+  assessment exists for this species. Its plant oestrogens call for caution in hormone-sensitive
+  conditions.
 external_ids:
   gbif: 2977171
   wikidata: Q164263
@@ -357,7 +363,7 @@ lookalikes_review:
   - REF-2748
 provenance: pubmed
 status: verified
-last_updated: '2026-11-20'
+last_updated: '2026-12-17'
 internal_notes: 'Created 2026-07-10. 20 refs REF-2741..REF-2760: 12 genuine Ononis arvensis (chiefly phytochemistry - the
   species'' own literature is analytical-heavy) + 8 clearly-labelled Ononis spinosa congener refs supplying
   the pharmacology of Ononidis radix (the officinal diuretic; O. arvensis is used interchangeably). >=15

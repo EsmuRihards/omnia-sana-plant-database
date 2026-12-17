@@ -4,6 +4,11 @@ common_names:
 - Canadian goldenrod
 - Canada goldenrod
 family: Asteraceae
+summary: >-
+  Canadian goldenrod is a tall, yellow-flowered perennial from North America, now invasive in much
+  of Europe. Indigenous peoples used it as a medicine, and it is a traditional remedy for the
+  urinary tract. Anti-inflammatory and antibacterial effects have been shown only in laboratory and
+  animal studies. Ragwort, which is toxic to the liver, is a lookalike.
 external_ids:
   gbif: 5389029
   powo: urn:lsid:ipni.org:names:249454-1
@@ -371,7 +376,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-08-04'
 provenance: pubmed+web
 status: verified
-last_updated: '2026-11-20'
+last_updated: '2026-12-17'
 internal_notes: 'New record created 2026-08-04 (Canadian goldenrod campaign). Species deliberately kept distinct
   from the existing solidago-virgaurea record: S. canadensis and S. virgaurea are routinely conflated and
   most pharmacopoeial "goldenrod" therapeutic literature (EMA/HMPC monograph, Commission E) is virgaurea-specific.

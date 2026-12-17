@@ -7,6 +7,11 @@ common_names:
 - Periploca of the Woods
 - Meshasringi
 family: Apocynaceae
+summary: >-
+  Gymnema is a woody climber from the tropical forests of India whose leaf is a traditional remedy
+  for diabetes. Meta-analyses show lower blood sugar, cholesterol and triglycerides in type 2
+  diabetes, although most trials were small and of low quality. It can add to the effect of diabetes
+  medicines and cause low blood sugar.
 external_ids:
   gbif: 8040540
   powo: 'urn:lsid:ipni.org:names:60454719-2'
@@ -227,7 +232,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: pubmed
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: '2026-07-03: new record created for the safety-data campaign (gymnema was previously absent,
   blocking antidiabetic herb-drug/herb-herb records). Built from PubMed-verified sources: Baskaran 1990
   GS4 clinical trial (REF-2465), Kumar 2010 open-label trial (REF-2466), Alam 2018 enzyme-inhibitor review

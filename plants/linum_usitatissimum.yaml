@@ -6,6 +6,11 @@ common_names:
 - common flax
 - flax
 family: Linaceae
+summary: >-
+  Flaxseed is the seed of common flax, an annual grown since prehistory for fibre and oil.
+  Meta-analyses of trials give strong evidence that it lowers blood pressure and improves blood
+  sugar control, with whole or ground seed working better than the oil. It can reduce the absorption
+  of medicines, which should be taken 1 to 2 hours apart.
 external_ids:
   gbif: 2873861
   wikidata: Q45108
@@ -409,7 +414,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

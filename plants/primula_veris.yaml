@@ -6,6 +6,11 @@ common_names:
 - cowslip primrose
 - keyflower
 family: Primulaceae
+summary: >-
+  Cowslip is a spring perennial of chalky meadows, with clusters of yellow flowers. The EU accepts
+  its traditional use to loosen phlegm in coughs caused by colds, a use based on long experience
+  rather than clinical trials. People allergic to primulas should avoid it, and it can irritate the
+  stomach.
 external_ids:
   gbif: 8377689
   wikidata: Q157552
@@ -214,7 +219,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

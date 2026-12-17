@@ -6,6 +6,11 @@ common_names:
 - rosehip
 - wild rose
 family: Rosaceae
+summary: >-
+  Dog rose is an arching, thorny shrub of hedges and woodland edges in Europe, known for its red
+  hips. Placebo-controlled trials and a meta-analysis give strong evidence that a standardised rose
+  hip powder reduces pain in osteoarthritis. The hips are widely used in teas and jams and are safe
+  as food, with only minor digestive side effects.
 external_ids:
   gbif: 3002461
   wikidata: Q146066
@@ -285,7 +290,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

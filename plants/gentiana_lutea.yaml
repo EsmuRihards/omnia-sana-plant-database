@@ -6,6 +6,11 @@ common_names:
 - Bitterwort
 - Great yellow gentian
 family: Gentianaceae
+summary: >-
+  Yellow gentian is a tall perennial of mountain meadows in central and southern Europe, whose root
+  contains some of the bitterest natural compounds known. It is traditionally taken to stimulate
+  appetite and ease indigestion. People with stomach ulcers should avoid it, and it is easily
+  confused with white hellebore, which is highly poisonous.
 external_ids:
   gbif: 3170040
   wikidata: Q158572
@@ -209,7 +214,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (EMA HMPC monograph for Gentianae radix;
   Molecules study of gentian iridoids and gastric stimulation). Originally a skeleton imported from the
   omniasana.bio Symptom-to-Plant Lookup tool (indigestion, bloating, appetite-loss, nausea); associations

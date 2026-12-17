@@ -6,6 +6,11 @@ common_names:
 - Bee nettle
 - Dumb nettle
 family: Lamiaceae
+summary: >-
+  White dead nettle looks like a stinging nettle but has no stinging hairs, and it carries white,
+  hooded flowers. It grows in hedgerows and gardens across Europe. Folk medicine used the flowers
+  for catarrh, skin inflammation and heavy discharge. Laboratory studies show a calming effect on
+  immune cells, but clinical evidence is limited.
 external_ids:
   gbif: 2926683
   wikidata: Q157626
@@ -276,7 +281,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+website+pubmed
 status: verified
-last_updated: '2026-11-19'
+last_updated: '2026-12-17'
 internal_notes: 'Ingested from the omniasana.bio Materia Medica page (https://omniasana.bio/white-dead-nettle-lamium-album/).
   New species not in the book manuscript. Identification, distribution and collection notes from the source
   are retained in the bibliography (some references are cited at plant level). | 2026-06-15: migrated to

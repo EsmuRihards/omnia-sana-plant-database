@@ -4,6 +4,11 @@ common_names:
 - Rosemary
 - garden rosemary
 family: Lamiaceae
+summary: >-
+  Rosemary is an evergreen shrub of dry, sunny Mediterranean coasts, known for its needle-like,
+  fragrant leaves. Randomized trials give strong evidence for effects on memory and thinking, and
+  good evidence that it reduces anxiety. It is safe in cooking, but the essential oil should not be
+  swallowed in large amounts and may trigger seizures in people with epilepsy.
 external_ids:
   gbif: 10902460
   wikidata: Q102240169
@@ -329,7 +334,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

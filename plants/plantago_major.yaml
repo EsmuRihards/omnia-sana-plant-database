@@ -6,6 +6,11 @@ common_names:
 - common plantain
 - waybread
 family: Plantaginaceae
+summary: >-
+  Greater plantain, or broadleaf plantain, is one of the most widespread wild plants in the world,
+  growing on paths and in lawns. Small randomized trials suggest a moderate benefit for cough in
+  acute bronchitis and for sore mouths during radiotherapy. The leaf is also a folk remedy for
+  wounds. It is considered very safe, and allergic reactions are uncommon.
 external_ids:
   gbif: 3189767
   wikidata: Q157154
@@ -457,7 +462,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+website+pubmed
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

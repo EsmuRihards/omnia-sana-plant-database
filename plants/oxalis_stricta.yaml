@@ -7,6 +7,11 @@ common_names:
 - sheep sorrel (woodsorrel)
 common_slug: yellow-woodsorrel
 family: Oxalidaceae
+summary: >-
+  Common yellow woodsorrel is a small weed of gardens and fields with clover-like leaves and a sour
+  taste. In South and East Asian folk medicine it was used to cool fevers and quench thirst, and its
+  leaves are eaten raw in small amounts. It is rich in oxalic acid, so people prone to kidney stones
+  should avoid it.
 external_ids:
   gbif: 9823072
   wikidata: Q158332
@@ -255,7 +260,7 @@ lookalikes_review:
   - REF-2778
 provenance: pubmed
 status: verified
-last_updated: '2026-11-13'
+last_updated: '2026-12-17'
 internal_notes: 'Created 2026-07-10. SPARSE species: genuine Oxalis stricta-specific medicinal literature
   is only 2 papers (REF-2778 oxalate/ascorbate metabolism; REF-2779 O. stricta-extract ZnO nanoparticle
   anticancer). The rest of PubMed for O. stricta is genomics/invasion-ecology/floristics/entomology (rejected).

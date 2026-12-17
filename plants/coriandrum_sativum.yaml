@@ -7,6 +7,11 @@ common_names:
 - dhania/dhanya
 - pak chee
 family: Apiaceae
+summary: >-
+  Coriander is a slender annual of the carrot family, grown worldwide for its leaves and seeds.
+  Small randomized trials suggest a moderate benefit for migraine, using a fruit syrup, and for
+  athlete's foot, using an ointment. It is safe as food for most people, although allergies occur.
+  Wild plants can be confused with hemlock and fool's parsley.
 external_ids:
   gbif: 3034871
   wikidata: Q41611
@@ -339,7 +344,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

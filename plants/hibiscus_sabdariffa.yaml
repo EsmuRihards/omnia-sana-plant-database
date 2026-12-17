@@ -6,6 +6,11 @@ common_names:
 - Sorrel
 - Karkade
 family: Malvaceae
+summary: >-
+  Hibiscus, or roselle, is a tropical shrub grown for its red flower calyces, which make a tart tea.
+  Meta-analyses of randomized trials give strong evidence that it lowers blood pressure, mostly when
+  it is raised, although a Cochrane review was more cautious. It can add to the effect of blood
+  pressure medicines, and medicinal doses are avoided in pregnancy.
 external_ids:
   gbif: 3152582
   wikidata: Q319390
@@ -293,7 +298,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Nutrition Reviews meta-analysis; Foods
   systematic review/meta-analysis). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (high-blood-pressure, high-cholesterol); associations retained and now part-mapped and cited.

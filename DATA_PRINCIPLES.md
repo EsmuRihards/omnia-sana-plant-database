@@ -1,4 +1,4 @@
-<!-- structure-fingerprint: d2b572b87214 -->
+<!-- structure-fingerprint: ef8f28388f94 -->
 <!-- doc-version: 1.4  ·  last-updated: 2026-11-10 -->
 
 # Omnia Sana — Data Principles (canonical, model-agnostic)
@@ -366,6 +366,16 @@ Name these plainly so no one mistakes green checks for safety:
 ---
 
 ## 10. Changelog
+
+- **v1.7 - 2026-12-17.** Added the additive plant field **`summary`** (opening paragraph of the
+  plant page, 40-70 words, hand-written for all 189 plants from their own records, including
+  contrary trials and reviews). `validate.py` checks length, dashes and the final full stop;
+  that each statement is backed by the record stays an editorial duty. `build.py` passes it
+  through into `plants.json` unchanged. Consumers: the plant page header (theme `single.php`)
+  and its JSON-LD description (os-plant-pages.php); the monograph and comparison renderers skip
+  it. Absent = the page opens with its date line. Also new: `scripts/stamp_dates.py` and the
+  rule that a public edit must move `last_updated`. Structural change -> fingerprint reconciled.
+  Model: Claude Opus 5.5.
 
 - **v1.6 - 2026-11-13.** Symptom deep re-sweep finished: batches 1-12 re-swept and batches 14-19
   given their first second-pass + deep audit, so all 188 plants now carry the strict

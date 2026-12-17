@@ -5,6 +5,11 @@ common_names:
 - Common burdock
 - Wild rhubarb
 family: Asteraceae
+summary: >-
+  Lesser burdock is a common biennial weed of waste ground and roadsides, used in the same way as
+  the better-studied greater burdock. Anti-inflammatory, pain-relieving and anticancer effects have
+  been reported only in laboratory and animal studies. It may lower blood sugar, medicinal doses are
+  avoided in pregnancy, and deadly nightshade is a dangerous lookalike.
 external_ids:
   gbif: 5393103
   wikidata: Q20996
@@ -248,7 +253,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herbal Reality and Drugs.com monographs).
   Medicinal burdock is usually Arctium lappa; A. minus is used similarly. The book database already contains
   A. lappa (Greater Burdock). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup

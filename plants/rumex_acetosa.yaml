@@ -6,6 +6,11 @@ common_names:
 - sorrel
 - oseille
 family: Polygonaceae
+summary: >-
+  Common sorrel is a sour-leaved perennial of meadows and pastures across Europe, eaten in spring
+  soups and salads. It is a traditional remedy for indigestion and skin complaints, supported only
+  by laboratory studies. It is high in oxalates, which matters for people with kidney stones, and
+  poisonous lookalikes include lords-and-ladies and foxglove.
 external_ids:
   gbif: 2888951
   wikidata: Q26297
@@ -287,7 +292,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-08'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

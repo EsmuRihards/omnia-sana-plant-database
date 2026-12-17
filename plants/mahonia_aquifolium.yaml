@@ -6,6 +6,11 @@ common_names:
 - Holly-leaved barberry
 - Berberis aquifolium
 family: Berberidaceae
+summary: >-
+  Oregon grape is an evergreen shrub with holly-like leaves from the Pacific Northwest of North
+  America. Trials give strong evidence that a cream made from it reduces mild to moderate psoriasis,
+  and good evidence that it helps eczema. Its root contains berberine, so it should not be taken by
+  mouth in pregnancy or breastfeeding and can interact with medicines.
 external_ids:
   gbif: 3033865
   wikidata: Q158303
@@ -214,7 +219,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (J Clin Aesthet Dermatol review
   of topical Mahonia for psoriasis/eczema; Herbal Reality monograph). Mahonia aquifolium = Berberis aquifolium.
   Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (psoriasis, eczema,

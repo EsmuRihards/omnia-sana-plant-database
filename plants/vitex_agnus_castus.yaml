@@ -6,6 +6,11 @@ common_names:
 - Monk's pepper
 - Agnus castus
 family: Lamiaceae
+summary: >-
+  Chasteberry is an aromatic Mediterranean shrub whose berries are also known as monk's pepper.
+  Randomized trials and meta-analyses show that it relieves premenstrual syndrome and cyclical
+  breast pain, although reviews point to weaknesses in many of the trials. It acts on hormones, so
+  it is avoided in pregnancy and alongside hormonal or antipsychotic medicines.
 external_ids:
   gbif: 2925562
   wikidata: Q259318
@@ -230,7 +235,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-12-07'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Planta Medica efficacy review; Drug Safety
   adverse-events review; Frontiers in Endocrinology prolactin review). Vitex is now placed in Lamiaceae
   (formerly Verbenaceae). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup

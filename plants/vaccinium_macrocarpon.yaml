@@ -6,6 +6,11 @@ common_names:
 - Large cranberry
 - Bearberry
 family: Ericaceae
+summary: >-
+  American cranberry is a trailing evergreen of acidic bogs in North America, grown for its tart red
+  berries. A Cochrane review gives strong evidence that it helps to prevent repeated urinary tract
+  infections in women and children. It prevents infections rather than treating them. People taking
+  warfarin or prone to kidney stones should seek advice first.
 external_ids:
   gbif: 2882841
   wikidata: Q149397
@@ -289,7 +294,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (systematic review/network
   meta-analysis, mechanistic review, NCCIH). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (uti); the association is retained and now cited. | 2026-06-15: migrated to entity schema

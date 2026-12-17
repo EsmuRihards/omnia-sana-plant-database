@@ -6,6 +6,11 @@ common_names:
 - Opium lettuce
 - Lactucarium
 family: Asteraceae
+summary: >-
+  Wild lettuce is a tall, bristly biennial of dry waste ground whose bitter milky sap gave it the
+  name opium lettuce. It is a folk remedy for sleeplessness and pain, and its compounds were
+  sedative and pain-relieving in mice, but clinical evidence is lacking. It can add to the effect of
+  alcohol and sedatives.
 external_ids:
   gbif: 3140346
   wikidata: Q578927
@@ -231,7 +236,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: needs-review
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from general literature (Herbal Reality and RxList monographs). Record
   status set to needs-review because of the overdose toxicity risk and limited modern evidence. Originally
   a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (insomnia, pain, nervous-tension,

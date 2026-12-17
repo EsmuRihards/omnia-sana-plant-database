@@ -5,6 +5,11 @@ common_names:
 - Aniseed
 - Anise seed
 family: Apiaceae
+summary: >-
+  Anise is an annual of the carrot family from the eastern Mediterranean, grown for its sweet,
+  liquorice-scented seeds. Single randomized trials suggest a moderate benefit for indigestion and,
+  as oil capsules, for irritable bowel syndrome and low mood. It is safe in food amounts but can
+  cause allergy. Wild plants can be confused with poison hemlock.
 external_ids:
   gbif: 8080300
   wikidata: Q28692
@@ -261,7 +266,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

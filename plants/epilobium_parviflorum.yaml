@@ -5,6 +5,11 @@ common_names:
 - Small-flowered willowherb
 - Hoary willowherb
 family: Onagraceae
+summary: >-
+  This small-flowered willowherb is a perennial of stream banks, marshes and fens in Europe and
+  western Asia. The EU herbal monograph accepts its traditional use as a tea for urinary symptoms of
+  an enlarged prostate, once a doctor has excluded serious disease. Other effects have been shown
+  only in the laboratory. Longer-term safety data are limited.
 external_ids:
   gbif: 3189157
   wikidata: Q159094
@@ -210,7 +215,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Journal of Ethnopharmacology activity
   study; Complementary Therapies in Medicine RCT). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (prostate-support, uti, inflammation); associations retained and now part-mapped

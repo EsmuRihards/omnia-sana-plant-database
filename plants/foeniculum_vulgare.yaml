@@ -5,6 +5,11 @@ common_names:
 - Common Fennel
 - Florence Fennel
 family: Apiaceae
+summary: >-
+  Fennel is an aromatic perennial of the carrot family from the Mediterranean, grown for its leaves,
+  bulbs and seeds. Meta-analyses of small randomized trials give strong evidence that it relieves
+  period pain. The EU advises limiting medicinal use of bitter fennel to two weeks, and wild plants
+  can be confused with poison hemlock.
 external_ids:
   gbif: 3034922
   wikidata: Q43511
@@ -412,7 +417,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. Enriched

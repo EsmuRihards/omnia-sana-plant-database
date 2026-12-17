@@ -5,6 +5,11 @@ common_names:
 - wild caraway
 - meridian fennel
 family: Apiaceae
+summary: >-
+  Caraway is a biennial of meadows and grassy roadsides, grown as a spice and traditionally taken
+  for bloating and wind. Single randomized trials suggest a moderate benefit for irritable bowel
+  syndrome, using warm oil poultices, and for weight loss. Anticancer effects have been studied only
+  in rats. It is safe as food, but poison hemlock is a deadly lookalike.
 external_ids:
   gbif: 3034714
   wikidata: Q26811
@@ -279,7 +284,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

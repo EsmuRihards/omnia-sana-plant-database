@@ -5,6 +5,11 @@ common_names:
 - common valerian
 - garden valerian
 family: Caprifoliaceae
+summary: >-
+  Valerian is a tall perennial of damp meadows and riverbanks in Europe and Asia, with a
+  strong-smelling root taken for sleep. Some trials show better sleep quality as people judge it
+  themselves, but others found no benefit, and a 2024 review concluded that firm support is lacking.
+  It should not be combined with alcohol or sedatives, and poison hemlock is a deadly lookalike.
 external_ids:
   gbif: 2888763
   wikidata: Q157819
@@ -363,7 +368,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-07'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

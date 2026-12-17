@@ -6,6 +6,11 @@ common_names:
 - English violet
 - Banafsha
 family: Violaceae
+summary: >-
+  Sweet violet is a low perennial of hedge banks and woodland edges, with fragrant purple flowers in
+  early spring. Randomized trials give strong evidence that violet extract improves sleep, and
+  moderate evidence that violet syrup eases coughs in children with asthma. It contains salicylates,
+  related to aspirin, and large doses of the root cause vomiting.
 external_ids:
   gbif: 5331181
   wikidata: Q108684
@@ -321,7 +326,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-07'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herbal Reality and RxList monographs). Note:
   distinct from the book''s Viola tricolor (heartsease). Originally a skeleton imported from the
   omniasana.bio Symptom-to-Plant Lookup tool (cough, insomnia, sore-throat, headache); associations retained

@@ -5,6 +5,11 @@ common_names:
 - Black currant
 - Cassis
 family: Grossulariaceae
+summary: >-
+  Blackcurrant is a northern European shrub grown for its dark, vitamin-rich berries, while its
+  leaves are used for tea. Small trials suggest a moderate effect on cholesterol and on the rise in
+  blood sugar after sweet drinks, while results for muscle soreness after exercise are mixed. The
+  berries are safe as food for most people, with only occasional stomach upset or allergy.
 external_ids:
   gbif: 2986192
   wikidata: Q146604
@@ -279,7 +284,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

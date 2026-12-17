@@ -6,6 +6,11 @@ common_names:
 - Heath speedwell
 - Gypsyweed
 family: Plantaginaceae
+summary: >-
+  Common speedwell is a creeping perennial of heaths and open woodland with small lilac-blue
+  flowers. It is a European folk remedy for coughs and stomach complaints, supported only by
+  laboratory and animal studies. Products are often mixed with a related species, so a reliable
+  source matters, and its safety in pregnancy is not established.
 external_ids:
   gbif: 3172049
   wikidata: Q156402
@@ -185,7 +190,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-13'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Frontiers in Pharmacology
   authentication/phytochemistry study; HerbaZest monograph). Speedwell is poorly covered by clinical trials,
   so most actions are needs-review. Originally a skeleton imported from the omniasana.bio Symptom-to-Plant

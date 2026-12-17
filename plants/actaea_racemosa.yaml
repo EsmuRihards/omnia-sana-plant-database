@@ -6,6 +6,11 @@ common_names:
 - Cimicifuga
 - Rattleweed
 family: Ranunculaceae
+summary: >-
+  Black cohosh is a tall woodland perennial from eastern North America whose root and rhizome are
+  used for menopausal symptoms. Meta-analyses of randomized trials show fewer hot flushes than with
+  placebo, although a Cochrane review and several trials found no benefit. Rare cases of liver
+  injury have been reported, and it is not recommended in pregnancy or breastfeeding.
 external_ids:
   gbif: 6376106
   wikidata: Q682257
@@ -324,7 +329,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Climacteric meta-analysis; Integrative
   Cancer Therapies systematic review). Actaea racemosa = Cimicifuga racemosa. Originally a skeleton imported
   from the omniasana.bio Symptom-to-Plant Lookup tool (menopause, hot-flashes, pms, anxiety); associations

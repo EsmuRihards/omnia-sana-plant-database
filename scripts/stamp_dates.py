@@ -23,6 +23,7 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOT_PUBLIC = {"internal_notes", "last_updated", "provenance", "status"}
 LINE = re.compile(r"^last_updated:.*$", re.M)
+Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
 
 def public_view(o):
@@ -41,25 +42,42 @@ def _git(*args):
     return r.stdout.decode("utf-8", "replace") if r.returncode == 0 else None
 
 
+def _at_head(rels):
+    """{path: text at HEAD} for many files in one git call (one `git show` per file
+    made a commit that touches all 189 plants take minutes)."""
+    r = subprocess.run(["git", "-C", ROOT, "cat-file", "--batch"], capture_output=True,
+                       input="".join(f"HEAD:{x}\n" for x in rels).encode("utf-8"))
+    out, buf, i = {}, r.stdout, 0
+    for rel in rels:
+        nl = buf.index(b"\n", i)
+        head = buf[i:nl].split()
+        i = nl + 1
+        if head[-1] == b"missing":
+            continue
+        size = int(head[2])
+        out[rel] = buf[i:i + size].decode("utf-8", "replace")
+        i += size + 1
+    return out
+
+
 def stale():
     """[(path, old_date)] for plants edited since HEAD with an unchanged date.
     Empty when git is unavailable, and in CI, where HEAD already is the pushed commit."""
-    changed = _git("diff", "--name-only", "HEAD", "--", "plants")
-    out = []
-    for rel in (changed or "").splitlines():
+    changed = _git("diff", "--name-only", "HEAD", "--", "plants") or ""
+    rels = [r for r in changed.splitlines() if r.endswith(".yaml") and os.path.exists(os.path.join(ROOT, r))]
+    if not rels:
+        return []
+    today, out = datetime.date.today().isoformat(), []
+    day = lambda text: (LINE.search(text) or [""])[0].split(":", 1)[-1].strip().strip("'\"")
+    for rel, before in _at_head(rels).items():  # a new plant has no HEAD version; required fields cover it
         path = os.path.join(ROOT, rel)
-        if not rel.endswith(".yaml") or not os.path.exists(path):
-            continue
-        before = _git("show", f"HEAD:{rel}")
-        if not before:
-            continue  # new plant: its date is checked by the required-fields rule
-        old = yaml.safe_load(before)
         with open(path, encoding="utf-8") as f:
-            new = yaml.safe_load(f)
-        if public_view(old) != public_view(new) and \
-                str(new.get("last_updated")) <= str(old.get("last_updated")) and \
-                str(new.get("last_updated")) != datetime.date.today().isoformat():
-            out.append((path, str(old.get("last_updated"))))
+            now = f.read()
+        old_day, new_day = day(before), day(now)
+        if new_day > old_day or new_day == today:
+            continue  # the date already moved: nothing to compare
+        if public_view(yaml.load(before, Loader=Loader)) != public_view(yaml.load(now, Loader=Loader)):
+            out.append((path, old_day))
     return out
 
 

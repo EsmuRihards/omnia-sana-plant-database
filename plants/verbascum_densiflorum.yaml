@@ -6,6 +6,11 @@ common_names:
 - Great mullein
 - Denseflower mullein
 family: Scrophulariaceae
+summary: >-
+  Dense-flowered mullein is a tall, woolly biennial of dry, sunny ground with a spike of large
+  yellow flowers. The EU accepts the traditional use of its flowers for a sore throat with a dry
+  cough and cold, a use based on experience rather than trials. Tea must be strained to remove the
+  irritating hairs. Foxglove is a poisonous lookalike.
 external_ids:
   gbif: 3171939
   wikidata: Q163927
@@ -219,7 +224,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-13'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC monograph and
   ESCOP monograph, which cover V. densiflorum together with V. thapsus and V. phlomoides). Originally
   a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (cough, bronchitis, earache,

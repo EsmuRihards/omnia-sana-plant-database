@@ -5,6 +5,11 @@ common_names:
 - Maize silk
 - Stigma maydis
 family: Poaceae
+summary: >-
+  Corn silk is the bundle of fine threads at the tip of a maize cob, dried for tea. A meta-analysis
+  of five trials gives good evidence that it improves blood pressure control when added to
+  medicines, and one trial suggests lower blood sugar. Effects on cancer cells are from the
+  laboratory. It can add to the effect of diuretics and diabetes medicines.
 external_ids:
   gbif: 5290052
   wikidata: Q11575
@@ -236,7 +241,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-07'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Molecules phytochemical and pharmacological review). Further
   enriched 2026-06-13 with two PubMed studies - a renal diuretic mechanism study in conscious rats
   (REF-0557, Velazquez et al. 2005) and a gestational toxicology study confirming maysin as the predominant

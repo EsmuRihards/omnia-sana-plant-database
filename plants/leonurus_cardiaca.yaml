@@ -5,6 +5,11 @@ common_names:
 - throw-wort
 - lion's tail
 family: Lamiaceae
+summary: >-
+  Motherwort is a tall perennial of roadsides and waste ground, long used in Europe and Asia for
+  nervous heart complaints and menstrual problems. Its use rests mainly on tradition, with few good
+  clinical studies. It stimulates the womb and must not be used in pregnancy, and it may add to the
+  effect of blood thinners and blood pressure medicines.
 external_ids:
   gbif: 5341389
   wikidata: Q161130
@@ -256,7 +261,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

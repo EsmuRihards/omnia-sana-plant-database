@@ -6,6 +6,11 @@ common_names:
 - may tree
 - whitethorn
 family: Rosaceae
+summary: >-
+  Hawthorn is a thorny tree, one of the most common in European hedgerows, whose flowers, leaves and
+  berries are used for the heart. A Cochrane review found that the extract eases symptoms of chronic
+  heart failure alongside standard treatment, but two large trials did not confirm a clear benefit.
+  Effects on cancer cells are from the laboratory. It can interact with digoxin.
 external_ids:
   gbif: 9220780
   wikidata: Q161511
@@ -273,7 +278,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

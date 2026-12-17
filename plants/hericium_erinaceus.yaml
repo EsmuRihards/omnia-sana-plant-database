@@ -4,6 +4,11 @@ common_names:
 - Lions mane
 - Lauvas krēpes
 family: Hericiaceae
+summary: >-
+  Lion's mane is a white, spine-covered fungus that grows on old oak and beech trees and is widely
+  cultivated. Small placebo-controlled trials suggest improved thinking in mild cognitive impairment
+  and early Alzheimer's disease. Effects on cancer cells are known only from the laboratory. Mild
+  stomach upset is the most common side effect, and allergic reactions are rare.
 external_ids:
   gbif: 5248508
   wikidata: Q19737
@@ -223,7 +228,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

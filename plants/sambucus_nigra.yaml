@@ -8,6 +8,11 @@ common_names:
 - common elder
 - elderflower
 family: Adoxaceae
+summary: >-
+  Elder is a shrub of hedgerows and woodland edges across Europe, with creamy flower heads and black
+  berries. Small trials show that elderberry shortens colds, but a larger influenza trial found no
+  benefit. Raw or unripe berries, leaves and stems can cause vomiting and diarrhoea, so berries must
+  be cooked. Dwarf elder is a poisonous lookalike.
 external_ids:
   gbif: 2888728
   wikidata: Q22701
@@ -303,7 +308,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-27'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

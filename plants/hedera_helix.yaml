@@ -5,6 +5,11 @@ common_names:
 - Common ivy
 - English ivy
 family: Araliaceae
+summary: >-
+  Common ivy is an evergreen climber of woods and walls across Europe, and a standardised extract of
+  its leaf is used in cough medicines. Placebo-controlled trials show that one extract eases acute
+  cough and bronchitis, although a review of all ivy products rated the effect as minimal. Only
+  standardised products are suitable, because the fresh plant contains irritant saponins.
 external_ids:
   gbif: 8351737
   wikidata: Q26354
@@ -223,7 +228,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (two clinical effectiveness studies of
   standardised ivy-leaf extract in acute bronchitis / productive cough). Originally a skeleton imported
   from the omniasana.bio Symptom-to-Plant Lookup tool (cough, bronchitis); associations retained and now

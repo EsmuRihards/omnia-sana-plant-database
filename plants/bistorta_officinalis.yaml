@@ -7,6 +7,11 @@ common_names:
 - Easter-ledges
 - Adderwort
 family: Polygonaceae
+summary: >-
+  Bistort is a perennial of temperate Europe and Asia with an S-shaped root that contains about 20%
+  tannin, making it one of the strongest astringent herbs. It was used to stop bleeding and for mild
+  diarrhoea. Antibacterial and anticancer effects have been shown only in the laboratory. High or
+  prolonged intake can upset the stomach and reduce iron absorption.
 external_ids:
   gbif: 7925535
   wikidata: Q112917
@@ -239,7 +244,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-19'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Journal of Ethnopharmacology activity study;
   WebMD monograph). Bistorta officinalis = Persicaria bistorta = Polygonum bistorta. Originally a skeleton
   imported from the omniasana.bio Symptom-to-Plant Lookup tool (diarrhea, sore-throat, wounds); associations

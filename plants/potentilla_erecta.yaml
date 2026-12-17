@@ -6,6 +6,11 @@ common_names:
 - Septfoil
 - Bloodroot
 family: Rosaceae
+summary: >-
+  Tormentil is a small yellow-flowered perennial of heaths, moors and acidic grassland, with a root
+  very rich in tannins. A randomized trial in children suggests that the root extract shortens
+  rotavirus diarrhoea. It is also used as a gargle for sore throats. Diarrhoea that lasts more than
+  3 to 4 days, or comes with fever or blood, needs medical care.
 external_ids:
   gbif: 5365576
   wikidata: Q160098
@@ -233,7 +238,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC and ESCOP monographs
   for Tormentillae rhizoma). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup
   tool (diarrhea, sore-throat, ibd); associations retained and now part-mapped and cited. Further enriched

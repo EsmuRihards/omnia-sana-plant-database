@@ -5,6 +5,11 @@ common_names:
 - Red raspberry
 - Garden raspberry
 family: Rosaceae
+summary: >-
+  Raspberry leaf comes from the wild and garden raspberry and is best known as a tea taken to
+  prepare for childbirth. A randomized trial did not confirm that it shortens labour, and its safety
+  in pregnancy is not well studied, so a midwife or doctor should be asked first. Another trial
+  suggests a moderate effect on knee osteoarthritis pain.
 external_ids:
   gbif: 2993094
   wikidata: Q12252383
@@ -180,7 +185,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-19'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (BMC Complementary Medicine and Therapies
   observational study; ANZJOG survey). Evidence is weak/observational, reflected in needs-review action
   statuses. Note: distinct from the book''s Rubus fruticosus (blackberry leaf). Originally a skeleton

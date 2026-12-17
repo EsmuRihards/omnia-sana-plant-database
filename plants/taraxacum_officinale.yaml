@@ -12,6 +12,11 @@ common_names:
 - Irish daisy
 - Monk's head
 family: Asteraceae
+summary: >-
+  Dandelion is a deep-rooted perennial of lawns and meadows, found on every continent except
+  Antarctica and eaten as a bitter salad. It is a traditional digestive and diuretic, and a small
+  human study of the leaf extract gives limited support for the latter. Effects on cancer cells are
+  from laboratory and animal studies. It is not suitable for people with gallstones.
 external_ids:
   gbif: 5394163
   wikidata: Q131219
@@ -516,7 +521,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed
 status: verified
-last_updated: '2026-12-01'
+last_updated: '2026-12-17'
 internal_notes: 'Worked example. Curated from the omniasana.bio Materia Medica post (https://omniasana.bio/dandelion-taraxacum-officinale/).
   Unlike the bulk book-ingested records, actions are mapped to specific parts and references per the source
   post. The Kew Plants of the World Online entry is shared with the book ingestion (REF-0248). | 2026-06-15:

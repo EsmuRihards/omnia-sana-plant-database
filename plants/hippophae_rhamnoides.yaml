@@ -5,6 +5,11 @@ common_names:
 - common sea buckthorn
 - seaberry
 family: Elaeagnaceae
+summary: >-
+  Sea buckthorn is a thorny shrub of coastal dunes and riverbanks with bright orange, sour berries.
+  Meta-analyses give good evidence that it lowers cholesterol and triglycerides, mainly in people
+  with abnormal blood lipids, and one trial found that the oil eases dry eyes. Eating large amounts
+  for months can harmlessly turn the skin yellow.
 external_ids:
   gbif: 3039285
   powo: 'urn:lsid:ipni.org:names:323851-1'
@@ -299,7 +304,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-26'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

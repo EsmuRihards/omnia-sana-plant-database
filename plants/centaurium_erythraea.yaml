@@ -6,6 +6,11 @@ common_names:
 - European centaury
 - Feverwort
 family: Gentianaceae
+summary: >-
+  Centaury is a slender, pink-flowered herb of dry grassland, dunes and open woodland. It is one of
+  the classic European bitter herbs, traditionally taken for poor appetite and mild indigestion.
+  This use rests on tradition and laboratory studies. Because bitters increase stomach acid, it is
+  not suitable for people with stomach or duodenal ulcers.
 external_ids:
   gbif: 5414457
   wikidata: Q156870
@@ -268,7 +273,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-12'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and general literature (EMA HMPC assessment report;
   Herbal Reality monograph). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup
   tool (indigestion, appetite-loss, bloating); associations retained and now part-mapped and cited. Further

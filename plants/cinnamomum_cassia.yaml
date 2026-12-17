@@ -6,6 +6,11 @@ common_names:
 - Cassia bark
 - Rou gui
 family: Lauraceae
+summary: >-
+  Cassia cinnamon is the bark of an evergreen tree from southern China and Southeast Asia, and the
+  type of cinnamon used in most studies. Meta-analyses find that it can lower blood sugar and
+  cholesterol, mostly in type 2 diabetes, although a Cochrane review judged the evidence
+  insufficient. It can add to the effect of diabetes medicines.
 external_ids:
   gbif: 6688
   powo: 'urn:lsid:ipni.org:names:77109079-1'
@@ -286,7 +291,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-25'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Annals of Family Medicine meta-analysis;
   cassia-bark glucose/lipid meta-analysis). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (blood-sugar, high-cholesterol, indigestion); associations retained and now part-mapped

@@ -7,6 +7,11 @@ common_names:
 - bruisewort
 - boneset
 family: Boraginaceae
+summary: >-
+  Comfrey is a bristly perennial of riverbanks and damp meadows, traditionally used on sprains and
+  bruises. Randomized trials give good evidence that a root ointment relieves acute back pain and
+  ankle sprains. It must not be taken by mouth or put on broken skin, because its alkaloids can
+  seriously harm the liver. Foxglove is a deadly lookalike.
 external_ids:
   gbif: 7558421
   wikidata: Q157561
@@ -308,7 +313,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-08'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

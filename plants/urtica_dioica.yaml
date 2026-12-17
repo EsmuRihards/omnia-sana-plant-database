@@ -4,6 +4,11 @@ common_names:
 - Stinging Nettle
 - common nettle
 family: Urticaceae
+summary: >-
+  Stinging nettle is a common perennial of disturbed ground near people, which loses its sting when
+  heated or dried. Meta-analyses give good evidence that it lowers fasting blood sugar in type 2
+  diabetes, and trials show that the root eases urinary symptoms of an enlarged prostate. It may add
+  to the effect of diabetes and blood pressure medicines.
 external_ids:
   gbif: 7960979
   powo: urn:lsid:ipni.org:names:260630-2
@@ -329,7 +334,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-01'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

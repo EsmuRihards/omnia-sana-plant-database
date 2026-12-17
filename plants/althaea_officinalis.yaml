@@ -5,6 +5,11 @@ common_names:
 - Marsh mallow
 - White mallow
 family: Malvaceae
+summary: >-
+  Marshmallow is a downy perennial of salt marshes, ditches and riverbanks, valued for the soothing
+  mucilage in its root. Small randomized trials suggest a moderate benefit for eczema and irritated
+  skin. It is very well tolerated, but the mucilage can slow the absorption of medicines, which are
+  best taken about an hour before or after it.
 external_ids:
   gbif: 3152520
   wikidata: Q158496
@@ -242,7 +247,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-24'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC monograph for
   Althaeae radix; ESCOP monograph). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (cough, sore-throat, indigestion, acid-reflux, skin-irritation); associations retained and

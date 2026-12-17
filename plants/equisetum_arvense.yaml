@@ -7,6 +7,11 @@ common_names:
 - mare's tail
 - scouring rush
 family: Equisetaceae
+summary: >-
+  Field horsetail is a spore-bearing perennial, common on damp and disturbed ground across the
+  northern hemisphere. Single randomized trials suggest a moderate effect as a diuretic and, as an
+  ointment, on healing wounds. Long or excessive use can cause vitamin B1 deficiency, and the
+  similar marsh horsetail is poisonous, so correct identification is essential.
 external_ids:
   gbif: 7924597
   wikidata: Q107592
@@ -311,7 +316,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-08'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

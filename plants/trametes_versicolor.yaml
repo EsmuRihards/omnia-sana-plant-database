@@ -6,6 +6,11 @@ common_names:
 - many-zoned polypore
 - yun zhi
 family: Polyporaceae
+summary: >-
+  Turkey tail is a thin, banded bracket fungus that grows in tiers on dead hardwood worldwide.
+  Meta-analyses give strong evidence that its extracts, PSK and PSP, improve survival when added to
+  standard cancer treatment, mainly in gastric, breast and colorectal cancer, although a Cochrane
+  review rated the certainty as low. It is an addition to treatment, not a replacement.
 external_ids:
   gbif: 2548311
   wikidata: Q753833
@@ -274,7 +279,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-01'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

@@ -5,6 +5,11 @@ common_names:
 - Common thyme
 - Garden thyme
 family: Lamiaceae
+summary: >-
+  Thyme is a low, aromatic subshrub from the western Mediterranean, used in cooking and in cough
+  remedies. Randomized trials suggest a moderate benefit for coughs in children with asthma and for
+  period pain, where it matched ibuprofen in one trial. Food amounts are safe, but undiluted thyme
+  oil is a strong irritant and should not be swallowed.
 external_ids:
   gbif: 5341442
   powo: 'urn:lsid:ipni.org:names:461765-1'
@@ -276,7 +281,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-01'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (EMA HMPC monograph for
   Thymi herba; Phytotherapy Research carvacrol review). Note: this is Thymus vulgaris (garden thyme),
   distinct from the book''s Thymus serpyllum (Breckland thyme). Originally a skeleton imported from the

@@ -5,6 +5,11 @@ common_names:
 - Golden poppy
 - Cup of gold
 family: Papaveraceae
+summary: >-
+  California poppy is an orange-flowered herb of open grassland and hillsides in the western United
+  States and Mexico, used as a medicine by indigenous peoples of California. The EU accepts its
+  traditional use as a mild aid to sleep, supported by laboratory studies rather than trials. It can
+  add to the effect of alcohol and sedatives.
 external_ids:
   gbif: 2888380
   wikidata: Q158795
@@ -220,7 +225,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-11-20'
+last_updated: '2026-12-17'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (GABA-A receptor pharmacology study; CYP/P-gp/PXR
   herb-drug-interaction study). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (insomnia, anxiety, nervous-tension, pain); associations retained and now part-mapped and

@@ -7,6 +7,11 @@ common_names:
 - Eneberries / Enebær
 - Jeneverbes
 family: Cupressaceae
+summary: >-
+  Common juniper is an evergreen conifer of heaths, moors and rocky hillsides, and its berry-like
+  cones flavour gin. Single randomized trials suggest a moderate benefit for indigestion and period
+  pain, while effects on cancers are known only from laboratory and animal studies. It is avoided in
+  pregnancy and kidney disease, and savin juniper is poisonous.
 external_ids:
   gbif: 2684709
   wikidata: Q26325
@@ -314,7 +319,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-11-19'
+last_updated: '2026-12-17'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

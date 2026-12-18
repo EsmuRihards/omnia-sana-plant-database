@@ -3486,10 +3486,11 @@
      "note": "Garlic supplements lowered the liver enzymes ALT and AST vs control in meta-analyses of randomized trials in chronic liver disease and in non-alcoholic fatty liver disease, where fatty liver also improved more often than with placebo",
      "reference_ids": [
       "REF-5091",
-      "REF-5092"
+      "REF-5092",
+      "REF-5863"
      ],
      "status": "verified",
-     "evidence": 8,
+     "evidence": 9,
      "label": "Liver support"
     },
     {
@@ -3736,7 +3737,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "garlic"
   },
   {
@@ -4032,10 +4033,12 @@
       "REF-3421",
       "REF-3422",
       "REF-5110",
-      "REF-5111"
+      "REF-5111",
+      "REF-5889",
+      "REF-5930"
      ],
      "status": "verified",
-     "evidence": 9,
+     "evidence": 10,
      "label": "Oral & throat health"
     },
     {
@@ -4058,7 +4061,8 @@
      "status": "verified",
      "null_result_ids": [
       "REF-5103",
-      "REF-5104"
+      "REF-5104",
+      "REF-5927"
      ],
      "evidence": 7,
      "label": "Irritable bowel syndrome (IBS)"
@@ -4082,6 +4086,17 @@
      "status": "verified",
      "evidence": 5,
      "label": "Bruising"
+    },
+    {
+     "condition": "pain",
+     "note": "Aloe vera gel reduced pressure-ulcer pain more than a saline dressing in a double-blind randomized trial, and reduced burn-wound pain compared with silver sulfadiazine in a second randomized trial; both trials used an active dressing as comparator rather than placebo",
+     "reference_ids": [
+      "REF-5886",
+      "REF-5905"
+     ],
+     "status": "needs-review",
+     "evidence": 6,
+     "label": "Pain (general)"
     }
    ],
    "contraindications": [
@@ -4228,7 +4243,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "synonyms": [
     "Aloe barbadensis"
    ],
@@ -8191,13 +8206,15 @@
    "indications": [
     {
      "condition": "arthritis",
-     "note": "inferred from anti-inflammatory action",
-     "reference_ids": [],
+     "note": "Topical Artemisia absinthium 3% ointment improved pain, physical function and stiffness in knee osteoarthritis in a randomized double-blind trial; the liniment form gave a less durable response and the comparator was piroxicam gel rather than placebo",
+     "reference_ids": [
+      "REF-6025"
+     ],
      "status": "needs-review",
      "mechanistic_exclude_ids": [
       "REF-0112"
      ],
-     "evidence": 1,
+     "evidence": 5,
      "label": "Arthritis / joint pain"
     },
     {
@@ -8400,7 +8417,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "drug_class_interactions": [
     {
      "drug_class": "anticoagulants-antiplatelets",
@@ -9751,7 +9768,8 @@
      ],
      "status": "verified",
      "null_result_ids": [
-      "REF-5196"
+      "REF-5196",
+      "REF-6075"
      ],
      "evidence": 10,
      "label": "Memory"
@@ -9883,7 +9901,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "water-hyssop"
   },
   {
@@ -11215,7 +11233,8 @@
       "REF-0573",
       "REF-0574",
       "REF-1810",
-      "REF-3463"
+      "REF-3463",
+      "REF-6141"
      ],
      "status": "verified",
      "mechanistic_exclude_ids": [
@@ -11255,9 +11274,13 @@
       "REF-0573",
       "REF-0574",
       "REF-1810",
-      "REF-3463"
+      "REF-3463",
+      "REF-6115"
      ],
      "status": "verified",
+     "null_result_ids": [
+      "REF-6119"
+     ],
      "evidence": 10,
      "label": "Pain (general)"
     },
@@ -11357,6 +11380,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Oral & throat health"
+    },
+    {
+     "condition": "muscle-soreness",
+     "note": "A standardized Boswellia serrata extract reduced delayed-onset muscle soreness and sped recovery after repeated downhill running compared with placebo in a randomized trial in 50 recreationally active men",
+     "reference_ids": [
+      "REF-6138"
+     ],
+     "status": "needs-review",
+     "evidence": 5,
+     "label": "Muscle soreness"
     }
    ],
    "contraindications": [
@@ -11442,7 +11475,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "drug_class_interactions": [
     {
      "drug_class": "cyp3a4-substrates",
@@ -12824,7 +12857,8 @@
      ],
      "note": "A full-spectrum cannabis extract reduced chronic low back pain in a phase 3 trial, and topical hemp seed oil reduced knee osteoarthritis pain (randomized trials); meta-analyses found cannabinoid medicines reduce chronic pain modestly, with more side effects, and adding them to opioids did not ease cancer pain",
      "null_result_ids": [
-      "REF-5233"
+      "REF-5233",
+      "REF-6212"
      ],
      "evidence": 9,
      "label": "Pain (general)"
@@ -13057,7 +13091,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "hemp"
   },
   {
@@ -16172,7 +16206,8 @@
       "REF-0101"
      ],
      "null_result_ids": [
-      "REF-3505"
+      "REF-3505",
+      "REF-6320"
      ],
      "evidence": 8,
      "label": "Blood sugar / diabetes support"
@@ -16347,7 +16382,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "synonyms": [
     "Cinnamomum zeylanicum"
    ],
@@ -17605,10 +17640,11 @@
      "condition": "migraine",
      "note": "A coriander fruit syrup reduced the frequency, duration and severity of migraine attacks more than placebo in a triple-blind randomized trial",
      "reference_ids": [
-      "REF-5278"
+      "REF-5278",
+      "REF-6392"
      ],
      "status": "verified",
-     "evidence": 5,
+     "evidence": 6,
      "label": "Migraine"
     }
    ],
@@ -17728,7 +17764,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "coriander"
   },
   {
@@ -18787,6 +18823,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Menopause"
+    },
+    {
+     "condition": "fatigue",
+     "note": "Saffron 30 mg twice daily for 60 days reduced daytime fatigue and improved sleep quality in a randomized single-blind trial in 76 adults with pulmonary sarcoidosis; the control arm received sleep-hygiene counselling rather than placebo",
+     "reference_ids": [
+      "REF-6410"
+     ],
+     "status": "needs-review",
+     "evidence": 5,
+     "label": "Fatigue / low energy"
     }
    ],
    "contraindications": [
@@ -18951,7 +18997,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "saffron"
   },
   {
@@ -19508,6 +19554,9 @@
      "mechanistic_exclude_ids": [
       "REF-0002"
      ],
+     "null_result_ids": [
+      "REF-6470"
+     ],
      "evidence": 5,
      "label": "Indigestion"
     },
@@ -19841,7 +19890,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "turmeric"
   },
   {
@@ -25918,13 +25967,14 @@
      "condition": "anxiety",
      "note": "Fennel reduced anxiety in postmenopausal women in a randomized trial; a meta-analysis found effects on psychological health unclear",
      "reference_ids": [
-      "REF-3557"
+      "REF-3557",
+      "REF-6609"
      ],
      "status": "verified",
      "null_result_ids": [
       "REF-1642"
      ],
-     "evidence": 5,
+     "evidence": 6,
      "label": "Anxiety"
     },
     {
@@ -26138,7 +26188,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "fennel"
   },
   {
@@ -28396,10 +28446,11 @@
      "condition": "depression",
      "note": "A meta-analysis of 21 trials found ginkgo lowered depression scores compared with control groups",
      "reference_ids": [
-      "REF-3567"
+      "REF-3567",
+      "REF-6685"
      ],
      "status": "verified",
-     "evidence": 7,
+     "evidence": 8,
      "label": "Low mood / depression"
     },
     {
@@ -28657,7 +28708,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "ginkgo"
   },
   {
@@ -29024,6 +29075,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Low mood / depression"
+    },
+    {
+     "condition": "menstrual-cramps",
+     "note": "Licorice syrup reduced pain intensity in primary dysmenorrhoea in a randomized triple-blind trial in 60 women, with no significant difference from ibuprofen; the trial had no placebo arm",
+     "reference_ids": [
+      "REF-6723"
+     ],
+     "status": "needs-review",
+     "evidence": 5,
+     "label": "Menstrual cramps"
     }
    ],
    "contraindications": [
@@ -29146,7 +29207,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "constituents": [
     {
      "name": "Triterpenoid saponins (glycyrrhizin/glycyrrhizic acid)",
@@ -31025,7 +31086,10 @@
       "REF-0567",
       "REF-1846",
       "REF-1847",
-      "REF-3582"
+      "REF-3582",
+      "REF-6846",
+      "REF-6837",
+      "REF-6817"
      ],
      "status": "verified",
      "null_result_ids": [
@@ -31078,6 +31142,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Liver support"
+    },
+    {
+     "condition": "kidney-support",
+     "note": "Hibiscus extract added to valsartan improved kidney-function and lipid measures more than hydrochlorothiazide added to valsartan in a randomized trial in 70 patients with type 2 diabetic nephropathy; the comparator arm performed better for blood pressure and glucose",
+     "reference_ids": [
+      "REF-6816"
+     ],
+     "status": "needs-review",
+     "evidence": 5,
+     "label": "Kidney support"
     }
    ],
    "contraindications": [
@@ -31204,7 +31278,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "hibiscus"
   },
   {
@@ -31887,6 +31961,9 @@
       "REF-3595"
      ],
      "status": "verified",
+     "null_result_ids": [
+      "REF-6887"
+     ],
      "evidence": 6,
      "label": "Menopause"
     },
@@ -32050,7 +32127,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "hop"
   },
   {
@@ -32655,14 +32732,15 @@
       "REF-0154",
       "REF-0842",
       "REF-1797",
-      "REF-1798"
+      "REF-1798",
+      "REF-6894"
      ],
      "status": "verified",
      "null_result_ids": [
       "REF-3596",
       "REF-3597"
      ],
-     "evidence": 8,
+     "evidence": 9,
      "label": "Low mood / depression"
     },
     {
@@ -32714,10 +32792,11 @@
      "condition": "psoriasis",
      "note": "A St John's wort ointment lowered psoriasis severity scores vs its base in a small single-blind half-side randomized trial",
      "reference_ids": [
-      "REF-3604"
+      "REF-3604",
+      "REF-6895"
      ],
      "status": "verified",
-     "evidence": 5,
+     "evidence": 6,
      "label": "Psoriasis"
     },
     {
@@ -32729,6 +32808,27 @@
      "status": "verified",
      "evidence": 5,
      "label": "Arthritis / joint pain"
+    },
+    {
+     "condition": "oral-health",
+     "note": "A 3% St John's wort gel improved soft-tissue healing and reduced pain in tooth-extraction sockets in a split-mouth randomized trial, and a St John's wort chewing gum reduced plaque, gingival bleeding and salivary Streptococcus mutans compared with placebo gum",
+     "reference_ids": [
+      "REF-6916",
+      "REF-6891"
+     ],
+     "status": "needs-review",
+     "evidence": 6,
+     "label": "Oral & throat health"
+    },
+    {
+     "condition": "pain",
+     "note": "St John's wort ointment reduced perineal pain after episiotomy compared with placebo at eight hours, five days and ten days in a triple-blind randomized trial; no difference was seen at four hours",
+     "reference_ids": [
+      "REF-6893"
+     ],
+     "status": "needs-review",
+     "evidence": 5,
+     "label": "Pain (general)"
     }
    ],
    "contraindications": [
@@ -32969,7 +33069,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "perforate-st-john-s-wort"
   },
   {
@@ -36092,10 +36192,11 @@
      "note": "Inhaled lavender reduced postoperative pain (systematic review of randomized trials), and lavender eased episiotomy pain (systematic review)",
      "reference_ids": [
       "REF-3616",
-      "REF-3617"
+      "REF-3617",
+      "REF-6997"
      ],
      "status": "verified",
-     "evidence": 8,
+     "evidence": 9,
      "label": "Pain (general)"
     },
     {
@@ -36321,7 +36422,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "lavender"
   },
   {
@@ -38629,10 +38730,11 @@
      "reference_ids": [
       "REF-3646",
       "REF-3647",
-      "REF-0480"
+      "REF-0480",
+      "REF-7043"
      ],
      "status": "verified",
-     "evidence": 6,
+     "evidence": 7,
      "label": "Oral & throat health"
     }
    ],
@@ -38693,7 +38795,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "mallow"
   },
   {
@@ -39423,6 +39525,9 @@
       "REF-0112",
       "REF-0189"
      ],
+     "null_result_ids": [
+      "REF-7057"
+     ],
      "evidence": 8,
      "label": "Insomnia / sleeplessness"
     },
@@ -39578,10 +39683,12 @@
      "reference_ids": [
       "REF-3635",
       "REF-3636",
-      "REF-3637"
+      "REF-3637",
+      "REF-7075",
+      "REF-7058"
      ],
      "status": "verified",
-     "evidence": 9,
+     "evidence": 10,
      "label": "Oral & throat health"
     },
     {
@@ -39814,7 +39921,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "synonyms": [
     "Matricaria recutita",
     "Chamomilla recutita"
@@ -40276,10 +40383,11 @@
      "condition": "pms",
      "note": "Lemon balm capsules (1,200 mg a day over three menstrual cycles) improved psychosomatic symptoms, anxiety, sleep problems and social functioning compared with placebo in teenage girls with premenstrual syndrome (randomized trial)",
      "reference_ids": [
-      "REF-5494"
+      "REF-5494",
+      "REF-7091"
      ],
      "status": "verified",
-     "evidence": 5,
+     "evidence": 6,
      "label": "PMS / premenstrual syndrome"
     },
     {
@@ -40291,6 +40399,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Low libido"
+    },
+    {
+     "condition": "pain",
+     "note": "Lemon balm capsules reduced postpartum after-pain more than mefenamic acid in a randomized single-blind trial in 110 women; the trial had no placebo arm",
+     "reference_ids": [
+      "REF-7089"
+     ],
+     "status": "needs-review",
+     "evidence": 5,
+     "label": "Pain (general)"
     }
    ],
    "contraindications": [
@@ -40408,7 +40526,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "lemon-balm"
   },
   {
@@ -40862,13 +40980,15 @@
      "note": "Inhaled peppermint oil reduced nausea and vomiting after surgery in randomized trials; for nausea and vomiting in pregnancy, peppermint oil inhalation was no better than placebo (single-blind randomized trial)",
      "reference_ids": [
       "REF-3669",
-      "REF-3670"
+      "REF-3670",
+      "REF-7121",
+      "REF-7116"
      ],
      "status": "verified",
      "null_result_ids": [
       "REF-5501"
      ],
-     "evidence": 6,
+     "evidence": 7,
      "label": "Nausea"
     }
    ],
@@ -41032,7 +41152,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "peppermint"
   },
   {
@@ -41270,14 +41390,15 @@
       "REF-1213",
       "REF-1220",
       "REF-1221",
-      "REF-3671"
+      "REF-3671",
+      "REF-7124"
      ],
      "status": "verified",
      "null_result_ids": [
       "REF-3396",
       "REF-3672"
      ],
-     "evidence": 8,
+     "evidence": 9,
      "label": "Blood sugar / diabetes support"
     },
     {
@@ -41436,7 +41557,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "bitter-melon"
   },
   {
@@ -42447,7 +42568,9 @@
      "note": "Oral black seed oil reduced knee osteoarthritis pain, WOMAC scores and paracetamol use compared with placebo (randomized double-blind trial); in a 2024 systematic review, topical oil beat placebo for pain in three of four trials but oral forms were inconsistent, and a processed black seed formula did not differ from placebo (randomized trial)",
      "reference_ids": [
       "REF-5522",
-      "REF-5523"
+      "REF-5523",
+      "REF-7225",
+      "REF-7219"
      ],
      "status": "needs-review",
      "mechanistic_exclude_ids": [
@@ -42456,7 +42579,7 @@
      "null_result_ids": [
       "REF-5524"
      ],
-     "evidence": 8,
+     "evidence": 9,
      "label": "Arthritis / joint pain"
     },
     {
@@ -42652,10 +42775,11 @@
      "condition": "sinusitis",
      "note": "Black seed extract nasal drops improved chronic rhinosinusitis symptoms (SNOT-22) more than sesame oil placebo after 4 weeks (randomized double-blind trial)",
      "reference_ids": [
-      "REF-5526"
+      "REF-5526",
+      "REF-7218"
      ],
      "status": "verified",
-     "evidence": 5,
+     "evidence": 6,
      "label": "Sinusitis"
     },
     {
@@ -42698,6 +42822,37 @@
      "status": "verified",
      "evidence": 5,
      "label": "PMS / premenstrual syndrome"
+    },
+    {
+     "condition": "depression",
+     "note": "Nigella sativa oil added to sertraline lowered depression and DASS-21 scores more than placebo added to sertraline over ten weeks in 52 men with major depressive disorder",
+     "reference_ids": [
+      "REF-7196"
+     ],
+     "status": "needs-review",
+     "evidence": 3,
+     "label": "Low mood / depression"
+    },
+    {
+     "condition": "menstrual-cramps",
+     "note": "Topical Nigella sativa oil reduced pain intensity compared with placebo in a randomized double-blind trial in 124 students with primary dysmenorrhoea",
+     "reference_ids": [
+      "REF-7215"
+     ],
+     "status": "needs-review",
+     "evidence": 5,
+     "label": "Menstrual cramps"
+    },
+    {
+     "condition": "oral-health",
+     "note": "A Nigella sativa oil mouth rinse reduced the severity of chemotherapy-induced oral mucositis, pain and salivary interleukin-6 compared with a standard mouthwash in patients with acute myeloid leukaemia, and ethanolic Nigella sativa solutions improved gingival and plaque indices as an adjunct to scaling and root planing in a split-mouth study of 24 patients",
+     "reference_ids": [
+      "REF-7216",
+      "REF-7217"
+     ],
+     "status": "needs-review",
+     "evidence": 4,
+     "label": "Oral & throat health"
     }
    ],
    "contraindications": [
@@ -42842,7 +42997,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "black-cumin"
   },
   {
@@ -43163,10 +43318,11 @@
      "note": "Adaptogen for stress - a systematic review of human studies and an 8-week RCT (lower stress scores, better sleep quality)",
      "reference_ids": [
       "REF-0466",
-      "REF-1427"
+      "REF-1427",
+      "REF-7230"
      ],
      "status": "verified",
-     "evidence": 8,
+     "evidence": 9,
      "label": "Stress"
     },
     {
@@ -43340,7 +43496,7 @@
    },
    "provenance": "website+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "holy-basil"
   },
   {
@@ -44017,15 +44173,16 @@
     },
     {
      "condition": "wounds",
-     "note": "Topical olive oil reduced pressure ulcers in a meta-analysis of trials; olive leaf extract was antibacterial in the lab (preclinical)",
+     "note": "Topical olive oil reduced pressure ulcers in a meta-analysis of trials, and a hydrogel containing olive leaf extract reduced hard-to-heal ulcer area more than a standard hydrogel in a randomized trial; olive leaf extract was also antibacterial in the lab (preclinical)",
      "reference_ids": [
-      "REF-3692"
+      "REF-3692",
+      "REF-7266"
      ],
      "status": "needs-review",
      "mechanistic_exclude_ids": [
       "REF-0301"
      ],
-     "evidence": 7,
+     "evidence": 8,
      "label": "Wounds"
     },
     {
@@ -44178,7 +44335,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "olive"
   },
   {
@@ -46228,7 +46385,8 @@
      "condition": "blood-sugar",
      "note": "Blood-sugar lowering effects reviewed (review); a systematic review of red ginseng trials in type 2 diabetes found the evidence not convincing, and in a 2026 double-blind trial added to diabetes medicines, Korean red ginseng did not change fasting glucose or HbA1c compared with placebo",
      "reference_ids": [
-      "REF-0137"
+      "REF-0137",
+      "REF-7349"
      ],
      "status": "needs-review",
      "mechanistic_exclude_ids": [
@@ -46239,7 +46397,7 @@
       "REF-3723",
       "REF-5569"
      ],
-     "evidence": 2,
+     "evidence": 5,
      "label": "Blood sugar / diabetes support"
     },
     {
@@ -46424,10 +46582,11 @@
      "note": "Red Panax ginseng lowered perceived stress and negative mood more than placebo in moderately stressed adults, and white ginseng lowered a composite stress index more than placebo over 12 weeks (randomized double-blind trials)",
      "reference_ids": [
       "REF-5563",
-      "REF-5568"
+      "REF-5568",
+      "REF-7352"
      ],
      "status": "verified",
-     "evidence": 6,
+     "evidence": 7,
      "label": "Stress"
     }
    ],
@@ -46580,7 +46739,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "panax-ginseng"
   },
   {
@@ -46749,14 +46908,16 @@
       "REF-0563",
       "REF-3705",
       "REF-3706",
-      "REF-1911"
+      "REF-1911",
+      "REF-7384"
      ],
      "status": "verified",
      "mechanistic_exclude_ids": [
       "REF-0491"
      ],
      "null_result_ids": [
-      "REF-2546"
+      "REF-2546",
+      "REF-7373"
      ],
      "evidence": 10,
      "label": "Anxiety"
@@ -46878,7 +47039,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "passionflower"
   },
   {
@@ -47303,6 +47464,9 @@
       "REF-3712"
      ],
      "status": "verified",
+     "null_result_ids": [
+      "REF-7391"
+     ],
      "evidence": 9,
      "label": "Bronchitis"
     },
@@ -47466,7 +47630,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "pelargonium"
   },
   {
@@ -48457,10 +48621,11 @@
      "condition": "indigestion",
      "note": "In a 2015 randomized double-blind trial in 107 people with functional dyspepsia (postprandial distress), anise powder 3 g after meals for 4 weeks reduced symptom severity far more than a cornstarch placebo, with the benefit lasting to week 12",
      "reference_ids": [
-      "REF-5576"
+      "REF-5576",
+      "REF-7424"
      ],
      "status": "verified",
-     "evidence": 5,
+     "evidence": 6,
      "label": "Indigestion"
     },
     {
@@ -48571,7 +48736,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "anise"
   },
   {
@@ -50214,6 +50379,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Liver support"
+    },
+    {
+     "condition": "heavy-bleeding",
+     "note": "A systematic review of randomized clinical trials reported that Plantago major leaf and seed extracts reduced the duration and severity of heavy menstrual bleeding; the review also reports falling haemoglobin and haematocrit in the intervention groups while its conclusion describes haematological parameters as enhanced, so the direction of that secondary finding is unresolved in the source",
+     "reference_ids": [
+      "REF-7452"
+     ],
+     "status": "needs-review",
+     "evidence": 7,
+     "label": "Heavy menstrual bleeding"
     }
    ],
    "contraindications": [
@@ -50335,7 +50510,7 @@
    },
    "provenance": "book+website+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "greater-plantain"
   },
   {
@@ -53438,15 +53613,17 @@
    "indications": [
     {
      "condition": "arthritis",
-     "note": "inferred from anti-inflammatory action",
-     "reference_ids": [],
+     "note": "Rhodiola rosea added to conventional treatment improved disease-activity and inflammatory markers more than conventional treatment alone in a retrospective comparison of 160 patients with rheumatoid arthritis at high altitude",
+     "reference_ids": [
+      "REF-7558"
+     ],
      "status": "needs-review",
      "mechanistic_exclude_ids": [
       "REF-1534",
       "REF-0132",
       "REF-1528"
      ],
-     "evidence": 1,
+     "evidence": 3,
      "label": "Arthritis / joint pain"
     },
     {
@@ -53746,7 +53923,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "rhodiola-rosea"
   },
   {
@@ -54642,6 +54819,9 @@
       "REF-3734"
      ],
      "status": "verified",
+     "null_result_ids": [
+      "REF-7594"
+     ],
      "evidence": 10,
      "label": "Arthritis / joint pain"
     },
@@ -54787,7 +54967,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "dog-rose"
   },
   {
@@ -57163,11 +57343,12 @@
      "reference_ids": [
       "REF-1276",
       "REF-3744",
-      "REF-5644"
+      "REF-5644",
+      "REF-7662"
      ],
      "status": "needs-review",
      "note": "Sage reduced menopausal hot flashes in a meta-analysis of trials; in a 2021 randomized double-blind trial in 80 menopausal women, fresh sage extract tablets (Menosan) for 4 weeks lowered the overall menopause rating score by about 39% versus placebo, including physical and psychological symptoms; its extract had estrogen-like effects in rats (preclinical)",
-     "evidence": 8,
+     "evidence": 9,
      "label": "Menopause"
     },
     {
@@ -57294,7 +57475,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "sage"
   },
   {
@@ -68083,6 +68264,16 @@
      "status": "verified",
      "evidence": 5,
      "label": "Low libido"
+    },
+    {
+     "condition": "pain",
+     "note": "Premedication with Urtica dioica essential oil reduced post-endodontic pain compared with placebo in a randomized trial in 60 patients with irreversible pulpitis, with no significant difference from ibuprofen",
+     "reference_ids": [
+      "REF-7958"
+     ],
+     "status": "needs-review",
+     "evidence": 5,
+     "label": "Pain (general)"
     }
    ],
    "contraindications": [
@@ -68168,7 +68359,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "stinging-nettle"
   },
   {
@@ -72247,13 +72438,14 @@
       "REF-2247",
       "REF-3861",
       "REF-2248",
-      "REF-2251"
+      "REF-2251",
+      "REF-8062"
      ],
      "status": "verified",
      "null_result_ids": [
       "REF-3862"
      ],
-     "evidence": 9,
+     "evidence": 10,
      "label": "Stress"
     },
     {
@@ -72471,7 +72663,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "common_slug": "ashwagandha"
   },
   {
@@ -73120,6 +73312,9 @@
       "REF-0164"
      ],
      "note": "Ginger reduced period pain, osteoarthritis pain and exercise-induced muscle pain in meta-analyses and randomized trials",
+     "null_result_ids": [
+      "REF-8100"
+     ],
      "evidence": 9,
      "label": "Pain (general)"
     },
@@ -73147,7 +73342,8 @@
      ],
      "status": "verified",
      "null_result_ids": [
-      "REF-0634"
+      "REF-0634",
+      "REF-8102"
      ],
      "evidence": 9,
      "label": "Nausea"
@@ -73336,7 +73532,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-18",
    "references": [
     "REF-0050",
     "REF-0269",

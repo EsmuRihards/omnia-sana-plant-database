@@ -331,6 +331,8 @@ indications:
   reference_ids:
   - REF-3669
   - REF-3670
+  - REF-7121
+  - REF-7116
   status: verified
   null_result_ids:
   - REF-5501
@@ -490,7 +492,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-11-19'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

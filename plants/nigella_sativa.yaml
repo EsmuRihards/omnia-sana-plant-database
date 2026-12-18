@@ -183,6 +183,8 @@ indications:
   reference_ids:
   - REF-5522
   - REF-5523
+  - REF-7225
+  - REF-7219
   status: needs-review
   mechanistic_exclude_ids:
   - REF-2072
@@ -299,6 +301,7 @@ indications:
     oil placebo after 4 weeks (randomized double-blind trial)
   reference_ids:
   - REF-5526
+  - REF-7218
   status: verified
 - condition: kidney-support
   note: Black seed capsules (500 mg twice a day for 10 weeks) led to more kidney stones being passed or
@@ -326,6 +329,27 @@ indications:
   reference_ids:
   - REF-5542
   status: verified
+- condition: depression
+  note: Nigella sativa oil added to sertraline lowered depression and DASS-21 scores more than placebo
+    added to sertraline over ten weeks in 52 men with major depressive disorder
+  reference_ids:
+  - REF-7196
+  status: needs-review
+- condition: menstrual-cramps
+  note: Topical Nigella sativa oil reduced pain intensity compared with placebo in a randomized double-blind
+    trial in 124 students with primary dysmenorrhoea
+  reference_ids:
+  - REF-7215
+  status: needs-review
+- condition: oral-health
+  note: A Nigella sativa oil mouth rinse reduced the severity of chemotherapy-induced oral mucositis,
+    pain and salivary interleukin-6 compared with a standard mouthwash in patients with acute myeloid
+    leukaemia, and ethanolic Nigella sativa solutions improved gingival and plaque indices as an adjunct
+    to scaling and root planing in a split-mouth study of 24 patients
+  reference_ids:
+  - REF-7216
+  - REF-7217
+  status: needs-review
 contraindications:
 - note: Generally well-tolerated in clinical trials at doses up to 200 mg/day of oil for 90 days. Potential
     side effects may include mild gastrointestinal discomfort. Contraindicated during pregnancy due to
@@ -463,7 +487,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

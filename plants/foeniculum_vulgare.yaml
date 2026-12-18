@@ -222,6 +222,7 @@ indications:
     on psychological health unclear
   reference_ids:
   - REF-3557
+  - REF-6609
   status: verified
   null_result_ids:
   - REF-1642
@@ -433,7 +434,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-06'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. Enriched

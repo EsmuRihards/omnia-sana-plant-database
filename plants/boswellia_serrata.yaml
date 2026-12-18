@@ -140,6 +140,7 @@ indications:
   - REF-0574
   - REF-1810
   - REF-3463
+  - REF-6141
   status: verified
   mechanistic_exclude_ids:
   - REF-1811
@@ -167,7 +168,10 @@ indications:
   - REF-0574
   - REF-1810
   - REF-3463
+  - REF-6115
   status: verified
+  null_result_ids:
+  - REF-6119
 - condition: skin-irritation
   note: A Boswellia cream reduced radiotherapy skin redness and the need for steroid creams in a randomized
     trial in breast cancer
@@ -227,6 +231,13 @@ indications:
   reference_ids:
   - REF-5211
   status: verified
+- condition: muscle-soreness
+  note: A standardized Boswellia serrata extract reduced delayed-onset muscle soreness and sped recovery
+    after repeated downhill running compared with placebo in a randomized trial in 50 recreationally active
+    men
+  reference_ids:
+  - REF-6138
+  status: needs-review
 contraindications:
 - note: Generally well tolerated; the most commonly reported side effects are mild gastrointestinal symptoms,
     and allergic reactions are rare.
@@ -301,7 +312,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (BMC Complementary Medicine and Therapies
   osteoarthritis meta-analysis; review of boswellic acids in chronic inflammatory disease). Originally
   a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (inflammation, arthritis, asthma,

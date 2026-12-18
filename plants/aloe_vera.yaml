@@ -229,6 +229,8 @@ indications:
   - REF-3422
   - REF-5110
   - REF-5111
+  - REF-5889
+  - REF-5930
   status: verified
 - condition: blood-sugar
   note: Lowered fasting blood glucose and HbA1c in meta-analyses of trials in prediabetes and type 2 diabetes
@@ -246,6 +248,7 @@ indications:
   null_result_ids:
   - REF-5103
   - REF-5104
+  - REF-5927
 - condition: ibd
   note: Oral aloe vera gel produced a clinical response more often than placebo (47% vs 14%) in a small
     4-week double-blind randomized trial in active ulcerative colitis; remission rates did not differ
@@ -260,6 +263,14 @@ indications:
   reference_ids:
   - REF-5131
   status: verified
+- condition: pain
+  note: Aloe vera gel reduced pressure-ulcer pain more than a saline dressing in a double-blind randomized
+    trial, and reduced burn-wound pain compared with silver sulfadiazine in a second randomized trial;
+    both trials used an active dressing as comparator rather than placebo
+  reference_ids:
+  - REF-5886
+  - REF-5905
+  status: needs-review
 contraindications:
 - note: Topical aloe gel is generally well tolerated, though burning, itching, rash and eczema are occasionally
     reported. Taken by mouth, aloe latex can cause abdominal pain, cramps and diarrhoea, and the US FDA
@@ -414,7 +425,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

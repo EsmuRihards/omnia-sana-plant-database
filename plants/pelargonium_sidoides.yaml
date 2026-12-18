@@ -125,6 +125,8 @@ indications:
   - REF-3715
   - REF-3712
   status: verified
+  null_result_ids:
+  - REF-7391
 - condition: cold
   note: 'A high-dose pelargonium extract reduced common cold symptoms and shortened illness in a randomized
     trial (Cochrane review: very low-quality evidence)'
@@ -240,7 +242,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Int J Gen Med and Wien Med Wochenschr
   reviews of the standardised root extract EPs 7630). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (bronchitis, cold, sore-throat, sinusitis); associations retained and now

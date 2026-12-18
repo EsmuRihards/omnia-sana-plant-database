@@ -275,6 +275,13 @@ indications:
   reference_ids:
   - REF-5303
   status: verified
+- condition: fatigue
+  note: Saffron 30 mg twice daily for 60 days reduced daytime fatigue and improved sleep quality in a
+    randomized single-blind trial in 76 adults with pulmonary sarcoidosis; the control arm received sleep-hygiene
+    counselling rather than placebo
+  reference_ids:
+  - REF-6410
+  status: needs-review
 contraindications:
 - note: Culinary use is entirely safe. At very high doses (5g+), saffron can be toxic - but such doses
     far exceed culinary or therapeutic amounts. Avoid medicinal doses during pregnancy (uterine stimulant).
@@ -442,7 +449,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

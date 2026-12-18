@@ -192,6 +192,7 @@ indications:
   - REF-0842
   - REF-1797
   - REF-1798
+  - REF-6894
   status: verified
   null_result_ids:
   - REF-3596
@@ -228,12 +229,27 @@ indications:
     half-side randomized trial
   reference_ids:
   - REF-3604
+  - REF-6895
   status: verified
 - condition: arthritis
   note: St John's wort oil eased knee osteoarthritis pain vs control in a randomized trial
   reference_ids:
   - REF-3605
   status: verified
+- condition: oral-health
+  note: A 3% St John's wort gel improved soft-tissue healing and reduced pain in tooth-extraction sockets
+    in a split-mouth randomized trial, and a St John's wort chewing gum reduced plaque, gingival bleeding
+    and salivary Streptococcus mutans compared with placebo gum
+  reference_ids:
+  - REF-6916
+  - REF-6891
+  status: needs-review
+- condition: pain
+  note: St John's wort ointment reduced perineal pain after episiotomy compared with placebo at eight
+    hours, five days and ten days in a triple-blind randomized trial; no difference was seen at four hours
+  reference_ids:
+  - REF-6893
+  status: needs-review
 contraindications:
 - note: 'Significant drug interactions: strongly induces CYP3A4 and P-glycoprotein, reducing plasma levels
     of many drugs including oral contraceptives, antiretrovirals, cyclosporine, warfarin, and digoxin.
@@ -455,7 +471,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

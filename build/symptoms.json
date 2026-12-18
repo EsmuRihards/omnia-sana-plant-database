@@ -1055,6 +1055,21 @@
    "wp_post_id": null,
    "indications": [
     {
+     "condition": "oral-health",
+     "label": "Oral & throat health",
+     "evidence": 10,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-3421",
+      "REF-3422",
+      "REF-5110",
+      "REF-5111",
+      "REF-5889",
+      "REF-5930"
+     ]
+    },
+    {
      "condition": "wounds",
      "label": "Wounds",
      "evidence": 10,
@@ -1067,19 +1082,6 @@
       "REF-3420",
       "REF-5108",
       "REF-5109"
-     ]
-    },
-    {
-     "condition": "oral-health",
-     "label": "Oral & throat health",
-     "evidence": 9,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-3421",
-      "REF-3422",
-      "REF-5110",
-      "REF-5111"
      ]
     },
     {
@@ -1113,6 +1115,17 @@
      "inferred": false,
      "references": [
       "REF-3424"
+     ]
+    },
+    {
+     "condition": "pain",
+     "label": "Pain (general)",
+     "evidence": 6,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-5886",
+      "REF-5905"
      ]
     },
     {
@@ -1547,6 +1560,17 @@
    "wp_post_id": null,
    "indications": [
     {
+     "condition": "indigestion",
+     "label": "Indigestion",
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5576",
+      "REF-7424"
+     ]
+    },
+    {
      "condition": "hot-flashes",
      "label": "Hot flashes",
      "evidence": 5,
@@ -1554,16 +1578,6 @@
      "inferred": false,
      "references": [
       "REF-5578"
-     ]
-    },
-    {
-     "condition": "indigestion",
-     "label": "Indigestion",
-     "evidence": 5,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-5576"
      ]
     },
     {
@@ -1846,6 +1860,20 @@
    "wp_post_id": 149,
    "indications": [
     {
+     "condition": "stress",
+     "label": "Stress",
+     "evidence": 10,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-2247",
+      "REF-3861",
+      "REF-2248",
+      "REF-2251",
+      "REF-8062"
+     ]
+    },
+    {
      "condition": "anxiety",
      "label": "Anxiety",
      "evidence": 9,
@@ -1855,19 +1883,6 @@
       "REF-2247",
       "REF-3861",
       "REF-3863"
-     ]
-    },
-    {
-     "condition": "stress",
-     "label": "Stress",
-     "evidence": 9,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-2247",
-      "REF-3861",
-      "REF-2248",
-      "REF-2251"
      ]
     },
     {
@@ -2547,7 +2562,7 @@
     {
      "condition": "blood-sugar",
      "label": "Blood sugar / diabetes support",
-     "evidence": 8,
+     "evidence": 9,
      "status": "verified",
      "inferred": false,
      "references": [
@@ -2556,7 +2571,8 @@
       "REF-1213",
       "REF-1220",
       "REF-1221",
-      "REF-3671"
+      "REF-3671",
+      "REF-7124"
      ]
     },
     {
@@ -2706,12 +2722,14 @@
     {
      "condition": "arthritis",
      "label": "Arthritis / joint pain",
-     "evidence": 8,
+     "evidence": 9,
      "status": "needs-review",
      "inferred": true,
      "references": [
       "REF-5522",
-      "REF-5523"
+      "REF-5523",
+      "REF-7225",
+      "REF-7219"
      ]
     },
     {
@@ -2821,6 +2839,17 @@
      ]
     },
     {
+     "condition": "sinusitis",
+     "label": "Sinusitis",
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5526",
+      "REF-7218"
+     ]
+    },
+    {
      "condition": "acne",
      "label": "Acne",
      "evidence": 5,
@@ -2838,6 +2867,16 @@
      "inferred": false,
      "references": [
       "REF-5527"
+     ]
+    },
+    {
+     "condition": "menstrual-cramps",
+     "label": "Menstrual cramps",
+     "evidence": 5,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-7215"
      ]
     },
     {
@@ -2861,16 +2900,6 @@
      ]
     },
     {
-     "condition": "sinusitis",
-     "label": "Sinusitis",
-     "evidence": 5,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-5526"
-     ]
-    },
-    {
      "condition": "stress",
      "label": "Stress",
      "evidence": 5,
@@ -2888,6 +2917,27 @@
      "inferred": true,
      "references": [
       "REF-5543"
+     ]
+    },
+    {
+     "condition": "oral-health",
+     "label": "Oral & throat health",
+     "evidence": 4,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-7216",
+      "REF-7217"
+     ]
+    },
+    {
+     "condition": "depression",
+     "label": "Low mood / depression",
+     "evidence": 3,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-7196"
      ]
     },
     {
@@ -3516,7 +3566,8 @@
       "REF-0573",
       "REF-0574",
       "REF-1810",
-      "REF-3463"
+      "REF-3463",
+      "REF-6141"
      ]
     },
     {
@@ -3530,7 +3581,8 @@
       "REF-0573",
       "REF-0574",
       "REF-1810",
-      "REF-3463"
+      "REF-3463",
+      "REF-6115"
      ]
     },
     {
@@ -3611,6 +3663,16 @@
      "inferred": false,
      "references": [
       "REF-3465"
+     ]
+    },
+    {
+     "condition": "muscle-soreness",
+     "label": "Muscle soreness",
+     "evidence": 5,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-6138"
      ]
     },
     {
@@ -4714,6 +4776,20 @@
    "wp_post_id": null,
    "indications": [
     {
+     "condition": "oral-health",
+     "label": "Oral & throat health",
+     "evidence": 10,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-3635",
+      "REF-3636",
+      "REF-3637",
+      "REF-7075",
+      "REF-7058"
+     ]
+    },
+    {
      "condition": "anxiety",
      "label": "Anxiety",
      "evidence": 9,
@@ -4723,18 +4799,6 @@
       "REF-1155",
       "REF-1160",
       "REF-3629"
-     ]
-    },
-    {
-     "condition": "oral-health",
-     "label": "Oral & throat health",
-     "evidence": 9,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-3635",
-      "REF-3636",
-      "REF-3637"
      ]
     },
     {
@@ -5839,6 +5903,17 @@
    "wp_post_id": null,
    "indications": [
     {
+     "condition": "migraine",
+     "label": "Migraine",
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5278",
+      "REF-6392"
+     ]
+    },
+    {
      "condition": "infection",
      "label": "Infection (general)",
      "evidence": 5,
@@ -5847,16 +5922,6 @@
      "references": [
       "REF-0151",
       "REF-3526"
-     ]
-    },
-    {
-     "condition": "migraine",
-     "label": "Migraine",
-     "evidence": 5,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-5278"
      ]
     },
     {
@@ -7390,11 +7455,12 @@
     {
      "condition": "anxiety",
      "label": "Anxiety",
-     "evidence": 5,
+     "evidence": 6,
      "status": "verified",
      "inferred": false,
      "references": [
-      "REF-3557"
+      "REF-3557",
+      "REF-6609"
      ]
     },
     {
@@ -8232,6 +8298,18 @@
      ]
     },
     {
+     "condition": "liver-support",
+     "label": "Liver support",
+     "evidence": 9,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5091",
+      "REF-5092",
+      "REF-5863"
+     ]
+    },
+    {
      "condition": "metabolic-support",
      "label": "Metabolic support",
      "evidence": 9,
@@ -8276,17 +8354,6 @@
       "REF-0127",
       "REF-0204",
       "REF-0650"
-     ]
-    },
-    {
-     "condition": "liver-support",
-     "label": "Liver support",
-     "evidence": 8,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-5091",
-      "REF-5092"
      ]
     },
     {
@@ -8663,6 +8730,17 @@
      ]
     },
     {
+     "condition": "depression",
+     "label": "Low mood / depression",
+     "evidence": 8,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-3567",
+      "REF-6685"
+     ]
+    },
+    {
      "condition": "inflammation",
      "label": "Inflammation (general)",
      "evidence": 7,
@@ -8670,16 +8748,6 @@
      "inferred": true,
      "references": [
       "REF-3568"
-     ]
-    },
-    {
-     "condition": "depression",
-     "label": "Low mood / depression",
-     "evidence": 7,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-3567"
      ]
     },
     {
@@ -9165,6 +9233,16 @@
    "common_slug": "greater-plantain",
    "wp_post_id": 179,
    "indications": [
+    {
+     "condition": "heavy-bleeding",
+     "label": "Heavy menstrual bleeding",
+     "evidence": 7,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-7452"
+     ]
+    },
     {
      "condition": "bronchitis",
      "label": "Bronchitis",
@@ -9804,7 +9882,10 @@
       "REF-0567",
       "REF-1846",
       "REF-1847",
-      "REF-3582"
+      "REF-3582",
+      "REF-6846",
+      "REF-6837",
+      "REF-6817"
      ]
     },
     {
@@ -9857,6 +9938,16 @@
      ]
     },
     {
+     "condition": "kidney-support",
+     "label": "Kidney support",
+     "evidence": 5,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-6816"
+     ]
+    },
+    {
      "condition": "liver-support",
      "label": "Liver support",
      "evidence": 5,
@@ -9876,6 +9967,18 @@
    "wp_post_id": 154,
    "indications": [
     {
+     "condition": "stress",
+     "label": "Stress",
+     "evidence": 9,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-0466",
+      "REF-1427",
+      "REF-7230"
+     ]
+    },
+    {
      "condition": "blood-sugar",
      "label": "Blood sugar / diabetes support",
      "evidence": 8,
@@ -9885,17 +9988,6 @@
       "REF-0466",
       "REF-1430",
       "REF-2498"
-     ]
-    },
-    {
-     "condition": "stress",
-     "label": "Stress",
-     "evidence": 8,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-0466",
-      "REF-1427"
      ]
     },
     {
@@ -10766,6 +10858,18 @@
      ]
     },
     {
+     "condition": "pain",
+     "label": "Pain (general)",
+     "evidence": 9,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-3616",
+      "REF-3617",
+      "REF-6997"
+     ]
+    },
+    {
      "condition": "hot-flashes",
      "label": "Hot flashes",
      "evidence": 8,
@@ -10786,17 +10890,6 @@
       "REF-3071",
       "REF-3614",
       "REF-3615"
-     ]
-    },
-    {
-     "condition": "pain",
-     "label": "Pain (general)",
-     "evidence": 8,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-3616",
-      "REF-3617"
      ]
     },
     {
@@ -10974,6 +11067,17 @@
      ]
     },
     {
+     "condition": "pms",
+     "label": "PMS / premenstrual syndrome",
+     "evidence": 6,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-5494",
+      "REF-7091"
+     ]
+    },
+    {
      "condition": "blood-sugar",
      "label": "Blood sugar / diabetes support",
      "evidence": 5,
@@ -11004,13 +11108,13 @@
      ]
     },
     {
-     "condition": "pms",
-     "label": "PMS / premenstrual syndrome",
+     "condition": "pain",
+     "label": "Pain (general)",
      "evidence": 5,
-     "status": "verified",
-     "inferred": false,
+     "status": "needs-review",
+     "inferred": true,
      "references": [
-      "REF-5494"
+      "REF-7089"
      ]
     },
     {
@@ -11317,6 +11421,16 @@
      "inferred": false,
      "references": [
       "REF-5384"
+     ]
+    },
+    {
+     "condition": "menstrual-cramps",
+     "label": "Menstrual cramps",
+     "evidence": 5,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-6723"
      ]
     },
     {
@@ -11740,13 +11854,14 @@
     {
      "condition": "oral-health",
      "label": "Oral & throat health",
-     "evidence": 6,
+     "evidence": 7,
      "status": "verified",
      "inferred": false,
      "references": [
       "REF-3646",
       "REF-3647",
-      "REF-0480"
+      "REF-0480",
+      "REF-7043"
      ]
     },
     {
@@ -12602,6 +12717,17 @@
      ]
     },
     {
+     "condition": "wounds",
+     "label": "Wounds",
+     "evidence": 8,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-3692",
+      "REF-7266"
+     ]
+    },
+    {
      "condition": "cognitive-function",
      "label": "Cognitive function",
      "evidence": 7,
@@ -12642,16 +12768,6 @@
      "inferred": false,
      "references": [
       "REF-3693"
-     ]
-    },
-    {
-     "condition": "wounds",
-     "label": "Wounds",
-     "evidence": 7,
-     "status": "needs-review",
-     "inferred": true,
-     "references": [
-      "REF-3692"
      ]
     },
     {
@@ -13084,12 +13200,13 @@
     {
      "condition": "stress",
      "label": "Stress",
-     "evidence": 6,
+     "evidence": 7,
      "status": "verified",
      "inferred": false,
      "references": [
       "REF-5563",
-      "REF-5568"
+      "REF-5568",
+      "REF-7352"
      ]
     },
     {
@@ -13105,11 +13222,12 @@
     {
      "condition": "blood-sugar",
      "label": "Blood sugar / diabetes support",
-     "evidence": 2,
+     "evidence": 5,
      "status": "needs-review",
      "inferred": true,
      "references": [
-      "REF-0137"
+      "REF-0137",
+      "REF-7349"
      ]
     },
     {
@@ -13268,7 +13386,8 @@
       "REF-0563",
       "REF-3705",
       "REF-3706",
-      "REF-1911"
+      "REF-1911",
+      "REF-7384"
      ]
     },
     {
@@ -13455,6 +13574,19 @@
      ]
     },
     {
+     "condition": "nausea",
+     "label": "Nausea",
+     "evidence": 7,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-3669",
+      "REF-3670",
+      "REF-7121",
+      "REF-7116"
+     ]
+    },
+    {
      "condition": "cognitive-function",
      "label": "Cognitive function",
      "evidence": 6,
@@ -13464,17 +13596,6 @@
       "REF-3049",
       "REF-5499",
       "REF-5500"
-     ]
-    },
-    {
-     "condition": "nausea",
-     "label": "Nausea",
-     "evidence": 6,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-3669",
-      "REF-3670"
      ]
     },
     {
@@ -13564,6 +13685,20 @@
    "wp_post_id": null,
    "indications": [
     {
+     "condition": "depression",
+     "label": "Low mood / depression",
+     "evidence": 9,
+     "status": "verified",
+     "inferred": false,
+     "references": [
+      "REF-0154",
+      "REF-0842",
+      "REF-1797",
+      "REF-1798",
+      "REF-6894"
+     ]
+    },
+    {
      "condition": "menopause",
      "label": "Menopause",
      "evidence": 9,
@@ -13576,16 +13711,25 @@
      ]
     },
     {
-     "condition": "depression",
-     "label": "Low mood / depression",
-     "evidence": 8,
+     "condition": "oral-health",
+     "label": "Oral & throat health",
+     "evidence": 6,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-6916",
+      "REF-6891"
+     ]
+    },
+    {
+     "condition": "psoriasis",
+     "label": "Psoriasis",
+     "evidence": 6,
      "status": "verified",
      "inferred": false,
      "references": [
-      "REF-0154",
-      "REF-0842",
-      "REF-1797",
-      "REF-1798"
+      "REF-3604",
+      "REF-6895"
      ]
     },
     {
@@ -13630,6 +13774,16 @@
      ]
     },
     {
+     "condition": "pain",
+     "label": "Pain (general)",
+     "evidence": 5,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-6893"
+     ]
+    },
+    {
      "condition": "pms",
      "label": "PMS / premenstrual syndrome",
      "evidence": 5,
@@ -13637,16 +13791,6 @@
      "inferred": false,
      "references": [
       "REF-3600"
-     ]
-    },
-    {
-     "condition": "psoriasis",
-     "label": "Psoriasis",
-     "evidence": 5,
-     "status": "verified",
-     "inferred": false,
-     "references": [
-      "REF-3604"
      ]
     },
     {
@@ -14295,6 +14439,16 @@
      ]
     },
     {
+     "condition": "arthritis",
+     "label": "Arthritis / joint pain",
+     "evidence": 3,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-7558"
+     ]
+    },
+    {
      "condition": "stress",
      "label": "Stress",
      "evidence": 3,
@@ -14344,14 +14498,6 @@
      "references": [
       "REF-1529"
      ]
-    },
-    {
-     "condition": "arthritis",
-     "label": "Arthritis / joint pain",
-     "evidence": 1,
-     "status": "needs-review",
-     "inferred": true,
-     "references": []
     },
     {
      "condition": "skin-irritation",
@@ -14790,6 +14936,16 @@
      ]
     },
     {
+     "condition": "fatigue",
+     "label": "Fatigue / low energy",
+     "evidence": 5,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-6410"
+     ]
+    },
+    {
      "condition": "low-libido",
      "label": "Low libido",
      "evidence": 5,
@@ -14899,6 +15055,19 @@
      ]
     },
     {
+     "condition": "menopause",
+     "label": "Menopause",
+     "evidence": 9,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-1276",
+      "REF-3744",
+      "REF-5644",
+      "REF-7662"
+     ]
+    },
+    {
      "condition": "blood-sugar",
      "label": "Blood sugar / diabetes support",
      "evidence": 8,
@@ -14907,18 +15076,6 @@
      "references": [
       "REF-3747",
       "REF-5645"
-     ]
-    },
-    {
-     "condition": "menopause",
-     "label": "Menopause",
-     "evidence": 8,
-     "status": "needs-review",
-     "inferred": true,
-     "references": [
-      "REF-1276",
-      "REF-3744",
-      "REF-5644"
      ]
     },
     {
@@ -16059,6 +16216,16 @@
      "inferred": false,
      "references": [
       "REF-5706"
+     ]
+    },
+    {
+     "condition": "pain",
+     "label": "Pain (general)",
+     "evidence": 5,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-7958"
      ]
     },
     {
@@ -18324,6 +18491,16 @@
      ]
     },
     {
+     "condition": "arthritis",
+     "label": "Arthritis / joint pain",
+     "evidence": 5,
+     "status": "needs-review",
+     "inferred": true,
+     "references": [
+      "REF-6025"
+     ]
+    },
+    {
      "condition": "depression",
      "label": "Low mood / depression",
      "evidence": 5,
@@ -18343,14 +18520,6 @@
       "REF-2866",
       "REF-2867"
      ]
-    },
-    {
-     "condition": "arthritis",
-     "label": "Arthritis / joint pain",
-     "evidence": 1,
-     "status": "needs-review",
-     "inferred": true,
-     "references": []
     },
     {
      "condition": "bloating",

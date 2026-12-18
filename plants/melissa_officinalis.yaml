@@ -329,6 +329,7 @@ indications:
     syndrome (randomized trial)
   reference_ids:
   - REF-5494
+  - REF-7091
   status: verified
 - condition: low-libido
   note: Lemon balm extract (500 mg twice a day for 4 weeks) improved sexual desire and overall sexual
@@ -336,6 +337,12 @@ indications:
   reference_ids:
   - REF-5495
   status: verified
+- condition: pain
+  note: Lemon balm capsules reduced postpartum after-pain more than mefenamic acid in a randomized single-blind
+    trial in 110 women; the trial had no placebo arm
+  reference_ids:
+  - REF-7089
+  status: needs-review
 contraindications:
 - note: Generally very safe for adults. Theoretically may interact with thyroid medications and sedatives.
     Avoid high therapeutic doses during pregnancy. Long-term safety data beyond a few months is limited.
@@ -435,7 +442,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

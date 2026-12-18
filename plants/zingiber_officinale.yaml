@@ -273,6 +273,8 @@ indications:
   - REF-0164
   note: Ginger reduced period pain, osteoarthritis pain and exercise-induced muscle pain in meta-analyses
     and randomized trials
+  null_result_ids:
+  - REF-8100
 - condition: skin-irritation
   note: inferred from anti-inflammatory action
   reference_ids: []
@@ -293,6 +295,7 @@ indications:
   status: verified
   null_result_ids:
   - REF-0634
+  - REF-8102
 - condition: blood-sugar
   note: Ginger improved HbA1c and other metabolic markers in type 2 diabetes in meta-analyses of trials
     (fasting blood sugar did not change in one)
@@ -453,7 +456,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-11-19'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

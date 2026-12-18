@@ -181,6 +181,9 @@ indications:
   - REF-1846
   - REF-1847
   - REF-3582
+  - REF-6846
+  - REF-6837
+  - REF-6817
   status: verified
   null_result_ids:
   - REF-1844
@@ -214,6 +217,13 @@ indications:
   reference_ids:
   - REF-5403
   status: verified
+- condition: kidney-support
+  note: Hibiscus extract added to valsartan improved kidney-function and lipid measures more than hydrochlorothiazide
+    added to valsartan in a randomized trial in 70 patients with type 2 diabetic nephropathy; the comparator
+    arm performed better for blood pressure and glucose
+  reference_ids:
+  - REF-6816
+  status: needs-review
 contraindications:
 - note: Its blood-pressure-lowering effect can add to that of antihypertensive medicines; monitor blood
     pressure if you take them. Note that it is not superior to standard antihypertensive drugs and did
@@ -342,7 +352,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Nutrition Reviews meta-analysis; Foods
   systematic review/meta-analysis). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (high-blood-pressure, high-cholesterol); associations retained and now part-mapped and cited.

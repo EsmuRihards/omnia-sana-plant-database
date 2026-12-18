@@ -280,6 +280,13 @@ indications:
   reference_ids:
   - REF-5709
   status: verified
+- condition: pain
+  note: Premedication with Urtica dioica essential oil reduced post-endodontic pain compared with placebo
+    in a randomized trial in 60 patients with irreversible pulpitis, with no significant difference from
+    ibuprofen
+  reference_ids:
+  - REF-7958
+  status: needs-review
 contraindications:
 - note: The fresh plant stings; heat, wilting or drying removes the sting, and a strong decoction drunk
     too freely has caused burning over the whole body (Grieve). The EU herbal monograph on the leaf advises
@@ -362,7 +369,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

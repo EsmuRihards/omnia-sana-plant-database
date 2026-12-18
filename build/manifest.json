@@ -4,20 +4,20 @@
   "citations.json": {
    "schema": "omnia-sana/knowledge-finder@2",
    "count": 6900,
-   "bytes": 18191313,
-   "sha256": "349b00f36e7cf2c70192c401b30dd12e23b05fd7ca22bedecae96e8aa6f0faa8"
+   "bytes": 18192693,
+   "sha256": "2b5072994d4ca963d528e71a087e5d67ac7e0fb405a61d320b68cf695b626f0a"
   },
   "symptoms.json": {
    "schema": "omnia-sana/symptom-lookup@1",
    "count": 183,
-   "bytes": 374708,
-   "sha256": "292dbf478b8ee64177e77682e047d69854e72d003895ab6bc810094b02241fa5"
+   "bytes": 377975,
+   "sha256": "8c5795e628126b233e25bbabb3fea0eec102c5e86d9f5b98c1786145353f759d"
   },
   "plants.json": {
    "schema": "omnia-sana/plants@1",
    "count": 189,
-   "bytes": 2593225,
-   "sha256": "729d9e10b83290d18c248e43172486ca770ceefbf9db65d62905e4fda8cf2cbc"
+   "bytes": 2600494,
+   "sha256": "68666c4fa0f1d491b0519ae530a30cfa433a1d8dc77d86a96a0241c5a789607d"
   },
   "vocab.json": {
    "schema": "omnia-sana/vocab@1",

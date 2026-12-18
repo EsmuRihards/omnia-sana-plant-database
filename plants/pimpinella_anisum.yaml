@@ -169,6 +169,7 @@ indications:
     placebo, with the benefit lasting to week 12
   reference_ids:
   - REF-5576
+  - REF-7424
   status: verified
 - condition: pms
   note: In a 2020 randomized double-blind trial in 67 students with premenstrual syndrome, anise reduced
@@ -276,7 +277,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

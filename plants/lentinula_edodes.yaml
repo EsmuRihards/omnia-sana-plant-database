@@ -233,12 +233,35 @@ references:
 - REF-7011
 - REF-7012
 lookalikes_review:
-  outcome: none-known
+  outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
+dangerous_lookalikes:
+- dangerous_plant: omphalotus-japonicus
+  severity: dangerous
+  confused_part: Wild mushrooms picked from trees or dead wood. Shop-bought and home-grown shiitake are
+    not the problem.
+  confusion_context: 'In Japan this mushroom is often eaten by mistake: 298 people fell ill in 105 incidents
+    in 2016-2025, and none died. The Japanese health ministry names shiitake among the edible mushrooms
+    it is mistaken for.'
+  distinguishing_features:
+  - 'Inside the stem: cut open, tsukiyotake has a dark purple to blackish patch. The patch can be faint
+    or missing, so a clean cut is not proof.'
+  - 'Stem: tsukiyotake''s is short and thick, often at the side of the cap, with a ring-like ridge where
+    the gills begin.'
+  key_test: Cut the mushroom from cap to stem. A dark patch inside, or a ring-like ridge where the gills
+    meet a short, thick stem = tsukiyotake - do not eat it. A clean cut does not prove that it is shiitake.
+    If you did not buy it or grow it yourself, have it checked by an expert or leave it.
+  reference_ids:
+  - REF-8138
+  - REF-8139
+  - REF-2630
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -299,4 +322,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   eccentric-exercise crossover study (no effect on inflammation); 2018 AHCC stress study (design
   unclear); 2020 Lentinex well-being RCT (no vocab condition); fermented rice bran (MGN-3/Biobran)
   and mushroom-blend or multi-ingredient products; dermatitis case reports already covered by
-  REF-1168/REF-1169.'
+  REF-1168/REF-1169.
+
+  2026-12-23 (new look-alike warning, approved by the owner the same day): dangerous_lookalikes: added omphalotus-japonicus. Replaces the 2026-07-07 verdict none-known. Shiitake named as confusable, dark patch, stem and ridge, symptoms: REF-8138 (uses the older name Omphalotus guepiniformis). Incident numbers 2016-2025: REF-8139. REF-8138 names the oyster mushroom first; the oyster record does not carry this warning yet.'

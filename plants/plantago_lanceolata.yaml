@@ -276,12 +276,40 @@ references:
 - REF-7448
 - REF-7449
 lookalikes_review:
-  outcome: none-known
+  outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
+dangerous_lookalikes:
+- dangerous_plant: digitalis-lanata
+  severity: fatal
+  confused_part: Leaves, above all rosettes picked before flowering.
+  confusion_context: The EU assessment of ribwort plantain says that its leaves can be mixed up with those
+    of woolly foxglove. In the USA, supplements labelled as plantain were contaminated with woolly foxglove
+    and caused heart poisoning (New England Journal of Medicine, 1998).
+  distinguishing_features:
+  - 'Leaves do not settle it: both have lance-shaped leaves with several veins running side by side.'
+  - 'Leaf base: first-year woolly foxglove leaves are densely woolly at the base. Ribwort leaves can be
+    hairy too, so hairs are a warning sign, not proof.'
+  - 'Flower stalk: ribwort has a leafless, grooved stalk with a short brown head. Woolly foxglove has
+    a tall spike with leaves along the stem and creamy flowers with brown veins.'
+  key_test: Look at the flower stalk, not only at the leaves. Leafless and grooved with a short brown
+    head points to ribwort plantain. Leaves along the stem and creamy, brown-veined flowers = woolly foxglove
+    - do not eat it. If a plant has no flower stalk and its leaf bases are densely woolly, or you are
+    not certain, leave it.
+  reference_ids:
+  - REF-8140
+  - REF-8141
+  - REF-8142
+  - REF-8143
+  - REF-8144
+  - REF-8145
+  - REF-8146
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-22'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC and ESCOP monographs).
   Note: distinct from the book''s Plantago major (greater plantain). Originally a skeleton imported from
   the omniasana.bio Symptom-to-Plant Lookup tool (cough, sore-throat, wounds, inflammation, bronchitis);
@@ -312,4 +340,6 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature
   Plantago major (other species); safety hits were mostly pollen allergy (not related to use), a
   14-day rat toxicity study of a plantain syrup, and forage / livestock studies. Settled.
 
-  2026-12-22 (integrity audit; the owner asked for these fixes): dosage[0] re-derived from the EU monograph text (REF-0499, EMA/HMPC/887979/2022, 4.2, preparation a). The old text (2-4 g up to three times daily, i.e. up to 12 g) was twice the EU maximum. REF-0500 (ESCOP) dropped from the dose: its figure was never seen.'
+  2026-12-22 (integrity audit; the owner asked for these fixes): dosage[0] re-derived from the EU monograph text (REF-0499, EMA/HMPC/887979/2022, 4.2, preparation a). The old text (2-4 g up to three times daily, i.e. up to 12 g) was twice the EU maximum. REF-0500 (ESCOP) dropped from the dose: its figure was never seen.
+
+  2026-12-23 (new look-alike warning, approved by the owner the same day): dangerous_lookalikes: added digitalis-lanata (fatal). Replaces the 2026-07-07 verdict none-known. Leaf mix-up: REF-8140 p. 4. Supplements labelled as plantain: REF-8142 citing REF-8141 (the REF-8141 full text was not open; title and index terms only). Woolly leaf base, flowers: REF-8143. Grooved leafless stalk, 3-7 veins, hairy to almost bald leaves: REF-8144.'

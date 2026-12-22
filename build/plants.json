@@ -36740,13 +36740,34 @@
     "REF-7012"
    ],
    "lookalikes_review": {
-    "outcome": "none-known",
+    "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-07"
+    "reviewed_date": "2026-12-23"
    },
+   "dangerous_lookalikes": [
+    {
+     "dangerous_plant": "omphalotus-japonicus",
+     "severity": "dangerous",
+     "confused_part": "Wild mushrooms picked from trees or dead wood. Shop-bought and home-grown shiitake are not the problem.",
+     "confusion_context": "In Japan this mushroom is often eaten by mistake: 298 people fell ill in 105 incidents in 2016-2025, and none died. The Japanese health ministry names shiitake among the edible mushrooms it is mistaken for.",
+     "distinguishing_features": [
+      "Inside the stem: cut open, tsukiyotake has a dark purple to blackish patch. The patch can be faint or missing, so a clean cut is not proof.",
+      "Stem: tsukiyotake's is short and thick, often at the side of the cap, with a ring-like ridge where the gills begin."
+     ],
+     "key_test": "Cut the mushroom from cap to stem. A dark patch inside, or a ring-like ridge where the gills meet a short, thick stem = tsukiyotake - do not eat it. A clean cut does not prove that it is shiitake. If you did not buy it or grow it yourself, have it checked by an expert or leave it.",
+     "reference_ids": [
+      "REF-8138",
+      "REF-8139",
+      "REF-2630"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-23"
+    }
+   ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-23",
    "common_slug": "shiitake-mushroom"
   },
   {
@@ -39946,13 +39967,40 @@
     }
    ],
    "lookalikes_review": {
-    "outcome": "none-known",
+    "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-07"
+    "reviewed_date": "2026-12-23"
    },
+   "dangerous_lookalikes": [
+    {
+     "dangerous_plant": "anthemis-cotula",
+     "severity": "irritant",
+     "confused_part": "Flower heads.",
+     "confusion_context": "A review of German chamomile describes stinking chamomile as a poisonous relative that gets confused with it. In a study of 74 people with suspected allergy to wild plants, it was one of the two plants that most often caused a skin reaction.",
+     "distinguishing_features": [
+      "Centre: cut the yellow centre in half. German chamomile's is hollow. Stinking chamomile's is filled.",
+      "Scales: pull the tiny yellow flowers apart. German chamomile has nothing between them. Stinking chamomile has very narrow, papery scales, only in the upper middle.",
+      "Smell: stinking chamomile smells strong and unpleasant. A pleasant smell alone is not proof of chamomile."
+     ],
+     "key_test": "Cut the yellow centre open. Hollow, with no papery scales between the tiny flowers, points to German chamomile. Filled = leave it. An unpleasant smell also means leave it.",
+     "reference_ids": [
+      "REF-8155",
+      "REF-8156",
+      "REF-8157",
+      "REF-8158",
+      "REF-8159",
+      "REF-8160",
+      "REF-8161",
+      "REF-8162"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-23"
+    }
+   ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-23",
    "synonyms": [
     "Matricaria recutita",
     "Chamomilla recutita"
@@ -46764,13 +46812,41 @@
     }
    ],
    "lookalikes_review": {
-    "outcome": "none-known",
+    "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-07"
+    "reviewed_date": "2026-12-23"
    },
+   "dangerous_lookalikes": [
+    {
+     "dangerous_plant": "phytolacca-americana",
+     "severity": "dangerous",
+     "confused_part": "The root, fresh or dried.",
+     "confusion_context": "Pokeweed roots look much like ginseng roots. A laboratory study names pokeweed as a common poisonous substitute for ginseng, and newer studies use DNA tests to tell the two apart. In one report, two people needed emergency care after eating pokeweed roots by mistake. This is a risk mainly when you buy dried root.",
+     "distinguishing_features": [
+      "Growing plant, ginseng: a single unbranched stem with a ring of hand-shaped leaves and, at the top, a small cluster of red berries.",
+      "Growing plant, pokeweed: a branched plant with undivided leaves set one by one along stems that are often reddish. Its dark red to black berries grow in long clusters, which hang down in American pokeweed and stand upright in the Asian species.",
+      "Dried root: the two look so alike that laboratories use DNA tests."
+     ],
+     "key_test": "Do not judge a dried root by its look. Buy ginseng only from a seller who can show that its identity was tested. If you dig a root yourself, look at the plant first: undivided leaves along a branched stem and long clusters of dark berries = pokeweed - do not eat any part.",
+     "reference_ids": [
+      "REF-8147",
+      "REF-8148",
+      "REF-8149",
+      "REF-8150",
+      "REF-8151",
+      "REF-8152",
+      "REF-8153",
+      "REF-8154",
+      "REF-0308"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-23"
+    }
+   ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-23",
    "common_slug": "panax-ginseng"
   },
   {
@@ -49884,13 +49960,39 @@
     "REF-7449"
    ],
    "lookalikes_review": {
-    "outcome": "none-known",
+    "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-07"
+    "reviewed_date": "2026-12-23"
    },
+   "dangerous_lookalikes": [
+    {
+     "dangerous_plant": "digitalis-lanata",
+     "severity": "fatal",
+     "confused_part": "Leaves, above all rosettes picked before flowering.",
+     "confusion_context": "The EU assessment of ribwort plantain says that its leaves can be mixed up with those of woolly foxglove. In the USA, supplements labelled as plantain were contaminated with woolly foxglove and caused heart poisoning (New England Journal of Medicine, 1998).",
+     "distinguishing_features": [
+      "Leaves do not settle it: both have lance-shaped leaves with several veins running side by side.",
+      "Leaf base: first-year woolly foxglove leaves are densely woolly at the base. Ribwort leaves can be hairy too, so hairs are a warning sign, not proof.",
+      "Flower stalk: ribwort has a leafless, grooved stalk with a short brown head. Woolly foxglove has a tall spike with leaves along the stem and creamy flowers with brown veins."
+     ],
+     "key_test": "Look at the flower stalk, not only at the leaves. Leafless and grooved with a short brown head points to ribwort plantain. Leaves along the stem and creamy, brown-veined flowers = woolly foxglove - do not eat it. If a plant has no flower stalk and its leaf bases are densely woolly, or you are not certain, leave it.",
+     "reference_ids": [
+      "REF-8140",
+      "REF-8141",
+      "REF-8142",
+      "REF-8143",
+      "REF-8144",
+      "REF-8145",
+      "REF-8146"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-23"
+    }
+   ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-23",
    "common_slug": "ribwort-plantain"
   },
   {
@@ -69082,9 +69184,33 @@
    "lookalikes_review": {
     "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-07"
+    "reviewed_date": "2026-12-23"
    },
    "dangerous_lookalikes": [
+    {
+     "dangerous_plant": "atropa-belladonna",
+     "severity": "fatal",
+     "confused_part": "Ripe dark berries picked in the wild.",
+     "confusion_context": "Deadly nightshade berries have been picked and eaten as bilberries. In England two adults were severely poisoned by a pie made with them; in the Netherlands a woman who ate the berries became confused and had trouble walking and swallowing. The berries taste sweet, so taste is no warning.",
+     "distinguishing_features": [
+      "Plant: bilberry is a low shrub, up to about 60 cm, with small, finely toothed leaves. Deadly nightshade is a bushy plant, 0.5 to 1.5 m tall, with large, oval leaves without teeth.",
+      "Berry: a bilberry has a ring like a small crown at its tip, and red flesh. A deadly nightshade berry is shiny black and as big as a cherry, with five sepals (small leaves) where it joins the stalk."
+     ],
+     "key_test": "Look at the whole plant, not only at the berry. A shiny black berry with five small leaves where it joins the stalk = deadly nightshade - do not eat it. Pick only from a low shrub with small toothed leaves and berries with a ring at the tip. Never taste a berry to find out what it is.",
+     "reference_ids": [
+      "REF-8132",
+      "REF-8133",
+      "REF-8134",
+      "REF-8135",
+      "REF-8136",
+      "REF-8137",
+      "REF-2673",
+      "REF-3969"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-23"
+    },
     {
      "dangerous_plant": "ligustrum-vulgare",
      "severity": "irritant",
@@ -69106,7 +69232,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-23",
    "common_slug": "bilberry"
   },
   {

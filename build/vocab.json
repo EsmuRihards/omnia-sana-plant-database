@@ -1723,7 +1723,6 @@
    "kingdom": "fungus",
    "synonyms": [
     "Omphalotus illudens",
-    "Omphalotus japonicus",
     "jack o lantern"
    ],
    "toxic_principle": "Illudin S and related sesquiterpenes",
@@ -1966,6 +1965,29 @@
    ]
   },
   {
+   "id": "phytolacca-americana",
+   "label": "Pokeweed",
+   "scientific_name": "Phytolacca americana, Phytolacca acinosa",
+   "family": "Phytolaccaceae",
+   "kingdom": "plant",
+   "synonyms": [
+    "American pokeweed",
+    "Chinese pokeweed",
+    "poke",
+    "pokeberry",
+    "Phytolacca esculenta"
+   ],
+   "toxic_principle": "Triterpenoid saponins",
+   "toxicity": "All parts are poisonous. Eating it causes diarrhoea and vomiting, and a woman died after a meal of the cooked leaves.",
+   "toxicity_category": "gastrointestinal",
+   "default_severity": "dangerous",
+   "references": [
+    "REF-8150",
+    "REF-8153",
+    "REF-8154"
+   ]
+  },
+  {
    "id": "ligustrum-vulgare",
    "label": "Privet",
    "scientific_name": "Ligustrum vulgare",
@@ -2050,6 +2072,51 @@
    ]
   },
   {
+   "id": "anthemis-cotula",
+   "label": "Stinking chamomile",
+   "scientific_name": "Anthemis cotula",
+   "family": "Asteraceae",
+   "kingdom": "plant",
+   "synonyms": [
+    "mayweed chamomile",
+    "stinking mayweed",
+    "dog fennel",
+    "mayweed"
+   ],
+   "toxic_principle": "Sesquiterpene lactones, among them anthecotulide",
+   "toxicity": "A relative of chamomile, described as poisonous. Contact can set off an allergic skin rash.",
+   "toxicity_category": "dermatotoxic",
+   "default_severity": "irritant",
+   "references": [
+    "REF-8155",
+    "REF-8156",
+    "REF-8157",
+    "REF-8158"
+   ]
+  },
+  {
+   "id": "omphalotus-japonicus",
+   "label": "Tsukiyotake",
+   "scientific_name": "Omphalotus japonicus",
+   "family": "Omphalotaceae",
+   "kingdom": "fungus",
+   "synonyms": [
+    "Omphalotus guepiniformis",
+    "Lampteromyces japonicus"
+   ],
+   "toxic_principle": "Illudins (illudin S and M)",
+   "toxicity": "A poisonous mushroom that grows on trees in Japan. Eating it causes vomiting, diarrhoea and stomach pain.",
+   "toxicity_category": "gastrointestinal",
+   "onset": "30 minutes to 3 hours",
+   "default_severity": "dangerous",
+   "references": [
+    "REF-8138",
+    "REF-8139",
+    "REF-2630",
+    "REF-2631"
+   ]
+  },
+  {
    "id": "bryonia-dioica",
    "label": "White bryony",
    "scientific_name": "Bryonia dioica",
@@ -2111,6 +2178,27 @@
    "references": [
     "REF-2693",
     "REF-2694"
+   ]
+  },
+  {
+   "id": "digitalis-lanata",
+   "label": "Woolly foxglove",
+   "scientific_name": "Digitalis lanata",
+   "family": "Plantaginaceae",
+   "kingdom": "plant",
+   "synonyms": [
+    "Grecian foxglove"
+   ],
+   "toxic_principle": "Cardiac glycosides (digoxin, lanatosides)",
+   "toxicity": "A relative of the common foxglove. Its leaves contain heart poisons, among them digoxin, which is also used as a heart medicine. Too much of it disturbs the heartbeat and can kill.",
+   "toxicity_category": "cardiotoxic",
+   "default_severity": "fatal",
+   "references": [
+    "REF-8141",
+    "REF-8142",
+    "REF-8143",
+    "REF-8145",
+    "REF-8146"
    ]
   },
   {

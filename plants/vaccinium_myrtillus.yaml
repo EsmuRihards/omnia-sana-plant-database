@@ -246,8 +246,34 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
+- dangerous_plant: atropa-belladonna
+  severity: fatal
+  confused_part: Ripe dark berries picked in the wild.
+  confusion_context: Deadly nightshade berries have been picked and eaten as bilberries. In England two
+    adults were severely poisoned by a pie made with them; in the Netherlands a woman who ate the berries
+    became confused and had trouble walking and swallowing. The berries taste sweet, so taste is no warning.
+  distinguishing_features:
+  - 'Plant: bilberry is a low shrub, up to about 60 cm, with small, finely toothed leaves. Deadly nightshade
+    is a bushy plant, 0.5 to 1.5 m tall, with large, oval leaves without teeth.'
+  - 'Berry: a bilberry has a ring like a small crown at its tip, and red flesh. A deadly nightshade berry
+    is shiny black and as big as a cherry, with five sepals (small leaves) where it joins the stalk.'
+  key_test: Look at the whole plant, not only at the berry. A shiny black berry with five small leaves
+    where it joins the stalk = deadly nightshade - do not eat it. Pick only from a low shrub with small
+    toothed leaves and berries with a ring at the tip. Never taste a berry to find out what it is.
+  reference_ids:
+  - REF-8132
+  - REF-8133
+  - REF-8134
+  - REF-8135
+  - REF-8136
+  - REF-8137
+  - REF-2673
+  - REF-3969
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-23'
 - dangerous_plant: ligustrum-vulgare
   severity: irritant
   confused_part: Dark blue-black berries gathered for food; privet bears clusters of similar-looking mildly
@@ -277,7 +303,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Survey of Ophthalmology systematic review;
   Molecules review of metabolic/cardiovascular effects). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (eye-strain, varicose-veins, high-cholesterol, inflammation); associations
@@ -312,4 +338,6 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Survey of Ophth
   changes only), a 2021 no-PMID VDT eye-fatigue RCT (positive only in a per-eye subgroup),
   Difrarel myopia study (not randomized), Aronia + Lonicera + bilberry, grape seed + bilberry and
   Mirtogenol (combinations), uncontrolled lipid studies (2016, 2025), Vaccinium uliginosum (bog
-  bilberry, other species), norovirus outbreaks from frozen berries.'
+  bilberry, other species), norovirus outbreaks from frozen berries.
+
+  2026-12-23 (new look-alike warning, approved by the owner the same day): dangerous_lookalikes: added atropa-belladonna (fatal). The mix-up itself: REF-8132 and REF-8133, two case reports. Sweet taste: REF-8136, REF-2673. Height 50-150 cm and cherry-sized berry: REF-8137. Five sepals: REF-8134. Crown and red flesh of bilberry: REF-8135; crown at the tip (apex): REF-3969.'

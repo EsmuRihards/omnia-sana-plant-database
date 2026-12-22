@@ -452,12 +452,43 @@ pairings:
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-03'
 lookalikes_review:
-  outcome: none-known
+  outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
+dangerous_lookalikes:
+- dangerous_plant: phytolacca-americana
+  severity: dangerous
+  confused_part: The root, fresh or dried.
+  confusion_context: Pokeweed roots look much like ginseng roots. A laboratory study names pokeweed as
+    a common poisonous substitute for ginseng, and newer studies use DNA tests to tell the two apart.
+    In one report, two people needed emergency care after eating pokeweed roots by mistake. This is a
+    risk mainly when you buy dried root.
+  distinguishing_features:
+  - 'Growing plant, ginseng: a single unbranched stem with a ring of hand-shaped leaves and, at the top,
+    a small cluster of red berries.'
+  - 'Growing plant, pokeweed: a branched plant with undivided leaves set one by one along stems that are
+    often reddish. Its dark red to black berries grow in long clusters, which hang down in American pokeweed
+    and stand upright in the Asian species.'
+  - 'Dried root: the two look so alike that laboratories use DNA tests.'
+  key_test: 'Do not judge a dried root by its look. Buy ginseng only from a seller who can show that its
+    identity was tested. If you dig a root yourself, look at the plant first: undivided leaves along a
+    branched stem and long clusters of dark berries = pokeweed - do not eat any part.'
+  reference_ids:
+  - REF-8147
+  - REF-8148
+  - REF-8149
+  - REF-8150
+  - REF-8151
+  - REF-8152
+  - REF-8153
+  - REF-8154
+  - REF-0308
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -500,4 +531,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (NK-cell markers only), 2019 high-stress RCT (biomarkers and one cognitive test), prediabetes
   RCTs and the metabolic MA for blood sugar (blood-sugar left as is beside its null SR), ginseng
   in multi-herb products (Saengmaeksan, aronia mixture, chia fibre), injectable Chinese products
-  (Shenmai, Shenfu, Aidi), mouse drug-interaction studies.'
+  (Shenmai, Shenfu, Aidi), mouse drug-interaction studies.
+
+  2026-12-23 (new look-alike warning, approved by the owner the same day): dangerous_lookalikes: added phytolacca-americana (covers Phytolacca acinosa). Replaces the 2026-07-07 verdict none-known. Substitute for ginseng: REF-8147 (P. acinosa), REF-8148 and REF-8149 (P. americana), abstracts only. Habit of ginseng: REF-0308. Hanging against upright fruit clusters: REF-8151, REF-8152. Two people poisoned by misidentified pokeweed roots: REF-8153 (the abstract does not say what they took them for).'

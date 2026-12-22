@@ -623,12 +623,38 @@ pairings:
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-03'
 lookalikes_review:
-  outcome: none-known
+  outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
+dangerous_lookalikes:
+- dangerous_plant: anthemis-cotula
+  severity: irritant
+  confused_part: Flower heads.
+  confusion_context: A review of German chamomile describes stinking chamomile as a poisonous relative
+    that gets confused with it. In a study of 74 people with suspected allergy to wild plants, it was
+    one of the two plants that most often caused a skin reaction.
+  distinguishing_features:
+  - 'Centre: cut the yellow centre in half. German chamomile''s is hollow. Stinking chamomile''s is filled.'
+  - 'Scales: pull the tiny yellow flowers apart. German chamomile has nothing between them. Stinking chamomile
+    has very narrow, papery scales, only in the upper middle.'
+  - 'Smell: stinking chamomile smells strong and unpleasant. A pleasant smell alone is not proof of chamomile.'
+  key_test: Cut the yellow centre open. Hollow, with no papery scales between the tiny flowers, points
+    to German chamomile. Filled = leave it. An unpleasant smell also means leave it.
+  reference_ids:
+  - REF-8155
+  - REF-8156
+  - REF-8157
+  - REF-8158
+  - REF-8159
+  - REF-8160
+  - REF-8161
+  - REF-8162
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -686,7 +712,9 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   those papers as congeners.
   | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
   (OWNER_REVIEW.md): F17 - anticoagulants interaction re-graded caution -> insufficient (one case;
-  two small RCTs in people not on warfarin found little or no effect).'
+  two small RCTs in people not on warfarin found little or no effect).
+
+  2026-12-23 (new look-alike warning, approved by the owner the same day): dangerous_lookalikes: added anthemis-cotula (irritant). Replaces the 2026-07-07 verdict none-known. Confusion and poisonous: REF-8155. Skin tests: REF-8156. Hollow against filled centre: REF-8162. Scales only in the middle: REF-8160, REF-8161. Smell: REF-8159, REF-8161. Agrees with the chamomile identification guide on the site.'
 synonyms:
 - Matricaria recutita
 - Chamomilla recutita

@@ -299,19 +299,25 @@ dangerous_lookalikes:
     coniine causes a paralysis that stops breathing, and eating even a small amount of any part can be
     fatal.
   distinguishing_features:
-  - Poison hemlock stems are smooth, hairless and marked with purple or red spots and streaks; garden
-    parsley stems have no purple blotching.
-  - Crushed poison hemlock smells foul and musty ('mousy'); parsley smells clean and pleasantly herby.
-  - Poison hemlock grows tall (often 1.5 to 3 m) with hollow stems; culinary parsley is a low herb.
-  key_test: 'Inspect the stem: hairless and smooth with purple or red spots and streaks = poison hemlock -
-    do not eat. Confirm with the crushed-plant smell (foul and mousy versus parsley''s pleasant herb
-    scent).'
+  - 'Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks,
+    especially near the base. A spotted or streaked stem is not parsley.'
+  - 'Size: second-year poison hemlock grows about 1.8 to 3 m tall; parsley reaches about 60 cm. First-year
+    hemlock is low, though, so a small plant is not proof of parsley.'
+  - 'Smell is not proof: crushed hemlock smells musty, but a parsley smell from one plant says nothing
+    about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction
+    in some people.'
+  key_test: 'Look at every stem: smooth and hairless with purple or red spots or streaks = poison hemlock
+    - do not touch it with bare hands or eat any part. The spots can be missing on some plants, so a clean
+    stem and a parsley smell are not proof. Use parsley you sowed yourself and can recognise, or buy it.
+    If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2610
   - REF-2611
+  - REF-2642
+  - REF-3307
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-22'
 - dangerous_plant: aethusa-cynapium
   severity: dangerous
   confused_part: Leaves and foliage; the finely divided glossy leaves closely resemble flat-leaf (Italian)
@@ -322,21 +328,21 @@ dangerous_lookalikes:
   distinguishing_features:
   - In flower, each little umbel of fool's parsley has three or four long, narrow bracteoles hanging downward
     beneath it (a 'beard'); true parsley has no such long drooping bracteoles.
-  - Crushed fool's parsley smells foul, acrid and mousy; parsley smells clean and pleasantly herby.
   - Fool's parsley leaves are hairless, more finely divided, and darker and glossier than culinary parsley.
-  key_test: Look under the flower clusters for three or four long, downward-hanging bracteoles (a 'beard') -
-    present in fool's parsley, absent in true parsley - and cross-check the foul mousy smell versus
-    parsley's pleasant scent. If a parsley-like plant only smells 'off' and isn't flowering, don't use
-    it without expert confirmation.
+  - 'Smell is not proof: crushed fool''s parsley smells foul and mousy, and that is reason enough to throw
+    it away. A parsley smell from one plant says nothing about the plant next to it.'
+  key_test: Look under the flower clusters for three or four long, downward-hanging bracteoles (a 'beard')
+    - present in fool's parsley, absent in true parsley. Before flowering this check is not possible,
+    so use only parsley you sowed yourself and can recognise, or buy it. A pleasant smell is not proof.
   reference_ids:
   - REF-2613
   - REF-2614
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-22'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (J Agric Food Chem updated review of parsley).
   Further enriched 2026-06-13 with two PubMed studies - a diuretic mechanism-of-action study (REF-0545,
   Kreydiyyeh & Usta 2002) and a constituents/medicinal review (REF-0546, Mahmood et al. 2014); a furanocoumarins
@@ -368,7 +374,9 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (J Agric Food Ch
   biomarkers only, surrogate), Mediterranean-diet and multi-herb trials (combinations),
   questionnaire surveys of herb use in pregnancy (no outcome).
   | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
-  (OWNER_REVIEW.md): A7 - immunosuppressants interaction approved.'
+  (OWNER_REVIEW.md): A7 - immunosuppressants interaction approved.
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed.'
 drug_class_interactions:
 - drug_class: immunosuppressants
   severity: caution

@@ -28,13 +28,13 @@ botanical_description:
     crushed. Tiny white flowers are borne in a flat or slightly domed compound umbel, classically with
     a single dark purple-red floret at the very centre; a ruff of long, three-forked (feathery) bracts
     sits beneath the umbel. As the seed ripens the umbel curls inward into a concave 'bird's nest'. The
-    stems are solid, ridged and roughly hairy (bristly).
+    stems are ridged and roughly hairy (bristly).
   height: 30-100 cm
   habit: Erect biennial herb
   leaves: 2-3-pinnate, finely divided and feathery; smell of carrot when crushed
   flowers: Tiny white flowers in a flat compound umbel, usually with one dark purple-red central floret;
     a ruff of three-forked bracts beneath the umbel
-  stem: Solid, ridged and roughly hairy (bristly) - 'Queen Anne has hairy legs'
+  stem: Ridged and roughly hairy (bristly) - 'Queen Anne has hairy legs'
   root: Slender, whitish, aromatic taproot
   fruit: Small dry oval fruit (mericarp) bearing hooked spines; the seed is rich in aromatic essential
     oil
@@ -504,24 +504,26 @@ dangerous_lookalikes:
     after wild carrot root or leaf have been fatally poisoned by hemlock. Coniine causes an ascending
     paralysis that stops breathing - a small amount can be lethal.
   distinguishing_features:
-  - 'Stem: wild carrot has a SOLID, ridged stem covered in stiff bristly hairs (''Queen Anne has hairy
-    legs''); poison hemlock has a SMOOTH, hairless stem marked with distinct purple-red spots and blotches.
-    Hairy green stem = carrot; smooth purple-blotched stem = hemlock.'
-  - 'Smell: crushed wild carrot leaf and root smell clearly of carrot; poison hemlock smells rank, musty
-    and mousy. A foul mousy smell is a hard no.'
+  - 'Stem: wild carrot has a ridged stem covered in stiff bristly hairs (''Queen Anne has hairy legs'');
+    poison hemlock has a smooth, hairless stem, usually marked with distinct purple-red spots and blotches.'
   - 'Umbel detail: wild carrot has a ruff of long, three-forked (feathery) bracts beneath the umbel and
     usually a single dark purple-red floret at the centre; hemlock lacks both the forked bracts and the
     dark central floret.'
-  key_test: 'Check the stem in good light: solid, ridged, bristly-hairy and carrot-scented = wild carrot;
-    smooth, hairless, blotched with purple and foul/mousy-smelling = poison hemlock - do not touch or
-    eat.'
+  - 'Smell is not proof: wild carrot smells of carrot and crushed hemlock smells musty, but a carrot smell
+    from one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock
+    sap can cause a skin reaction in some people.'
+  key_test: Check the stem in good light. Ridged and clearly bristly-hairy points to wild carrot. Smooth
+    and hairless, usually blotched with purple = poison hemlock - do not touch it with bare hands or eat
+    any part. The blotches can be missing on some plants, so a hairless stem is reason enough to leave
+    it. First-year plants have no flowers and are harder to tell apart. A carrot smell is not proof.
   reference_ids:
   - REF-2708
   - REF-2610
   - REF-2611
+  - REF-2642
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-10'
+  reviewed_date: '2026-12-22'
 - dangerous_plant: aethusa-cynapium
   severity: dangerous
   confused_part: The finely divided leaves and small white umbels, especially of young plants.
@@ -532,18 +534,17 @@ dangerous_lookalikes:
   distinguishing_features:
   - Beneath each little umbel, fool's parsley has 3-4 long, narrow bracts that hang DOWNWARDS like a beard;
     wild carrot has a ruff of three-forked feathery bracts and a domed umbel with a dark central floret.
-  - Fool's parsley has a smooth, hairless stem and an unpleasant acrid smell when crushed; wild carrot
-    has a bristly-hairy stem and a clean carrot smell.
+  - Fool's parsley has a smooth, hairless stem; wild carrot has a bristly-hairy stem.
   - Wild carrot's umbel contracts into a concave 'bird's nest' in fruit; fool's parsley does not.
   key_test: 'Look under the umbel: long narrow bracts hanging down like a beard, on a smooth hairless
-    stem with an acrid smell = fool''s parsley - do not eat. Wild carrot has forked bracts, a hairy stem
-    and a carrot smell.'
+    stem = fool''s parsley - do not eat. Wild carrot has forked bracts and a hairy stem. A carrot smell
+    is not proof.'
   reference_ids:
   - REF-2613
   - REF-2614
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-10'
+  reviewed_date: '2026-12-22'
 - dangerous_plant: oenanthe-crocata
   severity: fatal
   confused_part: 'Wet-habitat plant: the fleshy root tubers and celery/parsley-like leaves and white umbels.'
@@ -572,23 +573,27 @@ dangerous_lookalikes:
     sudden severe convulsions, often fatal. Its roots have been eaten by mistake for 'wild carrot' and
     other wild roots; it grows in wet ground unlike true wild carrot.
   distinguishing_features:
-  - 'Cut the rootstock lengthwise: water hemlock''s is hollow and chambered (horizontal cross-partitions)
-    and exudes a yellowish oily juice; wild carrot''s root is a solid slender taproot. This is the single
-    most reliable trait.'
+  - 'Stem: wild carrot has bristly-hairy stems. Water hemlock''s stem is grooved, hollow and hairless.'
   - Water hemlock grows in wet ground (marshes, ditches, pond margins); wild carrot grows in dry grassland
     and roadsides.
-  - Wild carrot has bristly-hairy stems and forked bracts under a 'bird's nest' umbel; water hemlock does
-    not.
-  key_test: 'Slice the rootstock lengthwise: a hollow, horizontally chambered root with yellowish oily
-    juice in wet ground = water hemlock - do not eat. Wild carrot''s root is solid.'
+  - Wild carrot has forked bracts under the flowers, and its seed head curls inwards like a nest.
+  - 'Root: do not dig up or cut a plant to find out what it is. The swollen underground part of water
+    hemlock has hollow chambers and is highly poisonous, and a cut root or stem releases a yellow to brown
+    juice.'
+  key_test: 'Look at the stem and the place, not the root. A hairless, white-flowered plant in wet ground
+    can be water hemlock - do not dig, cut or eat it. Wild carrot has a bristly-hairy stem and grows in
+    dry ground. Never cut a root open to check: the juice of water hemlock is highly poisonous.'
   reference_ids:
   - REF-2615
+  - REF-8129
+  - REF-8130
+  - REF-2708
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-10'
+  reviewed_date: '2026-12-22'
 provenance: pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Created 2026-07-10 as a new medicinal-plant record (wild carrot, Daucus carota). 17 PubMed-verified @article
   sources (REF-2708..REF-2724), each adversarially checked to be genuinely Daucus carota (rejected
   wrong-species Daucus gracilis, parsnip, Panax panaxydol papers, a retracted CVD review, and
@@ -643,4 +648,6 @@ internal_notes: 'Created 2026-07-10 as a new medicinal-plant record (wild carrot
   lifestyle RCT in male infertility (2025; carrot effect not isolated, and the seed is a folk
   contraceptive, see the owner note of 2026-11-12), Jazar (Vitex + fennel + carrot seed) and
   wild-carrot halva (multi-herb), phytophotodermatitis letter 2011 and 2013 threshold-dose letter
-  (no abstract), gastric-cancer intake MA (dietary, risk-only), Dau c 1 lab characterisation.'
+  (no abstract), gastric-cancer intake MA (dietary, risk-only), Dau c 1 lab characterisation.
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: "SOLID" stem removed here and in botanical_description (Iowa State Agronomy 217 describes the wild carrot stem as hollow; REF-2708 only says hairy). Water hemlock: removed the advice to slice the rootstock - cutting it releases highly poisonous liquid (REF-8129, REF-8130, both new). Smell no longer clears a plant.'

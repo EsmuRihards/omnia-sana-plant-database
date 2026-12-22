@@ -247,25 +247,26 @@ dangerous_lookalikes:
     life-threatening throat swelling. Because young sorrel and young Arum both appear as arrow-shaped
     leaves in spring, this is a genuine hazard.'
   distinguishing_features:
+  - 'Leaf base: sorrel leaves always have two sharply pointed tails at the base. Lords-and-ladies has
+    rounded tails, and its young leaves may have none.'
+  - 'Veins and marks: lords-and-ladies has a netted (reticulate) vein pattern and sometimes dark, almost
+    black patches.'
   - 'Flower (decisive when present): lords-and-ladies has an unmistakable hooded flower - a pale green-and-purple
     cowl (spathe) wrapped around a finger-like spadix. Sorrel has tall slender stems of tiny reddish-brown
     flowers. A hooded cowl means Arum, never sorrel.'
-  - 'Leaf lobes and veins: sorrel leaves have sharply pointed basal lobes that angle backwards and simple
-    veins; Arum leaves are broader and glossy with rounded basal lobes, a netted (reticulate) vein pattern,
-    and are often marked with dark purple-black blotches.'
-  - 'Taste (sorrel only - never taste a suspected Arum): true sorrel is soft and pleasantly lemony-sour,
-    whereas Arum is acrid and instantly burns the lips. If any burning or tingling starts, spit it out
-    at once. Do not taste-test unless the flower or leaves have already confirmed sorrel.'
-  key_test: Look for the flower and leaf detail. A hooded green-purple cowl (spathe), glossy dark leaves
-    with rounded lobes, netted veins and dark blotches = lords-and-ladies (Arum) - do not eat; it burns
-    the mouth and throat. Slim reddish flower spikes with matt leaves, sharp backward-pointing lobes and
-    a pleasant lemony taste = sorrel. If in any doubt, do not eat it.
+  - Do not taste a leaf to find out what it is. Lords-and-ladies contains sharp crystals that cause intense
+    pain in the mouth and throat.
+  key_test: Check the base of every leaf you pick. Two sharply pointed tails point to sorrel. Rounded
+    tails, a net-like vein pattern or dark patches = lords-and-ladies (Arum) - do not eat it; it burns
+    the mouth and throat. A hooded green-purple flower also means lords-and-ladies. Shine is not a test,
+    because sorrel leaves are shiny too. Never taste a leaf to check it. If in any doubt, do not eat it.
   reference_ids:
   - REF-2672
   - REF-2623
+  - REF-5792
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-22'
 - dangerous_plant: digitalis-purpurea
   severity: fatal
   confused_part: Young leaves picked from the ground rosette for salads, smoothies or soup, before either
@@ -298,7 +299,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-08'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -336,4 +337,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (OWNER_REVIEW.md): D2 - foxglove added as an approved fatal Dangerous Lookalike: pointed tails
   at the sorrel leaf base and shiny leaves (Wild Food UK REF-5792), oval hairy toothed foxglove
   leaf (Woodland Trust REF-2608), flowers; cases REF-5639 (sorrel) and REF-5668 (fatal, comfrey).
-  Wildlife Trusts pages returned 403 (not used). The foxglove caution now points to the entry.'
+  Wildlife Trusts pages returned 403 (not used). The foxglove caution now points to the entry.
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes[0] (lords-and-ladies): removed the taste test and "matt leaves" as a sign of sorrel - sorrel leaves are shiny (REF-5792), as the foxglove entry already says. The pointed or rounded leaf tails (REF-2672, REF-5792) are now the first check.'

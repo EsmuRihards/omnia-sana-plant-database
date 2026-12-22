@@ -118,12 +118,15 @@ preparations:
   status: draft
 dosage:
 - name: Infusion
-  text: The EU herbal monograph describes traditional use of about 3 g dried leaf per cup, up to four
-    times daily, for no more than one week at a time and no more than about five times a year. Educational
-    reference only, not a prescription.
+  text: 'The EU herbal monograph gives, for adult women: 1.5-4 g of dried leaf in 150 ml of boiling water,
+    or soaked in 150 ml of water, 2 to 4 times a day, with no more than 8 g a day in total and for no
+    longer than one week. It is not recommended for men or for anyone under 18, and must not be used with
+    a kidney disorder. See a doctor if symptoms last more than 4 days. German guidance (Commission E)
+    adds: no more than five times a year without medical advice. Educational reference only, not a prescription.'
   reference_ids:
   - REF-0405
-  status: draft
+  - REF-8131
+  status: verified
 actions:
 - action: anticancer
   note: Arbutin, the hydroquinone glucoside characteristic of bearberry (Arctostaphylos uva-ursi), shows
@@ -197,12 +200,13 @@ indications:
   - REF-0700
   - REF-0701
 contraindications:
-- note: 'Short-term use only: not for more than 1 week at a time and not more than about 5 times per year.
-    If symptoms persist beyond ~4 days, worsen, or are accompanied by fever, blood in the urine or pain,
-    seek medical care.'
+- note: 'Short-term use only: no longer than one week at a time (EU herbal monograph) and, by German guidance
+    (Commission E), no more than five times a year without medical advice. If symptoms last more than
+    4 days, get worse, or come with fever, blood in the urine or pain, seek medical care.'
   severity: info
   reference_ids:
   - REF-0405
+  - REF-8131
   status: verified
 - note: Contraindicated in pregnancy and breastfeeding and not for use in children or adolescents under
     18 years.
@@ -272,7 +276,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Enriched 2026-06-12 from scientific and regulatory literature (EMA HMPC monograph, ESCOP
   monograph, Journal of Ethnopharmacology toxicology study). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (uti, infection); associations retained and now part-mapped and cited.
@@ -315,7 +319,9 @@ internal_notes: 'Enriched 2026-06-12 from scientific and regulatory literature (
   retrievable), LiverTox and LactMed Uva Ursi pages (NCBI bot check blocked the fetch), MSKCC (no
   uva ursi page, 404).
   | 2026-11-24: owner approved the research-deepening draft herb-drug interaction(s):
-  cyp3a4-substrates.'
+  cyp3a4-substrates.
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dosage[0] re-derived from the EU monograph text (REF-0405, EMA/HMPC/750269/2016, 4.2): tea or macerate 1.5-4 g per 150 ml, 2-4x daily, maximum 8 g/day, adult women only, one week. The old text (3 g up to four times daily) credited the EU with 12 g/day; 12 g is the WHO figure. Kidney disorders added (EU 4.3). "Five times a year" is not in the EU monograph: it is the German Commission E rule, quoted in the EMA draft assessment report of 28 March 2017 (REF-8131, new, EMA/HMPC/750266/2016), so dosage[0] and contraindications[0] now credit it that way.'
 drug_class_interactions:
 - drug_class: cyp3a4-substrates
   severity: insufficient

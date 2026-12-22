@@ -180,33 +180,35 @@ lookalikes_review:
 dangerous_lookalikes:
 - dangerous_plant: apocynum-cannabinum
   severity: dangerous
-  confused_part: Young shoots (and the root) gathered from the wild; toxic dogbane sends up very similar
-    shoots in the same habitat.
-  confusion_context: 'Butterfly weed / pleurisy root (Asclepias tuberosa) is a milkweed whose young shoots
-    and root have been used. Its main dangerous look-alike is dogbane (Apocynum cannabinum): at the shoot
-    stage the two are easily confused and grow in similar places. Dogbane is a high-severity poison -
-    its milky sap contains cardiac glycosides, all parts are toxic to humans, and poisoning can cause
-    vomiting, weakness and cardiac arrest, while the sap blisters skin. Because the young shoots look
-    alike, the bitterness test below matters.'
+  confused_part: Young plants and roots gathered from the wild. At the young-shoot stage dogbane is easily
+    taken for a milkweed.
+  confusion_context: 'Butterfly weed / pleurisy root (Asclepias tuberosa) is a milkweed. Dogbane (Apocynum
+    cannabinum), a poisonous relative, sends up young shoots that people take for milkweed shoots. All
+    parts of dogbane are poisonous: it contains cardiac glycosides (substances that act on the heart),
+    and poisoning can cause vomiting, weakness and cardiac arrest. Its milky sap can blister the skin.
+    Never taste a plant to find out which one it is. Butterfly weed itself is mildly poisonous too, and
+    can cause vomiting and weakness if eaten in quantity.'
   distinguishing_features:
-  - 'Taste/bitterness (decisive): dogbane is horribly, intensely bitter - an immediate warning to spit
-    it out; edible milkweed shoots are not. Never swallow a bitter ''milkweed'' shoot.'
-  - 'Growth habit: dogbane shoots are thinner and firmer and branch early; milkweeds do not branch at
-    the shoot stage. An early-branching, thin, firm shoot is likely dogbane.'
-  - 'General: both milkweeds and dogbane have milky sap, so sap alone does not distinguish them - rely
-    on bitterness and branching, and confirm the species before eating.'
-  key_test: Taste a tiny piece and check the branching (then spit it out). An intensely bitter shoot,
-    or one that is thin, firm and branches early, is dogbane - toxic, do not eat. Milky sap alone does
-    not prove it is safe; if in any doubt, discard it.
+  - 'Sap: butterfly weed has clear sap. Dogbane has milky sap. A plant with milky sap is not butterfly
+    weed, so leave it.'
+  - 'Stem: butterfly weed has hairy stems. Dogbane has a smooth, hairless, reddish stem.'
+  - 'Leaves: butterfly weed has alternate leaves, set one by one along the stem. Dogbane has leaves in
+    opposite pairs.'
+  - 'Flowers: butterfly weed has bright orange to yellow-orange flowers. Dogbane has small greenish-white
+    flowers.'
+  key_test: Look, never taste. A hairy stem, leaves set one by one and bright orange flowers point to
+    butterfly weed. A smooth reddish stem, leaves in opposite pairs or milky sap mean it is not butterfly
+    weed - do not use it. Young shoots without flowers are the easiest to confuse, so leave them.
   reference_ids:
-  - REF-2695
+  - REF-8127
   - REF-2696
+  - REF-2695
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-22'
 provenance: website+pubmed+symptom-tool
 status: needs-review
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Enriched 2026-06-12 from general herbal literature (traditional monographs). Record status
   set to needs-review because Asclepias tuberosa contains cardiac glycosides and has essentially no modern
   clinical evidence. Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool
@@ -255,4 +257,6 @@ internal_notes: 'Enriched 2026-06-12 from general herbal literature (traditional
   botanicals used in the 1918 influenza pandemic, which names pleurisy root (to the cold pair,
   which no longer rests on inference alone; stays needs-review, historical evidence). REF-0626
   (Mikkelsen 2017) retagged clinical: it is a case report, not a lab study. Not used:
-  homoeopathic-journal remedy lists, a seed antidiabetic review in a low-quality journal.'
+  homoeopathic-journal remedy lists, a seed antidiabetic review in a low-quality journal.
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes[0] (dogbane): removed the advice to taste a shoot, the claim that both plants have milky sap (butterfly weed has clear sap, REF-8127, new) and the suggestion that its shoots are edible. Replaced with visible differences from REF-8127 and REF-2696. REF-2695 is about common milkweed and supports only the young-shoot confusion.'

@@ -65,7 +65,7 @@ botanical_description:
   habit: Erect, rhizomatous, mat-forming perennial herb
   leaves: Alternate, 2-3-pinnately dissected into narrow feathery segments; aromatic when crushed
   flowers: Small white to pale pink flower heads in dense, flat-topped compound corymbs
-  stem: Erect, grooved, softly hairy/woolly, plain green (never purple-blotched)
+  stem: Erect, grooved, softly hairy/woolly
   root: Creeping, fibrous rhizome
   fruit: Small flattened achenes without pappus
   flowering_period: June-September
@@ -562,27 +562,31 @@ dangerous_lookalikes:
     the plant grows tall. Because yarrow is a popular forage and hemlock is widespread, this is a potentially
     fatal confusion.
   distinguishing_features:
-  - 'SMELL: yarrow smells sweet and herbaceous, often likened to fresh pine or a pleasant medicinal scent.
-    Poison hemlock smells rank and musty/mousy.'
-  - 'Stem: yarrow has a solid, green, slightly hairy/woolly grooved stem with no purple. Poison hemlock
-    has a hairless stem conspicuously blotched and streaked with red-purple, especially near the base.'
-  - 'Leaf and size: yarrow leaves are soft, very finely divided and feathery on a low plant (usually under
-    60 cm). Poison hemlock is a tall (1.5-3 m) branching biennial with larger, glossy, more open fern-like
-    leaves.'
-  key_test: Check the stem and smell. A solid green (often woolly) stem with soft feathery leaves and
-    a sweet pine-like herbaceous scent = yarrow. A hairless stem with red-purple blotches and a musty/mousy
-    smell = poison hemlock - deadly, do not put it to your mouth. If the stem is purple-blotched or the
-    smell is musty, do not use it.
+  - 'Stem: yarrow has a grooved stem covered in small woolly hairs. Poison hemlock has a smooth, hairless,
+    hollow stem, usually with red or purple spots and streaks, especially near the base.'
+  - 'Flowers: yarrow has clusters of small, daisy-like flower heads. Poison hemlock has umbrella-shaped
+    clusters of tiny white flowers with five petals each.'
+  - 'Size: full-grown poison hemlock is 3 to 4 times larger than yarrow. First-year hemlock is low, though,
+    so a small plant is not proof of yarrow.'
+  - 'Smell is not proof: crushed poison hemlock smells musty, but a pleasant smell does not show that
+    a plant is yarrow. Do not crush or taste a plant to find out what it is. Hemlock sap can cause a skin
+    reaction in some people.'
+  key_test: Look at the stem before you touch the plant. Smooth and hairless with purple or red spots
+    or streaks = poison hemlock - deadly, do not touch it with bare hands or eat any part. A grooved,
+    woolly stem with small daisy-like flower heads points to yarrow. The spots can be missing on some
+    hemlock plants, so a clean stem is not proof. If there are no flowers and the stem is not clearly
+    woolly, leave the plant.
   reference_ids:
   - REF-2679
   - REF-2610
   - REF-2611
+  - REF-2642
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-22'
 provenance: book+website+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -653,4 +657,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   Boswellia/ginger/yarrow IBS mixture, ginger+yarrow mouthwash, BNO 1030, Liv-52, atopic
   dermatitis combination (multi-herb); CKD nitrite RCT (non-significant, no symptom); HRV
   secondary of the liver-compress trial; CT.gov NCT06070571 (yarrow + moringa mixture, no
-  results). Generic Grieve REF-0098 left for the locatorless-ref audit (parallel session, 2026-11-24).'
+  results). Generic Grieve REF-0098 left for the locatorless-ref audit (parallel session, 2026-11-24).
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes[0] (poison hemlock): smell is no longer a test that clears a plant; "solid" stem and "no purple" as signs of yarrow removed (no source). Stem hair and flower type come from REF-2679, hemlock features from REF-2611 and REF-2642. botanical_description.stem lost "plain green (never purple-blotched)" for the same reason.'

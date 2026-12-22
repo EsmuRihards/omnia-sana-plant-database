@@ -100,13 +100,15 @@ preparations:
   text: Traditional preparation of the dried rhizome, less commonly used than standardised extracts.
   status: draft
 dosage:
-- name: Standardised extract
-  text: Clinical trials for venous insufficiency have most often used standardised rhizome extract in
-    combination products (e.g. with hesperidin methyl chalcone and vitamin C), typically providing the
-    equivalent of roughly 72-150 mg of ruscogenins daily. Educational reference only, not a prescription.
+- name: Powdered rhizome or dry extract
+  text: 'The EU herbal monograph gives, for adults and by mouth: 350 mg of powdered rhizome (the underground
+    stem) 3 times a day; or 150-200 mg of a dry extract made with water, at most 450 mg a day. Extracts
+    made with alcohol are taken in smaller amounts: 86 mg once or twice a day (80% ethanol) or, for heavy
+    legs only, 45 mg twice a day (96% ethanol). These are milligrams of extract, not of ruscogenins, the
+    active compounds. See a doctor if symptoms last longer than 2 weeks. Not recommended under 18 years.
+    Educational reference only, not a prescription.'
   reference_ids:
-  - REF-0424
-  - REF-0425
+  - REF-8126
   status: verified
 actions:
 - action: anti-oedematous
@@ -212,7 +214,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Planta Medica phytochemical review; Polski
   Merkuriusz Lekarski venous-insufficiency review). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (varicose-veins, swelling, hemorrhoids); associations retained and now
@@ -243,4 +245,6 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Planta Medica p
   lymphocytic colitis / chronic diarrhoea case series as cautions (the colitis caution names the
   combination product). Not added: ruscogenin contact-dermatitis letters (no abstracts), diosmin +
   Ruscus + Melilotus + grape and other phlebotonic blends, ruscogenin from Ophiopogon or Liriope
-  (other plants).'
+  (other plants).
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dosage[0] replaced with the EU monograph posology (REF-8126, new, EMA/HMPC/188804/2017, 4.2). The old "72-150 mg of ruscogenins daily" was in neither cited paper and named the wrong substance: trials and monograph count milligrams of extract.'

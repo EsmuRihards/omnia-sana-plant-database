@@ -94,10 +94,11 @@ preparations:
   - REF-0911
   status: verified
 - name: Infusion (short-term, traditional)
-  text: Dried flower or leaf infused in hot water; traditional but subject to strict duration/PA-content
-    limits under EU herbal regulation.
+  text: Dried flower or leaf infused in hot water; a traditional preparation, but EU guidance sets a strict
+    limit on the pyrrolizidine alkaloids (PAs) it contains - see the dosage section.
   reference_ids:
   - REF-0911
+  - REF-3070
   status: verified
 - name: Topical preparation
   text: Leaf used topically (e.g. poultice) on intact skin; EMA guidance still notes PA-exposure limits
@@ -107,15 +108,14 @@ preparations:
   - REF-0911
   status: verified
 dosage:
-- name: PA-controlled internal use
-  text: EU regulatory guidance restricts internal use to PA-controlled preparations. The EMA public statement
-    on unsaturated pyrrolizidine alkaloids records a maximum daily intake for internal use of 1 microgram
-    of PAs for at most 6 weeks per year, or 0.1 microgram per day with no duration limit; for cutaneous
-    use the limits are 100 micrograms for at most 6 weeks per year, or 10 micrograms without a duration
-    limit. Not for use in pregnancy, breastfeeding, or children. Note that these are limits on PA intake,
-    not a herb dose - no EMA monograph exists for Tussilago farfara, so there is no official posology
-    for the herb itself. Educational reference only, not a prescription - consult a qualified practitioner
-    and prefer tested commercial products.
+- name: Limit on its toxic alkaloids (PAs)
+  text: 'There is no official dose for coltsfoot: the EU has no herbal monograph for it. The plant contains
+    pyrrolizidine alkaloids (PAs), natural substances that can damage the liver and may cause cancer.
+    The European Medicines Agency sets a limit on these alkaloids, not on the herb: 1 microgram a day
+    for an adult, whether taken by mouth or used on the skin, and only on unbroken skin. Measuring them
+    needs a laboratory, so a homemade tea or poultice cannot be checked against this limit. Not for use
+    in pregnancy, breastfeeding, or children. Educational reference only, not a prescription - consult
+    a qualified practitioner and prefer tested commercial products.'
   reference_ids:
   - REF-3070
   status: verified
@@ -299,7 +299,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -369,4 +369,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   study as a cancer-risk caution; 2022 Farfarae Flos pyrrolizidine/adulteration analysis as an
   info note. Not added: a 2012 DVT/pulmonary embolism case in a man taking more than ten herbs
   including kava and blue vervain (cause not separable), tussilagone and Farfarae Flos lab and
-  animal studies, Petasites japonicus (a different plant) carcinogenicity. Settled.'
+  animal studies, Petasites japonicus (a different plant) carcinogenicity. Settled.
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dosage[0] re-derived from REF-3070 section 3.2: the HMPC limit is 1.0 microgram of toxic PAs a day for adults, oral and cutaneous, intact skin only. The old text presented the superseded German 1992 limits (6 weeks a year; 100 micrograms a day on the skin), which the statement only quotes as history. preparations[1] repeated the duration rule and was corrected with it.'

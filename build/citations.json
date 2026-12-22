@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/knowledge-finder@2",
- "count": 6900,
+ "count": 6906,
  "citations": [
   {
    "ref_id": "REF-5100",
@@ -124503,6 +124503,30 @@
    ]
   },
   {
+   "ref_id": "REF-8126",
+   "key": "european2018ruscus",
+   "type": "misc",
+   "title": "European Union herbal monograph on Ruscus aculeatus L., rhizoma (Rusci rhizoma)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2018",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/rusci-rhizoma",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/rusci-rhizoma",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2018) 'European Union herbal monograph on Ruscus aculeatus L., rhizoma (Rusci rhizoma)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/rusci-rhizoma",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Ruscus aculeatus L., rhizoma (Rusci rhizoma)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-0085",
    "key": "european2018european",
    "type": "misc",
@@ -130617,6 +130641,37 @@
     "Infection (general)",
     "Inflammation (general)"
    ]
+  },
+  {
+   "ref_id": "REF-8131",
+   "key": "european2017assessment",
+   "type": "misc",
+   "title": "Assessment report on Arctostaphylos uva-ursi (L.) Spreng., folium (draft)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2017",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-report/draft-assessment-report-arctostaphylos-uva-ursi-l-spreng-folium_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-report/draft-assessment-report-arctostaphylos-uva-ursi-l-spreng-folium_en.pdf",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2017) 'Assessment report on Arctostaphylos uva-ursi (L.) Spreng., folium (draft)'. Available at: https://www.ema.europa.eu/en/documents/herbal-report/draft-assessment-report-arctostaphylos-uva-ursi-l-spreng-folium_en.pdf",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Assessment report on Arctostaphylos uva-ursi (L.) Spreng., folium (draft)",
+   "plants": [
+    "Bear's grape",
+    "Bearberry",
+    "Kinnikinnick",
+    "Uva-ursi"
+   ],
+   "scientific": [
+    "Arctostaphylos uva-ursi"
+   ],
+   "actions": [],
+   "conditions": []
   },
   {
    "ref_id": "REF-6059",
@@ -209763,6 +209818,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8127",
+   "key": "ncsu_asclepias_tuberosa",
+   "type": "misc",
+   "title": "Asclepias tuberosa (Butterfly Milkweed)",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "link": "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Asclepias tuberosa (Butterfly Milkweed)'. Available at: https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Asclepias tuberosa (Butterfly Milkweed)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3211",
    "key": "fern_asclepias",
    "type": "misc",
@@ -210776,6 +210855,30 @@
     "clinical"
    ],
    "display": "Chilli / Cayenne (Capsicum annuum)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8130",
+   "key": "naturblick_cicuta_virosa",
+   "type": "misc",
+   "title": "Cicuta virosa (Cowbane)",
+   "authors": "Museum f\\\"ur Naturkunde Berlin (Naturblick)",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://naturblick.museumfuernaturkunde.berlin/species/portrait/514?lang=en",
+   "link": "https://naturblick.museumfuernaturkunde.berlin/species/portrait/514?lang=en",
+   "link_type": "url",
+   "citation": "Museum f\\\"ur Naturkunde Berlin (Naturblick) 'Cicuta virosa (Cowbane)'. Available at: https://naturblick.museumfuernaturkunde.berlin/species/portrait/514?lang=en",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Cicuta virosa (Cowbane)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -213644,6 +213747,30 @@
     "clinical"
    ],
    "display": "Juniperus communis (Juniper, Common Juniper)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8128",
+   "key": "uconn_juniperus_sabina",
+   "type": "misc",
+   "title": "Juniperus sabina (Savin Juniper)",
+   "authors": "University of Connecticut Plant Database",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plantdatabase.uconn.edu/detail.php?pid=231",
+   "link": "https://plantdatabase.uconn.edu/detail.php?pid=231",
+   "link_type": "url",
+   "citation": "University of Connecticut Plant Database 'Juniperus sabina (Savin Juniper)'. Available at: https://plantdatabase.uconn.edu/detail.php?pid=231",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Juniperus sabina (Savin Juniper)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -219231,6 +219358,30 @@
     "clinical"
    ],
    "display": "Vitex agnus-castus - Extension Gardener Plant Toolbox",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8129",
+   "key": "usda_ars_cicuta_douglasii",
+   "type": "misc",
+   "title": "Water hemlock (Cicuta douglasii)",
+   "authors": "USDA Agricultural Research Service, Poisonous Plant Research Laboratory",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.ars.usda.gov/pacific-west-area/logan-ut/poisonous-plant-research/docs/water-hemlock-cicuta-douglasii/",
+   "link": "https://www.ars.usda.gov/pacific-west-area/logan-ut/poisonous-plant-research/docs/water-hemlock-cicuta-douglasii/",
+   "link_type": "url",
+   "citation": "USDA Agricultural Research Service, Poisonous Plant Research Laboratory 'Water hemlock (Cicuta douglasii)'. Available at: https://www.ars.usda.gov/pacific-west-area/logan-ut/poisonous-plant-research/docs/water-hemlock-cicuta-douglasii/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Water hemlock (Cicuta douglasii)",
    "plants": [],
    "scientific": [],
    "actions": [],

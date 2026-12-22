@@ -124,11 +124,12 @@ preparations:
   status: draft
 dosage:
 - name: Infusion (tea)
-  text: EMA/ESCOP herbal-monograph guidance suggests roughly 2-4 g dried leaf per cup as an infusion,
-    up to three times daily, or an equivalent liquid extract. Educational reference only, not a prescription.
+  text: 'The EU herbal monograph gives, as a tea for adults and teenagers from 12 years: 1.4-2 g of dried
+    leaf in 150-250 ml of boiling water, 2 to 3 times a day, 4-6 g a day in total. The tea is not recommended
+    for children under 12. See a doctor if symptoms last longer than one week. Educational reference only,
+    not a prescription.'
   reference_ids:
   - REF-0499
-  - REF-0500
   status: verified
 actions:
 - action: anti-inflammatory
@@ -280,7 +281,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC and ESCOP monographs).
   Note: distinct from the book''s Plantago major (greater plantain). Originally a skeleton imported from
   the omniasana.bio Symptom-to-Plant Lookup tool (cough, sore-throat, wounds, inflammation, bronchitis);
@@ -309,4 +310,6 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature
   SAFE hits), Europe PMC, ClinicalTrials.gov (3) and OpenAlex. Nothing new: the cough trials used
   combinations (SEDIFLU with Sisymbrium, Grintuss syrup, plantain + thyme + honey syrups) or
   Plantago major (other species); safety hits were mostly pollen allergy (not related to use), a
-  14-day rat toxicity study of a plantain syrup, and forage / livestock studies. Settled.'
+  14-day rat toxicity study of a plantain syrup, and forage / livestock studies. Settled.
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dosage[0] re-derived from the EU monograph text (REF-0499, EMA/HMPC/887979/2022, 4.2, preparation a). The old text (2-4 g up to three times daily, i.e. up to 12 g) was twice the EU maximum. REF-0500 (ESCOP) dropped from the dose: its figure was never seen.'

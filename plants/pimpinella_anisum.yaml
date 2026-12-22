@@ -255,29 +255,34 @@ dangerous_lookalikes:
     is documented to resemble. King County (Washington) lists anise among the edible parsley-family plants
     poison hemlock can be confused with, and the North Carolina Extension Gardener Plant Toolbox lists
     Pimpinella anisum among the plants commonly confused with poison hemlock. Conium contains coniine
-    and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Documented
-    anise-specific poisonings are sparse, so the value of this record is the rock-solid tests below rather
-    than a claim that this exact swap is common.
+    and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Reports
+    of poisoning from this exact mix-up are few, but hemlock seeds resemble anise seeds, so a hemlock
+    plant in the row is a danger at harvest too.
   distinguishing_features:
-  - 'SMELL (decisive): crushed anise foliage and seed smell sweet and strongly of licorice/aniseed. Poison
-    hemlock smells rank, musty and mouse-like, with no sweet licorice note.'
-  - 'Stem: poison hemlock has a hairless, hollow stem conspicuously blotched and streaked with red-purple,
-    especially near the base. Anise stems are plain green and never carry purple blotches.'
-  - 'Stature: poison hemlock is a tall (often 1.5-3 m) branching biennial; cultivated anise is a small
-    annual usually under 0.6 m. A large fern-leaved umbellifer with a purple-blotched stem is not anise.'
-  key_test: Crush a leaf or seed and smell it, and look at the stem. A sweet licorice/aniseed scent with
-    a plain green stem = anise. A musty/mousy smell and/or a hairless stem with red-purple blotches =
-    poison hemlock - do not eat. If either warning sign is present, discard it.
+  - 'Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks,
+    especially near the base. A spotted or streaked stem is not anise.'
+  - 'Size: second-year poison hemlock grows about 1.8 to 3 m tall; anise is an annual that reaches about
+    50 cm. First-year hemlock is low, though, so a small plant is not proof of anise.'
+  - 'Seeds: hemlock seeds resemble anise seeds. Check the whole plant before you collect any.'
+  - 'Smell is not proof: anise smells of aniseed and crushed hemlock smells musty, but a sweet smell from
+    one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock
+    sap can cause a skin reaction in some people.'
+  key_test: Look at the stem of every plant before you pick it. Smooth and hairless with red or purple
+    spots or streaks = poison hemlock - do not touch it with bare hands or eat any part. The spots can
+    be missing on some plants, so a clean stem and a sweet smell are not proof. Use anise you sowed yourself
+    and can recognise, or bought seed. If you are unsure of a plant, leave it.
   reference_ids:
   - REF-2611
   - REF-2655
   - REF-2610
+  - REF-2642
+  - REF-3310
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-22'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2026-12-22'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -324,4 +329,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   liquorice in the drink), feed-additive and insecticide studies.
   | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
   (OWNER_REVIEW.md): F18 - diarrhea and appetite-loss pairs from the COVID-19 trial REF-5579
-  removed (confusing risk ratios); the study stays in references.'
+  removed (confusing risk ratios); the study stays in references.
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed.'

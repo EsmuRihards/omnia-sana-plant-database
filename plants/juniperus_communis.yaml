@@ -301,34 +301,35 @@ dangerous_lookalikes:
     parks.
   confusion_context: 'Common juniper (Juniperus communis) berries flavour food and gin, but not all junipers
     are edible. Savin juniper (Juniperus sabina) is a low, spreading ornamental juniper that is genuinely
-    poisonous: a peer-reviewed analysis (Zheljazkov et al., 2021) found the antimitotic cell poison podophyllotoxin
-    in savin but NOT in common juniper, and savin also contains irritant terpenes (sabinene, sabinol)
-    and has long been a dangerous abortifacient. Because savin is widely planted in yards, parks and landscaping,
+    poisonous: a peer-reviewed analysis (Zheljazkov et al., 2021) measured the cell poison podophyllotoxin
+    in all 18 savin samples it tested, and savin also contains irritant terpenes (sabinene, sabinol) and
+    has long been a dangerous abortifacient. Because savin is widely planted in yards, parks and landscaping,
     ''juniper berries'' picked from cultivated shrubs can be this toxic species; foraging guidance stresses
     positively identifying the species before eating any juniper.'
   distinguishing_features:
-  - 'Foliage (decisive): edible common juniper has sharp-pointed NEEDLE-like leaves in whorls of three,
-    each with a single white band on the upper surface. Savin and most ornamental junipers have soft,
-    SCALE-like leaves pressed against the twig. Whorls of three sharp needles = common juniper; scale-like
-    foliage = a juniper to avoid.'
-  - 'Smell: savin foliage has an acrid, unpleasant (foetid) smell when crushed, unlike the clean gin-like
-    aroma of common juniper.'
-  - 'Habit: common juniper is a bushy shrub or small tree of wild heath and hillside; savin is a low,
-    wide-spreading ornamental grown in gardens and municipal planting.'
-  key_test: Check the leaves. Sharp needle-like leaves in whorls of three (with a white band on top) =
-    common juniper, the edible one. Soft scale-like foliage hugging the twig - especially on a low spreading
-    shrub in a garden or park - with an acrid smell when crushed = a juniper to avoid such as savin (Juniperus
-    sabina), which is toxic. Never eat juniper berries unless you have confirmed the species is common
-    juniper.
+  - 'Foliage: common juniper has sharp-pointed, needle-like leaves in whorls of three, each with a single
+    white band on the upper surface. Savin has mostly soft, scale-like leaves pressed against the twig,
+    but its older branches can carry sharp, pointed leaves too. Scale-like leaves mean it is not common
+    juniper; needles alone do not prove that it is.'
+  - 'Smell: savin leaves give off a rank smell when crushed. A pleasant smell is not proof that a bush
+    is common juniper.'
+  - 'Habit: savin is a wide-spreading ornamental grown in gardens and municipal planting. Common juniper
+    grows on wild heath and hillside, but it can be low and spreading too, so shape alone does not decide.'
+  key_test: 'Do not decide by the needles alone. If any branch carries soft, scale-like leaves pressed
+    against the twig, do not pick from the bush: it may be savin (Juniperus sabina), which is toxic. Savin
+    can also have sharp, pointed leaves, so a bush with needles is not automatically safe. Do not pick
+    ''juniper berries'' from garden or park shrubs, and never eat them unless you have confirmed the species
+    is common juniper.'
   reference_ids:
   - REF-2666
   - REF-2665
+  - REF-8128
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-22'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-22'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -379,4 +380,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   record); a hyponatraemia case followed a multi-herb kidney "detox" with over a gallon of fluid a
   day (not attributable); a bullous dermatitis case has no abstract; cade oil (J. oxycedrus)
   poisonings and J. ashei / chinensis / occidentalis pollen and oil studies are other species; a
-  1974 juniper bath study is uncontrolled. Settled.'
+  1974 juniper bath study is uncontrolled. Settled.
+
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes[0] (savin): needles in whorls of three no longer count as proof of "the edible one" - older savin branches carry sharp, awl-like leaves (University of Connecticut, REF-8128, new). "Podophyllotoxin ... NOT in common juniper" removed: REF-2665 studied only J. sabina and J. excelsa.'

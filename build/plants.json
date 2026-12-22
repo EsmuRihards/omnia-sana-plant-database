@@ -81,7 +81,7 @@
     "habit": "Erect, rhizomatous, mat-forming perennial herb",
     "leaves": "Alternate, 2-3-pinnately dissected into narrow feathery segments; aromatic when crushed",
     "flowers": "Small white to pale pink flower heads in dense, flat-topped compound corymbs",
-    "stem": "Erect, grooved, softly hairy/woolly, plain green (never purple-blotched)",
+    "stem": "Erect, grooved, softly hairy/woolly",
     "root": "Creeping, fibrous rhizome",
     "fruit": "Small flattened achenes without pappus",
     "flowering_period": "June-September",
@@ -729,24 +729,26 @@
      "confused_part": "Young feathery, finely divided leaves gathered for tea, salad or medicine; poison hemlock's young leaves are also feathery and finely divided.",
      "confusion_context": "Yarrow (Achillea millefolium) is foraged for its soft, feathery, fern-like leaves. As Grow Forage Cook Ferment warns, yarrow is sometimes mistaken for poison hemlock (Conium maculatum), which is very toxic - hemlock contains coniine and kills by ascending paralysis and respiratory failure, and a few leaves can be fatal. Young hemlock leaves are more feathery and can resemble yarrow before the plant grows tall. Because yarrow is a popular forage and hemlock is widespread, this is a potentially fatal confusion.",
      "distinguishing_features": [
-      "SMELL: yarrow smells sweet and herbaceous, often likened to fresh pine or a pleasant medicinal scent. Poison hemlock smells rank and musty/mousy.",
-      "Stem: yarrow has a solid, green, slightly hairy/woolly grooved stem with no purple. Poison hemlock has a hairless stem conspicuously blotched and streaked with red-purple, especially near the base.",
-      "Leaf and size: yarrow leaves are soft, very finely divided and feathery on a low plant (usually under 60 cm). Poison hemlock is a tall (1.5-3 m) branching biennial with larger, glossy, more open fern-like leaves."
+      "Stem: yarrow has a grooved stem covered in small woolly hairs. Poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks, especially near the base.",
+      "Flowers: yarrow has clusters of small, daisy-like flower heads. Poison hemlock has umbrella-shaped clusters of tiny white flowers with five petals each.",
+      "Size: full-grown poison hemlock is 3 to 4 times larger than yarrow. First-year hemlock is low, though, so a small plant is not proof of yarrow.",
+      "Smell is not proof: crushed poison hemlock smells musty, but a pleasant smell does not show that a plant is yarrow. Do not crush or taste a plant to find out what it is. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Check the stem and smell. A solid green (often woolly) stem with soft feathery leaves and a sweet pine-like herbaceous scent = yarrow. A hairless stem with red-purple blotches and a musty/mousy smell = poison hemlock - deadly, do not put it to your mouth. If the stem is purple-blotched or the smell is musty, do not use it.",
+     "key_test": "Look at the stem before you touch the plant. Smooth and hairless with purple or red spots or streaks = poison hemlock - deadly, do not touch it with bare hands or eat any part. A grooved, woolly stem with small daisy-like flower heads points to yarrow. The spots can be missing on some hemlock plants, so a clean stem is not proof. If there are no flowers and the stem is not clearly woolly, leave the plant.",
      "reference_ids": [
       "REF-2679",
       "REF-2610",
-      "REF-2611"
+      "REF-2611",
+      "REF-2642"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "book+website+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "yarrow"
   },
   {
@@ -3678,14 +3680,14 @@
     {
      "dangerous_plant": "colchicum-autumnale",
      "severity": "fatal",
-     "confused_part": "Spring leaves, when foraging wild garlic (ramsons) foliage before flowering.",
+     "confused_part": "Spring leaves picked in the wild as wild garlic (ramsons, Allium ursinum) before it flowers. This is about wild leaves, not garlic bulbs.",
      "confusion_context": "When people gather wild garlic (ramsons) leaves in spring, autumn crocus leaves - which emerge at the same time in the same damp meadows and woodland edges - are the deadliest thing they can pick by mistake. Autumn crocus contains colchicine, a cell poison with no reliable antidote; a few leaves can kill, and poisoning is repeatedly documented from 'wild garlic' that was actually autumn crocus, progressing from stomach upset to multi-organ failure.",
      "distinguishing_features": [
       "Crushed wild-garlic leaves smell strongly of garlic or onion; autumn crocus leaves have NO garlic smell.",
       "Each wild-garlic leaf grows singly on its own slender stalk; autumn crocus leaves are thicker, stiffer and glossy, several clasped together from a common base at ground level, with no individual stalks.",
       "Wild garlic pulls up with a small white bulb and onion-like roots; autumn crocus has no garlic bulb."
      ],
-     "key_test": "Crush one leaf with clean hands and smell it: a strong garlic or onion smell = wild garlic (safe); no garlic smell = do not pick it. Hands already smelling of garlic give false reassurance, so test with clean hands.",
+     "key_test": "Check every leaf on its own. Rub one leaf between clean fingers: no garlic smell = leave it and wash your hands. A garlic smell is a good sign but not proof, because it stays on your fingers and can make the next leaf seem to smell of garlic. So look at each leaf too: wild garlic grows one leaf on its own slender stalk; autumn crocus has several thick, stiff leaves clasped together with no separate stalks. If in doubt, do not eat it.",
      "reference_ids": [
       "REF-2617",
       "REF-2618",
@@ -3694,50 +3696,53 @@
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "convallaria-majalis",
      "severity": "fatal",
-     "confused_part": "Spring leaves, when foraging wild garlic (ramsons) foliage before flowering.",
+     "confused_part": "Spring leaves picked in the wild as wild garlic (ramsons, Allium ursinum) before it flowers. This is about wild leaves, not garlic bulbs.",
      "confusion_context": "Lily-of-the-valley leaves emerge at the same time and in the same shady, damp woodland as wild garlic and are a classic, sometimes fatal, mix-up. The plant contains cardiac glycosides (convallatoxin) that disturb the heartbeat like an overdose of heart medicine, and there is no reliable antidote; foragers who ate leaves they took for wild garlic have arrived at hospital with a dangerously slow heart and low blood pressure.",
      "distinguishing_features": [
       "Crushed wild-garlic leaves smell strongly of garlic or onion; lily-of-the-valley leaves have NO garlic smell.",
       "Wild garlic has ONE leaf per individual stalk; lily-of-the-valley has a pair (sometimes three) of leaves wrapped together around a single common stalk, often purplish at the base.",
       "Lily-of-the-valley leaves are stiffer and glossier, and there is no garlic bulb underneath."
      ],
-     "key_test": "Crush one leaf with clean hands and smell: strong garlic or onion = wild garlic (safe); no garlic smell = discard. Then check the leaves - one leaf per separate stalk (wild garlic) versus a pair of leaves sheathed around one common stalk (lily-of-the-valley).",
+     "key_test": "Check every leaf on its own. Rub one leaf between clean fingers: no garlic smell = leave it and wash your hands. A garlic smell is a good sign but not proof, because it stays on your fingers and can make the next leaf seem to smell of garlic. Then look at how the leaf grows: one leaf on its own stalk points to wild garlic; two leaves (sometimes three) wrapped around one stalk = lily-of-the-valley, which can kill. If in doubt, do not eat it.",
      "reference_ids": [
       "REF-2621",
       "REF-2622",
-      "REF-2623"
+      "REF-2623",
+      "REF-2620"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "arum-maculatum",
      "severity": "irritant",
-     "confused_part": "Young spring leaves, when foraging wild garlic (ramsons) foliage.",
+     "confused_part": "Spring leaves picked in the wild as wild garlic (ramsons, Allium ursinum). This is about wild leaves, not garlic bulbs.",
      "confusion_context": "Lords-and-ladies pushes up its young leaves at the same time and in the very same damp woods as wild garlic, often mixed in with it. Every part contains needle-like calcium-oxalate crystals: biting a leaf drives them into the mouth and throat, causing immediate intense burning, blistering and swelling - occasionally enough to threaten the airway.",
      "distinguishing_features": [
-      "Crushed wild-garlic leaves smell strongly of garlic or onion; lords-and-ladies leaves have NO garlic smell.",
       "Wild-garlic leaves have parallel veins running the length of the leaf; lords-and-ladies leaves have a branching net of veins.",
-      "Lords-and-ladies leaves are arrow- or spear-shaped with two backward-pointing lobes ('tails') at the base, often glossy and sometimes dark-spotted; wild-garlic leaves are smooth ovals with no basal lobes."
+      "Lords-and-ladies leaves are arrow- or spear-shaped with two backward-pointing lobes ('tails') at the base, often glossy and sometimes dark-spotted; wild-garlic leaves are smooth ovals with no basal lobes. Young lords-and-ladies leaves may have no tails yet, so check the veins too.",
+      "Crushed wild-garlic leaves smell strongly of garlic or onion; lords-and-ladies leaves have NO garlic smell."
      ],
-     "key_test": "Crush one leaf with clean hands and smell: garlic or onion = wild garlic (safe); no smell = discard. Reject any leaf that is arrow-shaped with basal 'tail' lobes or has net-like (not parallel) veins - that is lords-and-ladies.",
+     "key_test": "Look at every leaf before it goes in the basket. Net-like (not parallel) veins, or an arrow shape with 'tails' at the base = lords-and-ladies - leave it. Rub one leaf between clean fingers: no garlic smell = leave it and wash your hands. A garlic smell is a good sign but not proof, because it stays on your fingers and can make the next leaf seem to smell of garlic. If in doubt, do not eat it.",
      "reference_ids": [
-      "REF-2623"
+      "REF-2623",
+      "REF-2620",
+      "REF-2672"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-22",
    "common_slug": "garlic"
   },
   {
@@ -5938,28 +5943,30 @@
     {
      "dangerous_plant": "conium-maculatum",
      "severity": "fatal",
-     "confused_part": "Young feathery, finely divided thread-like leaves and the umbels of tiny white flowers, which closely resemble dill; and poison-hemlock volunteer seedlings appearing among planted dill.",
-     "confusion_context": "Poison hemlock (Conium maculatum) is the classic fatal mimic of feathery parsley-family herbs. Washington State University Extension states poison hemlock's tiny white flowers form an umbel similar to dill, parsnip or carrot, and its finely divided fern-like foliage looks much like dill weed; a poison-hemlock seedling volunteering among garden dill, or a forager mistaking wild hemlock for dill, is a realistic and potentially lethal hazard. Conium contains coniine and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Documented dill-specific poisonings are sparse (most fatal hemlock confusions involve carrot, parsnip or fennel), so the value of this record is the rock-solid tests below rather than a claim that this exact swap is common.",
+     "confused_part": "Young feathery, finely divided leaves and the umbrella-shaped flower clusters, which resemble dill; and poison-hemlock volunteer seedlings appearing among planted dill.",
+     "confusion_context": "Poison hemlock (Conium maculatum) is the classic fatal mimic of feathery parsley-family herbs. Washington State University Extension states poison hemlock's tiny white flowers form an umbel similar to dill, parsnip or carrot, and its finely divided fern-like foliage looks much like dill weed; a poison-hemlock seedling volunteering among garden dill, or a forager mistaking wild hemlock for dill, is a realistic and potentially lethal hazard. Conium contains coniine and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Documented dill-specific poisonings are sparse (most fatal hemlock confusions involve carrot, parsnip or fennel).",
      "distinguishing_features": [
-      "SMELL (decisive): crushed dill smells fresh, sweet and unmistakably of dill. Poison hemlock smells rank, musty and mouse-like, with no dill scent.",
-      "Stem: poison hemlock has a hairless, hollow stem conspicuously blotched and streaked with red-purple, especially near the base. Dill stems are plain blue-green and never carry purple blotches.",
-      "Stature: poison hemlock is a tall (often 1.5-3 m) branching biennial; cultivated dill is a slender annual usually under 1 m. A large fern-leaved umbellifer with a purple-blotched stem is not dill."
+      "Flowers: dill has yellow flowers. Poison hemlock has white ones. A plant with white flowers is not dill.",
+      "Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks, especially near the base. Dill's stem is smooth and hollow too, so look for the marks: a spotted or streaked stem is not dill.",
+      "Size: second-year poison hemlock grows about 1.8 to 3 m tall; dill stays much smaller. First-year hemlock is low, though, so a small plant is not proof of dill.",
+      "Smell is not proof: crushed hemlock smells musty, but a dill smell from one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Crush a leaf and smell it, and look at the stem. A fresh sweet dill scent with a plain blue-green stem = dill. A musty/mousy smell and/or a hairless stem with red-purple blotches = poison hemlock - do not eat. If either warning sign is present, discard it.",
+     "key_test": "Look before you pick. White flowers, or a smooth stem with red or purple spots or streaks, mean it is not dill and may be poison hemlock - do not touch it with bare hands or eat any part. Yellow flowers point to dill. Before flowering the two can look alike and the spots can be missing, so use only dill you sowed yourself and can recognise, or buy it. A dill smell is not proof.",
      "reference_ids": [
       "REF-2654",
       "REF-2611",
       "REF-2610",
-      "REF-2642"
+      "REF-2642",
+      "REF-4012"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "dill"
   },
   {
@@ -6463,38 +6470,44 @@
     {
      "dangerous_plant": "conium-maculatum",
      "severity": "fatal",
-     "confused_part": "The tall hollow stems, ferny leaves and white umbels - the parts cut for candied or cooked stem or leaf.",
-     "confusion_context": "Poison hemlock is the classic deadly umbellifer confused with edible ones. It shares angelica's tall hollow stem and white umbels, and both can show purple on the stem - but hemlock's is discrete spots and blotches while angelica's is an even flush. Coniine causes a paralysis that stops breathing; a mouthful can be lethal.",
+     "confused_part": "The tall hollow stems, divided leaves and umbrella-shaped flower clusters - the parts cut for candied or cooked stem or leaf.",
+     "confusion_context": "Poison hemlock is the classic deadly umbellifer confused with edible ones. It shares angelica's tall hollow stem and umbrella-shaped flower clusters, and both can show purple on the stem - but hemlock's is discrete spots and blotches while angelica's is an even flush. Coniine causes a paralysis that stops breathing; a mouthful can be lethal.",
      "distinguishing_features": [
-      "Stem markings: poison hemlock has distinct purple-red spots and blotches scattered on a smooth, hairless stem; angelica's stem is uniformly green or evenly purple-flushed, never discretely spotted.",
-      "Smell: crushed angelica is strongly and pleasantly aromatic (sweet, celery- or juniper-like); crushed poison hemlock smells rank and mousy. A foul mousy smell is a hard no.",
-      "Leaf cut: hemlock leaves are finely divided and fern-like; angelica leaflets are broad, large, bright green and coarsely toothed."
+      "Leaves: hemlock leaves are finely divided and fern-like; angelica leaflets are broad, large, bright green and toothed.",
+      "Flowers: angelica has yellowish or greenish flowers in large round heads. Poison hemlock has small white flowers.",
+      "Stem markings: poison hemlock usually has distinct purple-red spots and streaks on a smooth, hairless stem; angelica's stem is green or evenly tinged with purple.",
+      "Smell is not proof: angelica is pleasantly aromatic and crushed hemlock smells musty, but do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Inspect the lower stem in good light: discrete purple-red spots or blotches on a smooth, hairless stem = poison hemlock - do not eat. Angelica's purple, if any, is an even flush, and it smells sweetly aromatic, never mousy.",
+     "key_test": "Look at the leaves, flowers and lower stem in good light. Fine, fern-like leaves, white flowers, or separate purple-red spots or streaks on a smooth stem: treat it as poison hemlock - do not touch it with bare hands or eat any part. Angelica has large, broad leaflets and yellowish or greenish flowers in round heads. The spots can be missing on some hemlock plants, so a clean stem and a pleasant smell are not proof.",
      "reference_ids": [
       "REF-2610",
-      "REF-2611"
+      "REF-2611",
+      "REF-2642",
+      "REF-3202"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "cicuta-virosa",
      "severity": "fatal",
-     "confused_part": "Wet-habitat plants: the rootstock and lower stem, plus the tall hollow stems and white umbels.",
+     "confused_part": "Wet-habitat plants: the rootstock and lower stem, plus the tall hollow stems and umbrella-shaped flower clusters.",
      "confusion_context": "Water hemlock is among the most violently toxic temperate plants; its cicutoxin causes sudden severe convulsions, often fatal. Its roots have been eaten by mistake for 'wild carrot' and other roots, and it shares angelica's wet, streamside habitat.",
      "distinguishing_features": [
-      "Cut the rootstock lengthwise: water hemlock's is hollow and chambered (with horizontal cross-partitions) and exudes a yellowish oily juice; angelica's root is solid. This is the single most reliable trait.",
-      "Water hemlock's lateral leaf-veins run to the notches between the marginal teeth ('vein to the cut'); angelica's veins run to the tips of the teeth."
+      "Flowers: angelica has yellowish or greenish flowers in large round heads. Water hemlock has small white flowers.",
+      "Root: do not dig up or cut a plant to find out what it is. The swollen underground part of water hemlock has hollow chambers and is highly poisonous, and a cut root or stem releases a yellow to brown juice."
      ],
-     "key_test": "Slice the rootstock lengthwise: a hollow, horizontally chambered root with a yellowish oily juice = water hemlock - do not eat. Angelica's root is solid.",
+     "key_test": "Look at the flowers, not the root: cutting a water hemlock root open releases highly poisonous juice. White flowers on a hairless plant in wet ground can be water hemlock - leave it alone. Yellowish or greenish flowers in large round heads point to angelica. Before flowering the two are much harder to tell apart, so use angelica you grew yourself from named seed, or buy the root.",
      "reference_ids": [
-      "REF-2615"
+      "REF-2615",
+      "REF-8129",
+      "REF-8130",
+      "REF-3202"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "oenanthe-crocata",
@@ -6533,7 +6546,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "angelica"
   },
   {
@@ -7362,11 +7375,12 @@
    "dosage": [
     {
      "name": "Infusion",
-     "text": "The EU herbal monograph describes traditional use of about 3 g dried leaf per cup, up to four times daily, for no more than one week at a time and no more than about five times a year. Educational reference only, not a prescription.",
+     "text": "The EU herbal monograph gives, for adult women: 1.5-4 g of dried leaf in 150 ml of boiling water, or soaked in 150 ml of water, 2 to 4 times a day, with no more than 8 g a day in total and for no longer than one week. It is not recommended for men or for anyone under 18, and must not be used with a kidney disorder. See a doctor if symptoms last more than 4 days. German guidance (Commission E) adds: no more than five times a year without medical advice. Educational reference only, not a prescription.",
      "reference_ids": [
-      "REF-0405"
+      "REF-0405",
+      "REF-8131"
      ],
-     "status": "draft"
+     "status": "verified"
     }
    ],
    "actions": [
@@ -7471,10 +7485,11 @@
    ],
    "contraindications": [
     {
-     "note": "Short-term use only: not for more than 1 week at a time and not more than about 5 times per year. If symptoms persist beyond ~4 days, worsen, or are accompanied by fever, blood in the urine or pain, seek medical care.",
+     "note": "Short-term use only: no longer than one week at a time (EU herbal monograph) and, by German guidance (Commission E), no more than five times a year without medical advice. If symptoms last more than 4 days, get worse, or come with fever, blood in the urine or pain, seek medical care.",
      "severity": "info",
      "reference_ids": [
-      "REF-0405"
+      "REF-0405",
+      "REF-8131"
      ],
      "status": "verified"
     },
@@ -7547,7 +7562,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "drug_class_interactions": [
     {
      "drug_class": "cyp3a4-substrates",
@@ -9059,26 +9074,28 @@
     {
      "dangerous_plant": "apocynum-cannabinum",
      "severity": "dangerous",
-     "confused_part": "Young shoots (and the root) gathered from the wild; toxic dogbane sends up very similar shoots in the same habitat.",
-     "confusion_context": "Butterfly weed / pleurisy root (Asclepias tuberosa) is a milkweed whose young shoots and root have been used. Its main dangerous look-alike is dogbane (Apocynum cannabinum): at the shoot stage the two are easily confused and grow in similar places. Dogbane is a high-severity poison - its milky sap contains cardiac glycosides, all parts are toxic to humans, and poisoning can cause vomiting, weakness and cardiac arrest, while the sap blisters skin. Because the young shoots look alike, the bitterness test below matters.",
+     "confused_part": "Young plants and roots gathered from the wild. At the young-shoot stage dogbane is easily taken for a milkweed.",
+     "confusion_context": "Butterfly weed / pleurisy root (Asclepias tuberosa) is a milkweed. Dogbane (Apocynum cannabinum), a poisonous relative, sends up young shoots that people take for milkweed shoots. All parts of dogbane are poisonous: it contains cardiac glycosides (substances that act on the heart), and poisoning can cause vomiting, weakness and cardiac arrest. Its milky sap can blister the skin. Never taste a plant to find out which one it is. Butterfly weed itself is mildly poisonous too, and can cause vomiting and weakness if eaten in quantity.",
      "distinguishing_features": [
-      "Taste/bitterness (decisive): dogbane is horribly, intensely bitter - an immediate warning to spit it out; edible milkweed shoots are not. Never swallow a bitter 'milkweed' shoot.",
-      "Growth habit: dogbane shoots are thinner and firmer and branch early; milkweeds do not branch at the shoot stage. An early-branching, thin, firm shoot is likely dogbane.",
-      "General: both milkweeds and dogbane have milky sap, so sap alone does not distinguish them - rely on bitterness and branching, and confirm the species before eating."
+      "Sap: butterfly weed has clear sap. Dogbane has milky sap. A plant with milky sap is not butterfly weed, so leave it.",
+      "Stem: butterfly weed has hairy stems. Dogbane has a smooth, hairless, reddish stem.",
+      "Leaves: butterfly weed has alternate leaves, set one by one along the stem. Dogbane has leaves in opposite pairs.",
+      "Flowers: butterfly weed has bright orange to yellow-orange flowers. Dogbane has small greenish-white flowers."
      ],
-     "key_test": "Taste a tiny piece and check the branching (then spit it out). An intensely bitter shoot, or one that is thin, firm and branches early, is dogbane - toxic, do not eat. Milky sap alone does not prove it is safe; if in any doubt, discard it.",
+     "key_test": "Look, never taste. A hairy stem, leaves set one by one and bright orange flowers point to butterfly weed. A smooth reddish stem, leaves in opposite pairs or milky sap mean it is not butterfly weed - do not use it. Young shoots without flowers are the easiest to confuse, so leave them.",
      "reference_ids": [
-      "REF-2695",
-      "REF-2696"
+      "REF-8127",
+      "REF-2696",
+      "REF-2695"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "needs-review",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "pleurisy-root"
   },
   {
@@ -14037,27 +14054,30 @@
      "dangerous_plant": "conium-maculatum",
      "severity": "fatal",
      "confused_part": "First-year feathery carrot-like leaf rosette and the second-year umbels of tiny white flowers, which resemble poison hemlock; and the ribbed seeds, which resemble hemlock's poisonous fruits.",
-     "confusion_context": "Caraway (Carum carvi) is a biennial umbellifer whose finely divided, feathery first-year foliage and white flower umbels resemble those of poison hemlock (Conium maculatum). University of California extension guidance on growing caraway explicitly warns that plants with similar umbel flowers are actually poisonous - 'hemlock comes to mind' - cautioning against toxic look-alikes in caraway beds; foraging guides note that poison hemlock's ribbed seeds resemble anise, fennel or caraway seeds. Conium contains coniine and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Documented caraway-specific poisonings are sparse, so the value of this record is the rock-solid tests below rather than a claim that this exact swap is common.",
+     "confusion_context": "Caraway (Carum carvi) is a biennial umbellifer whose finely divided, feathery first-year foliage and white flower umbels resemble those of poison hemlock (Conium maculatum). University of California extension guidance on growing caraway explicitly warns that plants with similar umbel flowers are actually poisonous - 'hemlock comes to mind' - cautioning against toxic look-alikes in caraway beds; foraging guides note that poison hemlock's ribbed seeds resemble anise, fennel or caraway seeds. Conium contains coniine and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Reports of poisoning from this exact mix-up are few.",
      "distinguishing_features": [
-      "SMELL (decisive): crushed caraway foliage and seed smell warm, sweet and caraway-like (the familiar rye-bread spice). Poison hemlock smells rank, musty and mouse-like.",
-      "Stem: poison hemlock has a hairless, hollow stem conspicuously blotched and streaked with red-purple, especially near the base. Caraway stems are plain green and never carry purple blotches.",
-      "Stature: poison hemlock is a tall (often 1.5-3 m) branching biennial; caraway tops out around 0.6 m. A large fern-leaved umbellifer with a purple-blotched stem is not caraway."
+      "Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks, especially near the base. Caraway's stem is smooth too, so a hairless stem alone tells you nothing; a spotted or streaked one is not caraway.",
+      "Size: second-year poison hemlock grows about 1.8 to 3 m tall; caraway is usually 15 to 70 cm. First-year hemlock is low, though, so a small plant is not proof of caraway.",
+      "Flowers and seeds do not settle it: both plants have white, umbrella-shaped flower clusters, and hemlock seeds resemble caraway seeds.",
+      "Smell is not proof: crushed hemlock smells musty, but a caraway smell from one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Crush a leaf or seed and smell it, and look at the stem. A warm sweet caraway scent with a plain green stem = caraway. A musty/mousy smell and/or a hairless stem with red-purple blotches = poison hemlock - do not eat. If either warning sign is present, discard it.",
+     "key_test": "Look at the stem of every plant before you pick it. Red or purple spots or streaks on a smooth stem = poison hemlock - do not touch it with bare hands or eat any part. The spots can be missing on some plants, and otherwise the two look much alike, so a clean stem and a pleasant smell are not proof. Gather wild caraway only where you are certain of every plant. If in doubt, leave it or use bought seed.",
      "reference_ids": [
       "REF-2656",
       "REF-2611",
       "REF-2610",
-      "REF-2642"
+      "REF-2642",
+      "REF-3225",
+      "REF-4013"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "drug_class_interactions": [
     {
      "drug_class": "antibiotics",
@@ -17725,21 +17745,22 @@
      "dangerous_plant": "conium-maculatum",
      "severity": "fatal",
      "confused_part": "Young, finely divided fern-like leaves resembling cilantro foliage, and volunteer seedlings appearing among planted coriander.",
-     "confusion_context": "Poison hemlock (Conium maculatum) is the classic fatal mimic of edible parsley-family plants. King County (Washington) states it can be confused with many edible members of the parsley family, and coriander/cilantro is one such flat-leaved edible; a poison-hemlock seedling volunteering among planted coriander is a realistic garden hazard. Conium contains coniine and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Coriander-specific case reports are sparse (most documented hemlock poisonings involve other Apiaceae), so the value of this record is the rock-solid tests below rather than a claim that this exact swap is common.",
+     "confusion_context": "Poison hemlock (Conium maculatum) is the classic fatal mimic of edible parsley-family plants. King County (Washington) states it can be confused with many edible members of the parsley family, and coriander/cilantro is one such flat-leaved edible; a poison-hemlock seedling volunteering among planted coriander is a realistic garden hazard. Conium contains coniine and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Coriander-specific case reports are sparse: most documented hemlock poisonings involve other plants of this family.",
      "distinguishing_features": [
-      "SMELL (decisive): crushed coriander smells strongly and pleasantly of cilantro (citrusy, to some soapy). Poison hemlock smells rank, musty and mouse-like, with no cilantro note.",
-      "Stem: poison hemlock has a hairless, hollow stem conspicuously blotched and streaked with red-purple, especially near the base. Coriander stems are plain green and never carry purple blotches.",
-      "Stature/leaf: poison hemlock is a tall (often 1.5-2.5 m) branching biennial with large, glossy, highly divided fern-like leaves; cultivated coriander is a small low herb. A large fern-leaved umbellifer with a purple-blotched stem is not coriander."
+      "Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks, especially near the base. A spotted or streaked stem is not coriander.",
+      "Size: second-year poison hemlock grows about 1.8 to 3 m tall; coriander is an annual of 20 to 70 cm. First-year hemlock is low, though, so a small plant is not proof of coriander.",
+      "Smell is not proof: crushed hemlock smells musty, but a coriander smell from one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Crush a leaf and smell it, and look at the stem. A pleasant citrusy cilantro scent with a plain green stem = coriander. A musty/mousy smell and/or a hairless stem with red-purple blotches = poison hemlock - do not eat. If either warning sign is present, discard it.",
+     "key_test": "Look at the stem of every plant before you pick it. Smooth and hairless with red or purple spots or streaks = poison hemlock - do not touch it with bare hands or eat any part. The spots can be missing on some plants, so a clean stem and a coriander smell are not proof. Use coriander you sowed yourself and can recognise, or buy it. If you are unsure of a plant, leave it.",
      "reference_ids": [
       "REF-2610",
       "REF-2611",
-      "REF-2642"
+      "REF-2642",
+      "REF-1700"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "aethusa-cynapium",
@@ -17748,10 +17769,10 @@
      "confusion_context": "Aethusa cynapium is named 'fool's parsley' precisely because it is the classic toxic mimic of flat-leaved culinary parsley-family herbs - parsley, and by close leaf-resemblance coriander/cilantro. It contains toxic polyacetylenes; ingestion has caused inflammation of the mouth and throat, abdominal pain and nervous-system effects, and poisonings have arisen from eating it in mistake for parsley. It is generally serious rather than fatal at typical exposures.",
      "distinguishing_features": [
       "BRACTEOLE 'beard' (in flower): fool's parsley bears 3-4 long, narrow, downward-hanging strongly reflexed bracteoles on the outer side of each secondary umbel - a distinctive drooping beard. Coriander umbels have no such drooping bracteoles.",
-      "Smell when crushed: coriander smells strongly and pleasantly of cilantro; fool's parsley smells foul, acrid and mouse-like ('mousey').",
-      "Leaves/flowers: fool's parsley is hairless with darker, glossier finely dissected leaves and white flowers, and lacks the fresh cilantro scent."
+      "Leaves: fool's parsley is hairless, with darker, glossier, finely divided leaves.",
+      "Smell is not proof: crushed fool's parsley smells foul and mouse-like, and that is reason enough to throw it away. A coriander smell from one plant says nothing about the plant next to it."
      ],
-     "key_test": "Crush a leaf and smell it: a strong cilantro scent = coriander (safe); a foul, acrid, mouse-like smell = fool's parsley. If in flower, confirm by the 3-4 long drooping reflexed bracteoles (the 'beard') under the secondary umbels, which coriander never has.",
+     "key_test": "In flower, look under the small flower clusters: 3-4 long, drooping bracteoles (the 'beard') = fool's parsley - do not eat it. Coriander has no such beard. Before flowering this check is not possible, so use only coriander you sowed yourself and can recognise, or buy it. A pleasant smell is not proof that every leaf in the bunch is coriander.",
      "reference_ids": [
       "REF-2613",
       "REF-2614",
@@ -17759,12 +17780,12 @@
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-22",
    "common_slug": "coriander"
   },
   {
@@ -20252,12 +20273,12 @@
     "Flower"
    ],
    "botanical_description": {
-    "text": "Erect biennial herb of the carrot family, 30-100 cm tall, growing from a slender, whitish, aromatic taproot. The leaves are 2-3-pinnate, finely divided and feathery, and smell distinctly of carrot when crushed. Tiny white flowers are borne in a flat or slightly domed compound umbel, classically with a single dark purple-red floret at the very centre; a ruff of long, three-forked (feathery) bracts sits beneath the umbel. As the seed ripens the umbel curls inward into a concave 'bird's nest'. The stems are solid, ridged and roughly hairy (bristly).",
+    "text": "Erect biennial herb of the carrot family, 30-100 cm tall, growing from a slender, whitish, aromatic taproot. The leaves are 2-3-pinnate, finely divided and feathery, and smell distinctly of carrot when crushed. Tiny white flowers are borne in a flat or slightly domed compound umbel, classically with a single dark purple-red floret at the very centre; a ruff of long, three-forked (feathery) bracts sits beneath the umbel. As the seed ripens the umbel curls inward into a concave 'bird's nest'. The stems are ridged and roughly hairy (bristly).",
     "height": "30-100 cm",
     "habit": "Erect biennial herb",
     "leaves": "2-3-pinnate, finely divided and feathery; smell of carrot when crushed",
     "flowers": "Tiny white flowers in a flat compound umbel, usually with one dark purple-red central floret; a ruff of three-forked bracts beneath the umbel",
-    "stem": "Solid, ridged and roughly hairy (bristly) - 'Queen Anne has hairy legs'",
+    "stem": "Ridged and roughly hairy (bristly) - 'Queen Anne has hairy legs'",
     "root": "Slender, whitish, aromatic taproot",
     "fruit": "Small dry oval fruit (mericarp) bearing hooked spines; the seed is rich in aromatic essential oil",
     "flowering_period": "June-September",
@@ -20872,19 +20893,20 @@
      "confused_part": "The ferny leaves, white umbels and the whole young plant / first-year rosette gathered for root or leaf.",
      "confusion_context": "Poison hemlock is the classic deadly look-alike of wild carrot ('Queen Anne's Lace'). Both are white-flowered umbellifers of similar height with finely divided ferny leaves, and foragers after wild carrot root or leaf have been fatally poisoned by hemlock. Coniine causes an ascending paralysis that stops breathing - a small amount can be lethal.",
      "distinguishing_features": [
-      "Stem: wild carrot has a SOLID, ridged stem covered in stiff bristly hairs ('Queen Anne has hairy legs'); poison hemlock has a SMOOTH, hairless stem marked with distinct purple-red spots and blotches. Hairy green stem = carrot; smooth purple-blotched stem = hemlock.",
-      "Smell: crushed wild carrot leaf and root smell clearly of carrot; poison hemlock smells rank, musty and mousy. A foul mousy smell is a hard no.",
-      "Umbel detail: wild carrot has a ruff of long, three-forked (feathery) bracts beneath the umbel and usually a single dark purple-red floret at the centre; hemlock lacks both the forked bracts and the dark central floret."
+      "Stem: wild carrot has a ridged stem covered in stiff bristly hairs ('Queen Anne has hairy legs'); poison hemlock has a smooth, hairless stem, usually marked with distinct purple-red spots and blotches.",
+      "Umbel detail: wild carrot has a ruff of long, three-forked (feathery) bracts beneath the umbel and usually a single dark purple-red floret at the centre; hemlock lacks both the forked bracts and the dark central floret.",
+      "Smell is not proof: wild carrot smells of carrot and crushed hemlock smells musty, but a carrot smell from one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Check the stem in good light: solid, ridged, bristly-hairy and carrot-scented = wild carrot; smooth, hairless, blotched with purple and foul/mousy-smelling = poison hemlock - do not touch or eat.",
+     "key_test": "Check the stem in good light. Ridged and clearly bristly-hairy points to wild carrot. Smooth and hairless, usually blotched with purple = poison hemlock - do not touch it with bare hands or eat any part. The blotches can be missing on some plants, so a hairless stem is reason enough to leave it. First-year plants have no flowers and are harder to tell apart. A carrot smell is not proof.",
      "reference_ids": [
       "REF-2708",
       "REF-2610",
-      "REF-2611"
+      "REF-2611",
+      "REF-2642"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-10"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "aethusa-cynapium",
@@ -20893,17 +20915,17 @@
      "confusion_context": "Fool's parsley grows in the same gardens, field margins and waste ground as wild carrot and its relatives and has similar ferny leaves and small white umbels; it contains coniine-like alkaloids and has caused serious and fatal poisonings, particularly when mistaken for parsley or wild carrot leaf.",
      "distinguishing_features": [
       "Beneath each little umbel, fool's parsley has 3-4 long, narrow bracts that hang DOWNWARDS like a beard; wild carrot has a ruff of three-forked feathery bracts and a domed umbel with a dark central floret.",
-      "Fool's parsley has a smooth, hairless stem and an unpleasant acrid smell when crushed; wild carrot has a bristly-hairy stem and a clean carrot smell.",
+      "Fool's parsley has a smooth, hairless stem; wild carrot has a bristly-hairy stem.",
       "Wild carrot's umbel contracts into a concave 'bird's nest' in fruit; fool's parsley does not."
      ],
-     "key_test": "Look under the umbel: long narrow bracts hanging down like a beard, on a smooth hairless stem with an acrid smell = fool's parsley - do not eat. Wild carrot has forked bracts, a hairy stem and a carrot smell.",
+     "key_test": "Look under the umbel: long narrow bracts hanging down like a beard, on a smooth hairless stem = fool's parsley - do not eat. Wild carrot has forked bracts and a hairy stem. A carrot smell is not proof.",
      "reference_ids": [
       "REF-2613",
       "REF-2614"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-10"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "oenanthe-crocata",
@@ -20929,22 +20951,26 @@
      "confused_part": "Wet-habitat plant: the rootstock and lower stem, plus the white umbels and divided leaves.",
      "confusion_context": "Water hemlock is among the most violently toxic temperate plants; its cicutoxin causes sudden severe convulsions, often fatal. Its roots have been eaten by mistake for 'wild carrot' and other wild roots; it grows in wet ground unlike true wild carrot.",
      "distinguishing_features": [
-      "Cut the rootstock lengthwise: water hemlock's is hollow and chambered (horizontal cross-partitions) and exudes a yellowish oily juice; wild carrot's root is a solid slender taproot. This is the single most reliable trait.",
+      "Stem: wild carrot has bristly-hairy stems. Water hemlock's stem is grooved, hollow and hairless.",
       "Water hemlock grows in wet ground (marshes, ditches, pond margins); wild carrot grows in dry grassland and roadsides.",
-      "Wild carrot has bristly-hairy stems and forked bracts under a 'bird's nest' umbel; water hemlock does not."
+      "Wild carrot has forked bracts under the flowers, and its seed head curls inwards like a nest.",
+      "Root: do not dig up or cut a plant to find out what it is. The swollen underground part of water hemlock has hollow chambers and is highly poisonous, and a cut root or stem releases a yellow to brown juice."
      ],
-     "key_test": "Slice the rootstock lengthwise: a hollow, horizontally chambered root with yellowish oily juice in wet ground = water hemlock - do not eat. Wild carrot's root is solid.",
+     "key_test": "Look at the stem and the place, not the root. A hairless, white-flowered plant in wet ground can be water hemlock - do not dig, cut or eat it. Wild carrot has a bristly-hairy stem and grows in dry ground. Never cut a root open to check: the juice of water hemlock is highly poisonous.",
      "reference_ids": [
-      "REF-2615"
+      "REF-2615",
+      "REF-8129",
+      "REF-8130",
+      "REF-2708"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-10"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17"
+   "last_updated": "2026-12-22"
   },
   {
    "id": "dioscorea-villosa",
@@ -26148,22 +26174,24 @@
     {
      "dangerous_plant": "conium-maculatum",
      "severity": "fatal",
-     "confused_part": "Feathery foliage, stems and seeds - the whole above-ground plant. Both are tall Apiaceae with finely divided leaves, white or greenish compound umbels and hollow jointed stems, so a forager reaching for aniseed 'wild fennel' can grasp poison hemlock instead.",
+     "confused_part": "Feathery foliage, stems and seeds - the whole above-ground plant. Both are tall plants of the carrot family with finely divided leaves, umbrella-shaped flower clusters and hollow jointed stems, so a forager reaching for aniseed 'wild fennel' can grasp poison hemlock instead.",
      "confusion_context": "Fennel (Foeniculum vulgare) is explicitly named as an edible confused with poison hemlock: King County (Washington) states that poison hemlock can be confused with many edible members of the parsley family including fennel, chervil and anise. Conium maculatum contains the piperidine alkaloid coniine and kills by ascending flaccid paralysis and respiratory failure; ingestion mistaken for edible umbellifers has caused fatal and near-fatal poisonings, and it is the plant analysed as the likely agent in the death of Socrates (Dayan 2024).",
      "distinguishing_features": [
-      "CRUSH-AND-SMELL (decisive): fennel smells strongly and pleasantly of anise/liquorice. Poison hemlock has a rank, musty, mouse-like smell with no anise note.",
-      "Stem markings: fennel has a smooth, waxy, blue-green stem with NO purple. Poison hemlock's smooth hairless hollow stem is conspicuously spotted and streaked with red-purple, especially near the base.",
-      "Leaf texture: fennel leaves are thread-fine, almost hair-like filaments. Poison hemlock leaves are broader, flat, fern-like segments with toothed edges."
+      "Flowers: fennel has yellow flowers. Poison hemlock has white ones.",
+      "Leaves: fennel leaves are thread-fine, almost hair-like filaments. Poison hemlock leaves are broader, flat, fern-like segments with toothed edges.",
+      "Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks, especially near the base. A spotted or streaked stem is not fennel.",
+      "Smell is not proof: fennel smells of aniseed and crushed hemlock smells musty, but an aniseed smell from one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Crush a leaf or stem and smell it: sweet anise/liquorice = fennel; rank musty/mousy = poison hemlock. Confirm by checking the lower stem for red-purple blotching (present on hemlock, absent on fennel's clean blue-green waxy stem). If the anise smell is absent OR any purple stem-spotting is present, do not eat it. Very young hemlock may not yet show strong purple, so rely first on the smell.",
+     "key_test": "Look at the leaves, flowers and stem. Flat, fern-like leaves, white flowers, or a smooth stem with red or purple spots or streaks: treat it as poison hemlock - do not touch it with bare hands or eat any part. Thread-fine leaves and yellow flowers point to fennel. The spots can be missing, so a clean stem and an aniseed smell are not proof. Leave young plants you are unsure of.",
      "reference_ids": [
       "REF-2610",
       "REF-2611",
-      "REF-2642"
+      "REF-2642",
+      "REF-0537"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "aethusa-cynapium",
@@ -26172,23 +26200,25 @@
      "confusion_context": "Aethusa cynapium (fool's parsley, dog poison, lesser hemlock) is a toxic umbellifer historically confused with edible parsley-family plants. It contains toxic alkaloids; documented effects include inflammation of the mouth and throat, abdominal pain, confusion, blurred vision and pupil dilation, and its genuine toxicity is confirmed experimentally (Teuscher et al. 1990). Direct fennel confusion is weaker than for hemlock because fool's-parsley leaves are flat and parsley-like rather than thread-fine, but it shares the fennel umbel gestalt and is dangerous, so it must be ruled out.",
      "distinguishing_features": [
       "BRACTEOLE 'beard' (in flower): below each secondary umbel, fool's parsley bears three to four long, narrow, downward-hanging strongly reflexed bracteoles forming a distinctive drooping beard. Fennel has no such conspicuous drooping bracteoles under its umbellets.",
-      "Smell when crushed: fennel is sweetly aniseed/liquorice; fool's parsley gives off an acrid, foetid, mouse-like odour.",
-      "Leaf form: fennel leaves are thread-fine hair-like filaments; fool's-parsley leaves are flatter, darker green and parsley-like, not thread-fine."
+      "Flowers: fennel's are yellow; fool's parsley's are white.",
+      "Leaf form: fennel leaves are thread-fine hair-like filaments; fool's-parsley leaves are flatter, darker green and parsley-like, not thread-fine.",
+      "Smell is not proof: crushed fool's parsley smells acrid and unpleasant, but an aniseed smell from one plant says nothing about the plant next to it."
      ],
-     "key_test": "Look under a secondary flower cluster for the three to four long, narrow, downward-drooping bracteoles (the beard) - diagnostic for fool's parsley and absent in fennel. Combine with crush-and-smell (sweet anise = fennel; acrid/foetid = fool's parsley). If a drooping bracteole beard is present or the smell is foetid, do not eat it.",
+     "key_test": "Look at the leaves and flowers. Thread-fine leaves and yellow flowers point to fennel. Flat, parsley-like leaves with white flowers, and three or four long, narrow bracteoles hanging down under each small flower cluster (the beard) = fool's parsley - do not eat it. A pleasant smell is not proof.",
      "reference_ids": [
       "REF-2613",
       "REF-2614",
-      "REF-2643"
+      "REF-2643",
+      "REF-0537"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-22",
    "common_slug": "fennel"
   },
   {
@@ -34524,25 +34554,26 @@
      "dangerous_plant": "juniperus-sabina",
      "severity": "dangerous",
      "confused_part": "Berry-like cones ('juniper berries') and foliage harvested for flavouring or tea; the toxic ornamental savin juniper is easily taken for edible common juniper, especially in gardens and parks.",
-     "confusion_context": "Common juniper (Juniperus communis) berries flavour food and gin, but not all junipers are edible. Savin juniper (Juniperus sabina) is a low, spreading ornamental juniper that is genuinely poisonous: a peer-reviewed analysis (Zheljazkov et al., 2021) found the antimitotic cell poison podophyllotoxin in savin but NOT in common juniper, and savin also contains irritant terpenes (sabinene, sabinol) and has long been a dangerous abortifacient. Because savin is widely planted in yards, parks and landscaping, 'juniper berries' picked from cultivated shrubs can be this toxic species; foraging guidance stresses positively identifying the species before eating any juniper.",
+     "confusion_context": "Common juniper (Juniperus communis) berries flavour food and gin, but not all junipers are edible. Savin juniper (Juniperus sabina) is a low, spreading ornamental juniper that is genuinely poisonous: a peer-reviewed analysis (Zheljazkov et al., 2021) measured the cell poison podophyllotoxin in all 18 savin samples it tested, and savin also contains irritant terpenes (sabinene, sabinol) and has long been a dangerous abortifacient. Because savin is widely planted in yards, parks and landscaping, 'juniper berries' picked from cultivated shrubs can be this toxic species; foraging guidance stresses positively identifying the species before eating any juniper.",
      "distinguishing_features": [
-      "Foliage (decisive): edible common juniper has sharp-pointed NEEDLE-like leaves in whorls of three, each with a single white band on the upper surface. Savin and most ornamental junipers have soft, SCALE-like leaves pressed against the twig. Whorls of three sharp needles = common juniper; scale-like foliage = a juniper to avoid.",
-      "Smell: savin foliage has an acrid, unpleasant (foetid) smell when crushed, unlike the clean gin-like aroma of common juniper.",
-      "Habit: common juniper is a bushy shrub or small tree of wild heath and hillside; savin is a low, wide-spreading ornamental grown in gardens and municipal planting."
+      "Foliage: common juniper has sharp-pointed, needle-like leaves in whorls of three, each with a single white band on the upper surface. Savin has mostly soft, scale-like leaves pressed against the twig, but its older branches can carry sharp, pointed leaves too. Scale-like leaves mean it is not common juniper; needles alone do not prove that it is.",
+      "Smell: savin leaves give off a rank smell when crushed. A pleasant smell is not proof that a bush is common juniper.",
+      "Habit: savin is a wide-spreading ornamental grown in gardens and municipal planting. Common juniper grows on wild heath and hillside, but it can be low and spreading too, so shape alone does not decide."
      ],
-     "key_test": "Check the leaves. Sharp needle-like leaves in whorls of three (with a white band on top) = common juniper, the edible one. Soft scale-like foliage hugging the twig - especially on a low spreading shrub in a garden or park - with an acrid smell when crushed = a juniper to avoid such as savin (Juniperus sabina), which is toxic. Never eat juniper berries unless you have confirmed the species is common juniper.",
+     "key_test": "Do not decide by the needles alone. If any branch carries soft, scale-like leaves pressed against the twig, do not pick from the bush: it may be savin (Juniperus sabina), which is toxic. Savin can also have sharp, pointed leaves, so a bush with needles is not automatically safe. Do not pick 'juniper berries' from garden or park shrubs, and never eat them unless you have confirmed the species is common juniper.",
      "reference_ids": [
       "REF-2666",
-      "REF-2665"
+      "REF-2665",
+      "REF-8128"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "common-juniper"
   },
   {
@@ -48359,18 +48390,20 @@
      "confused_part": "Leaves and stems (foliage); the divided leaves resemble flat-leaf parsley, especially before flowering.",
      "confusion_context": "Poison hemlock is in the same family as parsley and its foliage is often described as parsley- or carrot-top-like; it can be confused with edible parsley-family plants. Its alkaloid coniine causes a paralysis that stops breathing, and eating even a small amount of any part can be fatal.",
      "distinguishing_features": [
-      "Poison hemlock stems are smooth, hairless and marked with purple or red spots and streaks; garden parsley stems have no purple blotching.",
-      "Crushed poison hemlock smells foul and musty ('mousy'); parsley smells clean and pleasantly herby.",
-      "Poison hemlock grows tall (often 1.5 to 3 m) with hollow stems; culinary parsley is a low herb."
+      "Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks, especially near the base. A spotted or streaked stem is not parsley.",
+      "Size: second-year poison hemlock grows about 1.8 to 3 m tall; parsley reaches about 60 cm. First-year hemlock is low, though, so a small plant is not proof of parsley.",
+      "Smell is not proof: crushed hemlock smells musty, but a parsley smell from one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Inspect the stem: hairless and smooth with purple or red spots and streaks = poison hemlock - do not eat. Confirm with the crushed-plant smell (foul and mousy versus parsley's pleasant herb scent).",
+     "key_test": "Look at every stem: smooth and hairless with purple or red spots or streaks = poison hemlock - do not touch it with bare hands or eat any part. The spots can be missing on some plants, so a clean stem and a parsley smell are not proof. Use parsley you sowed yourself and can recognise, or buy it. If you are unsure of a plant, leave it.",
      "reference_ids": [
       "REF-2610",
-      "REF-2611"
+      "REF-2611",
+      "REF-2642",
+      "REF-3307"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "aethusa-cynapium",
@@ -48379,22 +48412,22 @@
      "confusion_context": "Named directly for the confusion with parsley, fool's parsley contains toxic polyacetylenes; poisoning causes burning in the mouth and throat and gastrointestinal and neurological effects, and it is especially a risk to children.",
      "distinguishing_features": [
       "In flower, each little umbel of fool's parsley has three or four long, narrow bracteoles hanging downward beneath it (a 'beard'); true parsley has no such long drooping bracteoles.",
-      "Crushed fool's parsley smells foul, acrid and mousy; parsley smells clean and pleasantly herby.",
-      "Fool's parsley leaves are hairless, more finely divided, and darker and glossier than culinary parsley."
+      "Fool's parsley leaves are hairless, more finely divided, and darker and glossier than culinary parsley.",
+      "Smell is not proof: crushed fool's parsley smells foul and mousy, and that is reason enough to throw it away. A parsley smell from one plant says nothing about the plant next to it."
      ],
-     "key_test": "Look under the flower clusters for three or four long, downward-hanging bracteoles (a 'beard') - present in fool's parsley, absent in true parsley - and cross-check the foul mousy smell versus parsley's pleasant scent. If a parsley-like plant only smells 'off' and isn't flowering, don't use it without expert confirmation.",
+     "key_test": "Look under the flower clusters for three or four long, downward-hanging bracteoles (a 'beard') - present in fool's parsley, absent in true parsley. Before flowering this check is not possible, so use only parsley you sowed yourself and can recognise, or buy it. A pleasant smell is not proof.",
      "reference_ids": [
       "REF-2613",
       "REF-2614"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "drug_class_interactions": [
     {
      "drug_class": "immunosuppressants",
@@ -48717,26 +48750,29 @@
      "dangerous_plant": "conium-maculatum",
      "severity": "fatal",
      "confused_part": "The plant's foliage - lower leaves broad and parsley-like, upper leaves fine and lace-like - and the umbels of small white flowers, plus the aromatic seeds, which resemble poison hemlock; and hemlock seedlings volunteering among planted anise.",
-     "confusion_context": "Anise (Pimpinella anisum) is a parsley-family herb that poison hemlock (Conium maculatum) is documented to resemble. King County (Washington) lists anise among the edible parsley-family plants poison hemlock can be confused with, and the North Carolina Extension Gardener Plant Toolbox lists Pimpinella anisum among the plants commonly confused with poison hemlock. Conium contains coniine and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Documented anise-specific poisonings are sparse, so the value of this record is the rock-solid tests below rather than a claim that this exact swap is common.",
+     "confusion_context": "Anise (Pimpinella anisum) is a parsley-family herb that poison hemlock (Conium maculatum) is documented to resemble. King County (Washington) lists anise among the edible parsley-family plants poison hemlock can be confused with, and the North Carolina Extension Gardener Plant Toolbox lists Pimpinella anisum among the plants commonly confused with poison hemlock. Conium contains coniine and kills by ascending paralysis and respiratory failure - a few leaves or seeds can be fatal. Reports of poisoning from this exact mix-up are few, but hemlock seeds resemble anise seeds, so a hemlock plant in the row is a danger at harvest too.",
      "distinguishing_features": [
-      "SMELL (decisive): crushed anise foliage and seed smell sweet and strongly of licorice/aniseed. Poison hemlock smells rank, musty and mouse-like, with no sweet licorice note.",
-      "Stem: poison hemlock has a hairless, hollow stem conspicuously blotched and streaked with red-purple, especially near the base. Anise stems are plain green and never carry purple blotches.",
-      "Stature: poison hemlock is a tall (often 1.5-3 m) branching biennial; cultivated anise is a small annual usually under 0.6 m. A large fern-leaved umbellifer with a purple-blotched stem is not anise."
+      "Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks, especially near the base. A spotted or streaked stem is not anise.",
+      "Size: second-year poison hemlock grows about 1.8 to 3 m tall; anise is an annual that reaches about 50 cm. First-year hemlock is low, though, so a small plant is not proof of anise.",
+      "Seeds: hemlock seeds resemble anise seeds. Check the whole plant before you collect any.",
+      "Smell is not proof: anise smells of aniseed and crushed hemlock smells musty, but a sweet smell from one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Crush a leaf or seed and smell it, and look at the stem. A sweet licorice/aniseed scent with a plain green stem = anise. A musty/mousy smell and/or a hairless stem with red-purple blotches = poison hemlock - do not eat. If either warning sign is present, discard it.",
+     "key_test": "Look at the stem of every plant before you pick it. Smooth and hairless with red or purple spots or streaks = poison hemlock - do not touch it with bare hands or eat any part. The spots can be missing on some plants, so a clean stem and a sweet smell are not proof. Use anise you sowed yourself and can recognise, or bought seed. If you are unsure of a plant, leave it.",
      "reference_ids": [
       "REF-2611",
       "REF-2655",
-      "REF-2610"
+      "REF-2610",
+      "REF-2642",
+      "REF-3310"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-22"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-22",
    "common_slug": "anise"
   },
   {
@@ -49634,10 +49670,9 @@
    "dosage": [
     {
      "name": "Infusion (tea)",
-     "text": "EMA/ESCOP herbal-monograph guidance suggests roughly 2-4 g dried leaf per cup as an infusion, up to three times daily, or an equivalent liquid extract. Educational reference only, not a prescription.",
+     "text": "The EU herbal monograph gives, as a tea for adults and teenagers from 12 years: 1.4-2 g of dried leaf in 150-250 ml of boiling water, 2 to 3 times a day, 4-6 g a day in total. The tea is not recommended for children under 12. See a doctor if symptoms last longer than one week. Educational reference only, not a prescription.",
      "reference_ids": [
-      "REF-0499",
-      "REF-0500"
+      "REF-0499"
      ],
      "status": "verified"
     }
@@ -49855,7 +49890,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "ribwort-plantain"
   },
   {
@@ -56154,18 +56189,20 @@
      "confused_part": "Young arrow-shaped spring leaves gathered as a tangy salad or pot herb; lords-and-ladies pushes up similar arrow-shaped leaves in the same season.",
      "confusion_context": "Common sorrel (Rumex acetosa) is foraged in spring for its lemony arrow-shaped leaves. Lords-and-ladies (Arum maculatum, cuckoo-pint) unfurls similar arrow- to heart-shaped leaves at the same time and, as the Foraging Course Company notes, can be confused with common sorrel. Arum is one of the commonest causes of plant-poisoning hospital visits: every part contains sharp calcium oxalate crystals that cause intense burning and swelling of the mouth and throat, and severe cases can cause life-threatening throat swelling. Because young sorrel and young Arum both appear as arrow-shaped leaves in spring, this is a genuine hazard.",
      "distinguishing_features": [
+      "Leaf base: sorrel leaves always have two sharply pointed tails at the base. Lords-and-ladies has rounded tails, and its young leaves may have none.",
+      "Veins and marks: lords-and-ladies has a netted (reticulate) vein pattern and sometimes dark, almost black patches.",
       "Flower (decisive when present): lords-and-ladies has an unmistakable hooded flower - a pale green-and-purple cowl (spathe) wrapped around a finger-like spadix. Sorrel has tall slender stems of tiny reddish-brown flowers. A hooded cowl means Arum, never sorrel.",
-      "Leaf lobes and veins: sorrel leaves have sharply pointed basal lobes that angle backwards and simple veins; Arum leaves are broader and glossy with rounded basal lobes, a netted (reticulate) vein pattern, and are often marked with dark purple-black blotches.",
-      "Taste (sorrel only - never taste a suspected Arum): true sorrel is soft and pleasantly lemony-sour, whereas Arum is acrid and instantly burns the lips. If any burning or tingling starts, spit it out at once. Do not taste-test unless the flower or leaves have already confirmed sorrel."
+      "Do not taste a leaf to find out what it is. Lords-and-ladies contains sharp crystals that cause intense pain in the mouth and throat."
      ],
-     "key_test": "Look for the flower and leaf detail. A hooded green-purple cowl (spathe), glossy dark leaves with rounded lobes, netted veins and dark blotches = lords-and-ladies (Arum) - do not eat; it burns the mouth and throat. Slim reddish flower spikes with matt leaves, sharp backward-pointing lobes and a pleasant lemony taste = sorrel. If in any doubt, do not eat it.",
+     "key_test": "Check the base of every leaf you pick. Two sharply pointed tails point to sorrel. Rounded tails, a net-like vein pattern or dark patches = lords-and-ladies (Arum) - do not eat it; it burns the mouth and throat. A hooded green-purple flower also means lords-and-ladies. Shine is not a test, because sorrel leaves are shiny too. Never taste a leaf to check it. If in any doubt, do not eat it.",
      "reference_ids": [
       "REF-2672",
-      "REF-2623"
+      "REF-2623",
+      "REF-5792"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-22"
     },
     {
      "dangerous_plant": "digitalis-purpurea",
@@ -56192,7 +56229,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "common-sorrel"
   },
   {
@@ -56317,11 +56354,10 @@
    ],
    "dosage": [
     {
-     "name": "Standardised extract",
-     "text": "Clinical trials for venous insufficiency have most often used standardised rhizome extract in combination products (e.g. with hesperidin methyl chalcone and vitamin C), typically providing the equivalent of roughly 72-150 mg of ruscogenins daily. Educational reference only, not a prescription.",
+     "name": "Powdered rhizome or dry extract",
+     "text": "The EU herbal monograph gives, for adults and by mouth: 350 mg of powdered rhizome (the underground stem) 3 times a day; or 150-200 mg of a dry extract made with water, at most 450 mg a day. Extracts made with alcohol are taken in smaller amounts: 86 mg once or twice a day (80% ethanol) or, for heavy legs only, 45 mg twice a day (96% ethanol). These are milligrams of extract, not of ruscogenins, the active compounds. See a doctor if symptoms last longer than 2 weeks. Not recommended under 18 years. Educational reference only, not a prescription.",
      "reference_ids": [
-      "REF-0424",
-      "REF-0425"
+      "REF-8126"
      ],
      "status": "verified"
     }
@@ -56460,7 +56496,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "butcher-s-broom"
   },
   {
@@ -57238,7 +57274,7 @@
    "dosage": [
     {
      "name": "Infusion (tea)",
-     "text": "EMA herbal-monograph guidance suggests about 1-3 g dried leaf per cup as an infusion, up to three times daily for digestive complaints, or a stronger preparation used as a gargle. Avoid prolonged or high-dose (essential-oil) use given the neurotoxic thujone content, especially in pregnancy and epilepsy. Educational reference only, not a prescription.",
+     "text": "The EU herbal monograph gives, for adults: as a tea for indigestion, 1-2 g of dried leaf in 150 ml of boiling water, 3 times a day; as a warm gargle for a sore mouth or throat, 2.5 g in 100 ml of boiling water, 3 times a day. See a doctor if indigestion lasts longer than 2 weeks or a sore throat longer than one week. It is not recommended under 18 years, or in pregnancy and breastfeeding. Sage contains thujone, which is reported to be toxic to the nervous system; the monograph keeps it below 6 mg a day. Avoid high doses and the essential oil, especially in pregnancy and epilepsy. Educational reference only, not a prescription.",
      "reference_ids": [
       "REF-0501"
      ],
@@ -57475,7 +57511,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-22",
    "common_slug": "sage"
   },
   {
@@ -65222,7 +65258,7 @@
    "dosage": [
     {
      "name": "Infusion",
-     "text": "The EU herbal monograph suggests around 2-4 g of dried flower per cup, up to several times daily as needed for calming or feverish colds. Educational reference only, not a prescription; well tolerated including in children per the monograph.",
+     "text": "The EU herbal monograph gives, as a tea for adults and teenagers from 12 years: 1.5 g of dried flower in 150 ml of boiling water, 2 to 4 times a day (3-6 g a day). For colds only, children aged 4 to 12 may have 1 g per cup, 2 to 4 times a day (2-4 g a day). It is not recommended for children under 4, or under 12 when used for mild stress. Educational reference only, not a prescription.",
      "reference_ids": [
       "REF-0478"
      ],
@@ -65352,7 +65388,7 @@
    ],
    "contraindications": [
     {
-     "note": "Generally very well tolerated, including (per the EU herbal monograph) in children. A feverish cold that persists or worsens, or a high or prolonged fever, needs medical assessment.",
+     "note": "The EU herbal monograph lists no known side effects. It does not recommend linden flower for children under 4, or under 12 when used for mild stress, because there is not enough data. A cold that lasts longer than a week or gets worse, a high fever or trouble breathing needs medical assessment.",
      "severity": "info",
      "reference_ids": [
       "REF-0478"
@@ -65402,7 +65438,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "linden"
   },
   {
@@ -67643,9 +67679,10 @@
     },
     {
      "name": "Infusion (short-term, traditional)",
-     "text": "Dried flower or leaf infused in hot water; traditional but subject to strict duration/PA-content limits under EU herbal regulation.",
+     "text": "Dried flower or leaf infused in hot water; a traditional preparation, but EU guidance sets a strict limit on the pyrrolizidine alkaloids (PAs) it contains - see the dosage section.",
      "reference_ids": [
-      "REF-0911"
+      "REF-0911",
+      "REF-3070"
      ],
      "status": "verified"
     },
@@ -67661,8 +67698,8 @@
    ],
    "dosage": [
     {
-     "name": "PA-controlled internal use",
-     "text": "EU regulatory guidance restricts internal use to PA-controlled preparations. The EMA public statement on unsaturated pyrrolizidine alkaloids records a maximum daily intake for internal use of 1 microgram of PAs for at most 6 weeks per year, or 0.1 microgram per day with no duration limit; for cutaneous use the limits are 100 micrograms for at most 6 weeks per year, or 10 micrograms without a duration limit. Not for use in pregnancy, breastfeeding, or children. Note that these are limits on PA intake, not a herb dose - no EMA monograph exists for Tussilago farfara, so there is no official posology for the herb itself. Educational reference only, not a prescription - consult a qualified practitioner and prefer tested commercial products.",
+     "name": "Limit on its toxic alkaloids (PAs)",
+     "text": "There is no official dose for coltsfoot: the EU has no herbal monograph for it. The plant contains pyrrolizidine alkaloids (PAs), natural substances that can damage the liver and may cause cancer. The European Medicines Agency sets a limit on these alkaloids, not on the herb: 1 microgram a day for an adult, whether taken by mouth or used on the skin, and only on unbroken skin. Measuring them needs a laboratory, so a homemade tea or poultice cannot be checked against this limit. Not for use in pregnancy, breastfeeding, or children. Educational reference only, not a prescription - consult a qualified practitioner and prefer tested commercial products.",
      "reference_ids": [
       "REF-3070"
      ],
@@ -67883,7 +67920,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "common_slug": "common-coltsfoot"
   },
   {

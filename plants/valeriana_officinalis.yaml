@@ -358,17 +358,18 @@ dangerous_lookalikes:
     leaflets. Poison hemlock leaves are divided three or four times into small segments and look like
     a fern.'
   - 'Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks,
-    especially near the base. Valerian''s stem is hollow and mostly hairless too, so a smooth, hollow
+    especially near the base. Valerian''s stem is hollow too and can also be hairless, so a smooth, hollow
     stem without spots is not proof of valerian.'
   - 'Flowers: from a distance the two look alike. Close up, valerian has tiny white or pink trumpets,
     with the petals joined at the base.'
   - 'Smell is not proof: valerian root has a strong smell and crushed hemlock smells musty, but do not
     dig up or crush a plant to find out what it is. Hemlock sap can cause a skin reaction in some people.'
-  key_test: 'Look at the leaves and stem before you dig. Fern-like leaves, divided again and again, or
-    a smooth stem with red or purple spots or streaks: treat it as poison hemlock - do not touch it with
-    bare hands or eat any part. Leaves in opposite pairs, each divided only once into long, toothed leaflets,
-    point to valerian. The spots can be missing on some hemlock plants, so a clean stem is not proof,
-    and neither is a strong-smelling root. If you are unsure of a plant, leave it.'
+  key_test: 'Find the plant in summer and mark it, because the root is dug in autumn, when the leaves
+    have died down. Fern-like leaves, divided again and again, or a smooth stem with red or purple spots
+    or streaks: treat it as poison hemlock - do not touch it with bare hands or eat any part. Leaves in
+    opposite pairs, each divided only once into long, toothed leaflets, point to valerian. The spots can
+    be missing on some hemlock plants, so a clean stem is not proof, and neither is a strong-smelling
+    root. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2701
   - REF-2610
@@ -378,6 +379,7 @@ dangerous_lookalikes:
   - REF-8163
   - REF-8164
   - REF-8165
+  - REF-3360
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-12-23'
@@ -425,4 +427,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   sleep aid (not separable), a 2016 steroid-responsive hepatitis letter and a 2020
   withdrawal-delirium case (no abstract; the withdrawal caution and REF-0092 remain as before).
 
-  2026-12-23 (weak identification tests, the owner asked for these fixes): poison hemlock test no longer clears a plant by a plain green stem or the root smell. Opposite, once-divided leaves: REF-0308, REF-8163. Hollow, mostly hairless stem: REF-0308, REF-8164. Trumpet-shaped flowers, heads like an umbellifer: REF-8163. Hemlock leaves 3-4 times divided: REF-8165. Spots can be missing, skin reaction: REF-2642 (REF-2611 describes spots at all stages).'
+  2026-12-23 (weak identification tests, the owner asked for these fixes): poison hemlock test no longer clears a plant by a plain green stem or the root smell. Opposite, once-divided leaves: REF-0308, REF-8163. Hollow, mostly hairless stem: REF-0308, REF-8164. Trumpet-shaped flowers, heads like an umbellifer: REF-8163. Hemlock leaves 3-4 times divided: REF-8165. Spots can be missing, skin reaction: REF-2642 (REF-2611 describes spots at all stages).
+
+  2026-12-23 (second pass the same day): sources differ on the stem (REF-8164: mostly hairless; NC State plant toolbox: hairy), so the text now says ''can also be hairless''. Root dug in autumn after the leaves have died down, hence find and mark the plant in summer: REF-3360.'

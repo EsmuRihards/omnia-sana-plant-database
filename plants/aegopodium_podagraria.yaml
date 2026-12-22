@@ -22,14 +22,14 @@ parts_used:
 botanical_description:
   text: Vigorous, low, patch-forming perennial herb spreading rapidly by white, brittle, creeping rhizomes.
     The leaves are broad and twice-ternate (in threes of threes), with oval, sharply toothed leaflets,
-    borne on long stalks. In summer it sends up hollow, grooved, unspotted green stems topped with flat
+    borne on long stalks. In summer it sends up hollow, grooved, hairless stems topped with flat
     umbels of small white flowers, typical of the carrot family. The whole plant smells mildly of parsley
     or carrot when crushed.
   height: 30-100 cm
   habit: Low, mat-forming, rhizomatous perennial herb
   leaves: Broad, twice-ternate, with oval sharply toothed leaflets in groups of three
   flowers: Small white flowers in flat compound umbels
-  stem: Hollow, grooved, plain green (never purple-spotted)
+  stem: Hollow, grooved, hairless
   root: Thin, white, brittle, fast-spreading creeping rhizome
   fruit: Small ridged schizocarp typical of the carrot family
   flowering_period: May-July
@@ -234,7 +234,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: conium-maculatum
   severity: fatal
@@ -244,21 +244,30 @@ dangerous_lookalikes:
     and even a small amount can be fatal. It grows in the same disturbed ground, hedgerows and waste places
     as ground elder.
   distinguishing_features:
-  - Ground elder leaves are in neat groups of three (twice-ternate) with broad, oval, sharply toothed
-    leaflets. Poison hemlock leaves are finely divided, feathery and fern-like - not in groups of three.
-  - Poison hemlock has a hairless stem blotched and streaked with purple; ground elder's stem is plain
-    green and grooved, never purple-spotted.
-  - Crushed ground elder smells mildly of parsley or carrot; crushed poison hemlock smells foul and musty
-    ('mousy').
-  key_test: 'Check the stem: purple blotches or streaks on a smooth, hairless stem = poison hemlock -
-    do not eat. Ground elder has a plain green grooved stem, broad toothed leaflets in threes, and a mild
-    parsley smell (never mousy).'
+  - 'Leaves: ground elder has broad, egg-shaped, toothed leaflets, usually in groups of three. Poison
+    hemlock leaves are finely divided and look like a fern.'
+  - 'Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks,
+    especially near the base. Ground elder''s stem is hollow and hairless too, with grooves, so a clean
+    stem is not proof of ground elder.'
+  - 'Flowers do not help: both have umbrella-shaped clusters of small white flowers.'
+  - 'Smell is not proof: crushed hemlock smells musty, but a parsley smell from one plant says nothing
+    about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction
+    in some people.'
+  key_test: 'Look at the leaves and stem. Fine, fern-like leaves, or a smooth stem with red or purple
+    spots or streaks: treat it as poison hemlock - do not touch it with bare hands or eat any part. Broad,
+    toothed leaflets in groups of three point to ground elder. The spots can be missing on some hemlock
+    plants, so a clean stem and a parsley smell are not proof. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2610
   - REF-2611
+  - REF-2642
+  - REF-8165
+  - REF-8166
+  - REF-8167
+  - REF-8173
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 - dangerous_plant: oenanthe-crocata
   severity: fatal
   confused_part: Foliage (mistaken for celery or parsley) and roots (mistaken for parsnip), where the
@@ -267,18 +276,29 @@ dangerous_lookalikes:
     oenanthotoxin causes violent convulsions, and its parsnip-like roots and celery-like leaves have repeatedly
     been eaten by mistake, often fatally. It grows in and beside water.
   distinguishing_features:
-  - 'Habitat is the first filter: hemlock water-dropwort grows in or right beside water (wet ditches,
-    streams, marshes); ground elder grows in dry gardens, hedgerows and disturbed ground.'
-  - Hemlock water-dropwort has a cluster of pale, swollen, finger-like root tubers ('dead man's fingers');
-    ground elder spreads by thin white creeping rhizomes, not fleshy tubers.
-  key_test: If the plant is growing in or at the edge of water and has a cluster of swollen finger-like
-    root tubers, treat it as hemlock water-dropwort - do not touch the roots. Ground elder grows in dry
-    ground from thin creeping rhizomes.
+  - 'Leaves: hemlock water-dropwort has shiny, fern-like leaves, divided two to four times, with toothed,
+    wedge-shaped lobes. Ground elder has broad, egg-shaped, toothed leaflets, usually in groups of three.'
+  - 'Place: hemlock water-dropwort grows in wet ground, such as marshes, ditches and the edges of rivers
+    and lakes, and sometimes several metres away from the water. Ground elder grows on riverbanks too,
+    so the place is a warning sign, not proof.'
+  - 'Smell is not proof: hemlock water-dropwort smells pleasant, like sweet parsley.'
+  - 'Root: hemlock water-dropwort has a cluster of pale, swollen, finger-like tubers (''dead man''s fingers'').
+    Ground elder spreads by slender, creeping underground stems. Do not dig up a plant to find out what
+    it is.'
+  key_test: 'Look at the leaves. Shiny, fern-like leaves in or near wet ground: treat the plant as hemlock
+    water-dropwort - do not eat any part. Broad, toothed leaflets in groups of three point to ground elder.
+    A parsley smell is not proof, because hemlock water-dropwort smells pleasant too. Do not dig up a
+    plant to find out what it is. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2612
+  - REF-8166
+  - REF-8167
+  - REF-8168
+  - REF-8169
+  - REF-8173
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 - dangerous_plant: aethusa-cynapium
   severity: dangerous
   confused_part: Young leaves and foliage in spring.
@@ -290,19 +310,23 @@ dangerous_lookalikes:
     broad, oval, toothed leaflets in neat groups of three - a coarser, very different leaf.
   - In flower, fool's parsley shows three long, narrow bracteoles hanging down beneath each small flower
     cluster (a 'beard'); ground elder umbels have no such drooping beard.
-  - Crushed fool's parsley smells foul and acrid ('mousy'); ground elder smells mildly of parsley or carrot.
-  key_test: Finely dissected fern-like leaves with a foul mousy smell - and, if flowering, a drooping
-    three-part 'beard' under each little umbel - mean fool's parsley, not ground elder (which has broad
-    toothed leaflets in threes and a mild parsley scent).
+  - 'Smell is not proof: crushed fool''s parsley smells foul, but a parsley smell from one plant says
+    nothing about the plant next to it.'
+  key_test: Look at the leaves and under the flowers. Fine, fern-like leaves, or three long, narrow bracts
+    (tiny leaves) hanging down under each small flower cluster like a beard = fool's parsley - do not
+    eat it. Broad, toothed leaflets in groups of three point to ground elder. A mild parsley smell is
+    not proof. If you are unsure of a plant, leave it.
   reference_ids:
   - REF-2613
   - REF-2614
+  - REF-8167
+  - REF-8173
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -348,4 +372,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   Int J Biochem Res Rev 2014 hypouricaemic effect; Asian J Res Med Pharm Sci 2018 behaviour) -
   preclinical only and published by SCIENCEDOMAIN/Journal Repository, on Beall''s list of
   potentially predatory publishers; Jurczak 2016 gout-plants overview (Nauka Przyroda Technologie,
-  names goutweed in one sentence). Settled: no new sources this pass.'
+  names goutweed in one sentence). Settled: no new sources this pass.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): all three tests no longer clear a plant by smell, a plain stem or dry ground. Hollow, grooved, hairless stem and riverbanks: REF-8166. Leaflets, in threes: REF-8167, REF-8173. Hemlock water-dropwort leaves, wet ground, several metres inland, smell like sweet parsley: REF-8168; toothed, wedge-shaped lobes: REF-8169. botanical_description stem: ''plain green (never purple-spotted)'' and ''unspotted green'' had no source and are out.'

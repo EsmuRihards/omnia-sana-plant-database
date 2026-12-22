@@ -362,7 +362,7 @@ drug_class_interactions:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: conium-maculatum
   severity: fatal
@@ -442,9 +442,9 @@ dangerous_lookalikes:
   severity: irritant
   confused_part: The huge hollow stems and large divided leaves of a tall umbellifer.
   confusion_context: 'Giant hogweed has the same broad silhouette as angelica (very tall hollow stem,
-    big divided leaves, large white umbels) and grows in similar damp margins. Its main hazard is contact,
-    not eating: its sap contains furanocoumarins that make skin blister and burn severely in sunlight
-    (phytophotodermatitis), leaving long-lasting scars.'
+    big divided leaves, large umbrella-shaped flower heads) and grows in similar damp margins. Its main
+    hazard is contact, not eating: its sap contains furanocoumarins that make skin blister and burn severely
+    in sunlight (phytophotodermatitis), leaving long-lasting scars.'
   distinguishing_features:
   - 'Size: giant hogweed is enormous - 2 to 5 m tall, with leaves up to 1 to 1.5 m and umbels up to about
     50 cm across - dwarfing angelica.'
@@ -457,10 +457,10 @@ dangerous_lookalikes:
   - REF-2616
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-22'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Phytotherapy Research review of A. archangelica;
   review of its coumarin columbianetin). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (indigestion, bloating, anxiety, cold); associations retained and now part-mapped and cited.
@@ -513,4 +513,6 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Phytotherapy Re
   product); the NOGO overactive-bladder trial is already held (REF-3439, no-effect). Settled for
   now.
 
-  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes[1] (water hemlock): removed the advice to slice the rootstock - cutting it releases highly poisonous liquid (USDA ARS REF-8129, new, on Cicuta douglasii; Berlin museum REF-8130, new, on C. virosa). Removed the "vein to the cut" leaf test: no source could be opened that states it. Flower colour (REF-3202: yellowish or greenish) replaces both. dangerous_lookalikes[0] (poison hemlock): smell no longer clears a plant; white umbels corrected. dangerous_lookalikes[2] (hemlock water-dropwort): the key test no longer asks readers to examine the roots of an unknown plant; same facts, new order.'
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes[1] (water hemlock): removed the advice to slice the rootstock - cutting it releases highly poisonous liquid (USDA ARS REF-8129, new, on Cicuta douglasii; Berlin museum REF-8130, new, on C. virosa). Removed the "vein to the cut" leaf test: no source could be opened that states it. Flower colour (REF-3202: yellowish or greenish) replaces both. dangerous_lookalikes[0] (poison hemlock): smell no longer clears a plant; white umbels corrected. dangerous_lookalikes[2] (hemlock water-dropwort): the key test no longer asks readers to examine the roots of an unknown plant; same facts, new order.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): giant hogweed context gave angelica ''large white umbels'', but white flowers are a warning sign for hemlock on the same page; now ''large umbrella-shaped flower heads''.'

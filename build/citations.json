@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/knowledge-finder@2",
- "count": 6937,
+ "count": 6948,
  "citations": [
   {
    "ref_id": "REF-5100",
@@ -209693,6 +209693,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8167",
+   "key": "mnwildflowers_aegopodium",
+   "type": "misc",
+   "title": "Aegopodium podagraria (Goutweed)",
+   "authors": "Minnesota Wildflowers",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.minnesotawildflowers.info/flower/goutweed",
+   "link": "https://www.minnesotawildflowers.info/flower/goutweed",
+   "link_type": "url",
+   "citation": "Minnesota Wildflowers 'Aegopodium podagraria (Goutweed)'. Available at: https://www.minnesotawildflowers.info/flower/goutweed",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Aegopodium podagraria (Goutweed)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3190",
    "key": "pfaf_aegopodium",
    "type": "misc",
@@ -209711,6 +209735,54 @@
     "clinical"
    ],
    "display": "Aegopodium podagraria (Ground Elder, Goutweed)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8173",
+   "key": "infoflora_aegopodium",
+   "type": "misc",
+   "title": "Aegopodium podagraria L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/aegopodium-podagraria.html",
+   "link": "https://www.infoflora.ch/en/flora/aegopodium-podagraria.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Aegopodium podagraria L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/aegopodium-podagraria.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Aegopodium podagraria L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8166",
+   "key": "firstnature_aegopodium",
+   "type": "misc",
+   "title": "Aegopodium podagraria, Ground Elder",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/flowers/aegopodium-podagraria.php",
+   "link": "https://www.first-nature.com/flowers/aegopodium-podagraria.php",
+   "link_type": "url",
+   "citation": "First Nature 'Aegopodium podagraria, Ground Elder'. Available at: https://www.first-nature.com/flowers/aegopodium-podagraria.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Aegopodium podagraria, Ground Elder",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -210700,6 +210772,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8170",
+   "key": "ncsu_borago",
+   "type": "misc",
+   "title": "Borago officinalis (Borage)",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/borago-officinalis/",
+   "link": "https://plants.ces.ncsu.edu/plants/borago-officinalis/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Borago officinalis (Borage)'. Available at: https://plants.ces.ncsu.edu/plants/borago-officinalis/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Borago officinalis (Borage)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3216",
    "key": "fern_borago",
    "type": "misc",
@@ -210718,6 +210814,30 @@
     "clinical"
    ],
    "display": "Borago officinalis (Borage) — Useful Temperate Plants",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8171",
+   "key": "firstnature_borago",
+   "type": "misc",
+   "title": "Borago officinalis, Borage",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/flowers/borago-officinalis.php",
+   "link": "https://www.first-nature.com/flowers/borago-officinalis.php",
+   "link_type": "url",
+   "citation": "First Nature 'Borago officinalis, Borage'. Available at: https://www.first-nature.com/flowers/borago-officinalis.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Borago officinalis, Borage",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -211541,6 +211661,30 @@
    "scientific": [
     "Achillea millefolium"
    ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8165",
+   "key": "infoflora_conium",
+   "type": "misc",
+   "title": "Conium maculatum L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/conium-maculatum.html",
+   "link": "https://www.infoflora.ch/en/flora/conium-maculatum.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Conium maculatum L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/conium-maculatum.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Conium maculatum L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
    "actions": [],
    "conditions": []
   },
@@ -213907,6 +214051,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8168",
+   "key": "wildfooduk_oenanthe",
+   "type": "misc",
+   "title": "Hemlock Water Dropwort (Oenanthe crocata)",
+   "authors": "Wild Food UK",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.wildfooduk.com/edible-wild-plants/hemlock-water-dropwort/",
+   "link": "https://www.wildfooduk.com/edible-wild-plants/hemlock-water-dropwort/",
+   "link_type": "url",
+   "citation": "Wild Food UK 'Hemlock Water Dropwort (Oenanthe crocata)'. Available at: https://www.wildfooduk.com/edible-wild-plants/hemlock-water-dropwort/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Hemlock Water Dropwort (Oenanthe crocata)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-2656",
    "key": "ucanr_caraway",
    "type": "misc",
@@ -215363,6 +215531,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8169",
+   "key": "firstnature_oenanthe",
+   "type": "misc",
+   "title": "Oenanthe crocata, Hemlock Water-dropwort",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/flowers/oenanthe-crocata.php",
+   "link": "https://www.first-nature.com/flowers/oenanthe-crocata.php",
+   "link_type": "url",
+   "citation": "First Nature 'Oenanthe crocata, Hemlock Water-dropwort'. Available at: https://www.first-nature.com/flowers/oenanthe-crocata.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Oenanthe crocata, Hemlock Water-dropwort",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3298",
    "key": "pfaf_oenothera_biennis",
    "type": "misc",
@@ -216299,6 +216491,30 @@
     "clinical"
    ],
    "display": "Pleurotus ostreatus",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8172",
+   "key": "firstnature_pleurotus",
+   "type": "misc",
+   "title": "Pleurotus ostreatus, Oyster Mushroom",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/fungi/pleurotus-ostreatus.php",
+   "link": "https://www.first-nature.com/fungi/pleurotus-ostreatus.php",
+   "link_type": "url",
+   "citation": "First Nature 'Pleurotus ostreatus, Oyster Mushroom'. Available at: https://www.first-nature.com/fungi/pleurotus-ostreatus.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Pleurotus ostreatus, Oyster Mushroom",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -219705,6 +219921,54 @@
     "clinical"
    ],
    "display": "Valeriana officinalis (Valerian)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8164",
+   "key": "infoflora_valeriana",
+   "type": "misc",
+   "title": "Valeriana officinalis L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/valeriana-officinalis.html",
+   "link": "https://www.infoflora.ch/en/flora/valeriana-officinalis.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Valeriana officinalis L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/valeriana-officinalis.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Valeriana officinalis L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8163",
+   "key": "firstnature_valeriana",
+   "type": "misc",
+   "title": "Valeriana officinalis, Common Valerian",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/flowers/valeriana-officinalis.php",
+   "link": "https://www.first-nature.com/flowers/valeriana-officinalis.php",
+   "link_type": "url",
+   "citation": "First Nature 'Valeriana officinalis, Common Valerian'. Available at: https://www.first-nature.com/flowers/valeriana-officinalis.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Valeriana officinalis, Common Valerian",
    "plants": [],
    "scientific": [],
    "actions": [],

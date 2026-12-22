@@ -282,7 +282,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: pleurocybella-porrigens
   severity: fatal
@@ -331,9 +331,33 @@ dangerous_lookalikes:
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-06'
+- dangerous_plant: omphalotus-japonicus
+  severity: dangerous
+  confused_part: Wild mushrooms picked from trees or dead wood. Shop-bought and home-grown oyster mushrooms
+    are not the problem.
+  confusion_context: 'In Japan this mushroom is often eaten by mistake: 298 people fell ill in 105 incidents
+    in 2016-2025, and none died. The Japanese health ministry names the oyster mushroom among the edible
+    mushrooms it is mistaken for.'
+  distinguishing_features:
+  - 'Inside the stem: cut open, tsukiyotake has a dark purple to blackish patch. An oyster mushroom is
+    white inside. The patch can be faint or missing, so a clean cut is not proof.'
+  - 'Under the cap: tsukiyotake has a ring-like ridge where the gills begin. The gills of an oyster mushroom
+    run down the stem, and there is no ring.'
+  - 'Colour and stem do not settle it: both can be brown, with a short stem at the side of the cap.'
+  key_test: Cut the mushroom from cap to stem. A dark patch inside, or a ring-like ridge where the gills
+    begin = tsukiyotake - do not eat it. A clean cut does not prove that it is an oyster mushroom. If
+    you did not buy it or grow it yourself, have it checked by an expert or leave it.
+  reference_ids:
+  - REF-8138
+  - REF-8139
+  - REF-2630
+  - REF-8172
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -377,4 +401,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   2011 HIV lipid study (single-arm; non-HDL cholesterol unchanged), Tamogitake extract (Pleurotus
   cornucopiae, other species), Mediterranean-diet mushroom trials (white button and oyster
   together), fungal beta-glucan and mushroom-intake systematic reviews (pool other species),
-  single-meal GLP-1 studies (acute, surrogate), 2026 occupational allergy letter (no abstract).'
+  single-meal GLP-1 studies (acute, surrogate), 2026 occupational allergy letter (no abstract).
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): added omphalotus-japonicus. Oyster mushroom named as an edible look-alike, brown cap, dark patch, ridge, short side stem: REF-8138. Figures 2016-2025: REF-8139. White flesh: REF-8138. Gills running down the stem, no stem ring, brown forms: REF-8172.'

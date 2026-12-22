@@ -1582,12 +1582,12 @@
     "Stem"
    ],
    "botanical_description": {
-    "text": "Vigorous, low, patch-forming perennial herb spreading rapidly by white, brittle, creeping rhizomes. The leaves are broad and twice-ternate (in threes of threes), with oval, sharply toothed leaflets, borne on long stalks. In summer it sends up hollow, grooved, unspotted green stems topped with flat umbels of small white flowers, typical of the carrot family. The whole plant smells mildly of parsley or carrot when crushed.",
+    "text": "Vigorous, low, patch-forming perennial herb spreading rapidly by white, brittle, creeping rhizomes. The leaves are broad and twice-ternate (in threes of threes), with oval, sharply toothed leaflets, borne on long stalks. In summer it sends up hollow, grooved, hairless stems topped with flat umbels of small white flowers, typical of the carrot family. The whole plant smells mildly of parsley or carrot when crushed.",
     "height": "30-100 cm",
     "habit": "Low, mat-forming, rhizomatous perennial herb",
     "leaves": "Broad, twice-ternate, with oval sharply toothed leaflets in groups of three",
     "flowers": "Small white flowers in flat compound umbels",
-    "stem": "Hollow, grooved, plain green (never purple-spotted)",
+    "stem": "Hollow, grooved, hairless",
     "root": "Thin, white, brittle, fast-spreading creeping rhizome",
     "fruit": "Small ridged schizocarp typical of the carrot family",
     "flowering_period": "May-July",
@@ -1878,7 +1878,7 @@
    "lookalikes_review": {
     "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-06"
+    "reviewed_date": "2026-12-23"
    },
    "dangerous_lookalikes": [
     {
@@ -1887,18 +1887,24 @@
      "confused_part": "Young leaves and foliage gathered in spring, before flowering.",
      "confusion_context": "Poison hemlock is a carrot-family plant with lacy foliage that can be mistaken for edible umbellifer greens; its alkaloid coniine causes an ascending paralysis that stops breathing, and even a small amount can be fatal. It grows in the same disturbed ground, hedgerows and waste places as ground elder.",
      "distinguishing_features": [
-      "Ground elder leaves are in neat groups of three (twice-ternate) with broad, oval, sharply toothed leaflets. Poison hemlock leaves are finely divided, feathery and fern-like - not in groups of three.",
-      "Poison hemlock has a hairless stem blotched and streaked with purple; ground elder's stem is plain green and grooved, never purple-spotted.",
-      "Crushed ground elder smells mildly of parsley or carrot; crushed poison hemlock smells foul and musty ('mousy')."
+      "Leaves: ground elder has broad, egg-shaped, toothed leaflets, usually in groups of three. Poison hemlock leaves are finely divided and look like a fern.",
+      "Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks, especially near the base. Ground elder's stem is hollow and hairless too, with grooves, so a clean stem is not proof of ground elder.",
+      "Flowers do not help: both have umbrella-shaped clusters of small white flowers.",
+      "Smell is not proof: crushed hemlock smells musty, but a parsley smell from one plant says nothing about the plant next to it. Do not crush a plant you are unsure of. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Check the stem: purple blotches or streaks on a smooth, hairless stem = poison hemlock - do not eat. Ground elder has a plain green grooved stem, broad toothed leaflets in threes, and a mild parsley smell (never mousy).",
+     "key_test": "Look at the leaves and stem. Fine, fern-like leaves, or a smooth stem with red or purple spots or streaks: treat it as poison hemlock - do not touch it with bare hands or eat any part. Broad, toothed leaflets in groups of three point to ground elder. The spots can be missing on some hemlock plants, so a clean stem and a parsley smell are not proof. If you are unsure of a plant, leave it.",
      "reference_ids": [
       "REF-2610",
-      "REF-2611"
+      "REF-2611",
+      "REF-2642",
+      "REF-8165",
+      "REF-8166",
+      "REF-8167",
+      "REF-8173"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-23"
     },
     {
      "dangerous_plant": "oenanthe-crocata",
@@ -1906,16 +1912,23 @@
      "confused_part": "Foliage (mistaken for celery or parsley) and roots (mistaken for parsnip), where the plant grows near water.",
      "confusion_context": "Hemlock water-dropwort is probably the most poisonous plant in Britain; its toxin oenanthotoxin causes violent convulsions, and its parsnip-like roots and celery-like leaves have repeatedly been eaten by mistake, often fatally. It grows in and beside water.",
      "distinguishing_features": [
-      "Habitat is the first filter: hemlock water-dropwort grows in or right beside water (wet ditches, streams, marshes); ground elder grows in dry gardens, hedgerows and disturbed ground.",
-      "Hemlock water-dropwort has a cluster of pale, swollen, finger-like root tubers ('dead man's fingers'); ground elder spreads by thin white creeping rhizomes, not fleshy tubers."
+      "Leaves: hemlock water-dropwort has shiny, fern-like leaves, divided two to four times, with toothed, wedge-shaped lobes. Ground elder has broad, egg-shaped, toothed leaflets, usually in groups of three.",
+      "Place: hemlock water-dropwort grows in wet ground, such as marshes, ditches and the edges of rivers and lakes, and sometimes several metres away from the water. Ground elder grows on riverbanks too, so the place is a warning sign, not proof.",
+      "Smell is not proof: hemlock water-dropwort smells pleasant, like sweet parsley.",
+      "Root: hemlock water-dropwort has a cluster of pale, swollen, finger-like tubers ('dead man's fingers'). Ground elder spreads by slender, creeping underground stems. Do not dig up a plant to find out what it is."
      ],
-     "key_test": "If the plant is growing in or at the edge of water and has a cluster of swollen finger-like root tubers, treat it as hemlock water-dropwort - do not touch the roots. Ground elder grows in dry ground from thin creeping rhizomes.",
+     "key_test": "Look at the leaves. Shiny, fern-like leaves in or near wet ground: treat the plant as hemlock water-dropwort - do not eat any part. Broad, toothed leaflets in groups of three point to ground elder. A parsley smell is not proof, because hemlock water-dropwort smells pleasant too. Do not dig up a plant to find out what it is. If you are unsure of a plant, leave it.",
      "reference_ids": [
-      "REF-2612"
+      "REF-2612",
+      "REF-8166",
+      "REF-8167",
+      "REF-8168",
+      "REF-8169",
+      "REF-8173"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-23"
     },
     {
      "dangerous_plant": "aethusa-cynapium",
@@ -1925,21 +1938,23 @@
      "distinguishing_features": [
       "Fool's parsley leaves are finely dissected, thin, dark green and fern-like; ground elder leaves are broad, oval, toothed leaflets in neat groups of three - a coarser, very different leaf.",
       "In flower, fool's parsley shows three long, narrow bracteoles hanging down beneath each small flower cluster (a 'beard'); ground elder umbels have no such drooping beard.",
-      "Crushed fool's parsley smells foul and acrid ('mousy'); ground elder smells mildly of parsley or carrot."
+      "Smell is not proof: crushed fool's parsley smells foul, but a parsley smell from one plant says nothing about the plant next to it."
      ],
-     "key_test": "Finely dissected fern-like leaves with a foul mousy smell - and, if flowering, a drooping three-part 'beard' under each little umbel - mean fool's parsley, not ground elder (which has broad toothed leaflets in threes and a mild parsley scent).",
+     "key_test": "Look at the leaves and under the flowers. Fine, fern-like leaves, or three long, narrow bracts (tiny leaves) hanging down under each small flower cluster like a beard = fool's parsley - do not eat it. Broad, toothed leaflets in groups of three point to ground elder. A mild parsley smell is not proof. If you are unsure of a plant, leave it.",
      "reference_ids": [
       "REF-2613",
-      "REF-2614"
+      "REF-2614",
+      "REF-8167",
+      "REF-8173"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-23"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-23",
    "common_slug": "ground-elder"
   },
   {
@@ -6464,7 +6479,7 @@
    "lookalikes_review": {
     "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-06"
+    "reviewed_date": "2026-12-23"
    },
    "dangerous_lookalikes": [
     {
@@ -6530,7 +6545,7 @@
      "dangerous_plant": "heracleum-mantegazzianum",
      "severity": "irritant",
      "confused_part": "The huge hollow stems and large divided leaves of a tall umbellifer.",
-     "confusion_context": "Giant hogweed has the same broad silhouette as angelica (very tall hollow stem, big divided leaves, large white umbels) and grows in similar damp margins. Its main hazard is contact, not eating: its sap contains furanocoumarins that make skin blister and burn severely in sunlight (phytophotodermatitis), leaving long-lasting scars.",
+     "confusion_context": "Giant hogweed has the same broad silhouette as angelica (very tall hollow stem, big divided leaves, large umbrella-shaped flower heads) and grows in similar damp margins. Its main hazard is contact, not eating: its sap contains furanocoumarins that make skin blister and burn severely in sunlight (phytophotodermatitis), leaving long-lasting scars.",
      "distinguishing_features": [
       "Size: giant hogweed is enormous - 2 to 5 m tall, with leaves up to 1 to 1.5 m and umbels up to about 50 cm across - dwarfing angelica.",
       "Stem surface: hogweed stems are green with purple blotches AND covered in coarse, stiff white bristles; angelica's stem is smooth and hairless."
@@ -6541,12 +6556,12 @@
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-23"
     }
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-23",
    "common_slug": "angelica"
   },
   {
@@ -11071,7 +11086,7 @@
    "lookalikes_review": {
     "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-06"
+    "reviewed_date": "2026-12-23"
    },
    "dangerous_lookalikes": [
     {
@@ -11080,23 +11095,27 @@
      "confused_part": "Pre-flowering rosette leaves gathered for cooking (salads, savoury pies, pasta fillings).",
      "confusion_context": "Foxglove's soft, wrinkled first-year leaves closely resemble borage leaves gathered for food, and the mix-up is repeatedly documented - including people who developed high digitoxin levels and heart block after eating a few 'borage' leaves, one batch bought from a nursery mislabelled as borage. Foxglove leaves contain cardiac glycosides and can be fatal.",
      "distinguishing_features": [
-      "Borage leaves bear coarse, stiff, bristly hairs that feel rough or prickly; foxglove leaves are softly downy and velvety.",
-      "Crushed borage foliage smells clearly of cucumber; foxglove foliage has no cucumber smell.",
-      "In flower they are unmistakable: borage has bright blue five-pointed star flowers with a black central cone; foxglove has tall one-sided spikes of pendulous tubular thimble flowers. Do not identify from leaves alone if you can wait for flowers."
+      "Flowers: borage has star-shaped flowers with five points, blue or sometimes pink. Foxglove has a tall spike of tube-shaped flowers, usually purple-pink.",
+      "Before flowering the two are easiest to confuse. In one case the plant had been sold as borage by a garden nursery.",
+      "Hairs: borage leaves have rough, bristly hairs, and foxglove leaves have soft hairs, like velvet. Both are hairy, so hairs alone are not proof.",
+      "Smell is not proof: borage smells of cucumber, but do not rub or crush a leaf you are unsure of."
      ],
-     "key_test": "Rub and crush a leaf: borage feels coarse and bristly and smells of cucumber; a soft, velvety leaf with no cucumber smell should be treated as foxglove - do not eat it.",
+     "key_test": "Wait for the flowers. Blue stars with five points point to borage. A tall spike of tube-shaped flowers = foxglove - do not eat any part. Before flowering the leaves are easy to confuse, so treat soft, velvety leaves as foxglove. Do not rub or crush a leaf to find out. If you are unsure of a plant, leave it.",
      "reference_ids": [
       "REF-2605",
-      "REF-2607"
+      "REF-2607",
+      "REF-2608",
+      "REF-8170",
+      "REF-8171"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-23"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-23",
    "drug_class_interactions": [
     {
      "drug_class": "anticoagulants-antiplatelets",
@@ -51009,7 +51028,7 @@
    "lookalikes_review": {
     "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-06"
+    "reviewed_date": "2026-12-23"
    },
    "dangerous_lookalikes": [
     {
@@ -51051,11 +51070,32 @@
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
      "reviewed_date": "2026-07-06"
+    },
+    {
+     "dangerous_plant": "omphalotus-japonicus",
+     "severity": "dangerous",
+     "confused_part": "Wild mushrooms picked from trees or dead wood. Shop-bought and home-grown oyster mushrooms are not the problem.",
+     "confusion_context": "In Japan this mushroom is often eaten by mistake: 298 people fell ill in 105 incidents in 2016-2025, and none died. The Japanese health ministry names the oyster mushroom among the edible mushrooms it is mistaken for.",
+     "distinguishing_features": [
+      "Inside the stem: cut open, tsukiyotake has a dark purple to blackish patch. An oyster mushroom is white inside. The patch can be faint or missing, so a clean cut is not proof.",
+      "Under the cap: tsukiyotake has a ring-like ridge where the gills begin. The gills of an oyster mushroom run down the stem, and there is no ring.",
+      "Colour and stem do not settle it: both can be brown, with a short stem at the side of the cap."
+     ],
+     "key_test": "Cut the mushroom from cap to stem. A dark patch inside, or a ring-like ridge where the gills begin = tsukiyotake - do not eat it. A clean cut does not prove that it is an oyster mushroom. If you did not buy it or grow it yourself, have it checked by an expert or leave it.",
+     "reference_ids": [
+      "REF-8138",
+      "REF-8139",
+      "REF-2630",
+      "REF-8172"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-23"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-23",
    "common_slug": "oyster-mushroom"
   },
   {
@@ -69656,7 +69696,7 @@
    "lookalikes_review": {
     "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
-    "reviewed_date": "2026-07-07"
+    "reviewed_date": "2026-12-23"
    },
    "dangerous_lookalikes": [
     {
@@ -69665,24 +69705,30 @@
      "confused_part": "Tall damp-ground plant with divided leaves and clusters of tiny white/pink flowers gathered for its root; poison hemlock has a similar growth habit and white flowers.",
      "confusion_context": "Valerian (Valeriana officinalis) is a tall plant of damp ground, dug for its sedative root. As Practical Self Reliance warns, other plants with a similar growth habit and white flowers are deadly toxic - namely poison hemlock (Conium maculatum), which shares the damp habitat and tall stature; water hemlock (Cicuta) can grow in the same wet ground. Poison hemlock contains coniine and kills by paralysis and respiratory failure. Because valerian's divided leaves and frothy pale flower clusters can be taken for a hemlock at a glance, careful identification is essential.",
      "distinguishing_features": [
-      "Leaf and flower structure: valerian has OPPOSITE, pinnately divided leaves and domed clusters (cymes) of tiny pink-tinged white flowers. Poison hemlock has alternate, finely feathery (fern-like) leaves and flat-topped white umbels.",
-      "Stem: poison hemlock has a hairless stem conspicuously blotched and streaked with red-purple, especially near the base. Valerian stems are plain green and grooved, without purple blotches.",
-      "Smell: the pulled valerian root smells unmistakably of dirty socks/earthy funk; poison hemlock smells rank, musty and mouse-like."
+      "Leaves: valerian has leaves in opposite pairs, each divided once, like a feather, into long, toothed leaflets. Poison hemlock leaves are divided three or four times into small segments and look like a fern.",
+      "Stem: poison hemlock has a smooth, hairless, hollow stem, usually with red or purple spots and streaks, especially near the base. Valerian's stem is hollow and mostly hairless too, so a smooth, hollow stem without spots is not proof of valerian.",
+      "Flowers: from a distance the two look alike. Close up, valerian has tiny white or pink trumpets, with the petals joined at the base.",
+      "Smell is not proof: valerian root has a strong smell and crushed hemlock smells musty, but do not dig up or crush a plant to find out what it is. Hemlock sap can cause a skin reaction in some people."
      ],
-     "key_test": "Check the stem, leaves and root smell. Opposite divided leaves, a plain green stem, domed pink-white flower clusters and a dirty-sock root smell = valerian. A hairless stem with red-purple blotches, feathery leaves, flat white umbels and a musty/mousy smell = poison hemlock - deadly, do not gather. If the stem is purple-blotched, do not touch it to your mouth.",
+     "key_test": "Look at the leaves and stem before you dig. Fern-like leaves, divided again and again, or a smooth stem with red or purple spots or streaks: treat it as poison hemlock - do not touch it with bare hands or eat any part. Leaves in opposite pairs, each divided only once into long, toothed leaflets, point to valerian. The spots can be missing on some hemlock plants, so a clean stem is not proof, and neither is a strong-smelling root. If you are unsure of a plant, leave it.",
      "reference_ids": [
       "REF-2701",
       "REF-2610",
-      "REF-2611"
+      "REF-2611",
+      "REF-2642",
+      "REF-0308",
+      "REF-8163",
+      "REF-8164",
+      "REF-8165"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-23"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-23",
    "common_slug": "valerian"
   },
   {

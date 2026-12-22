@@ -338,7 +338,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: digitalis-purpurea
   severity: fatal
@@ -348,23 +348,29 @@ dangerous_lookalikes:
     levels and heart block after eating a few 'borage' leaves, one batch bought from a nursery mislabelled
     as borage. Foxglove leaves contain cardiac glycosides and can be fatal.
   distinguishing_features:
-  - Borage leaves bear coarse, stiff, bristly hairs that feel rough or prickly; foxglove leaves are softly
-    downy and velvety.
-  - Crushed borage foliage smells clearly of cucumber; foxglove foliage has no cucumber smell.
-  - 'In flower they are unmistakable: borage has bright blue five-pointed star flowers with a black central
-    cone; foxglove has tall one-sided spikes of pendulous tubular thimble flowers. Do not identify from
-    leaves alone if you can wait for flowers.'
-  key_test: 'Rub and crush a leaf: borage feels coarse and bristly and smells of cucumber; a soft, velvety
-    leaf with no cucumber smell should be treated as foxglove - do not eat it.'
+  - 'Flowers: borage has star-shaped flowers with five points, blue or sometimes pink. Foxglove has a
+    tall spike of tube-shaped flowers, usually purple-pink.'
+  - Before flowering the two are easiest to confuse. In one case the plant had been sold as borage by
+    a garden nursery.
+  - 'Hairs: borage leaves have rough, bristly hairs, and foxglove leaves have soft hairs, like velvet.
+    Both are hairy, so hairs alone are not proof.'
+  - 'Smell is not proof: borage smells of cucumber, but do not rub or crush a leaf you are unsure of.'
+  key_test: Wait for the flowers. Blue stars with five points point to borage. A tall spike of tube-shaped
+    flowers = foxglove - do not eat any part. Before flowering the leaves are easy to confuse, so treat
+    soft, velvety leaves as foxglove. Do not rub or crush a leaf to find out. If you are unsure of a plant,
+    leave it.
   reference_ids:
   - REF-2605
   - REF-2607
+  - REF-2608
+  - REF-8170
+  - REF-8171
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -433,7 +439,9 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (within-group changes), borage + green tea + purslane and other combinations, Borage plus syrup
   (COVID), platelet study 1997 (no abstract), LactMed (bot check).
   | 2026-11-24: owner approved the research-deepening draft herb-drug interaction(s):
-  anticoagulants-antiplatelets.'
+  anticoagulants-antiplatelets.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): foxglove test no longer tells people to rub and crush a leaf. Hairs, flowers, mix-up before flowering, plant sold as borage by a nursery: REF-2605. Cucumber smell: REF-8170. Five-pointed flowers: REF-8171. Foxglove flowers: REF-2608.'
 drug_class_interactions:
 - drug_class: anticoagulants-antiplatelets
   severity: insufficient

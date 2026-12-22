@@ -428,16 +428,16 @@ dangerous_lookalikes:
   distinguishing_features:
   - Hemlock water-dropwort has a cluster of pale, fleshy, finger-like root tubers ('dead man's fingers');
     angelica has a single solid taproot, not a bunch of tubers.
-  - Its roots can smell pleasant and sweetish, so never use smell to clear it - go by the root form and
-    the wet habitat.
-  key_test: 'Examine the roots: a cluster of pale, fleshy, finger-like tubers in wet ground = hemlock
-    water-dropwort - do not eat. Angelica has one solid taproot. Because its roots can smell pleasant,
-    never rely on smell here.'
+  - Its roots can smell pleasant and sweetish, so never use smell to clear it.
+  key_test: 'Do not dig up a plant to find out what it is, and never rely on smell: the roots of hemlock
+    water-dropwort can smell pleasant. If a root is already out of the ground and is a cluster of pale,
+    fleshy, finger-like tubers, it is hemlock water-dropwort - do not eat it. Angelica has one solid taproot.
+    Both grow in wet ground, so if you are not certain, leave the plant.'
   reference_ids:
   - REF-2612
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-22'
 - dangerous_plant: heracleum-mantegazzianum
   severity: irritant
   confused_part: The huge hollow stems and large divided leaves of a tall umbellifer.
@@ -513,4 +513,4 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Phytotherapy Re
   product); the NOGO overactive-bladder trial is already held (REF-3439, no-effect). Settled for
   now.
 
-  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes[1] (water hemlock): removed the advice to slice the rootstock - cutting it releases highly poisonous liquid (USDA ARS REF-8129, new, on Cicuta douglasii; Berlin museum REF-8130, new, on C. virosa). Removed the "vein to the cut" leaf test: no source could be opened that states it. Flower colour (REF-3202: yellowish or greenish) replaces both. dangerous_lookalikes[0] (poison hemlock): smell no longer clears a plant; white umbels corrected.'
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes[1] (water hemlock): removed the advice to slice the rootstock - cutting it releases highly poisonous liquid (USDA ARS REF-8129, new, on Cicuta douglasii; Berlin museum REF-8130, new, on C. virosa). Removed the "vein to the cut" leaf test: no source could be opened that states it. Flower colour (REF-3202: yellowish or greenish) replaces both. dangerous_lookalikes[0] (poison hemlock): smell no longer clears a plant; white umbels corrected. dangerous_lookalikes[2] (hemlock water-dropwort): the key test no longer asks readers to examine the roots of an unknown plant; same facts, new order.'

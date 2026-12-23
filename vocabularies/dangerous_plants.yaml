@@ -1,4 +1,4 @@
-# Omnia Sana — controlled vocabulary: DANGEROUS PLANTS / FUNGI
+# Omnia Sana - controlled vocabulary: DANGEROUS PLANTS / FUNGI
 # Schema: ../schema/dangerous_plant.schema.json
 #
 # One entry per toxic plant/fungus a medicinal plant can be realistically mistaken
@@ -20,7 +20,7 @@
   toxic_principle: Coniine and γ-coniceine (piperidine alkaloids)
   toxicity: Ingestion causes burning of the mouth, salivation, muscle weakness and an ascending paralysis that can stop breathing; a few leaves or seeds can be fatal, and the mind stays clear as paralysis sets in.
   toxicity_category: neurotoxic
-  onset: Rapid (30 min–2 h)
+  onset: Rapid (30 min to 2 h)
   default_severity: fatal
   references:
   - REF-2610
@@ -35,7 +35,7 @@
   toxic_principle: Cicutoxin (a C17 polyacetylene convulsant)
   toxicity: One of the most violently poisonous temperate plants; the chambered, sweet-smelling rootstock causes rapid onset of severe, recurrent seizures and can be fatal within hours.
   toxicity_category: neurotoxic
-  onset: Very rapid (15–60 min)
+  onset: Very rapid (15 to 60 min)
   default_severity: fatal
   references:
   - REF-2615
@@ -49,7 +49,7 @@
   toxic_principle: Oenanthotoxin (a C17 polyacetylene convulsant, akin to cicutoxin)
   toxicity: Among the most poisonous plants in Britain; the fleshy, parsnip-like roots ("dead man's fingers") are intensely toxic and cause vomiting, violent convulsions and death; often smells pleasant, which disarms foragers.
   toxicity_category: neurotoxic
-  onset: Very rapid (30 min–3 h)
+  onset: Very rapid (30 min to 3 h)
   default_severity: fatal
   references:
   - REF-2612
@@ -61,13 +61,14 @@
   kingdom: plant
   synonyms: ["lesser hemlock", "dog poison", "fool's cicely"]
   toxic_principle: Polyacetylenes (aethusin, aethusanol) and related compounds
-  toxicity: A hemlock relative that mimics parsley and chervil; ingestion has caused burning of the mouth, nausea, vomiting and neurological symptoms, particularly in children — treat any parsley look-alike with a foul or garlicky smell as suspect.
+  toxicity: A hemlock relative that mimics parsley and chervil; ingestion has caused burning of the mouth, nausea, vomiting and neurological symptoms, particularly in children. Treat any parsley look-alike with an unpleasant or garlic-like smell as suspect. A parsley smell is not proof, because this plant can smell slightly of parsley too.
   toxicity_category: neurotoxic
   onset: Rapid (under a few hours)
   default_severity: dangerous
   references:
   - REF-2613
   - REF-2614
+  - REF-8216
   editor_notes: Historic toxicity is real but its lethality is milder and more debated than Conium; keep severity 'dangerous' unless a case-report basis supports 'fatal'.
 
 - id: heracleum-mantegazzianum
@@ -79,10 +80,11 @@
   toxic_principle: Furanocoumarins (furocoumarins, e.g. psoralens)
   toxicity: The clear, watery sap makes skin hypersensitive to sunlight; contact followed by sun exposure causes severe blistering burns (phytophotodermatitis) and long-lasting scars, and sap in the eye can damage sight. Not a poison by ingestion but a serious contact hazard for anyone gathering tall umbellifers.
   toxicity_category: dermatotoxic
-  onset: Skin reaction develops 15 min–2 h after sun exposure; blisters peak 2–3 days later
+  onset: Can start as soon as 15 minutes after sap gets on the skin; with sunlight, severe burns within 24 to 48 hours
   default_severity: irritant
   references:
   - REF-2616
+  - REF-8194
 
 # ============================================================ Cardiac / alkaloid killers
 - id: veratrum-album
@@ -94,7 +96,7 @@
   toxic_principle: Steroidal alkaloids (protoveratrines, veratridine, jervine)
   toxicity: The classic and repeatedly fatal mix-up for foragers gathering yellow gentian; the root and early rosette cause vomiting, a dangerously slow heartbeat and collapse in blood pressure within hours.
   toxicity_category: cardiotoxic
-  onset: Rapid (30 min–4 h)
+  onset: Rapid (30 min to 4 h)
   default_severity: fatal
   references:
   - REF-2599
@@ -131,7 +133,7 @@
   toxic_principle: Cardiac glycosides (convallatoxin, convalloside)
   toxicity: Whole plant is poisonous; its broad green spring leaves are notoriously confused with wild garlic (ramsons) before flowering, and ingestion can cause vomiting and serious, potentially fatal heart-rhythm disturbances.
   toxicity_category: cardiotoxic
-  onset: Delayed (1–several hours)
+  onset: Delayed (1 to several hours)
   default_severity: fatal
   references:
   - REF-2621
@@ -145,9 +147,9 @@
   kingdom: plant
   synonyms: ["meadow saffron", "naked lady", "autumn crocus"]
   toxic_principle: Colchicine (an antimitotic alkaloid)
-  toxicity: There is no antidote; the strap-shaped spring leaves are mistaken for wild garlic and the corm/flower for saffron. Poisoning is deceptively delayed (2–12 h) then causes catastrophic vomiting, organ failure and death.
+  toxicity: There is no antidote; the strap-shaped spring leaves are mistaken for wild garlic and the corm/flower for saffron. Poisoning is deceptively delayed (2 to 12 h) then causes catastrophic vomiting, organ failure and death.
   toxicity_category: cytotoxic
-  onset: Deceptively delayed (2–12 h) then multi-organ failure
+  onset: Deceptively delayed (2 to 12 h) then multi-organ failure
   default_severity: fatal
   references:
   - REF-2617
@@ -179,7 +181,7 @@
   toxic_principle: Cyanogenic glycosides and ebulin (a ribosome-inactivating lectin)
   toxicity: A herbaceous elder relative whose berries and foliage are markedly more toxic than true elder; ingestion causes severe nausea, vomiting and diarrhoea. Its flat-topped white flower clusters and dark berries are easily confused with elder.
   toxicity_category: gastrointestinal
-  onset: Rapid (30 min–a few hours)
+  onset: Rapid (30 min to a few hours)
   default_severity: dangerous
   references:
   - REF-2633
@@ -225,9 +227,9 @@
   kingdom: fungus
   synonyms: ["Galerina autumnalis", "deadly skullcap", "autumn skullcap", "deadly Galerina"]
   toxic_principle: Amatoxins (α-amanitin)
-  toxicity: Contains the same liver-destroying amatoxins as the death cap; a few of these small brown mushrooms can kill. Symptoms are deceptively delayed (6–24 h) — vomiting and diarrhoea, apparent recovery, then catastrophic liver failure.
+  toxicity: Contains the same liver-destroying amatoxins as the death cap; a few of these small brown mushrooms can kill. Symptoms are deceptively delayed (6 to 24 h) - vomiting and diarrhoea, apparent recovery, then catastrophic liver failure.
   toxicity_category: cytotoxic
-  onset: Delayed (6–24 h; deceptively symptom-free early)
+  onset: Delayed (6 to 24 h; deceptively symptom-free early)
   default_severity: fatal
   references:
   - REF-2624
@@ -243,7 +245,7 @@
   toxic_principle: Illudin S and related sesquiterpenes
   toxicity: A clustered orange wood-rotting mushroom with true, sharp-edged gills (that glow faintly in the dark); eating it causes severe vomiting and cramps, though it is rarely fatal. Confused with chanterelles and, when growing on wood, with oyster mushrooms.
   toxicity_category: gastrointestinal
-  onset: Rapid (30 min–3 h)
+  onset: Rapid (30 min to 3 h)
   default_severity: dangerous
   references:
   - REF-2630
@@ -317,13 +319,14 @@
   kingdom: fungus
   synonyms: ["Trichoderma cornu-damae", "poison fire coral", "fire coral fungus"]
   toxic_principle: Macrocyclic trichothecene mycotoxins (satratoxin H and related satratoxins, roridins, verrucarol) that inhibit protein synthesis and cell division.
-  toxicity: One of the few deadly-poisonous fungi. Its bright red, antler- or coral-like fruit bodies contain macrocyclic trichothecenes; even a small amount taken as food or tea causes early gastrointestinal upset followed by delayed multi-organ failure - pancytopenia, skin desquamation, liver and kidney failure and disseminated intravascular coagulation - and has repeatedly caused death. In its immature stage it resembles the medicinal fungi Ganoderma lucidum (reishi/lingzhi) and Cordyceps militaris and has been collected in mistake for them. Occurs in East Asia (Korea, Japan, China) and has been reported spreading elsewhere.
+  toxicity: One of the few deadly-poisonous fungi. Its orange to red fruit bodies look like fingers, antlers or coral and contain macrocyclic trichothecenes; even a small amount taken as food or tea causes early gastrointestinal upset followed by delayed multi-organ failure - pancytopenia, skin desquamation, liver and kidney failure and disseminated intravascular coagulation - and has repeatedly caused death. In its immature stage it resembles the medicinal fungi Ganoderma lucidum (reishi/lingzhi) and Cordyceps militaris and has been collected in mistake for them. Occurs in East Asia (Korea, Japan, China) and has been reported spreading elsewhere.
   toxicity_category: cytotoxic
   onset: Early gastrointestinal symptoms within hours; delayed pancytopenia and organ failure over days
   default_severity: fatal
   references:
   - REF-2659
   - REF-2660
+  - REF-8176
 
 - id: taxus-baccata
   label: Yew

@@ -198,7 +198,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: solanum-dulcamara
   severity: dangerous
@@ -218,19 +218,21 @@ dangerous_lookalikes:
     nightshade has purple star-shaped flowers with a yellow central cone.'
   - 'Berry shape: guelder rose berries are round and translucent-red; woody nightshade berries are more
     egg-shaped and hang from a scrambling stem, not a woody shrub.'
-  key_test: Check the plant the berries hang on. Round translucent-red berries in flat clusters on an
-    upright shrub with maple-like lobed leaves = guelder rose. Berries on a floppy scrambling vine with
-    arrow-shaped leaves (and purple star flowers earlier in the year) = woody nightshade - toxic, do not
-    pick them.
+  key_test: 'Check the plant the berries hang on, and follow every bunch back to its own stem, because
+    woody nightshade climbs through hedges. Berries on a climbing or scrambling stem = woody nightshade:
+    it is poisonous, do not pick them. Round, see-through red berries in flat clusters on a shrub with
+    broad, three-lobed leaves point to guelder rose. If you cannot see which stem a bunch belongs to,
+    leave it.'
   reference_ids:
   - REF-2693
   - REF-2694
+  - REF-8213
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herbal Reality monograph; ScienceDirect overview).
   Viburnum opulus is poorly covered by clinical trials, so some actions remain needs-review. Originally a
   skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (menstrual-cramps, muscle-spasm,
@@ -286,4 +288,6 @@ internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herba
   (already held) compared it with tamsulosin (active comparator), so no kidney or urinary pair;
   Viburnum opulus 3X and other homoeopathic dysmenorrhoea studies; Neorenal Forte and other
   combinations; rodent colitis and colorectal cell studies. Menstrual cramps still rest on
-  traditional use only (no clinical trial of the bark found).'
+  traditional use only (no clinical trial of the bark found).
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): woody nightshade test: every bunch is followed back to its own stem. Climbing plant of hedgerows: REF-8213.'

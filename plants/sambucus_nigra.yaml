@@ -295,7 +295,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: sambucus-ebulus
   severity: dangerous
@@ -306,28 +306,27 @@ dangerous_lookalikes:
     compounds - and eating the flowers or berries causes severe nausea, vomiting and diarrhoea. (Even
     true elderberry must be cooked before eating.)
   distinguishing_features:
-  - 'Stem: elder is a woody shrub or small tree (up to several metres) with bark and woody stems that
-    persist through winter; dwarf elder is herbaceous - soft green non-woody stems, no bark, about 1 to
-    2 m, dying back to the ground each year and re-sprouting in dense colonies. A woody, bark-covered
-    stem means it is NOT dwarf elder.'
+  - 'Stem: elder is a woody shrub or small tree (up to several metres) with bark, and its stems stay through
+    the winter. Dwarf elder has soft, green stems without bark, about 1 to 2 m tall, which die back to
+    the ground each year and grow again in dense colonies.'
   - 'Anthers: dwarf-elder flowers have contrasting purple or dark-red anthers; elder flowers have cream-to-yellow
     anthers.'
   - 'Berries: elder''s ripe berry clusters droop and hang down; dwarf elder holds its flower and fruit
     heads erect, facing upward.'
-  key_test: 'Check the stem: a hard, woody, bark-covered stem that persists year-round = elder (its cooked
-    flowers and berries are a safe food). A soft, green, non-woody stem forming a dense colony that dies
-    back each winter = dwarf elder - do not eat it. Purple anthers and upward-facing berry heads confirm
-    dwarf elder.'
+  key_test: 'Check the stem. A soft, green stem without bark: treat it as dwarf elder and do not eat any
+    part. Purple or dark red tips on the stamens (the pollen stalks), or berry heads that point upwards,
+    are signs of dwarf elder too. A hard, woody stem with bark points to elder. Elder berries must be
+    cooked before eating. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2633
   - REF-2634
   - REF-2635
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -367,7 +366,9 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   American elderberry (Sambucus canadensis) cognition trials (other species), one-week elderberry
   juice metabolic studies (surrogate), lutein + zeaxanthin + elderberry dry-eye trial, elderberry
   + violet + calendula COPD study, Sinupret-type combinations and pediatric immune blends
-  (combinations), 2020 pancreatitis case (no abstract).'
+  (combinations), 2020 pancreatitis case (no abstract).
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): dwarf elder test: a woody stem only ''points to'' elder, and ''safe food'' is out. Same sources.'
 drug_class_interactions:
 - drug_class: chemotherapy-agents
   severity: insufficient

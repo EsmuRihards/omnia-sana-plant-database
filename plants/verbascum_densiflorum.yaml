@@ -200,7 +200,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: digitalis-purpurea
   severity: fatal
@@ -212,24 +212,32 @@ dangerous_lookalikes:
     or borage. The two co-occur in the same disturbed, sunny habitats. Foxglove contains cardiac glycosides
     and can be fatal.'
   distinguishing_features:
-  - Mullein leaves are densely, evenly woolly on BOTH surfaces - a thick silvery-grey felt that gives
-    a soft blanket-like nap and largely hides the veins. Foxglove's upper surface is green and only thinly
-    downy, never a thick silvery felt, and shows a sunken net of veins.
-  - Foxglove leaves have a distinctly toothed or scalloped margin; mullein margins are entire to only
-    faintly scalloped. Use this only alongside the wool test, not on its own.
-  key_test: 'Look at the UPPER surface: a thick, even, silvery wool that hides the veins = mullein. A
-    green, matte, net-veined upper surface (only thinly hairy) with a toothed edge = foxglove - do not
-    use it.'
+  - 'Leaves: mullein leaves are thick and soft like felt, densely covered in woolly hairs. Foxglove leaves
+    have prominent veins. Hairs alone are not proof, because first-year foxglove leaves are covered in
+    grey-white hairs on top and are woolly or hairy underneath.'
+  - 'Leaf edge: foxglove leaves have a toothed or scalloped edge. Mullein leaves can have small, rounded
+    teeth too, so teeth alone do not settle it.'
+  - 'Flowers: mullein has a dense spike of open yellow flowers with five petals. Foxglove has a tall spike
+    of tube-shaped flowers, usually purple-pink.'
+  key_test: Hairy leaves are not proof of mullein, because first-year foxglove leaves are covered in grey-white
+    hairs too. If the veins stand out clearly, or the edge is clearly toothed, treat the plant as foxglove
+    and do not use it. Leaves that look like thick felt, densely covered in woolly hairs, point to mullein.
+    In flower, open yellow flowers with five petals point to mullein; tube-shaped flowers = foxglove.
+    If you are unsure of a plant, wait for the flowers or leave it.
   reference_ids:
   - REF-2604
   - REF-2606
   - REF-2609
+  - REF-2608
+  - REF-8184
+  - REF-8187
+  - REF-8188
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC monograph and
   ESCOP monograph, which cover V. densiflorum together with V. thapsus and V. phlomoides). Originally
   a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (cough, bronchitis, earache,
@@ -253,4 +261,6 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature
   | 2026-12-07: symptom-source audit research-deepening batch 36 - Searched PubMed (Verbascum
   densiflorum / V. thapsiforme / dense-flowered mullein / Verbasci flos tiab: 1 HT, 1 SR, 2 SAFE
   hits, all already held), Europe PMC, ClinicalTrials.gov (0) and OpenAlex (19 hits, none human).
-  Nothing new; a 2026 physician survey on cough syrups is not a study of this plant. Settled.'
+  Nothing new; a 2026 physician survey on cough syrups is not a study of this plant. Settled.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): foxglove test was wrong: first-year foxglove leaves are covered with grey-white hairs on top and woolly or hairy below (REF-8184), so ''green and only thinly downy'' is out. Mullein edges can have small rounded teeth (REF-8187), and V. densiflorum is described as similar to V. thapsus (REF-8188). ''Hides the veins'' is out, no source says it.'

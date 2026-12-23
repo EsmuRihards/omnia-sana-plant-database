@@ -287,7 +287,7 @@ drug_class_interactions:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: aconitum-napellus
   severity: fatal
@@ -300,24 +300,27 @@ dangerous_lookalikes:
     within hours through respiratory and cardiac failure - the toxin is even absorbed through the skin.
     Although monkshood is less common, its extreme toxicity makes this confusion critical to avoid.'
   distinguishing_features:
-  - 'Leaf underside (decisive): mugwort leaves have a distinctive silvery-white woolly underside. Monkshood
-    leaves are green and hairless on both sides, with no silver felt. No silver underside = not mugwort.'
-  - 'Flowers: mugwort has small, dull reddish-brown flower spikes; monkshood has tall spikes of unmistakable
-    hooded blue-purple flowers.'
+  - 'Leaf underside: mugwort leaves are silvery-white and woolly underneath, and monkshood leaves are
+    not. No silvery-white underside = not mugwort.'
+  - 'Flowers: mugwort has many tiny, reddish-brown flowers. Monkshood has tall spikes of hooded blue-purple
+    flowers.'
   - 'Handling: do not handle a suspected monkshood with bare hands - aconitine can be absorbed through
     the skin.'
-  key_test: Turn the leaf over. A silvery-white woolly underside (with small dull flowers) = mugwort.
-    Green, hairless undersides - and especially any hooded blue-purple flowers - mean monkshood, the most
-    poisonous plant in Europe; do not gather or even handle it with bare hands.
+  key_test: 'Look at the underside of the leaves, but do not touch the plant with bare hands until you
+    know what it is. No silvery-white, woolly underside, or any hooded blue-purple flowers: treat it as
+    monkshood, which is considered the most poisonous plant in Europe, and do not pick it. A silvery-white,
+    woolly underside points to mugwort. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2691
   - REF-2692
+  - REF-8174
+  - REF-8175
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -378,4 +381,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   scars (letter, no abstract), EFSA 2019/2020 feed-additive opinions (animal feed; no consumer
   concern), herbs-in-epilepsy review (no mugwort-specific statement in the abstract), Artemisia
   vaginal cream vs clotrimazole (species not stated, active comparator only), MSKCC (no mugwort
-  page, 404).'
+  page, 404).
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): monkshood test: looks at the underside without bare hands and no longer clears a plant. "Hairless on both sides" is out, no source on file says it. Silvery underside missing in monkshood: REF-2691, REF-8175. Hooded blue flowers: REF-8174.'

@@ -255,7 +255,7 @@ drug_class_interactions:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: podophyllum-peltatum
   severity: dangerous
@@ -268,24 +268,26 @@ dangerous_lookalikes:
     vomiting and diarrhoea and can cause serious systemic toxicity. Because the plants share habitat and
     leaf shape, this is a genuine hazard when digging goldenseal.
   distinguishing_features:
-  - 'Whole plant: goldenseal has a hairy upright stem bearing usually two ragged, maple-like lobed leaves
-    and a single small flower, with a knotted BRIGHT-YELLOW rhizome. Mayapple has one or two large, smooth,
-    umbrella-like lobed leaves on a hairless stalk and a white flower nodding beneath, with a white-ish
-    creeping rhizome.'
-  - 'Rhizome colour (decisive): goldenseal''s rhizome and root are vivid yellow inside (berberine). Mayapple''s
-    rhizome is not bright yellow.'
+  - 'Whole plant: goldenseal has a hairy, upright stem with usually two ragged, maple-like leaves near
+    the top and one small flower without petals. Mayapple has one or two large, umbrella-like lobed leaves
+    and one nodding white flower.'
+  - 'Rhizome (the underground stem): goldenseal''s is bright yellow inside and mayapple''s is not. Do
+    not dig up a plant to check the colour.'
   - 'Leaf texture: goldenseal leaves are hairy and puckered; mayapple leaves are large, smooth and shield-like
     (the stalk joins near the centre).'
-  key_test: Dig only after matching the whole plant, and check the rhizome. A hairy stem with ragged maple-like
-    leaves over a BRIGHT-YELLOW knotted rhizome = goldenseal. Large smooth umbrella-like leaves over a
-    pale rhizome (no yellow) = mayapple - toxic, do not use. If the root is not bright yellow inside,
-    do not use it.
+  key_test: 'Decide by the leaves and the stem above ground, before any digging. An umbrella-like leaf
+    with the stalk joined near its middle, or a nodding white flower with petals = mayapple: it is poisonous,
+    do not use it. Two lobed leaves near the top of one hairy stem, and a small flower without petals,
+    point to goldenseal. Do not dig up a root to check its colour. If you are unsure of a plant, leave
+    it.'
   reference_ids:
   - REF-2702
   - REF-2703
+  - REF-8196
+  - REF-8197
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 - dangerous_plant: sanguinaria-canadensis
   severity: dangerous
   confused_part: Woodland rhizome dug as goldenseal; bloodroot grows in the same rich woods and its rhizome
@@ -294,26 +296,31 @@ dangerous_lookalikes:
     goldenseal and is listed among goldenseal''s harvesting look-alikes. Bloodroot is a high-severity
     poison: its rhizome contains isoquinoline alkaloids (sanguinarine) and, when broken, oozes a bright
     red-orange sap; ingestion causes vomiting, faintness, dizziness, dilated pupils and, in serious cases,
-    heart failure, and the sap is destructive to tissue. Because both are dug for their rhizomes from
-    the same woodland, this is a genuine hazard.'
+    heart failure. Salves made with bloodroot have destroyed skin tissue. Because both are dug for their
+    rhizomes from the same woodland, this is a genuine hazard.'
   distinguishing_features:
-  - 'Sap colour (decisive): a broken bloodroot rhizome bleeds a bright RED-ORANGE sap. Goldenseal''s rhizome
-    is BRIGHT YELLOW inside, not red.'
+  - 'Sap: a broken bloodroot rhizome (the underground stem) bleeds a red-orange sap, and goldenseal''s
+    rhizome is bright yellow inside. Do not break a root to look at its colour.'
   - 'Leaf: bloodroot has a single, rounded, deeply scalloped/lobed grey-green leaf that wraps the flower
     stalk, and a white flower; goldenseal has a hairy stem with two ragged maple-like leaves.'
-  - 'Whole plant: confirm goldenseal by its paired hairy maple-like leaves and yellow root before digging.'
-  key_test: Break the rhizome and look at the sap and leaves. Bright YELLOW root with paired hairy maple-like
-    leaves = goldenseal. A single scalloped leaf and a rhizome bleeding RED-ORANGE sap = bloodroot - a
-    high-severity poison, do not use. If the sap is red, it is not goldenseal.
+  - 'Flowers: bloodroot has one white flower, usually with 8 to 10 petals, on a bare stalk that grows
+    straight from the ground. Goldenseal''s small flower has no petals.'
+  key_test: 'Decide by the leaves and the stem above ground, before any digging. A single rounded, lobed
+    leaf that grows straight from the ground, or a white flower with petals on a bare stalk = bloodroot:
+    it is highly poisonous, do not use it. Two lobed leaves near the top of one hairy stem point to goldenseal.
+    Do not break a root to look at its colour. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2702
   - REF-2704
+  - REF-8196
+  - REF-8198
+  - REF-8199
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Pharmacological Research critical review;
   European Journal of Medicinal Chemistry berberine review). Originally a skeleton imported from the omniasana.bio
   Symptom-to-Plant Lookup tool (infection, sore-throat, indigestion, skin-irritation); associations retained
@@ -359,4 +366,6 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Pharmacological
   tumours) as cautions. Not added: berberine pharmacokinetic studies (compound), a
   photosensitivity case with a ginseng + goldenseal + bee pollen product (combination), goldenseal
   catheter case, psychiatric case reports with multi-agent regimens, in vitro CYP and
-  phototoxicity work.'
+  phototoxicity work.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): mayapple and bloodroot tests no longer ask people to dig up or break a root. Two leaves near the top, no petals: REF-8196. Umbrella-like leaf, nodding white flower: REF-8197. Single leaf from the ground, bare flower stalk, 8-10 petals: REF-8198. ''The sap is destructive to tissue'' is now ''salves made with bloodroot have destroyed skin tissue'' (REF-8199).'

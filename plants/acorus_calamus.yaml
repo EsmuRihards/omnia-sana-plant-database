@@ -67,8 +67,8 @@ harvesting:
   text: The rhizomes are dug in late autumn or early spring, once large enough (generally after two or
     three years) and before they lose their firmness and become hollow, then washed, cleared of rootlets
     and dried, losing 70-75% of their weight. Peeling is discouraged because the aromatic oil lies in
-    the outer layer. The crimped leaf edges and the aromatic smell of the bruised leaves distinguish it
-    from the non-aromatic yellow flag iris.
+    the outer layer. Find and mark the plant while it is in flower, because yellow flag iris, which is
+    poisonous, grows in the same wet places and has similar leaves. The smell is not proof.
   parts:
   - Rhizome
   season: Late autumn or early spring
@@ -79,7 +79,7 @@ harvest_readiness:
 - part: rhizome
   signals:
   - "Dig the rhizome in the dormant season - from late autumn once the top has died back, through to early spring before the new leaves emerge - lifting it while still firm, before it turns hollow."
-  - "Confirm identity before digging: the wet-ground rhizome and sword-like leaves are confusable with the toxic, NON-aromatic yellow flag iris (Iris pseudacorus); true Acorus calamus is strongly sweet-aromatic when cut. See this plant's Dangerous Lookalikes."
+  - "Confirm identity before digging: the rhizome and sword-like leaves are easily confused with those of the poisonous yellow flag iris (Iris pseudacorus). Find and mark the plant while it is in flower, because the smell is not proof. See this plant's Dangerous Lookalikes."
   basis: traditional
   source_quote: "The rhizome should be gathered in early spring or in October and November, freed from dirt and its bitter rootlets, and dried quickly in a gently warmed room."
   reference_ids:
@@ -285,7 +285,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: iris-pseudacorus
   severity: irritant
@@ -299,26 +299,29 @@ dangerous_lookalikes:
     taken for sweet flag, and the prized part (the rhizome) is the most toxic part of the iris, this is
     a genuine foraging hazard.'
   distinguishing_features:
-  - 'SMELL (decisive): crush a leaf or the rhizome. Sweet flag is strongly and sweetly aromatic (spicy/citrus).
-    Yellow flag iris has no such fragrance - it is odourless.'
-  - 'Leaf detail: sweet flag has a prominent off-centre raised midrib and one crinkled/wavy leaf margin.
-    Iris leaves are flat and plain with a central midrib and straight (not wavy) margins.'
-  - 'Flower/structure: sweet flag bears a unique finger-like green spadix angling out from the side of
-    a leaf-like stalk. Yellow flag iris bears showy bright-yellow iris flowers. If it has a yellow iris
-    flower, it is not sweet flag.'
-  key_test: Crush a leaf and smell it. A strong sweet, spicy-citrus aroma with a wavy leaf margin and
-    an off-centre midrib = sweet flag. No fragrance, flat leaves with straight margins, and (in season)
-    bright-yellow iris flowers = yellow flag iris - do not eat; its rhizome causes vomiting and diarrhoea.
-    If there is no aroma, do not use it.
+  - 'Smell is not proof: sweet flag smells sweet when crushed and yellow flag iris does not, but do not
+    crush a leaf or dig up the rhizome (the thick underground stem) to find out what it is.'
+  - 'Leaves: one edge of a sweet flag leaf is wavy. Both plants have sword-shaped leaves with a strong
+    midrib (the thick middle vein), so the shape and the midrib are not proof.'
+  - 'Flowers: sweet flag has a finger-like flower spike, 4 to 10 cm long, that sticks out from the side
+    of a leaf-like stem. Yellow flag iris has large yellow flowers. A plant with yellow iris flowers is
+    not sweet flag.'
+  key_test: 'Find and mark the plant while it is in flower, because the rhizome (the thick underground
+    stem) is dug when the flowers are gone. Large yellow flowers = yellow flag iris: do not eat it, its
+    rhizome causes vomiting and diarrhoea. A finger-like flower spike that sticks out from the side of
+    a leaf-like stem, together with one wavy leaf edge, points to sweet flag. Leave any plant you have
+    not seen in flower. Do not crush leaves or dig up the rhizome to find out what it is.'
   reference_ids:
   - REF-2667
   - REF-2668
+  - REF-8189
+  - REF-8190
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: needs-review
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (Journal of Applied Toxicology asarone
   toxicology review; Phytochemistry systematic review). Record status set to needs-review because beta-asarone
   carries documented carcinogenicity and regulatory restrictions. Originally a skeleton imported from
@@ -370,7 +373,9 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Journal of Appl
   traditional). Monograph blocks (description, habitat, harvesting, traditional uses) and
   preparations had no sources - rewritten from Grieve Sweet Sedge (REF-3186, read 2026-11-24 by
   the web-fetch agent), the EMA statement and the shodhana paper; harvesting no longer says
-  "peeled" (Grieve advises against peeling) and the unsourced decoction is now Grieve''s infusion.'
+  "peeled" (Grieve advises against peeling) and the unsourced decoction is now Grieve''s infusion.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): yellow flag iris test no longer asks people to crush a leaf. Flower spike on the side of the stem, 4-10 cm: REF-8189. One wavy edge and a prominent midrib: REF-2667. The iris has a strong midrib too: REF-8190. ''Off-centre midrib'' is out: the source found describes the American species, Acorus americanus. harvesting.text and harvest_readiness no longer use the smell as a test.'
 drug_class_interactions:
 - drug_class: cyp3a4-substrates
   severity: insufficient

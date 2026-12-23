@@ -185,7 +185,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: veratrum-album
   severity: fatal
@@ -198,29 +198,33 @@ dangerous_lookalikes:
     poisoning begins within 30 minutes to a few hours with vomiting, then a dangerously slow heartbeat
     and a collapse in blood pressure. Documented in multiple European case reports.
   distinguishing_features:
-  - 'Leaf arrangement is decisive and works even before flowering: yellow gentian has OPPOSITE leaves -
-    a matching pair growing directly across from each other at each stem node. Veratrum album has ALTERNATE
-    leaves, attached singly and spiralling up the stem, each clasping/sheathing it.'
-  - Yellow gentian leaves are smooth and hairless with a few (about 5–7) bold arching parallel veins.
-    Veratrum album leaves are strongly pleated and corrugated, with many prominent parallel veins and
-    a finely hairy underside.
+  - 'Leaf arrangement: yellow gentian has OPPOSITE leaves, in matching pairs directly across from each
+    other on the stem. White hellebore (Veratrum album) has leaves attached one at a time, spiralling
+    up the stem, and each one sheathes it. You can see this before the plant flowers, but only once it
+    has a stem with leaves.'
+  - Yellow gentian leaves are smooth and hairless with 5 to 7 bold, arching veins. Veratrum album leaves
+    are strongly pleated and corrugated, with many prominent parallel veins and a finely hairy underside.
   - 'If in flower only: yellow gentian has bright yellow star-shaped flowers in whorls; Veratrum album
     has whitish-green flowers in a branched spike. Do NOT rely on flower colour when foraging the non-flowering
     rosette or root.'
-  key_test: Check how the leaves attach to the stem. A matching PAIR directly opposite each other at each
-    node = yellow gentian. Leaves attached one at a time, spiralling and sheathing the stem = Veratrum
-    album - do not harvest. If you cannot confirm opposite leaf pairs, do not forage.
+  key_test: 'Check how the leaves sit on the stem before any digging. Leaves attached one at a time, spiralling
+    up and sheathing the stem = white hellebore: do not harvest any part. Leaves in matching pairs, directly
+    opposite each other, point to yellow gentian. If you cannot see such pairs, for example on a young
+    plant with leaves only at the ground, leave it.'
   reference_ids:
   - REF-2599
   - REF-2600
   - REF-2601
   - REF-2602
+  - REF-8180
+  - REF-8181
+  - REF-8182
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (EMA HMPC monograph for Gentianae radix;
   Molecules study of gentian iridoids and gastric stimulation). Originally a skeleton imported from the
   omniasana.bio Symptom-to-Plant Lookup tool (indigestion, bloating, appetite-loss, nausea); associations
@@ -256,4 +260,6 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (
   (2) and OpenAlex. No new single-herb trial for its pairs: the 2016 microencapsulated-bitter
   study measured energy intake in healthy people (not appetite loss or dyspepsia); the rest are
   combinations (Sinupret, gentian + licorice cream, gentian + ginger + turmeric) or Veratrum
-  poisonings (a gentian lookalike). Settled.'
+  poisonings (a gentian lookalike). Settled.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): white hellebore test: a plant with leaves only at the ground cannot be checked this way, so it is left. Opposite leaves, 5-7 veins: REF-8182. Spiral, sheathing leaves, hairy underneath: REF-8181. Pleated: REF-8180.'

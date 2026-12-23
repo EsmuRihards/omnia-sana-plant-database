@@ -446,15 +446,21 @@ dangerous_lookalikes:
     hazard is contact, not eating: its sap contains furanocoumarins that make skin blister and burn severely
     in sunlight (phytophotodermatitis), leaving long-lasting scars.'
   distinguishing_features:
-  - 'Size: giant hogweed is enormous - 2 to 5 m tall, with leaves up to 1 to 1.5 m and umbels up to about
-    50 cm across - dwarfing angelica.'
-  - 'Stem surface: hogweed stems are green with purple blotches AND covered in coarse, stiff white bristles;
-    angelica''s stem is smooth and hairless.'
-  key_test: A massive (over about 2 m) stem with purple blotches AND coarse white bristly hairs = giant
-    hogweed - do not cut or handle it with bare skin, because its sap causes severe sunlight burns. Angelica's
-    stem is smooth and hairless.
+  - 'Size: a full-grown giant hogweed can be 5 m tall or more, with leaves up to 1.5 m wide and umbrella-shaped
+    flower heads up to 60 cm across. A low plant can still be giant hogweed, because in its first year
+    it has only leaves.'
+  - 'Stem and leaf-stalks: giant hogweed has purple blotches and stiff bristles. A smooth stem is not
+    proof of angelica, because poison hemlock has one too.'
+  key_test: 'Stiff bristles or purple blotches on a stem or leaf-stalk: do not touch the plant, whatever
+    its size. It may be giant hogweed, and its sap and sunlight together cause severe burns. In its first
+    year giant hogweed has only leaves and no tall stem. A smooth stem is not proof of angelica. If you
+    are unsure of a plant, do not touch it.'
   reference_ids:
   - REF-2616
+  - REF-8165
+  - REF-8193
+  - REF-8194
+  - REF-8195
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-12-23'
@@ -515,4 +521,6 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (Phytotherapy Re
 
   2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes[1] (water hemlock): removed the advice to slice the rootstock - cutting it releases highly poisonous liquid (USDA ARS REF-8129, new, on Cicuta douglasii; Berlin museum REF-8130, new, on C. virosa). Removed the "vein to the cut" leaf test: no source could be opened that states it. Flower colour (REF-3202: yellowish or greenish) replaces both. dangerous_lookalikes[0] (poison hemlock): smell no longer clears a plant; white umbels corrected. dangerous_lookalikes[2] (hemlock water-dropwort): the key test no longer asks readers to examine the roots of an unknown plant; same facts, new order.
 
-  2026-12-23 (weak identification tests, the owner asked for these fixes): giant hogweed context gave angelica ''large white umbels'', but white flowers are a warning sign for hemlock on the same page; now ''large umbrella-shaped flower heads''.'
+  2026-12-23 (weak identification tests, the owner asked for these fixes): giant hogweed context gave angelica ''large white umbels'', but white flowers are a warning sign for hemlock on the same page; now ''large umbrella-shaped flower heads''.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): giant hogweed test: bristles or purple blotches are enough at any height, because first-year plants have only leaves (REF-8193). Blotches and bristles on stems and leaf-stalks: REF-8195. Size: REF-8193, REF-8194, REF-8195. ''Angelica''s stem is smooth and hairless'' is out: sources differ, and poison hemlock is hairless too (REF-8165).'

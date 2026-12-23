@@ -41,9 +41,9 @@ habitat:
   - REF-2153
   status: draft
 harvesting:
-  text: Wild fruiting bodies are dug up carefully with the insect host attached, in autumn when they emerge;
-    cultivated material is harvested from the growing substrate once the orange fruiting bodies mature,
-    then dried.
+  text: Do not gather wild fruiting bodies unless a fungus expert has identified them, because poison
+    fire coral, which can kill, looks similar. Cultivated material is harvested from the growing substrate
+    once the orange fruiting bodies mature, then dried.
   parts:
   - Whole Plant
   season: Autumn (wild); at maturity under cultivation
@@ -222,7 +222,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: podostroma-cornu-damae
   severity: fatal
@@ -236,27 +236,30 @@ dangerous_lookalikes:
     and forensic case reports document deaths from ingesting it (multiple organ failure, pancytopenia).
     Because it is confused specifically with cordyceps by foragers, this is a lethal look-alike.
   distinguishing_features:
-  - 'Substrate (decisive): true Cordyceps militaris grows OUT OF a buried insect - a mummified caterpillar
-    or pupa - which you find if you dig at the base. Poison fire coral grows from soil or buried wood
-    and roots, never from an insect host.'
-  - 'Form: Cordyceps militaris is a small (about 2-8 cm) simple or sparingly branched orange club with
-    a minutely roughened fertile head. Poison fire coral forms deeper blood-red, often branched antler-
-    or coral-like clubs.'
-  - 'Colour: Cordyceps militaris is orange to orange-red; poison fire coral is a brighter blood-red.'
-  key_test: Dig up the base. True Cordyceps militaris emerges from a buried insect (a caterpillar or pupa)
-    - the mummified host is the proof. A red or orange club or antler arising from soil or wood with NO
-    insect host, especially if branched and blood-red, may be poison fire coral (Podostroma cornu-damae),
-    which can kill. If there is no insect host, do not consume it; confirm with an expert.
+  - 'Where it grows: Cordyceps militaris grows out of a moth pupa (the resting stage of a moth) that is
+    buried in the ground, so from above it seems to come out of the soil. Poison fire coral comes out
+    of the ground too, in broadleaf woods. Do not dig one up to look for the insect.'
+  - 'Shape: Cordyceps militaris is a small orange club, rarely branched. Poison fire coral can look like
+    slender fingers coming out of the ground, single or in groups, or like red antlers. A single, unbranched
+    club can be either of them.'
+  - 'Colour is not proof: Cordyceps militaris is bright orange to scarlet-orange, and poison fire coral
+    ranges from orange to red.'
+  key_test: 'Do not decide by colour or shape. Both can be orange to red clubs coming up out of the ground,
+    and the insect that Cordyceps grows from is buried, so you cannot see it. Treat every wild red or
+    orange club as poison fire coral, which can kill: do not pick it, dig it up or touch it, because its
+    juice harms the skin. Use cultivated Cordyceps, or have a fungus expert identify a wild one.'
   reference_ids:
   - REF-2661
   - REF-2659
   - REF-2660
+  - REF-8176
+  - REF-8177
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -296,4 +299,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   the CKD trial (2019, placebo-controlled, lower proteinuria and creatinine) does not state
   randomisation, so it does not meet the new-pair bar (recorded as a gap); exercise, oxygen-uptake
   and runner anaemia trials have no vocab condition; Ophiocordyceps sinensis and Cordyceps spp.
-  reviews are other species.'
+  reviews are other species.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): poison fire coral test no longer tells people to dig up the base: the pupa is buried (REF-8177) and the juice harms the skin (REF-8176). Colour and shape overlap: orange to red, slender fingers, single or in groups (REF-8176); bright orange or scarlet-orange, rarely branching (REF-8177). harvesting.text no longer tells people to dig up wild ones.'

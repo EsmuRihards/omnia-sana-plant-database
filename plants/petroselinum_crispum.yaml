@@ -288,7 +288,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: conium-maculatum
   severity: fatal
@@ -329,20 +329,22 @@ dangerous_lookalikes:
   - In flower, each little umbel of fool's parsley has three or four long, narrow bracteoles hanging downward
     beneath it (a 'beard'); true parsley has no such long drooping bracteoles.
   - Fool's parsley leaves are hairless, more finely divided, and darker and glossier than culinary parsley.
-  - 'Smell is not proof: crushed fool''s parsley smells foul and mousy, and that is reason enough to throw
-    it away. A parsley smell from one plant says nothing about the plant next to it.'
+  - 'Smell is not proof: crushed fool''s parsley smells unpleasant, and that is reason enough to throw
+    it away, but it can also smell slightly of parsley. A parsley smell from one plant says nothing about
+    the plant next to it.'
   key_test: Look under the flower clusters for three or four long, downward-hanging bracteoles (a 'beard')
     - present in fool's parsley, absent in true parsley. Before flowering this check is not possible,
     so use only parsley you sowed yourself and can recognise, or buy it. A pleasant smell is not proof.
   reference_ids:
   - REF-2613
   - REF-2614
+  - REF-8216
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-12-22'
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-22'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (J Agric Food Chem updated review of parsley).
   Further enriched 2026-06-13 with two PubMed studies - a diuretic mechanism-of-action study (REF-0545,
   Kreydiyyeh & Usta 2002) and a constituents/medicinal review (REF-0546, Mahmood et al. 2014); a furanocoumarins
@@ -376,7 +378,9 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (J Agric Food Ch
   | 2026-12-08: symptom-source audit owner decisions 2026-12-08 - Owner decision 2026-12-08
   (OWNER_REVIEW.md): A7 - immunosuppressants interaction approved.
 
-  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed.'
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): fool''s parsley smells unpleasant, but it can also smell slightly of parsley or garlic (REF-8216). ''Foul and mousy'' is out, neither cited source says it.'
 drug_class_interactions:
 - drug_class: immunosuppressants
   severity: caution

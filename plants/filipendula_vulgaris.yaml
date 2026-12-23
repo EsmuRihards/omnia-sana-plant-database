@@ -410,35 +410,44 @@ pairings:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-10'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: oenanthe-crocata
   severity: fatal
   confused_part: 'Name confusion: ''dropwort'' (this plant) vs ''hemlock water-dropwort'' (Oenanthe crocata).'
-  confusion_context: 'The share of the name ''dropwort'' is a hazard: hemlock water-dropwort (Oenanthe
-    crocata) is one of the deadliest plants in Europe (oenanthotoxin, violent convulsions). The two plants
-    look nothing alike, but a forager going by common name alone could confuse them. This entry exists
-    to make the difference unmistakable.'
+  confusion_context: Two different plants are called dropwort. Hemlock water-dropwort (Oenanthe crocata)
+    is probably the most poisonous plant in the British Isles, and its poison causes violent convulsions.
+    The two are not related, but someone going by the common name alone could confuse them.
   distinguishing_features:
-  - 'Family and form: true dropwort (Filipendula vulgaris, Rosaceae) is a slender plant with a basal rosette
-    of fern-like pinnate leaves and creamy 6-petalled flowers in a loose cyme; hemlock water-dropwort
-    (Oenanthe crocata, Apiaceae/carrot family) is a stout hollow-stemmed plant with celery-like leaves
-    and flat white UMBELS.'
-  - 'Habitat: Filipendula vulgaris grows in DRY calcareous grassland; Oenanthe crocata grows in WET ground
-    - ditches, streamsides, marshes.'
-  - 'Root: dropwort has fibrous roots with small bead-like tubers; hemlock water-dropwort has a cluster
-    of large pale fleshy finger-like tubers (''dead man''s fingers'').'
-  key_test: If it has flat white umbels, celery-like leaves, a hollow stem and grows in wet ground with
-    fleshy finger-like root tubers, it is hemlock water-dropwort (deadly) - NOT dropwort. True dropwort
-    has fern-like basal leaves, creamy 6-petalled flowers and grows in dry grassland.
+  - 'Leaves: dropwort leaves are divided once, like a feather, into 10 to 40 pairs of deeply cut leaflets,
+    with tiny leaflets in between. Hemlock water-dropwort has shiny leaves that are divided two to four
+    times. Both can look like a fern, so a fern-like leaf is not proof.'
+  - 'Flowers: dropwort has a loose spray of creamy-white flowers, pinkish on the outside, usually with
+    six petals. Hemlock water-dropwort has small white flowers in umbrella-shaped heads.'
+  - 'Place: dropwort grows in dry grassland on chalk or limestone. Hemlock water-dropwort grows in wet
+    ground, such as ditches, stream banks and marshes, and sometimes several metres away from the water.'
+  - 'Root: dropwort has roots with small nodules. Hemlock water-dropwort has a cluster of large, pale,
+    finger-like tubers (''dead man''s fingers''), the most poisonous part of the plant. Do not dig up
+    a plant to find out what it is.'
+  key_test: 'Go by the plant, not by the name. Any one of these is enough to leave it alone: white flowers
+    in umbrella-shaped heads, shiny leaves divided two to four times, or wet ground such as a ditch or
+    a stream bank. It may be hemlock water-dropwort, which is deadly. Leaves divided once, like a feather,
+    into many pairs of small leaflets, and a loose spray of creamy-white flowers, usually with six petals,
+    point to dropwort. Do not dig up a plant to find out what it is. If you are unsure of a plant, leave
+    it.'
   reference_ids:
   - REF-2612
+  - REF-3257
+  - REF-3998
+  - REF-8168
+  - REF-8169
+  - REF-8179
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-10'
+  reviewed_date: '2026-12-23'
 provenance: pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Created 2026-07-10. 16 PubMed-verified @article refs REF-2725..REF-2740, each self-verified
   as genuine Filipendula vulgaris (note: Filipendula hexapetala Gilib. is a taxonomic SYNONYM of F. vulgaris,
   so hexapetala papers are genuine; the Russian nootropic papers call F. vulgaris ''meadowsweet'' but
@@ -481,4 +490,6 @@ internal_notes: 'Created 2026-07-10. 16 PubMed-verified @article refs REF-2725..
   vulgaris / F. hexapetala / dropwort tiab: 1 HT, 0 SR, 25 SAFE hits), Europe PMC,
   ClinicalTrials.gov (0) and OpenAlex. Every human hit was water dropwort (Oenanthe crocata, O.
   javanica - a different, often deadly genus), not Filipendula. No human study of dropwort.
-  Settled.'
+  Settled.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): hemlock water-dropwort test: any one danger sign is enough. ''The two plants look nothing alike'' is out: both leaves are described as fern-like (REF-8168 and First Nature). Once-divided leaves with 10-40 pairs of leaflets, usually six petals: REF-8179. Leaves divided two to four times, wet ground, several metres inland: REF-8168. Umbels: REF-8169. Dry chalk or limestone grassland, nodules on the roots: REF-3257, REF-3998.'

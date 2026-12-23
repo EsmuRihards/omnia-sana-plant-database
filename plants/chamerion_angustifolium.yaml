@@ -288,7 +288,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: veratrum-album
   severity: fatal
@@ -304,8 +304,9 @@ dangerous_lookalikes:
     up the stem; white hellebore has pleated leaves on a stout stem.'
   - 'Leaf veins (fireweed): the side veins join together to form one continuous vein running just inside
     the leaf edge.'
-  key_test: 'Check the leaves. Narrow, lance-shaped leaves whose side veins join into one vein just inside
-    the edge are fireweed. Pleated leaves are not fireweed: do not eat or brew them.'
+  key_test: 'Check the leaves. Pleated leaves, folded lengthwise like a fan, are not fireweed: do not
+    eat or brew them. Narrow, lance-shaped leaves whose side veins join into one vein just inside the
+    edge point to fireweed. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-3374
   - REF-4202
@@ -314,10 +315,10 @@ dangerous_lookalikes:
   - REF-2599
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-11-20'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -365,4 +366,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   other plants, and fire ecology. Settled.
   | 2026-12-08: symptom-source audit owner decisions 2026-12-08 part 2 - Owner decision 2026-12-08
   (OWNER_REVIEW.md): F10 - REF-2297 and REF-2299 (oenothein B isolated from E. angustifolium)
-  moved here from small-flowered willowherb, on the tannins constituent.'
+  moved here from small-flowered willowherb, on the tannins constituent.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): white hellebore test: the danger sign comes first, and the fireweed signs only ''point to'' fireweed. Same sources.'

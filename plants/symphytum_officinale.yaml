@@ -284,7 +284,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: digitalis-purpurea
   severity: fatal
@@ -306,20 +306,25 @@ dangerous_lookalikes:
   - Comfrey hairs are stiff, coarse and bristly (rough to the touch); foxglove leaves are softly downy
     and velvety, with a grey-felted, net-veined underside. Do not rely on hairiness alone - both feel
     hairy.
-  key_test: 'Look closely at the leaf edge: a smooth, untoothed margin plus a leaf base that runs down
-    the stem as a wing = comfrey. A continuous line of small teeth or scallops along the edge = foxglove
-    - do not use it. If the margin is not clearly untoothed, do not forage.'
+  - 'Flowers: comfrey has clusters of small, bell-shaped flowers. Foxglove has a tall spike of large,
+    tube-shaped flowers.'
+  key_test: 'Look at the whole leaf edge. Small teeth along the edge = foxglove: do not use it. A smooth
+    edge, and leaf bases that run down the stem as wings, point to comfrey. Young plants have only leaves
+    at the ground and are the hardest to tell apart, so gather only from plants you have seen in flower:
+    comfrey has clusters of small, bell-shaped flowers, foxglove a tall spike of large tubes. If you are
+    unsure of a plant, leave it.'
   reference_ids:
   - REF-2603
   - REF-2604
   - REF-2608
   - REF-5668
+  - REF-8186
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-12-08'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -362,4 +367,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   comfrey).
   | 2026-12-08: symptom-source audit owner decisions 2026-12-08 part 2 - Owner decision 2026-12-08
   (OWNER_REVIEW.md): D3 - fatal 2017 foxglove-for-comfrey case REF-5668 added to the approved
-  foxglove entry.'
+  foxglove entry.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): foxglove test: young plants are left until they have been seen in flower. Leaves very similar before flowering, winged stems, flower shapes: REF-8186.'

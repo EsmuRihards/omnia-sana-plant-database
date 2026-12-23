@@ -371,7 +371,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: conium-maculatum
   severity: fatal
@@ -423,8 +423,8 @@ dangerous_lookalikes:
   - 'Flowers: fennel''s are yellow; fool''s parsley''s are white.'
   - 'Leaf form: fennel leaves are thread-fine hair-like filaments; fool''s-parsley leaves are flatter,
     darker green and parsley-like, not thread-fine.'
-  - 'Smell is not proof: crushed fool''s parsley smells acrid and unpleasant, but an aniseed smell from
-    one plant says nothing about the plant next to it.'
+  - 'Smell is not proof: crushed fool''s parsley smells unpleasant, and that is reason enough to throw
+    it away. An aniseed smell from one plant says nothing about the plant next to it.'
   key_test: Look at the leaves and flowers. Thread-fine leaves and yellow flowers point to fennel. Flat,
     parsley-like leaves with white flowers, and three or four long, narrow bracteoles hanging down under
     each small flower cluster (the beard) = fool's parsley - do not eat it. A pleasant smell is not proof.
@@ -433,12 +433,13 @@ dangerous_lookalikes:
   - REF-2614
   - REF-2643
   - REF-0537
+  - REF-8216
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-12-22'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-22'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. Enriched
@@ -518,4 +519,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   "possibly safe for a week in infant colic" wording was dropped: the EU monograph does not
   recommend fennel tea under 4 years.
 
-  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed. Flower colour added: fennel is yellow (REF-0537, REF-2642), hemlock white (REF-2611); the entry had called fennel''s umbels white or greenish and told readers to rely first on smell.'
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed. Flower colour added: fennel is yellow (REF-0537, REF-2642), hemlock white (REF-2611); the entry had called fennel''s umbels white or greenish and told readers to rely first on smell.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): fool''s parsley smells unpleasant (REF-8216). ''Acrid'' is out, no cited source says it.'

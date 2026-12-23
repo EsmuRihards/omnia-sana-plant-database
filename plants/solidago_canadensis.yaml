@@ -347,39 +347,43 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-08-04'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: jacobaea-vulgaris
   severity: dangerous
-  confused_part: Yellow-flowered plant gathered for its flowering tops; toxic ragwort shares the yellow colour
-    and the same rough, disturbed grassland.
-  confusion_context: Canadian goldenrod (Solidago canadensis) is gathered for its yellow flowering tops. As
-    foraging guidance notes, goldenrod has toxic look-alikes - notably ragwort (Jacobaea vulgaris / Senecio
-    jacobaea), a yellow-flowered weed of the same rough grassland and roadside habitats. Ragwort contains
-    hepatotoxic pyrrolizidine alkaloids that cause cumulative liver damage (veno-occlusive disease) and can
-    be fatal, with the highest risk once the plant is cut or dried into herbal material. Because both are
-    yellow-flowered plants of the same ground, correct identification matters before gathering.
+  confused_part: Yellow-flowered plant gathered for its flowering tops; toxic ragwort shares the yellow
+    colour and the same rough, disturbed grassland.
+  confusion_context: Canadian goldenrod (Solidago canadensis) is gathered for its yellow flowering tops.
+    As foraging guidance notes, goldenrod has toxic look-alikes - notably ragwort (Jacobaea vulgaris /
+    Senecio jacobaea), a yellow-flowered weed of the same rough grassland and roadside habitats. Ragwort
+    contains hepatotoxic pyrrolizidine alkaloids that cause cumulative liver damage (veno-occlusive disease)
+    and can be fatal, with the highest risk once the plant is cut or dried into herbal material. Because
+    both are yellow-flowered plants of the same ground, correct identification matters before gathering.
   distinguishing_features:
-  - 'Flowers (decisive): goldenrod carries many tiny flower heads packed into a one-sided, plume-like panicle.
-    Ragwort has larger, open, daisy-like yellow flowers (with about 13 spreading ray petals) in flat-topped
-    clusters, and far fewer heads.'
-  - 'Leaves: goldenrod leaves are simple, lance-shaped and toothed; ragwort leaves are blunter, deeply lobed
-    and ruffled (''kale-like'').'
-  - 'Growth: Canadian goldenrod forms tall (up to ~1.5 m) clonal stands from creeping rhizomes; ragwort is
-    a shorter, branched biennial/short-lived perennial.'
-  key_test: Look at the flower heads. Many tiny florets in a feathery, one-sided plume on a tall leafy stem
-    = goldenrod. Larger, open, daisy-like yellow flowers with about 13 petals and ruffled lobed leaves = ragwort
-    - liver-toxic, do not gather it.
+  - 'Flowers: goldenrod carries many tiny flower heads, only about 3 mm across, along one side of its
+    plume-like branches. Ragwort has open, daisy-like yellow flowers, 1.5 to 2 cm across, with about 13
+    petals, in flat-topped clusters.'
+  - 'Leaves: goldenrod leaves are narrow and toothed, but not divided. Ragwort leaves along the stem are
+    deeply lobed and ragged, but its lowest leaves can be undivided, so look at the upper leaves.'
+  - 'Growth: Canadian goldenrod forms tall (up to ~1.5 m) clonal stands from creeping rhizomes; ragwort
+    is a shorter, branched biennial/short-lived perennial.'
+  key_test: 'Look at the flowers and at the leaves along the stem. Open, daisy-like yellow flowers, each
+    with about 13 petals, in flat-topped clusters, or deeply lobed, ragged leaves = ragwort: it damages
+    the liver, do not gather it. Many tiny flower heads, only about 3 mm across, in a plume, and narrow,
+    undivided leaves all the way up the stem, point to goldenrod. Check every stem in your bunch. If you
+    are unsure of a plant, leave it.'
   reference_ids:
   - REF-2705
   - REF-2689
   - REF-2690
+  - REF-3183
+  - REF-8203
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-08-04'
+  reviewed_date: '2026-12-23'
 provenance: pubmed+web
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'New record created 2026-08-04 (Canadian goldenrod campaign). Species deliberately kept distinct
   from the existing solidago-virgaurea record: S. canadensis and S. virgaurea are routinely conflated and
   most pharmacopoeial "goldenrod" therapeutic literature (EMA/HMPC monograph, Commission E) is virgaurea-specific.
@@ -423,4 +427,6 @@ internal_notes: 'New record created 2026-08-04 (Canadian goldenrod campaign). Sp
   | 2026-11-27: symptom-source audit research-deepening batch 32 - Searched PubMed (Solidago
   canadensis / Canadian or Canada goldenrod tiab: 0 HT, 0 SR, 8 SAFE hits, all environmental),
   Europe PMC, ClinicalTrials.gov (0) and OpenAlex (cultivation, invasion ecology and pollinator
-  studies). No human study was found. Settled.'
+  studies). No human study was found. Settled.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): ragwort test: flower heads about 3 mm across (REF-3183) against 1.5 to 2 cm (REF-8203). The lowest ragwort leaves can be undivided (REF-8203), so the upper leaves count.'

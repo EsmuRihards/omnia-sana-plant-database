@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/knowledge-finder@2",
- "count": 6948,
+ "count": 6991,
  "citations": [
   {
    "ref_id": "REF-5100",
@@ -144702,6 +144702,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8199",
+   "key": "croaker2016sanguinaria",
+   "type": "article",
+   "title": "Sanguinaria canadensis: Traditional Medicine, Phytochemical Composition, Biological Activities and Current Uses",
+   "authors": "Croaker, A. and King, G.J. and Pyne, J.H. and Anoopkumar-Dukie, S. and Liu, L.",
+   "journal": "International Journal of Molecular Sciences",
+   "year": "2016",
+   "doi": "10.3390/ijms17091414",
+   "url": "",
+   "link": "https://doi.org/10.3390/ijms17091414",
+   "link_type": "doi",
+   "citation": "Croaker, A. and King, G.J. and Pyne, J.H. and Anoopkumar-Dukie, S. and Liu, L (2016) 'Sanguinaria canadensis: Traditional Medicine, Phytochemical Composition, Biological Activities and Current Uses', International Journal of Molecular Sciences, 17(9), pp. 1414. doi:10.3390/ijms17091414",
+   "abstract": "",
+   "tier": "narrative",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Sanguinaria canadensis: Traditional Medicine, Phytochemical Composition, Biological Activities and Current Uses",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-1026",
    "key": "smulek2016saponaria",
    "type": "article",
@@ -209693,6 +209717,54 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8174",
+   "key": "infoflora_aconitum_napellus",
+   "type": "misc",
+   "title": "Aconitum napellus L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/aconitum-napellus.html",
+   "link": "https://www.infoflora.ch/en/flora/aconitum-napellus.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Aconitum napellus L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/aconitum-napellus.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Aconitum napellus L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8189",
+   "key": "infoflora_acorus_calamus",
+   "type": "misc",
+   "title": "Acorus calamus L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/acorus-calamus.html",
+   "link": "https://www.infoflora.ch/en/flora/acorus-calamus.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Acorus calamus L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/acorus-calamus.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Acorus calamus L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-8167",
    "key": "mnwildflowers_aegopodium",
    "type": "misc",
@@ -209909,6 +209981,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8192",
+   "key": "ncsu_aloe_vera",
+   "type": "misc",
+   "title": "Aloe vera",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/aloe-vera/",
+   "link": "https://plants.ces.ncsu.edu/plants/aloe-vera/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Aloe vera'. Available at: https://plants.ces.ncsu.edu/plants/aloe-vera/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Aloe vera",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-2671",
    "key": "gkh_aloe_agave",
    "type": "misc",
@@ -210052,6 +210148,30 @@
     "clinical"
    ],
    "display": "Andrographis paniculata — NewCROP Crop Fact Sheet",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8202",
+   "key": "ncsu_andromeda_polifolia",
+   "type": "misc",
+   "title": "Andromeda polifolia (Bog Rosemary)",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/andromeda-polifolia/",
+   "link": "https://plants.ces.ncsu.edu/plants/andromeda-polifolia/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Andromeda polifolia (Bog Rosemary)'. Available at: https://plants.ces.ncsu.edu/plants/andromeda-polifolia/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Andromeda polifolia (Bog Rosemary)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -210476,6 +210596,30 @@
     "clinical"
    ],
    "display": "Atropa bella-donna L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8185",
+   "key": "firstnature_atropa_belladonna",
+   "type": "misc",
+   "title": "Atropa belladonna, Deadly Nightshade",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/flowers/atropa-belladonna.php",
+   "link": "https://www.first-nature.com/flowers/atropa-belladonna.php",
+   "link_type": "url",
+   "citation": "First Nature 'Atropa belladonna, Deadly Nightshade'. Available at: https://www.first-nature.com/flowers/atropa-belladonna.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Atropa belladonna, Deadly Nightshade",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -211610,6 +211754,78 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8186",
+   "key": "wildfooduk_comfrey",
+   "type": "misc",
+   "title": "Comfrey",
+   "authors": "Wild Food UK",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.wildfooduk.com/wild-plants/comfrey/",
+   "link": "https://www.wildfooduk.com/wild-plants/comfrey/",
+   "link_type": "url",
+   "citation": "Wild Food UK 'Comfrey'. Available at: https://www.wildfooduk.com/wild-plants/comfrey/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Comfrey",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8207",
+   "key": "wildfooduk_chickweed",
+   "type": "misc",
+   "title": "Common Chickweed",
+   "authors": "Wild Food UK",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.wildfooduk.com/wild-plants/common-chickweed/",
+   "link": "https://www.wildfooduk.com/wild-plants/common-chickweed/",
+   "link_type": "url",
+   "citation": "Wild Food UK 'Common Chickweed'. Available at: https://www.wildfooduk.com/wild-plants/common-chickweed/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Common Chickweed",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8211",
+   "key": "irishwildflowers_ragwort_dunensis",
+   "type": "misc",
+   "title": "Common Ragwort, coastal subspecies (Jacobaea vulgaris subsp. dunensis)",
+   "authors": "Irish Wildflowers",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://irishwildflowers.ie/pages/741a.html",
+   "link": "https://irishwildflowers.ie/pages/741a.html",
+   "link_type": "url",
+   "citation": "Irish Wildflowers 'Common Ragwort, coastal subspecies (Jacobaea vulgaris subsp. dunensis)'. Available at: https://irishwildflowers.ie/pages/741a.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Common Ragwort, coastal subspecies (Jacobaea vulgaris subsp. dunensis)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-5792",
    "key": "wildfooduk_commonsorrel",
    "type": "misc",
@@ -211628,6 +211844,30 @@
     "clinical"
    ],
    "display": "Common Sorrel",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8210",
+   "key": "nwcb_common_tansy",
+   "type": "misc",
+   "title": "Common Tansy (Tanacetum vulgare)",
+   "authors": "Washington State Noxious Weed Control Board",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.nwcb.wa.gov/weeds/common-tansy",
+   "link": "https://www.nwcb.wa.gov/weeds/common-tansy",
+   "link_type": "url",
+   "citation": "Washington State Noxious Weed Control Board 'Common Tansy (Tanacetum vulgare)'. Available at: https://www.nwcb.wa.gov/weeds/common-tansy",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Common Tansy (Tanacetum vulgare)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -211683,6 +211923,30 @@
     "clinical"
    ],
    "display": "Conium maculatum L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8177",
+   "key": "firstnature_cordyceps_militaris",
+   "type": "misc",
+   "title": "Cordyceps militaris, Scarlet Caterpillarclub fungus",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/fungi/cordyceps-militaris.php",
+   "link": "https://www.first-nature.com/fungi/cordyceps-militaris.php",
+   "link_type": "url",
+   "citation": "First Nature 'Cordyceps militaris, Scarlet Caterpillarclub fungus'. Available at: https://www.first-nature.com/fungi/cordyceps-militaris.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Cordyceps militaris, Scarlet Caterpillarclub fungus",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -211770,6 +212034,30 @@
     "clinical"
    ],
    "display": "Crocus By Other Names",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8178",
+   "key": "ncsu_crocus_sativus",
+   "type": "misc",
+   "title": "Crocus sativus (Autumn Crocus, Saffron, Saffron Crocus)",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/crocus-sativus/",
+   "link": "https://plants.ces.ncsu.edu/plants/crocus-sativus/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Crocus sativus (Autumn Crocus, Saffron, Saffron Crocus)'. Available at: https://plants.ces.ncsu.edu/plants/crocus-sativus/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Crocus sativus (Autumn Crocus, Saffron, Saffron Crocus)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -212117,6 +212405,30 @@
     "clinical"
    ],
    "display": "Digitalis lanata (Grecian Foxglove)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8184",
+   "key": "ncsu_digitalis_purpurea",
+   "type": "misc",
+   "title": "Digitalis purpurea (Common Foxglove, Foxglove)",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/digitalis-purpurea/",
+   "link": "https://plants.ces.ncsu.edu/plants/digitalis-purpurea/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Digitalis purpurea (Common Foxglove, Foxglove)'. Available at: https://plants.ces.ncsu.edu/plants/digitalis-purpurea/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Digitalis purpurea (Common Foxglove, Foxglove)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -212580,6 +212892,30 @@
     "clinical"
    ],
    "display": "Eucalyptus globulus (Tasmanian Blue Gum)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8208",
+   "key": "infoflora_euphorbia_peplus",
+   "type": "misc",
+   "title": "Euphorbia peplus L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/euphorbia-peplus.html",
+   "link": "https://www.infoflora.ch/en/flora/euphorbia-peplus.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Euphorbia peplus L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/euphorbia-peplus.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Euphorbia peplus L. (species description from Flora Helvetica 2018)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -213258,6 +213594,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8179",
+   "key": "infoflora_filipendula_vulgaris",
+   "type": "misc",
+   "title": "Filipendula vulgaris Moench (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/filipendula-vulgaris.html",
+   "link": "https://www.infoflora.ch/en/flora/filipendula-vulgaris.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Filipendula vulgaris Moench (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/filipendula-vulgaris.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Filipendula vulgaris Moench (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3231",
    "key": "ediblewildfood_fireweed",
    "type": "misc",
@@ -213300,6 +213660,30 @@
     "clinical"
    ],
    "display": "Foeniculum vulgare (Fennel, Sweet Fennel)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8216",
+   "key": "wildfooduk_fools_parsley",
+   "type": "misc",
+   "title": "Fool's Parsley",
+   "authors": "Wild Food UK",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.wildfooduk.com/wild-plants/fools-parsley/",
+   "link": "https://www.wildfooduk.com/wild-plants/fools-parsley/",
+   "link_type": "url",
+   "citation": "Wild Food UK 'Fool's Parsley'. Available at: https://www.wildfooduk.com/wild-plants/fools-parsley/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Fool's Parsley",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -213570,6 +213954,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8182",
+   "key": "infoflora_gentiana_lutea",
+   "type": "misc",
+   "title": "Gentiana lutea L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/gentiana-lutea.html",
+   "link": "https://www.infoflora.ch/en/flora/gentiana-lutea.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Gentiana lutea L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/gentiana-lutea.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Gentiana lutea L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-8162",
    "key": "uwex_german_chamomile",
    "type": "misc",
@@ -213612,6 +214020,78 @@
     "clinical"
    ],
    "display": "Geum rivale (Water Avens)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8193",
+   "key": "rhs_giant_hogweed",
+   "type": "misc",
+   "title": "Giant Hogweed",
+   "authors": "Royal Horticultural Society",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.rhs.org.uk/weeds/giant-hogweed",
+   "link": "https://www.rhs.org.uk/weeds/giant-hogweed",
+   "link_type": "url",
+   "citation": "Royal Horticultural Society 'Giant Hogweed'. Available at: https://www.rhs.org.uk/weeds/giant-hogweed",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Giant Hogweed",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8194",
+   "key": "nysdec_giant_hogweed",
+   "type": "misc",
+   "title": "Giant Hogweed",
+   "authors": "New York State Department of Environmental Conservation",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://dec.ny.gov/nature/animals-fish-plants/plants/harmful-plants/giant-hogweed",
+   "link": "https://dec.ny.gov/nature/animals-fish-plants/plants/harmful-plants/giant-hogweed",
+   "link_type": "url",
+   "citation": "New York State Department of Environmental Conservation 'Giant Hogweed'. Available at: https://dec.ny.gov/nature/animals-fish-plants/plants/harmful-plants/giant-hogweed",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Giant Hogweed",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8195",
+   "key": "nwcb_giant_hogweed",
+   "type": "misc",
+   "title": "Giant Hogweed (Heracleum mantegazzianum)",
+   "authors": "Washington State Noxious Weed Control Board",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.nwcb.wa.gov/weeds/giant-hogweed",
+   "link": "https://www.nwcb.wa.gov/weeds/giant-hogweed",
+   "link_type": "url",
+   "citation": "Washington State Noxious Weed Control Board 'Giant Hogweed (Heracleum mantegazzianum)'. Available at: https://www.nwcb.wa.gov/weeds/giant-hogweed",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Giant Hogweed (Heracleum mantegazzianum)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -214353,6 +214833,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8196",
+   "key": "ncsu_hydrastis_canadensis",
+   "type": "misc",
+   "title": "Hydrastis canadensis (Golden Seal)",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/hydrastis-canadensis/",
+   "link": "https://plants.ces.ncsu.edu/plants/hydrastis-canadensis/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Hydrastis canadensis (Golden Seal)'. Available at: https://plants.ces.ncsu.edu/plants/hydrastis-canadensis/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Hydrastis canadensis (Golden Seal)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3273",
    "key": "pfaf_hydrastis_canadensis",
    "type": "misc",
@@ -214443,6 +214947,30 @@
     "clinical"
    ],
    "display": "Inula helenium (Elecampane, Scabwort)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8190",
+   "key": "infoflora_iris_pseudacorus",
+   "type": "misc",
+   "title": "Iris pseudacorus L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/iris-pseudacorus.html",
+   "link": "https://www.infoflora.ch/en/flora/iris-pseudacorus.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Iris pseudacorus L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/iris-pseudacorus.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Iris pseudacorus L. (species description from Flora Helvetica 2018)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -214964,6 +215492,54 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8214",
+   "key": "woodlandtrust_lesser_celandine",
+   "type": "misc",
+   "title": "Lesser Celandine (Ficaria verna)",
+   "authors": "Woodland Trust",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/plants/wild-flowers/lesser-celandine/",
+   "link": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/plants/wild-flowers/lesser-celandine/",
+   "link_type": "url",
+   "citation": "Woodland Trust 'Lesser Celandine (Ficaria verna)'. Available at: https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/plants/wild-flowers/lesser-celandine/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Lesser Celandine (Ficaria verna)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8212",
+   "key": "infoflora_ligustrum_vulgare",
+   "type": "misc",
+   "title": "Ligustrum vulgare L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/ligustrum-vulgare.html",
+   "link": "https://www.infoflora.ch/en/flora/ligustrum-vulgare.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Ligustrum vulgare L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/ligustrum-vulgare.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Ligustrum vulgare L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-4024",
    "key": "wikipedia_lingzhi_mushroom",
    "type": "misc",
@@ -215411,6 +215987,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8175",
+   "key": "wildfooduk_mugwort",
+   "type": "misc",
+   "title": "Mugwort",
+   "authors": "Wild Food UK",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.wildfooduk.com/wild-plants/mugwort/",
+   "link": "https://www.wildfooduk.com/wild-plants/mugwort/",
+   "link_type": "url",
+   "citation": "Wild Food UK 'Mugwort'. Available at: https://www.wildfooduk.com/wild-plants/mugwort/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Mugwort",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-2691",
    "key": "totallywild_mugwort",
    "type": "misc",
@@ -215549,6 +216149,30 @@
     "clinical"
    ],
    "display": "Oenanthe crocata, Hemlock Water-dropwort",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8183",
+   "key": "mnwildflowers_oenothera_biennis",
+   "type": "misc",
+   "title": "Oenothera biennis (Common Evening Primrose)",
+   "authors": "Minnesota Wildflowers",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.minnesotawildflowers.info/flower/common-evening-primrose",
+   "link": "https://www.minnesotawildflowers.info/flower/common-evening-primrose",
+   "link_type": "url",
+   "citation": "Minnesota Wildflowers 'Oenothera biennis (Common Evening Primrose)'. Available at: https://www.minnesotawildflowers.info/flower/common-evening-primrose",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Oenothera biennis (Common Evening Primrose)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -216438,6 +217062,30 @@
    ]
   },
   {
+   "ref_id": "REF-8191",
+   "key": "ncsu_agave",
+   "type": "misc",
+   "title": "Agave",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/agave/",
+   "link": "https://plants.ces.ncsu.edu/plants/agave/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Agave'. Available at: https://plants.ces.ncsu.edu/plants/agave/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "plants.ces.ncsu.edu",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-0495",
    "key": "herbsndpleurisy",
    "type": "misc",
@@ -216515,6 +217163,30 @@
     "clinical"
    ],
    "display": "Pleurotus ostreatus, Oyster Mushroom",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8197",
+   "key": "ncsu_podophyllum_peltatum",
+   "type": "misc",
+   "title": "Podophyllum peltatum (Mayapple)",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/podophyllum-peltatum/",
+   "link": "https://plants.ces.ncsu.edu/plants/podophyllum-peltatum/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Podophyllum peltatum (Mayapple)'. Available at: https://plants.ces.ncsu.edu/plants/podophyllum-peltatum/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Podophyllum peltatum (Mayapple)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -217859,6 +218531,54 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8201",
+   "key": "ncsu_prunus_laurocerasus",
+   "type": "misc",
+   "title": "Prunus laurocerasus (Cherry Laurel)",
+   "authors": "North Carolina Extension Gardener Plant Toolbox",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://plants.ces.ncsu.edu/plants/prunus-laurocerasus/",
+   "link": "https://plants.ces.ncsu.edu/plants/prunus-laurocerasus/",
+   "link_type": "url",
+   "citation": "North Carolina Extension Gardener Plant Toolbox 'Prunus laurocerasus (Cherry Laurel)'. Available at: https://plants.ces.ncsu.edu/plants/prunus-laurocerasus/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Prunus laurocerasus (Cherry Laurel)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8200",
+   "key": "infoflora_prunus_laurocerasus",
+   "type": "misc",
+   "title": "Prunus laurocerasus L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/prunus-laurocerasus.html",
+   "link": "https://www.infoflora.ch/en/flora/prunus-laurocerasus.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Prunus laurocerasus L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/prunus-laurocerasus.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Prunus laurocerasus L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3319",
    "key": "pfaf_prunus_serotina",
    "type": "misc",
@@ -217949,6 +218669,30 @@
     "clinical"
    ],
    "display": "Ribes nigrum (Blackcurrant)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8176",
+   "key": "mhlw_kaentake",
+   "type": "misc",
+   "title": "Risk profile of natural poisons: Kaentake, poison fire coral (Podostroma cornu-damae) (in Japanese)",
+   "authors": "Ministry of Health, Labour and Welfare, Japan",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000143427.html",
+   "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000143427.html",
+   "link_type": "url",
+   "citation": "Ministry of Health, Labour and Welfare, Japan 'Risk profile of natural poisons: Kaentake, poison fire coral (Podostroma cornu-damae) (in Japanese)'. Available at: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000143427.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Risk profile of natural poisons: Kaentake, poison fire coral (Podostroma cornu-damae) (in Japanese)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -218346,6 +219090,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8198",
+   "key": "mnwildflowers_sanguinaria",
+   "type": "misc",
+   "title": "Sanguinaria canadensis (Bloodroot)",
+   "authors": "Minnesota Wildflowers",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.minnesotawildflowers.info/flower/bloodroot",
+   "link": "https://www.minnesotawildflowers.info/flower/bloodroot",
+   "link_type": "url",
+   "citation": "Minnesota Wildflowers 'Sanguinaria canadensis (Bloodroot)'. Available at: https://www.minnesotawildflowers.info/flower/bloodroot",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Sanguinaria canadensis (Bloodroot)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3335",
    "key": "pfaf_saponaria_officinalis",
    "type": "misc",
@@ -218508,6 +219276,54 @@
     "clinical"
    ],
    "display": "Scutellaria lateriflora (Virginian Skullcap)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8203",
+   "key": "infoflora_senecio_jacobaea",
+   "type": "misc",
+   "title": "Senecio jacobaea L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/senecio-jacobaea.html",
+   "link": "https://www.infoflora.ch/en/flora/senecio-jacobaea.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Senecio jacobaea L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/senecio-jacobaea.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Senecio jacobaea L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8206",
+   "key": "infoflora_senecio_ovatus",
+   "type": "misc",
+   "title": "Senecio ovatus (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/senecio-ovatus.html",
+   "link": "https://www.infoflora.ch/en/flora/senecio-ovatus.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Senecio ovatus (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/senecio-ovatus.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Senecio ovatus (species description from Flora Helvetica 2018)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -218701,6 +219517,30 @@
    ]
   },
   {
+   "ref_id": "REF-8213",
+   "key": "firstnature_solanum_dulcamara",
+   "type": "misc",
+   "title": "Solanum dulcamara, Bittersweet",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/flowers/solanum-dulcamara.php",
+   "link": "https://www.first-nature.com/flowers/solanum-dulcamara.php",
+   "link_type": "url",
+   "citation": "First Nature 'Solanum dulcamara, Bittersweet'. Available at: https://www.first-nature.com/flowers/solanum-dulcamara.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Solanum dulcamara, Bittersweet",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3340",
    "key": "pfaf_solidago_canadensis",
    "type": "misc",
@@ -218743,6 +219583,54 @@
     "clinical"
    ],
    "display": "Solidago virgaurea (European Goldenrod, Woundwort)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8204",
+   "key": "infoflora_solidago_virgaurea",
+   "type": "misc",
+   "title": "Solidago virgaurea L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/solidago-virgaurea.html",
+   "link": "https://www.infoflora.ch/en/flora/solidago-virgaurea.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Solidago virgaurea L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/solidago-virgaurea.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Solidago virgaurea L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8205",
+   "key": "firstnature_solidago_virgaurea",
+   "type": "misc",
+   "title": "Solidago virgaurea, Goldenrod",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/flowers/solidago-virgaurea.php",
+   "link": "https://www.first-nature.com/flowers/solidago-virgaurea.php",
+   "link_type": "url",
+   "citation": "First Nature 'Solidago virgaurea, Goldenrod'. Available at: https://www.first-nature.com/flowers/solidago-virgaurea.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Solidago virgaurea, Goldenrod",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -218815,6 +219703,30 @@
     "clinical"
    ],
    "display": "Stellaria media (Chickweed)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8209",
+   "key": "mnwildflowers_stellaria_media",
+   "type": "misc",
+   "title": "Stellaria media (Common Chickweed)",
+   "authors": "Minnesota Wildflowers",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.minnesotawildflowers.info/flower/common-chickweed",
+   "link": "https://www.minnesotawildflowers.info/flower/common-chickweed",
+   "link_type": "url",
+   "citation": "Minnesota Wildflowers 'Stellaria media (Common Chickweed)'. Available at: https://www.minnesotawildflowers.info/flower/common-chickweed",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Stellaria media (Common Chickweed)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -219999,6 +220911,54 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8181",
+   "key": "infoflora_veratrum_album",
+   "type": "misc",
+   "title": "Veratrum album L. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/veratrum-album.html",
+   "link": "https://www.infoflora.ch/en/flora/veratrum-album.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Veratrum album L. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/veratrum-album.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Veratrum album L. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8180",
+   "key": "firstnature_veratrum_album",
+   "type": "misc",
+   "title": "Veratrum album, White False Hellebore",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/flowers/veratrum-album.php",
+   "link": "https://www.first-nature.com/flowers/veratrum-album.php",
+   "link_type": "url",
+   "citation": "First Nature 'Veratrum album, White False Hellebore'. Available at: https://www.first-nature.com/flowers/veratrum-album.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Veratrum album, White False Hellebore",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-0442",
    "key": "escopndverbasci",
    "type": "misc",
@@ -220056,6 +221016,54 @@
     "clinical"
    ],
    "display": "Verbascum densiflorum (Denseflower Mullein)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8188",
+   "key": "infoflora_verbascum_densiflorum",
+   "type": "misc",
+   "title": "Verbascum densiflorum Bertol. (species description from Flora Helvetica 2018)",
+   "authors": "Info Flora",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.infoflora.ch/en/flora/verbascum-densiflorum.html",
+   "link": "https://www.infoflora.ch/en/flora/verbascum-densiflorum.html",
+   "link_type": "url",
+   "citation": "Info Flora 'Verbascum densiflorum Bertol. (species description from Flora Helvetica 2018)'. Available at: https://www.infoflora.ch/en/flora/verbascum-densiflorum.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Verbascum densiflorum Bertol. (species description from Flora Helvetica 2018)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8187",
+   "key": "mnwildflowers_verbascum_thapsus",
+   "type": "misc",
+   "title": "Verbascum thapsus (Common Mullein)",
+   "authors": "Minnesota Wildflowers",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.minnesotawildflowers.info/flower/common-mullein",
+   "link": "https://www.minnesotawildflowers.info/flower/common-mullein",
+   "link_type": "url",
+   "citation": "Minnesota Wildflowers 'Verbascum thapsus (Common Mullein)'. Available at: https://www.minnesotawildflowers.info/flower/common-mullein",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Verbascum thapsus (Common Mullein)",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -220216,6 +221224,30 @@
     "clinical"
    ],
    "display": "Viola odorata (Sweet Violet)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8215",
+   "key": "firstnature_viola_odorata",
+   "type": "misc",
+   "title": "Viola odorata, Sweet Violet",
+   "authors": "First Nature",
+   "journal": "",
+   "year": "",
+   "doi": "",
+   "url": "https://www.first-nature.com/flowers/viola-odorata.php",
+   "link": "https://www.first-nature.com/flowers/viola-odorata.php",
+   "link_type": "url",
+   "citation": "First Nature 'Viola odorata, Sweet Violet'. Available at: https://www.first-nature.com/flowers/viola-odorata.php",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Viola odorata, Sweet Violet",
    "plants": [],
    "scientific": [],
    "actions": [],

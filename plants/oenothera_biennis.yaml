@@ -236,7 +236,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: digitalis-purpurea
   severity: fatal
@@ -249,25 +249,29 @@ dangerous_lookalikes:
     fatal: its leaves contain cardiac glycosides that disturb the heart rhythm. Because the rosettes are
     alike before either plant flowers, this is a genuine and potentially deadly confusion.'
   distinguishing_features:
-  - 'Leaf hairiness and margin: foxglove leaves are softly hairy and much wider with a clearly serrated
-    (toothed) margin and a net of sunken veins. Evening primrose leaves are narrower, far less hairy,
-    with only a wavy (not toothed) margin.'
-  - 'Midrib: evening primrose has a distinctive prominent white/pale midrib, often red-tinged; foxglove
-    has a greyer, downier leaf with net veins.'
-  - 'Best practice: do not eat any rosette leaf unless you have confirmed evening primrose (ideally seeing
-    the plant''s later stem or flowers); if the leaf is broad, soft-hairy and toothed, treat it as foxglove.'
-  key_test: Compare the leaves. Narrow, nearly hairless leaves with a wavy margin and a bold white midrib
-    = evening primrose. Broad, softly hairy leaves with a toothed (serrated) margin and net veins = foxglove
-    - deadly, do not eat. If in any doubt, do not gather the rosette.
+  - 'Leaves: foxglove leaves are hairier and much wider, with a toothed edge. Evening primrose leaves
+    are narrower and less hairy. Teeth do not settle it, because evening primrose leaves can have tiny
+    teeth too.'
+  - 'Midrib (the thick middle vein): evening primrose has a prominent white midrib, often tinged with
+    red. That is not proof, because foxglove leaves have prominent veins too.'
+  - 'Flowers: evening primrose has large yellow flowers with four petals. Foxglove has a tall spike of
+    tube-shaped flowers, usually purple-pink. Do not eat leaves from a plant you have not seen in flower.'
+  key_test: 'Leave young leaf rosettes (flat rings of leaves) alone: in their first year both plants have
+    only leaves, and both can have toothed edges. Wait for the flowers. Large yellow flowers with four
+    petals point to evening primrose. A tall spike of tube-shaped flowers = foxglove: do not eat any part.
+    Treat broad, softly hairy leaves as foxglove. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2700
   - REF-2603
+  - REF-2608
+  - REF-8183
+  - REF-8184
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from scientific literature (BMC Complementary Medicine and Therapies
   systematic review; Cochrane review of EPO/borage oil for eczema). Evidence for most symptom claims is
   weak or negative, reflected in needs-review action statuses. Originally a skeleton imported from the
@@ -314,4 +318,6 @@ internal_notes: 'Enriched 2026-06-12 from scientific literature (BMC Complementa
   pair was created. Not added: PCOS, isotretinoin side-effect and acne trials (no vocab condition
   or surrogate skin measures), Hot-nature diet with hemp seed + EPO MS trials (combination), fish
   oil + EPO combinations, misoprostol + EPO trials, 1993 cholestasis case (EPO used as a
-  treatment, not a cause), BMJ Clinical Evidence summaries (superseded).'
+  treatment, not a cause), BMJ Clinical Evidence summaries (superseded).
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): foxglove test: evening primrose leaves can be minutely toothed (REF-8183), so the toothed edge no longer decides; wait for the flowers. Foxglove rosette in the first year, prominent veins: REF-8184. Toothed foxglove leaves: REF-2608.'

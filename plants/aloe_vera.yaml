@@ -392,7 +392,7 @@ drug_class_interactions:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: agave-americana
   severity: irritant
@@ -403,29 +403,32 @@ dangerous_lookalikes:
     and, as Gardening Know How notes, the two are easily confused if you have not grown both. But agave
     is not soothing: its sap contains calcium oxalate raphides, steroidal saponins and acrid oils, and
     peer-reviewed dermatology reports document painful irritant contact dermatitis (even purpura) from
-    agave sap. Applying or ingesting agave sap in mistake for aloe gel can burn the skin, mouth and gut.
-    Because both are common houseplants and garden succulents, this is a realistic mix-up.'
+    agave sap. A woman who ate a leaf of American agave in mistake for aloe had a numb throat and needed
+    her stomach pumped. Because both are common houseplants and garden succulents, this is a realistic
+    mix-up.'
   distinguishing_features:
-  - 'Inside the leaf (decisive): snap or cut a leaf. Aloe leaves are soft and filled with clear, slippery
-    gel. Agave leaves are tough and fibrous/stringy with no gel - you cannot easily snap them by hand.'
-  - 'Leaf tip and edge: agave leaves end in one hard, sharp terminal spine and often have stiff sharp
-    teeth; aloe has softer, more pliable leaves with soft whitish teeth and no rigid terminal spike.'
+  - 'Inside the leaf: aloe leaves are soft and filled with gel, and agave leaves are fibrous. Do not cut
+    or snap a leaf to find out, because agave sap irritates the skin.'
+  - 'Leaf tip and edge: most agaves have a hard, sharp spine at the tip of each leaf and sharp teeth along
+    the edge. Aloe vera has soft leaves with small white teeth.'
   - 'Whole plant over time: aloe flowers repeatedly on a branched stalk and lives on; agave typically
     flowers only once, on a huge tall stalk, then dies.'
-  key_test: Cut a leaf. Clear, slippery gel inside a soft leaf = aloe (safe gel). A tough, fibrous leaf
-    with no gel, ending in a hard sharp spine = agave - its sap is an irritant that can burn skin, mouth
-    and gut, so do not use it. When in doubt, do not apply or consume it unless you are certain it is
-    aloe.
+  key_test: 'Look at the tip and the edge of the leaves, and do not cut the plant. A hard, sharp spine
+    at the tip, or hard, sharp teeth along the edge = agave: its sap irritates the skin and eating it
+    is dangerous, so do not use it. Soft leaves with small white teeth point to aloe. Use gel only from
+    a plant you bought as Aloe vera. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2671
   - REF-2669
   - REF-2670
+  - REF-8191
+  - REF-8192
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -494,6 +497,8 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   proctitis RCTs (no vocab condition); hemorrhoidectomy-pain NMA (post-surgical pain,
   inconclusive); IBS trial 24379854 (no abstract); periodontal adjunct trials vs active drugs.
   | 2026-11-25: owner approved the research-deepening draft herb-drug interaction:
-  cardiac-glycosides.'
+  cardiac-glycosides.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): agave test no longer asks people to cut a leaf, and ''safe gel'' is out. Spines at the tip and along the edge in most agaves: REF-8191. Soft leaves with small white teeth: REF-8192. Numb throat after eating an agave leaf: REF-2671.'
 synonyms:
 - Aloe barbadensis

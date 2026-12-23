@@ -229,7 +229,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: jacobaea-vulgaris
   severity: dangerous
@@ -242,25 +242,29 @@ dangerous_lookalikes:
     kill livestock and people, with the highest risk once cut or dried into hay or herbal material. Because
     both are yellow-flowered weeds of the same ground, correct identification matters before gathering.
   distinguishing_features:
-  - 'Flowers (decisive): common tansy has flat-topped clusters of yellow BUTTON flowers with no petals
-    (ray florets). Tansy ragwort has open, daisy-like yellow flowers with about 13 spreading petals. Petalled
-    daisy flowers = ragwort, not tansy.'
+  - 'Flowers: tansy has flat-topped clusters of yellow, button-like flowers without petals. Ragwort has
+    open, daisy-like yellow flowers with about 13 petals. Flowers with petals are not tansy. Buttons alone
+    are not proof, because a coastal form of ragwort has no petals either.'
   - 'Leaves: common tansy has finely divided, fern-like aromatic leaves; ragwort leaves are blunter, ''kale-like'',
     ruffled and lobed.'
-  - 'Smell: crushed tansy is strongly aromatic; ragwort lacks that camphor-like tansy scent.'
-  key_test: Look at the flowers. Flat clusters of petal-less yellow buttons on strongly aromatic fern-like
-    foliage = common tansy. Open daisy-like yellow flowers with about 13 petals and ruffled 'kale-like'
-    leaves = tansy ragwort - toxic to the liver, do not gather it. If the flowers have petals, it is not
-    tansy.
+  - 'Smell is not proof: tansy leaves are strongly aromatic, but do not crush a leaf to find out what
+    it is.'
+  key_test: 'Look at the flowers. Daisy-like yellow flowers with petals are not tansy: leave them. With
+    about 13 petals and ragged, lobed leaves it is ragwort, which damages the liver. Flat clusters of
+    yellow buttons without petals, on finely divided, fern-like leaves, point to tansy. Buttons alone
+    are not proof, because a coastal form of ragwort has no petals either, so check the leaves too. Smell
+    is not proof. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2689
   - REF-2690
+  - REF-8210
+  - REF-8211
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -292,4 +296,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   vulgare / common tansy tiab, "tansy" in titles; tansy ragwort, Jacobaea vulgaris, is a different
   and pyrrolizidine-toxic plant: 5 HT, 0 SR, 37 SAFE hits), Europe PMC, ClinicalTrials.gov (0) and
   OpenAlex. Nothing new: tansy ragwort livestock poisonings (other species), older Compositae and
-  plant contact-dermatitis case reports, rodent toxicity and insecticidal studies. Settled.'
+  plant contact-dermatitis case reports, rodent toxicity and insecticidal studies. Settled.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): ragwort test: a coastal subspecies of ragwort has no petals (REF-8211), so buttons alone are not proof. Buttons, fern-like leaves: REF-8210. Smell is not a test any more.'

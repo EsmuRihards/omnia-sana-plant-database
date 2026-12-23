@@ -307,7 +307,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: conium-maculatum
   severity: fatal
@@ -353,8 +353,9 @@ dangerous_lookalikes:
     reflexed bracteoles on the outer side of each secondary umbel - a distinctive drooping beard. Coriander
     umbels have no such drooping bracteoles.'
   - 'Leaves: fool''s parsley is hairless, with darker, glossier, finely divided leaves.'
-  - 'Smell is not proof: crushed fool''s parsley smells foul and mouse-like, and that is reason enough
-    to throw it away. A coriander smell from one plant says nothing about the plant next to it.'
+  - 'Smell is not proof: crushed fool''s parsley smells unpleasant, and that is reason enough to throw
+    it away, but it can also smell slightly of parsley. A coriander smell from one plant says nothing
+    about the plant next to it.'
   key_test: 'In flower, look under the small flower clusters: 3-4 long, drooping bracteoles (the ''beard'')
     = fool''s parsley - do not eat it. Coriander has no such beard. Before flowering this check is not
     possible, so use only coriander you sowed yourself and can recognise, or buy it. A pleasant smell
@@ -363,12 +364,13 @@ dangerous_lookalikes:
   - REF-2613
   - REF-2614
   - REF-2653
+  - REF-8216
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-12-22'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-22'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -416,4 +418,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   periodontitis mouthwash vs chlorhexidine, insulin autoimmune syndrome case (attributed to
   omeprazole).
 
-  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed.'
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): fool''s parsley smells unpleasant, but it can also smell slightly of parsley or garlic (REF-8216). ''Foul and mouse-like'' is out, neither cited source says it.'

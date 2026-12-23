@@ -77,9 +77,9 @@
     "autumn crocus"
    ],
    "toxic_principle": "Colchicine (an antimitotic alkaloid)",
-   "toxicity": "There is no antidote; the strap-shaped spring leaves are mistaken for wild garlic and the corm/flower for saffron. Poisoning is deceptively delayed (2–12 h) then causes catastrophic vomiting, organ failure and death.",
+   "toxicity": "There is no antidote; the strap-shaped spring leaves are mistaken for wild garlic and the corm/flower for saffron. Poisoning is deceptively delayed (2 to 12 h) then causes catastrophic vomiting, organ failure and death.",
    "toxicity_category": "cytotoxic",
-   "onset": "Deceptively delayed (2–12 h) then multi-organ failure",
+   "onset": "Deceptively delayed (2 to 12 h) then multi-organ failure",
    "default_severity": "fatal",
    "references": [
     "REF-2617",
@@ -208,7 +208,7 @@
    "toxic_principle": "Cicutoxin (a C17 polyacetylene convulsant)",
    "toxicity": "One of the most violently poisonous temperate plants; the chambered, sweet-smelling rootstock causes rapid onset of severe, recurrent seizures and can be fatal within hours.",
    "toxicity_category": "neurotoxic",
-   "onset": "Very rapid (15–60 min)",
+   "onset": "Very rapid (15 to 60 min)",
    "default_severity": "fatal",
    "references": [
     "REF-2615"
@@ -291,7 +291,7 @@
    "toxic_principle": "Cyanogenic glycosides and ebulin (a ribosome-inactivating lectin)",
    "toxicity": "A herbaceous elder relative whose berries and foliage are markedly more toxic than true elder; ingestion causes severe nausea, vomiting and diarrhoea. Its flat-topped white flower clusters and dark berries are easily confused with elder.",
    "toxicity_category": "gastrointestinal",
-   "onset": "Rapid (30 min–a few hours)",
+   "onset": "Rapid (30 min to a few hours)",
    "default_severity": "dangerous",
    "references": [
     "REF-2633",
@@ -333,13 +333,14 @@
     "fool's cicely"
    ],
    "toxic_principle": "Polyacetylenes (aethusin, aethusanol) and related compounds",
-   "toxicity": "A hemlock relative that mimics parsley and chervil; ingestion has caused burning of the mouth, nausea, vomiting and neurological symptoms, particularly in children — treat any parsley look-alike with a foul or garlicky smell as suspect.",
+   "toxicity": "A hemlock relative that mimics parsley and chervil; ingestion has caused burning of the mouth, nausea, vomiting and neurological symptoms, particularly in children. Treat any parsley look-alike with an unpleasant or garlic-like smell as suspect. A parsley smell is not proof, because this plant can smell slightly of parsley too.",
    "toxicity_category": "neurotoxic",
    "onset": "Rapid (under a few hours)",
    "default_severity": "dangerous",
    "references": [
     "REF-2613",
-    "REF-2614"
+    "REF-2614",
+    "REF-8216"
    ]
   },
   {
@@ -381,9 +382,9 @@
     "deadly Galerina"
    ],
    "toxic_principle": "Amatoxins (α-amanitin)",
-   "toxicity": "Contains the same liver-destroying amatoxins as the death cap; a few of these small brown mushrooms can kill. Symptoms are deceptively delayed (6–24 h) — vomiting and diarrhoea, apparent recovery, then catastrophic liver failure.",
+   "toxicity": "Contains the same liver-destroying amatoxins as the death cap; a few of these small brown mushrooms can kill. Symptoms are deceptively delayed (6 to 24 h) - vomiting and diarrhoea, apparent recovery, then catastrophic liver failure.",
    "toxicity_category": "cytotoxic",
-   "onset": "Delayed (6–24 h; deceptively symptom-free early)",
+   "onset": "Delayed (6 to 24 h; deceptively symptom-free early)",
    "default_severity": "fatal",
    "references": [
     "REF-2624",
@@ -425,10 +426,11 @@
    "toxic_principle": "Furanocoumarins (furocoumarins, e.g. psoralens)",
    "toxicity": "The clear, watery sap makes skin hypersensitive to sunlight; contact followed by sun exposure causes severe blistering burns (phytophotodermatitis) and long-lasting scars, and sap in the eye can damage sight. Not a poison by ingestion but a serious contact hazard for anyone gathering tall umbellifers.",
    "toxicity_category": "dermatotoxic",
-   "onset": "Skin reaction develops 15 min–2 h after sun exposure; blisters peak 2–3 days later",
+   "onset": "Can start as soon as 15 minutes after sap gets on the skin; with sunlight, severe burns within 24 to 48 hours",
    "default_severity": "irritant",
    "references": [
-    "REF-2616"
+    "REF-2616",
+    "REF-8194"
    ]
   },
   {
@@ -467,7 +469,7 @@
    "toxic_principle": "Oenanthotoxin (a C17 polyacetylene convulsant, akin to cicutoxin)",
    "toxicity": "Among the most poisonous plants in Britain; the fleshy, parsnip-like roots (\"dead man's fingers\") are intensely toxic and cause vomiting, violent convulsions and death; often smells pleasant, which disarms foragers.",
    "toxicity_category": "neurotoxic",
-   "onset": "Very rapid (30 min–3 h)",
+   "onset": "Very rapid (30 min to 3 h)",
    "default_severity": "fatal",
    "references": [
     "REF-2612"
@@ -486,7 +488,7 @@
    "toxic_principle": "Illudin S and related sesquiterpenes",
    "toxicity": "A clustered orange wood-rotting mushroom with true, sharp-edged gills (that glow faintly in the dark); eating it causes severe vomiting and cramps, though it is rarely fatal. Confused with chanterelles and, when growing on wood, with oyster mushrooms.",
    "toxicity_category": "gastrointestinal",
-   "onset": "Rapid (30 min–3 h)",
+   "onset": "Rapid (30 min to 3 h)",
    "default_severity": "dangerous",
    "references": [
     "REF-2630",
@@ -527,7 +529,7 @@
    "toxic_principle": "Cardiac glycosides (convallatoxin, convalloside)",
    "toxicity": "Whole plant is poisonous; its broad green spring leaves are notoriously confused with wild garlic (ramsons) before flowering, and ingestion can cause vomiting and serious, potentially fatal heart-rhythm disturbances.",
    "toxicity_category": "cardiotoxic",
-   "onset": "Delayed (1–several hours)",
+   "onset": "Delayed (1 to several hours)",
    "default_severity": "fatal",
    "references": [
     "REF-2621",
@@ -691,13 +693,14 @@
     "fire coral fungus"
    ],
    "toxic_principle": "Macrocyclic trichothecene mycotoxins (satratoxin H and related satratoxins, roridins, verrucarol) that inhibit protein synthesis and cell division.",
-   "toxicity": "One of the few deadly-poisonous fungi. Its bright red, antler- or coral-like fruit bodies contain macrocyclic trichothecenes; even a small amount taken as food or tea causes early gastrointestinal upset followed by delayed multi-organ failure - pancytopenia, skin desquamation, liver and kidney failure and disseminated intravascular coagulation - and has repeatedly caused death. In its immature stage it resembles the medicinal fungi Ganoderma lucidum (reishi/lingzhi) and Cordyceps militaris and has been collected in mistake for them. Occurs in East Asia (Korea, Japan, China) and has been reported spreading elsewhere.",
+   "toxicity": "One of the few deadly-poisonous fungi. Its orange to red fruit bodies look like fingers, antlers or coral and contain macrocyclic trichothecenes; even a small amount taken as food or tea causes early gastrointestinal upset followed by delayed multi-organ failure - pancytopenia, skin desquamation, liver and kidney failure and disseminated intravascular coagulation - and has repeatedly caused death. In its immature stage it resembles the medicinal fungi Ganoderma lucidum (reishi/lingzhi) and Cordyceps militaris and has been collected in mistake for them. Occurs in East Asia (Korea, Japan, China) and has been reported spreading elsewhere.",
    "toxicity_category": "cytotoxic",
    "onset": "Early gastrointestinal symptoms within hours; delayed pancytopenia and organ failure over days",
    "default_severity": "fatal",
    "references": [
     "REF-2659",
-    "REF-2660"
+    "REF-2660",
+    "REF-8176"
    ]
   },
   {
@@ -715,7 +718,7 @@
    "toxic_principle": "Coniine and γ-coniceine (piperidine alkaloids)",
    "toxicity": "Ingestion causes burning of the mouth, salivation, muscle weakness and an ascending paralysis that can stop breathing; a few leaves or seeds can be fatal, and the mind stays clear as paralysis sets in.",
    "toxicity_category": "neurotoxic",
-   "onset": "Rapid (30 min–2 h)",
+   "onset": "Rapid (30 min to 2 h)",
    "default_severity": "fatal",
    "references": [
     "REF-2610",
@@ -908,7 +911,7 @@
    "toxic_principle": "Steroidal alkaloids (protoveratrines, veratridine, jervine)",
    "toxicity": "The classic and repeatedly fatal mix-up for foragers gathering yellow gentian; the root and early rosette cause vomiting, a dangerously slow heartbeat and collapse in blood pressure within hours.",
    "toxicity_category": "cardiotoxic",
-   "onset": "Rapid (30 min–4 h)",
+   "onset": "Rapid (30 min to 4 h)",
    "default_severity": "fatal",
    "references": [
     "REF-2599",
@@ -1038,23 +1041,25 @@
      "kingdom": "plant",
      "severity": "irritant",
      "confused_part": "Fleshy leaves harvested for their soothing gel; agave forms a very similar large rosette of thick, pointed succulent leaves.",
-     "confusion_context": "Aloe vera is grown and harvested for the clear soothing gel inside its fleshy leaves. Agave (Agave americana and relatives) forms a very similar rosette of thick, pointed succulent leaves and, as Gardening Know How notes, the two are easily confused if you have not grown both. But agave is not soothing: its sap contains calcium oxalate raphides, steroidal saponins and acrid oils, and peer-reviewed dermatology reports document painful irritant contact dermatitis (even purpura) from agave sap. Applying or ingesting agave sap in mistake for aloe gel can burn the skin, mouth and gut. Because both are common houseplants and garden succulents, this is a realistic mix-up.",
+     "confusion_context": "Aloe vera is grown and harvested for the clear soothing gel inside its fleshy leaves. Agave (Agave americana and relatives) forms a very similar rosette of thick, pointed succulent leaves and, as Gardening Know How notes, the two are easily confused if you have not grown both. But agave is not soothing: its sap contains calcium oxalate raphides, steroidal saponins and acrid oils, and peer-reviewed dermatology reports document painful irritant contact dermatitis (even purpura) from agave sap. A woman who ate a leaf of American agave in mistake for aloe had a numb throat and needed her stomach pumped. Because both are common houseplants and garden succulents, this is a realistic mix-up.",
      "distinguishing_features": [
-      "Inside the leaf (decisive): snap or cut a leaf. Aloe leaves are soft and filled with clear, slippery gel. Agave leaves are tough and fibrous/stringy with no gel - you cannot easily snap them by hand.",
-      "Leaf tip and edge: agave leaves end in one hard, sharp terminal spine and often have stiff sharp teeth; aloe has softer, more pliable leaves with soft whitish teeth and no rigid terminal spike.",
+      "Inside the leaf: aloe leaves are soft and filled with gel, and agave leaves are fibrous. Do not cut or snap a leaf to find out, because agave sap irritates the skin.",
+      "Leaf tip and edge: most agaves have a hard, sharp spine at the tip of each leaf and sharp teeth along the edge. Aloe vera has soft leaves with small white teeth.",
       "Whole plant over time: aloe flowers repeatedly on a branched stalk and lives on; agave typically flowers only once, on a huge tall stalk, then dies."
      ],
-     "key_test": "Cut a leaf. Clear, slippery gel inside a soft leaf = aloe (safe gel). A tough, fibrous leaf with no gel, ending in a hard sharp spine = agave - its sap is an irritant that can burn skin, mouth and gut, so do not use it. When in doubt, do not apply or consume it unless you are certain it is aloe.",
+     "key_test": "Look at the tip and the edge of the leaves, and do not cut the plant. A hard, sharp spine at the tip, or hard, sharp teeth along the edge = agave: its sap irritates the skin and eating it is dangerous, so do not use it. Soft leaves with small white teeth point to aloe. Use gel only from a plant you bought as Aloe vera. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2671",
       "REF-2669",
-      "REF-2670"
+      "REF-2670",
+      "REF-8191",
+      "REF-8192"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "vaccinium-macrocarpon",
@@ -1153,12 +1158,16 @@
      "confused_part": "The huge hollow stems and large divided leaves of a tall umbellifer.",
      "confusion_context": "Giant hogweed has the same broad silhouette as angelica (very tall hollow stem, big divided leaves, large umbrella-shaped flower heads) and grows in similar damp margins. Its main hazard is contact, not eating: its sap contains furanocoumarins that make skin blister and burn severely in sunlight (phytophotodermatitis), leaving long-lasting scars.",
      "distinguishing_features": [
-      "Size: giant hogweed is enormous - 2 to 5 m tall, with leaves up to 1 to 1.5 m and umbels up to about 50 cm across - dwarfing angelica.",
-      "Stem surface: hogweed stems are green with purple blotches AND covered in coarse, stiff white bristles; angelica's stem is smooth and hairless."
+      "Size: a full-grown giant hogweed can be 5 m tall or more, with leaves up to 1.5 m wide and umbrella-shaped flower heads up to 60 cm across. A low plant can still be giant hogweed, because in its first year it has only leaves.",
+      "Stem and leaf-stalks: giant hogweed has purple blotches and stiff bristles. A smooth stem is not proof of angelica, because poison hemlock has one too."
      ],
-     "key_test": "A massive (over about 2 m) stem with purple blotches AND coarse white bristly hairs = giant hogweed - do not cut or handle it with bare skin, because its sap causes severe sunlight burns. Angelica's stem is smooth and hairless.",
+     "key_test": "Stiff bristles or purple blotches on a stem or leaf-stalk: do not touch the plant, whatever its size. It may be giant hogweed, and its sap and sunlight together cause severe burns. In its first year giant hogweed has only leaves and no tall stem. A smooth stem is not proof of angelica. If you are unsure of a plant, do not touch it.",
      "references": [
-      "REF-2616"
+      "REF-2616",
+      "REF-8165",
+      "REF-8193",
+      "REF-8194",
+      "REF-8195"
      ],
      "status": "approved"
     }
@@ -1264,18 +1273,19 @@
       "Leaf arrangement (most decisive; check the twig): bay leaves grow singly, alternating along the twig. Oleander leaves grow in opposite pairs or in rings (whorls) of 3 or 4 at the same point on the stem.",
       "Leaf shape: oleander leaves are long, narrow and lance-shaped, about 10-18 cm long, with a sharp tip and a prominent midrib. Bay leaves are shorter and broader, oval to oblong, tapering to a point.",
       "Stalk and edge: bay has a red leaf-stalk and a slightly wavy leaf edge. Oleander leaves sit on a short stalk.",
-      "Smell: bay leaves are aromatic; oil cells in the leaf give the familiar bay smell when it is crushed. Use smell only as a supporting check, together with the twig.",
+      "Smell is not proof: bay leaves are aromatic, but do not crush a leaf to find out what it is.",
       "Flowers: oleander bears showy funnel-shaped flowers in white, pink, salmon or apricot at the branch tips from late spring to late summer.",
       "A loose leaf is not enough: both are leathery, dark green and glossy, so a single picked leaf is hard to identify on its own."
      ],
-     "key_test": "Look at the twig, not just the leaf. Leaves set singly, alternating along the twig, oval to oblong with a red stalk and a warm bay smell when crushed = bay. Long, narrow, sharply pointed leaves in pairs or rings of 3-4 around the stem, often on a shrub with showy pink or white funnel-shaped flowers = oleander - do not use it; it is a heart poison. If you cannot see how the leaves sit on the twig, do not use them.",
+     "key_test": "Look at the twig, not just the leaf. Leaves in pairs or in rings of 3 or 4 around the stem = oleander: do not use any part, it is a heart poison. Leaves set singly, alternating along the twig, point to bay, but cherry laurel has them too, so check that warning as well. If you cannot see how the leaves sit on the twig, do not use them.",
      "references": [
       "REF-5435",
       "REF-5790",
       "REF-5791",
       "REF-2657",
       "REF-5788",
-      "REF-5789"
+      "REF-5789",
+      "REF-8201"
      ],
      "status": "approved"
     },
@@ -1287,21 +1297,23 @@
      "confused_part": "Glossy evergreen leaves gathered for use as bay/laurel seasoning; cherry laurel leaves closely resemble bay leaves and have been collected in mistake for them.",
      "confusion_context": "Cherry laurel (Prunus laurocerasus) is a very common evergreen hedging shrub whose thick glossy leaves closely resemble those of culinary bay (Laurus nobilis). A peer-reviewed study (Malaspina et al., 2022, Toxins) documents that in the Mediterranean region cherry laurel is sometimes collected instead of bay laurel - dangerous because cherry laurel leaves contain cyanogenic glycosides (prunasin, prulaurasin, amygdalin). When the leaves are crushed, chewed or cooked they release hydrogen cyanide, which blocks the body's use of oxygen; poisoning can cause headache, breathlessness, vomiting and convulsions, and severe cases (especially in children) can be fatal. Because a single bay-like leaf added to a dish is a realistic swap, this is a genuine kitchen hazard.",
      "distinguishing_features": [
-      "SMELL (decisive): crush the leaf. True bay smells warm, spicy and camphoraceous (the familiar bay-leaf aroma). Cherry laurel smells of bitter almonds or marzipan - that almond smell is released cyanide and is a danger sign, not a seasoning.",
-      "Leaf margin: bay leaves have smooth, slightly wavy (undulate) edges with no teeth. Cherry laurel leaves have finely serrated (toothed) edges.",
-      "Petiole and glands: the bay leaf-stalk is reddish and the underside is plain. Cherry laurel has a green leaf-stalk and 2-4 small nectary glands visible on the underside near the leaf base.",
-      "Shape and texture: bay is oblong and tapers to a point, up to about 10 cm; cherry laurel leaves are larger, broader (widest near the tip) and very thick and leathery."
+      "Smell is not proof: crushed bay smells spicy and crushed cherry laurel smells of bitter almonds, but do not crush a leaf to find out. The almond smell is a danger sign, because crushed cherry laurel leaves release cyanide.",
+      "Leaf edge: cherry laurel leaves can have a finely toothed edge, but some have almost no teeth, so a smooth edge is not proof of bay.",
+      "Stalk and glands: bay has a red leaf-stalk and no glands. Cherry laurel has a green leaf-stalk and a few small glands (dots) on the underside of the leaf, close to the stalk.",
+      "Shape and texture: bay is oblong and tapers to a point; cherry laurel leaves are usually larger, broader (widest near the tip) and very thick and leathery."
      ],
-     "key_test": "Crush a leaf and smell it, then check the edge. A warm camphoraceous bay aroma with a smooth wavy (untoothed) margin and a reddish stalk = true bay - safe. A bitter-almond/marzipan smell with a finely toothed (serrated) margin and small green glands under the leaf base = cherry laurel - do NOT cook with it; the almond smell is cyanide.",
+     "key_test": "Look at the stalk and the underside of the leaf. A green stalk, small glands (dots) on the underside close to the stalk, or a toothed edge: treat it as cherry laurel and do not cook with it, because it releases cyanide. Some cherry laurel leaves have almost no teeth, so a smooth edge is not proof of bay. A red stalk and no glands point to bay. Do not crush a leaf to smell it. If you are unsure of a leaf, do not use it.",
      "references": [
       "REF-2657",
-      "REF-2658"
+      "REF-2658",
+      "REF-8200",
+      "REF-8201"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "epilobium-parviflorum",
@@ -1385,13 +1397,16 @@
      "confused_part": "Dark blue-black berries gathered for food; privet bears clusters of similar-looking mildly toxic black berries.",
      "confusion_context": "Bilberry (Vaccinium myrtillus) is foraged for its single dark blue-black berries on a low moorland shrub. As the Foraging Course Company notes, it may be confused with privet (Ligustrum), whose berries are mildly toxic; privet berries can cause vomiting, diarrhoea and stomach pain, occasionally more seriously in children. The decisive difference is that privet berries hang in dense clusters on a tall hedge shrub, whereas bilberries are borne singly on a low plant. Because both are dark berries, checking how they are borne matters.",
      "distinguishing_features": [
-      "Berry arrangement (decisive): bilberries grow SINGLY (one berry per stalk), each with a small crown/ring at the top, on a low (under ~50 cm) hairless shrub with bright-green oval leaves. Privet berries grow in dense CLUSTERS (panicles) on a tall hedge shrub with paired untoothed leaves.",
-      "Flesh: bilberry flesh is red-purple and stains the fingers and mouth; privet berries do not have that juicy staining bilberry flesh.",
+      "Berry arrangement: bilberries grow singly, one berry per stalk, each with a small crown at the end, on a low shrub (under about 50 cm). Privet berries grow in dense clusters on a tall hedge shrub. Single berries alone are not proof, because deadly nightshade has them too.",
+      "Leaves: bilberry has small leaves with fine teeth along the edge. Privet leaves sit in pairs and have a smooth edge.",
       "Habitat: bilberry grows on heaths, moors and open woodland; privet is a hedge and scrub shrub, often planted."
      ],
-     "key_test": "Look at how the berries are held. Single berries (each with a little crown) on a low moorland shrub with red-purple staining flesh = bilberry. Berries in dense clusters on a tall hedge shrub = privet - mildly toxic, do not eat. If the berries are clustered rather than single, do not gather them.",
+     "key_test": "Look at how the berries are held. Berries in clusters on a tall hedge shrub are not bilberries: it may be privet, do not eat them. Single berries, each with a small crown, on a low shrub (up to about 50 cm) with finely toothed leaves point to bilberry. Single berries alone are not proof, because deadly nightshade has single, shiny black berries too, so check that warning as well. If you are unsure of a plant, leave it.",
      "references": [
-      "REF-2697"
+      "REF-2697",
+      "REF-8135",
+      "REF-8137",
+      "REF-8212"
      ],
      "status": "approved"
     }
@@ -1671,21 +1686,23 @@
      "confused_part": "Yellow-flowered plant gathered for its flowering tops; toxic ragwort shares the yellow colour and the same rough, disturbed grassland.",
      "confusion_context": "Canadian goldenrod (Solidago canadensis) is gathered for its yellow flowering tops. As foraging guidance notes, goldenrod has toxic look-alikes - notably ragwort (Jacobaea vulgaris / Senecio jacobaea), a yellow-flowered weed of the same rough grassland and roadside habitats. Ragwort contains hepatotoxic pyrrolizidine alkaloids that cause cumulative liver damage (veno-occlusive disease) and can be fatal, with the highest risk once the plant is cut or dried into herbal material. Because both are yellow-flowered plants of the same ground, correct identification matters before gathering.",
      "distinguishing_features": [
-      "Flowers (decisive): goldenrod carries many tiny flower heads packed into a one-sided, plume-like panicle. Ragwort has larger, open, daisy-like yellow flowers (with about 13 spreading ray petals) in flat-topped clusters, and far fewer heads.",
-      "Leaves: goldenrod leaves are simple, lance-shaped and toothed; ragwort leaves are blunter, deeply lobed and ruffled ('kale-like').",
+      "Flowers: goldenrod carries many tiny flower heads, only about 3 mm across, along one side of its plume-like branches. Ragwort has open, daisy-like yellow flowers, 1.5 to 2 cm across, with about 13 petals, in flat-topped clusters.",
+      "Leaves: goldenrod leaves are narrow and toothed, but not divided. Ragwort leaves along the stem are deeply lobed and ragged, but its lowest leaves can be undivided, so look at the upper leaves.",
       "Growth: Canadian goldenrod forms tall (up to ~1.5 m) clonal stands from creeping rhizomes; ragwort is a shorter, branched biennial/short-lived perennial."
      ],
-     "key_test": "Look at the flower heads. Many tiny florets in a feathery, one-sided plume on a tall leafy stem = goldenrod. Larger, open, daisy-like yellow flowers with about 13 petals and ruffled lobed leaves = ragwort - liver-toxic, do not gather it.",
+     "key_test": "Look at the flowers and at the leaves along the stem. Open, daisy-like yellow flowers, each with about 13 petals, in flat-topped clusters, or deeply lobed, ragged leaves = ragwort: it damages the liver, do not gather it. Many tiny flower heads, only about 3 mm across, in a plume, and narrow, undivided leaves all the way up the stem, point to goldenrod. Check every stem in your bunch. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2705",
       "REF-2689",
-      "REF-2690"
+      "REF-2690",
+      "REF-3183",
+      "REF-8203"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-08-04"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "carum-carvi",
@@ -1853,16 +1870,18 @@
      "confused_part": "Whole above-ground plant (stems and leaves) gathered raw from the same low, weedy, disturbed ground where chickweed is picked. Every part carries the caustic milky latex.",
      "confusion_context": "Petty spurge (radium weed, Euphorbia peplus) is a small sprawling annual of gardens, paths and disturbed soil - the exact habitat chickweed is foraged from - and is repeatedly named by foraging authorities as the poisonous lookalike of chickweed. The hazard is chemical injury from its latex: the diterpene-ester sap (ingenol mebutate, confirmed in E. peplus by Ramsay et al. 2011) is caustic to skin, lips, mouth and especially the eye. Euphorbia latex in the eye behaves like an alkaline chemical burn and has caused keratouveitis, corneal epithelial defects, hypopyon and temporary vision loss in published case reports (Merani et al. 2007; Fleischman et al. 2012). Breaking a plant open in the hand and eating it transfers this caustic sap to lips, mouth and gut.",
      "distinguishing_features": [
-      "SNAP TEST (decisive): petty spurge instantly bleeds a white MILKY latex from any broken stem or leaf. Chickweed NEVER produces milky sap - torn chickweed shows only clear juice and a stretchy elastic inner thread.",
+      "Milk: petty spurge bleeds a white, milky sap from any broken stem or leaf, and chickweed never does. Do not break a stem to test it, because the milk burns the lips and can injure the eyes.",
       "Stem: petty spurge has a smooth, round, hairless stem. Chickweed has one distinct line of fine white hairs running up just one side of the stem, switching sides at each leaf node.",
       "Flowers: petty spurge has tiny green cup-shaped flower structures (cyathia) with no true petals. Chickweed has small white star flowers whose five petals are so deeply cleft they look like ten."
      ],
-     "key_test": "Break a stem. If a white milky latex oozes out it is spurge - discard it and keep it away from mouth and eyes. Chickweed yields only clear juice and a stretchy inner thread, never milk.",
+     "key_test": "Look at the stem. A smooth stem without any hairs, or small green, cup-shaped flowers: leave it, it may be petty spurge. A line of fine hairs down one side of the stem, and white flowers with five petals split so deeply that they look like ten, point to chickweed. Do not break a stem to test it. If white milk appears while you are picking, it is not chickweed: throw the plants away, wash your hands and keep the milk away from your eyes and mouth.",
      "references": [
       "REF-2636",
       "REF-2637",
       "REF-2638",
-      "REF-2639"
+      "REF-2639",
+      "REF-8207",
+      "REF-8208"
      ],
      "status": "approved"
     },
@@ -1874,22 +1893,24 @@
      "confused_part": "Whole leafy plant (stems and leaves) picked raw from cultivated or weedy ground, especially before flowering; all parts contain the toxic saponins.",
      "confusion_context": "Scarlet pimpernel (Lysimachia arvensis, syn. Anagallis arvensis) is a low sprawling annual of the same disturbed weedy ground where chickweed is gathered and shares the small-leaved trailing habit, so pre-flowering shoots can be mistaken for chickweed. It contains haemolytic saponins; the University of California notes it can be toxic to livestock and humans, with toxicity ranging from virtually nontoxic to fatally toxic. Genuine lethal potential is on record: Schneider (1978) experimentally reproduced fatal nephrosis with uraemia and renal cortical necrosis by dosing sheep with the plant. The realistic human outcome from eating it in a salad is gastrointestinal upset, but it is not food.",
      "distinguishing_features": [
-      "Stem: scarlet pimpernel has a hairless stem that is distinctly SQUARE (four-angled) in cross-section, with no line of hairs. Chickweed has a rounded stem bearing one line of fine hairs up a single side that switches sides at each node.",
+      "Stem: chickweed has one line of fine hairs down one side of the stem, which changes sides at each leaf joint. Scarlet pimpernel has a square stem without that line. A square stem alone does not settle it, because some sources describe the chickweed stem as round and others as four-sided.",
       "Leaves: pimpernel leaves are stalkless (sessile) and clasp the square stem in opposite pairs. Chickweed's lower leaves have a clear stalk (petiole).",
       "Flowers: pimpernel flowers are salmon-orange (occasionally brick-red, blue or white) with five rounded un-notched petals. Chickweed flowers are white with five deeply cleft petals looking like ten. Any salmon-orange flower rules out chickweed.",
-      "Neither plant has milky sap, so the milky-latex test does NOT separate chickweed from pimpernel - use the square hairless stem, sessile opposite leaves and orange flowers instead."
+      "Neither plant has milky sap, so clear juice is not proof of chickweed."
      ],
-     "key_test": "Roll the stem between your fingers. Pimpernel's stem is square-edged and hairless all round; chickweed's rounded stem carries a single line of hairs on one side that jumps sides at each node. If flowers are present, any salmon-orange flower means it is not chickweed.",
+     "key_test": "Look at the stem. No line of hairs = not chickweed: leave it. Salmon-orange, red or blue flowers, or petals that are not split: do not eat it, it may be scarlet pimpernel. A line of fine hairs down one side of the stem, and white flowers with five petals split so deeply that they look like ten, point to chickweed. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2640",
       "REF-2641",
-      "REF-2639"
+      "REF-2639",
+      "REF-8207",
+      "REF-8209"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-06"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "capsicum-annuum",
@@ -1983,20 +2004,22 @@
      "distinguishing_features": [
       "Leaf margin (most decisive): comfrey leaves are entire - a smooth, unbroken edge. Foxglove leaves are finely toothed or scalloped along the whole margin.",
       "Comfrey leaf bases run down the stem as raised wings (decurrent), so the stem looks winged; foxglove leaves narrow to a stalk and do not wing the stem.",
-      "Comfrey hairs are stiff, coarse and bristly (rough to the touch); foxglove leaves are softly downy and velvety, with a grey-felted, net-veined underside. Do not rely on hairiness alone - both feel hairy."
+      "Comfrey hairs are stiff, coarse and bristly (rough to the touch); foxglove leaves are softly downy and velvety, with a grey-felted, net-veined underside. Do not rely on hairiness alone - both feel hairy.",
+      "Flowers: comfrey has clusters of small, bell-shaped flowers. Foxglove has a tall spike of large, tube-shaped flowers."
      ],
-     "key_test": "Look closely at the leaf edge: a smooth, untoothed margin plus a leaf base that runs down the stem as a wing = comfrey. A continuous line of small teeth or scallops along the edge = foxglove - do not use it. If the margin is not clearly untoothed, do not forage.",
+     "key_test": "Look at the whole leaf edge. Small teeth along the edge = foxglove: do not use it. A smooth edge, and leaf bases that run down the stem as wings, point to comfrey. Young plants have only leaves at the ground and are the hardest to tell apart, so gather only from plants you have seen in flower: comfrey has clusters of small, bell-shaped flowers, foxglove a tall spike of large tubes. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2603",
       "REF-2604",
       "REF-2608",
-      "REF-5668"
+      "REF-5668",
+      "REF-8186"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-06"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "juniperus-communis",
@@ -2051,7 +2074,7 @@
       "In flower they are very different: sorrel sends up summer spikes of many small red to yellow flowers; foxglove has a tall spike of pink-purple, tube-shaped flowers with darker spots on the lower lip.",
       "Do not taste a leaf to identify it; check the leaf base instead."
      ],
-     "key_test": "Check the base of every leaf you pick. Two pointed tails at the leaf base, giving an arrow shape, on a shiny leaf = sorrel. An oval, hairy leaf with a toothed edge and no tails = foxglove - do not eat it; it is a heart poison. If any leaf in your bunch lacks the tails, throw the whole bunch away.",
+     "key_test": "Check the base of every leaf you pick. No pointed tails at the base, or a hairy leaf with a toothed edge: do not eat it, it may be foxglove, a heart poison. Two sharply pointed tails, giving an arrow shape, on a shiny leaf point to sorrel. Rounded tails can be lords-and-ladies, which is poisonous too. If any leaf in your bunch lacks the pointed tails, throw the whole bunch away.",
      "references": [
       "REF-5639",
       "REF-5792",
@@ -2083,7 +2106,7 @@
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "oxalis-stricta",
@@ -2115,21 +2138,23 @@
      "confused_part": "Bright orange-red club-shaped fruit bodies collected from the wild as a cordyceps tonic; the erect red antler-/club-like fruit bodies of poison fire coral resemble the orange clubs of Cordyceps.",
      "confusion_context": "Cordyceps militaris produces small, bright orange, club-shaped fruit bodies and is prized as a health tonic in East Asia, where wild specimens are collected. Poison fire coral (Podostroma cornu-damae) is a deadly trichothecene-containing fungus whose erect red, antler- or coral-like clubs closely resemble Cordyceps. The Royal Society of Chemistry reports it has often been mistaken for Cordyceps sobolifera as well as two other edible mushrooms, Ganoderma lucidum and Cordyceps militaris, and forensic case reports document deaths from ingesting it (multiple organ failure, pancytopenia). Because it is confused specifically with cordyceps by foragers, this is a lethal look-alike.",
      "distinguishing_features": [
-      "Substrate (decisive): true Cordyceps militaris grows OUT OF a buried insect - a mummified caterpillar or pupa - which you find if you dig at the base. Poison fire coral grows from soil or buried wood and roots, never from an insect host.",
-      "Form: Cordyceps militaris is a small (about 2-8 cm) simple or sparingly branched orange club with a minutely roughened fertile head. Poison fire coral forms deeper blood-red, often branched antler- or coral-like clubs.",
-      "Colour: Cordyceps militaris is orange to orange-red; poison fire coral is a brighter blood-red."
+      "Where it grows: Cordyceps militaris grows out of a moth pupa (the resting stage of a moth) that is buried in the ground, so from above it seems to come out of the soil. Poison fire coral comes out of the ground too, in broadleaf woods. Do not dig one up to look for the insect.",
+      "Shape: Cordyceps militaris is a small orange club, rarely branched. Poison fire coral can look like slender fingers coming out of the ground, single or in groups, or like red antlers. A single, unbranched club can be either of them.",
+      "Colour is not proof: Cordyceps militaris is bright orange to scarlet-orange, and poison fire coral ranges from orange to red."
      ],
-     "key_test": "Dig up the base. True Cordyceps militaris emerges from a buried insect (a caterpillar or pupa) - the mummified host is the proof. A red or orange club or antler arising from soil or wood with NO insect host, especially if branched and blood-red, may be poison fire coral (Podostroma cornu-damae), which can kill. If there is no insect host, do not consume it; confirm with an expert.",
+     "key_test": "Do not decide by colour or shape. Both can be orange to red clubs coming up out of the ground, and the insect that Cordyceps grows from is buried, so you cannot see it. Treat every wild red or orange club as poison fire coral, which can kill: do not pick it, dig it up or touch it, because its juice harms the skin. Use cultivated Cordyceps, or have a fungus expert identify a wild one.",
      "references": [
       "REF-2661",
       "REF-2659",
-      "REF-2660"
+      "REF-2660",
+      "REF-8176",
+      "REF-8177"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "coriandrum-sativum",
@@ -2170,19 +2195,20 @@
      "distinguishing_features": [
       "BRACTEOLE 'beard' (in flower): fool's parsley bears 3-4 long, narrow, downward-hanging strongly reflexed bracteoles on the outer side of each secondary umbel - a distinctive drooping beard. Coriander umbels have no such drooping bracteoles.",
       "Leaves: fool's parsley is hairless, with darker, glossier, finely divided leaves.",
-      "Smell is not proof: crushed fool's parsley smells foul and mouse-like, and that is reason enough to throw it away. A coriander smell from one plant says nothing about the plant next to it."
+      "Smell is not proof: crushed fool's parsley smells unpleasant, and that is reason enough to throw it away, but it can also smell slightly of parsley. A coriander smell from one plant says nothing about the plant next to it."
      ],
      "key_test": "In flower, look under the small flower clusters: 3-4 long, drooping bracteoles (the 'beard') = fool's parsley - do not eat it. Coriander has no such beard. Before flowering this check is not possible, so use only coriander you sowed yourself and can recognise, or buy it. A pleasant smell is not proof that every leaf in the bunch is coriander.",
      "references": [
       "REF-2613",
       "REF-2614",
-      "REF-2653"
+      "REF-2653",
+      "REF-8216"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "zea-mays",
@@ -2237,16 +2263,17 @@
       "Flowers/earlier signs: guelder rose has flat white flower heads (with showy outer flowers); woody nightshade has purple star-shaped flowers with a yellow central cone.",
       "Berry shape: guelder rose berries are round and translucent-red; woody nightshade berries are more egg-shaped and hang from a scrambling stem, not a woody shrub."
      ],
-     "key_test": "Check the plant the berries hang on. Round translucent-red berries in flat clusters on an upright shrub with maple-like lobed leaves = guelder rose. Berries on a floppy scrambling vine with arrow-shaped leaves (and purple star flowers earlier in the year) = woody nightshade - toxic, do not pick them.",
+     "key_test": "Check the plant the berries hang on, and follow every bunch back to its own stem, because woody nightshade climbs through hedges. Berries on a climbing or scrambling stem = woody nightshade: it is poisonous, do not pick them. Round, see-through red berries in flat clusters on a shrub with broad, three-lobed leaves point to guelder rose. If you cannot see which stem a bunch belongs to, leave it.",
      "references": [
       "REF-2693",
-      "REF-2694"
+      "REF-2694",
+      "REF-8213"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "oxycoccus-palustris",
@@ -2297,20 +2324,25 @@
      "confused_part": "First-year basal leaf rosette (the foraged leaf, used for tea), before either plant sends up a flower spike.",
      "confusion_context": "Dense-flowered mullein is foraged for the same soft woolly rosette leaves as great mullein and shares the identical dangerous look-alike: foxglove, whose poisonous first-year rosette resembles foraged soft-leaf rosettes and has caused cardiac-glycoside poisonings when eaten as comfrey or borage. The two co-occur in the same disturbed, sunny habitats. Foxglove contains cardiac glycosides and can be fatal.",
      "distinguishing_features": [
-      "Mullein leaves are densely, evenly woolly on BOTH surfaces - a thick silvery-grey felt that gives a soft blanket-like nap and largely hides the veins. Foxglove's upper surface is green and only thinly downy, never a thick silvery felt, and shows a sunken net of veins.",
-      "Foxglove leaves have a distinctly toothed or scalloped margin; mullein margins are entire to only faintly scalloped. Use this only alongside the wool test, not on its own."
+      "Leaves: mullein leaves are thick and soft like felt, densely covered in woolly hairs. Foxglove leaves have prominent veins. Hairs alone are not proof, because first-year foxglove leaves are covered in grey-white hairs on top and are woolly or hairy underneath.",
+      "Leaf edge: foxglove leaves have a toothed or scalloped edge. Mullein leaves can have small, rounded teeth too, so teeth alone do not settle it.",
+      "Flowers: mullein has a dense spike of open yellow flowers with five petals. Foxglove has a tall spike of tube-shaped flowers, usually purple-pink."
      ],
-     "key_test": "Look at the UPPER surface: a thick, even, silvery wool that hides the veins = mullein. A green, matte, net-veined upper surface (only thinly hairy) with a toothed edge = foxglove - do not use it.",
+     "key_test": "Hairy leaves are not proof of mullein, because first-year foxglove leaves are covered in grey-white hairs too. If the veins stand out clearly, or the edge is clearly toothed, treat the plant as foxglove and do not use it. Leaves that look like thick felt, densely covered in woolly hairs, point to mullein. In flower, open yellow flowers with five petals point to mullein; tube-shaped flowers = foxglove. If you are unsure of a plant, wait for the flowers or leave it.",
      "references": [
       "REF-2604",
       "REF-2606",
-      "REF-2609"
+      "REF-2609",
+      "REF-2608",
+      "REF-8184",
+      "REF-8187",
+      "REF-8188"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-06"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "harpagophytum-procumbens",
@@ -2383,21 +2415,27 @@
      "kingdom": "plant",
      "severity": "fatal",
      "confused_part": "Name confusion: 'dropwort' (this plant) vs 'hemlock water-dropwort' (Oenanthe crocata).",
-     "confusion_context": "The share of the name 'dropwort' is a hazard: hemlock water-dropwort (Oenanthe crocata) is one of the deadliest plants in Europe (oenanthotoxin, violent convulsions). The two plants look nothing alike, but a forager going by common name alone could confuse them. This entry exists to make the difference unmistakable.",
+     "confusion_context": "Two different plants are called dropwort. Hemlock water-dropwort (Oenanthe crocata) is probably the most poisonous plant in the British Isles, and its poison causes violent convulsions. The two are not related, but someone going by the common name alone could confuse them.",
      "distinguishing_features": [
-      "Family and form: true dropwort (Filipendula vulgaris, Rosaceae) is a slender plant with a basal rosette of fern-like pinnate leaves and creamy 6-petalled flowers in a loose cyme; hemlock water-dropwort (Oenanthe crocata, Apiaceae/carrot family) is a stout hollow-stemmed plant with celery-like leaves and flat white UMBELS.",
-      "Habitat: Filipendula vulgaris grows in DRY calcareous grassland; Oenanthe crocata grows in WET ground - ditches, streamsides, marshes.",
-      "Root: dropwort has fibrous roots with small bead-like tubers; hemlock water-dropwort has a cluster of large pale fleshy finger-like tubers ('dead man's fingers')."
+      "Leaves: dropwort leaves are divided once, like a feather, into 10 to 40 pairs of deeply cut leaflets, with tiny leaflets in between. Hemlock water-dropwort has shiny leaves that are divided two to four times. Both can look like a fern, so a fern-like leaf is not proof.",
+      "Flowers: dropwort has a loose spray of creamy-white flowers, pinkish on the outside, usually with six petals. Hemlock water-dropwort has small white flowers in umbrella-shaped heads.",
+      "Place: dropwort grows in dry grassland on chalk or limestone. Hemlock water-dropwort grows in wet ground, such as ditches, stream banks and marshes, and sometimes several metres away from the water.",
+      "Root: dropwort has roots with small nodules. Hemlock water-dropwort has a cluster of large, pale, finger-like tubers ('dead man's fingers'), the most poisonous part of the plant. Do not dig up a plant to find out what it is."
      ],
-     "key_test": "If it has flat white umbels, celery-like leaves, a hollow stem and grows in wet ground with fleshy finger-like root tubers, it is hemlock water-dropwort (deadly) - NOT dropwort. True dropwort has fern-like basal leaves, creamy 6-petalled flowers and grows in dry grassland.",
+     "key_test": "Go by the plant, not by the name. Any one of these is enough to leave it alone: white flowers in umbrella-shaped heads, shiny leaves divided two to four times, or wet ground such as a ditch or a stream bank. It may be hemlock water-dropwort, which is deadly. Leaves divided once, like a feather, into many pairs of small leaflets, and a loose spray of creamy-white flowers, usually with six petals, point to dropwort. Do not dig up a plant to find out what it is. If you are unsure of a plant, leave it.",
      "references": [
-      "REF-2612"
+      "REF-2612",
+      "REF-3257",
+      "REF-3998",
+      "REF-8168",
+      "REF-8169",
+      "REF-8179"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-10"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "sambucus-nigra",
@@ -2415,11 +2453,11 @@
      "confused_part": "Flower heads and ripe black berries, gathered mistaking them for elderflower or elderberry.",
      "confusion_context": "Dwarf elder (danewort) is a close relative of elder with very similar flat-topped white flower clusters and small black berries, and the two grow in the same hedgerows and waste ground. But all parts of dwarf elder are toxic - it contains ebulin, a ricin-related toxin, plus cyanogenic compounds - and eating the flowers or berries causes severe nausea, vomiting and diarrhoea. (Even true elderberry must be cooked before eating.)",
      "distinguishing_features": [
-      "Stem: elder is a woody shrub or small tree (up to several metres) with bark and woody stems that persist through winter; dwarf elder is herbaceous - soft green non-woody stems, no bark, about 1 to 2 m, dying back to the ground each year and re-sprouting in dense colonies. A woody, bark-covered stem means it is NOT dwarf elder.",
+      "Stem: elder is a woody shrub or small tree (up to several metres) with bark, and its stems stay through the winter. Dwarf elder has soft, green stems without bark, about 1 to 2 m tall, which die back to the ground each year and grow again in dense colonies.",
       "Anthers: dwarf-elder flowers have contrasting purple or dark-red anthers; elder flowers have cream-to-yellow anthers.",
       "Berries: elder's ripe berry clusters droop and hang down; dwarf elder holds its flower and fruit heads erect, facing upward."
      ],
-     "key_test": "Check the stem: a hard, woody, bark-covered stem that persists year-round = elder (its cooked flowers and berries are a safe food). A soft, green, non-woody stem forming a dense colony that dies back each winter = dwarf elder - do not eat it. Purple anthers and upward-facing berry heads confirm dwarf elder.",
+     "key_test": "Check the stem. A soft, green stem without bark: treat it as dwarf elder and do not eat any part. Purple or dark red tips on the stamens (the pollen stalks), or berry heads that point upwards, are signs of dwarf elder too. A hard, woody stem with bark points to elder. Elder berries must be cooked before eating. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2633",
       "REF-2634",
@@ -2429,7 +2467,7 @@
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-06"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "inula-helenium",
@@ -2458,21 +2496,25 @@
      "confused_part": "Yellow-flowered plant gathered for its flowering tops; toxic ragwort shares the yellow colour and the same rough grassland.",
      "confusion_context": "Goldenrod (Solidago virgaurea) is gathered for its yellow flowering tops. As foraging guidance notes, goldenrod has toxic look-alikes - notably ragwort (Jacobaea vulgaris / Senecio jacobaea), a yellow-flowered weed of the same rough grassland. Ragwort contains hepatotoxic pyrrolizidine alkaloids that cause cumulative liver damage and can be fatal, with highest risk once the plant is cut or dried into herbal material or hay. Because both are yellow-flowered plants of the same ground, correct identification matters before gathering.",
      "distinguishing_features": [
-      "Flowers (decisive): goldenrod carries many tiny flower heads packed into a plume or spray. Ragwort has larger, open, daisy-like yellow flowers (with about 13 spreading ray petals) in flat-topped clusters, and fewer heads.",
-      "Leaves: goldenrod leaves are simple, lance-shaped and toothed; ragwort leaves are blunter, deeply lobed and ruffled ('kale-like').",
-      "Timing: ragwort tends to flower earlier than goldenrod."
+      "Flowers: goldenrod has a long spray of yellow flower heads on all sides of the top of the stem. Ragwort has flat-topped clusters of open, daisy-like yellow flowers with about 13 petals. The size of the flowers is not proof, because those of goldenrod can be as large as those of ragwort.",
+      "Leaves: goldenrod leaves are not divided. Ragwort leaves along the stem are deeply lobed and ragged, but its lowest leaves can be undivided, so look at the upper leaves. Undivided leaves alone are not proof of goldenrod: wood ragwort (Senecio ovatus), a relative of ragwort, has them too, with its flowers in flat-topped clusters.",
+      "Timing: ragwort tends to flower earlier than goldenrod, but that is not proof."
      ],
-     "key_test": "Look at the flower heads. Many tiny florets in a feathery plume on a leafy stem = goldenrod. Larger open daisy-like yellow flowers with about 13 petals and ruffled lobed leaves = ragwort - liver-toxic, do not gather it.",
+     "key_test": "Look at the shape of the flower cluster and at the leaves along the stem. A flat-topped cluster of open, daisy-like yellow flowers, or deeply lobed, ragged leaves: do not gather it, it may be ragwort, which damages the liver. A long spray of yellow flowers on a stem with undivided leaves points to goldenrod. The size of the flowers is not proof. Check every stem in your bunch. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2705",
       "REF-2689",
-      "REF-2690"
+      "REF-2690",
+      "REF-8203",
+      "REF-8204",
+      "REF-8205",
+      "REF-8206"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "oenothera-biennis",
@@ -2490,20 +2532,23 @@
      "confused_part": "First-year basal rosette leaves gathered as an edible/medicinal; deadly foxglove forms a very similar first-year rosette.",
      "confusion_context": "Evening primrose (Oenothera biennis) is a biennial whose first-year rosette leaves (and later shoots and flowers) are eaten and used. As Totally Wild UK warns, a beginner could confuse the first-year rosette with deadly foxglove (Digitalis purpurea), because they share a similar first-year 'tick list' - both form rosettes of soft, pointed, sometimes pink-tinged leaves. Foxglove is potentially fatal: its leaves contain cardiac glycosides that disturb the heart rhythm. Because the rosettes are alike before either plant flowers, this is a genuine and potentially deadly confusion.",
      "distinguishing_features": [
-      "Leaf hairiness and margin: foxglove leaves are softly hairy and much wider with a clearly serrated (toothed) margin and a net of sunken veins. Evening primrose leaves are narrower, far less hairy, with only a wavy (not toothed) margin.",
-      "Midrib: evening primrose has a distinctive prominent white/pale midrib, often red-tinged; foxglove has a greyer, downier leaf with net veins.",
-      "Best practice: do not eat any rosette leaf unless you have confirmed evening primrose (ideally seeing the plant's later stem or flowers); if the leaf is broad, soft-hairy and toothed, treat it as foxglove."
+      "Leaves: foxglove leaves are hairier and much wider, with a toothed edge. Evening primrose leaves are narrower and less hairy. Teeth do not settle it, because evening primrose leaves can have tiny teeth too.",
+      "Midrib (the thick middle vein): evening primrose has a prominent white midrib, often tinged with red. That is not proof, because foxglove leaves have prominent veins too.",
+      "Flowers: evening primrose has large yellow flowers with four petals. Foxglove has a tall spike of tube-shaped flowers, usually purple-pink. Do not eat leaves from a plant you have not seen in flower."
      ],
-     "key_test": "Compare the leaves. Narrow, nearly hairless leaves with a wavy margin and a bold white midrib = evening primrose. Broad, softly hairy leaves with a toothed (serrated) margin and net veins = foxglove - deadly, do not eat. If in any doubt, do not gather the rosette.",
+     "key_test": "Leave young leaf rosettes (flat rings of leaves) alone: in their first year both plants have only leaves, and both can have toothed edges. Wait for the flowers. Large yellow flowers with four petals point to evening primrose. A tall spike of tube-shaped flowers = foxglove: do not eat any part. Treat broad, softly hairy leaves as foxglove. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2700",
-      "REF-2603"
+      "REF-2603",
+      "REF-2608",
+      "REF-8183",
+      "REF-8184"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "euphrasia-officinalis",
@@ -2557,20 +2602,21 @@
       "BRACTEOLE 'beard' (in flower): below each secondary umbel, fool's parsley bears three to four long, narrow, downward-hanging strongly reflexed bracteoles forming a distinctive drooping beard. Fennel has no such conspicuous drooping bracteoles under its umbellets.",
       "Flowers: fennel's are yellow; fool's parsley's are white.",
       "Leaf form: fennel leaves are thread-fine hair-like filaments; fool's-parsley leaves are flatter, darker green and parsley-like, not thread-fine.",
-      "Smell is not proof: crushed fool's parsley smells acrid and unpleasant, but an aniseed smell from one plant says nothing about the plant next to it."
+      "Smell is not proof: crushed fool's parsley smells unpleasant, and that is reason enough to throw it away. An aniseed smell from one plant says nothing about the plant next to it."
      ],
      "key_test": "Look at the leaves and flowers. Thread-fine leaves and yellow flowers point to fennel. Flat, parsley-like leaves with white flowers, and three or four long, narrow bracteoles hanging down under each small flower cluster (the beard) = fool's parsley - do not eat it. A pleasant smell is not proof.",
      "references": [
       "REF-2613",
       "REF-2614",
       "REF-2643",
-      "REF-0537"
+      "REF-0537",
+      "REF-8216"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-06"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "trigonella-foenum-graecum",
@@ -2670,21 +2716,23 @@
      "confused_part": "Tall shady-ground plant with small dark flowers gathered for herbal use; deadly nightshade grows in similar ground and has been confused with figwort.",
      "confusion_context": "Common figwort (Scrophularia nodosa) is a tall plant of damp woods and hedge banks used in traditional herbal medicine. As the botanical reference First Nature notes, it is sometimes confused with deadly nightshade (Atropa belladonna) - both are shade-loving plants with dull, dark-coloured flowers. Deadly nightshade is one of the most poisonous plants in Europe: its tropane alkaloids (atropine, hyoscyamine, scopolamine) cause a dry flushed skin, dilated pupils, hallucinations, seizures and can be fatal. Because the two can be mistaken, especially by the dark flowers, careful identification matters.",
      "distinguishing_features": [
-      "Stem (decisive): common figwort has a distinctly SQUARE stem in cross-section. Deadly nightshade has a round stem.",
-      "Flower size: figwort's flowers are tiny (only about 8 mm across), roughly a third the size of deadly nightshade's larger purplish-brown bell flowers.",
-      "Fruit: figwort forms small dry seed capsules, whereas deadly nightshade bears shiny black cherry-sized berries in a green star-shaped calyx - any such berries mean deadly nightshade."
+      "Stem: common figwort has a square stem. Deadly nightshade has a round stem, so a round stem is reason enough to leave the plant.",
+      "Flower size: figwort's flowers are only about 8 mm across. Deadly nightshade has much larger, brown-purple, bell-shaped flowers, 2 to 3.5 cm long.",
+      "Fruit: figwort forms small, dry seed capsules. Deadly nightshade bears round, shiny berries as big as a cherry, green at first and black when ripe, in a green, star-shaped calyx (the small leaves around the berry). Any such berry means deadly nightshade."
      ],
-     "key_test": "Feel the stem and look at the flowers/fruit. A square stem with tiny (~8 mm) dark flowers and dry seed capsules = figwort. A round stem, larger brown-purple bell flowers and shiny black berries = deadly nightshade - potentially fatal, do not gather it. If you see black berries, do not use the plant.",
+     "key_test": "Look at the stem, the flowers and the fruit. Any one of these is enough to leave the plant: a round stem, brown-purple, bell-shaped flowers 2 to 3.5 cm long, or round, shiny berries, green at first and then black. It may be deadly nightshade, which can kill. A square stem with small flowers about 8 mm across points to figwort. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2707",
       "REF-2673",
-      "REF-2675"
+      "REF-2675",
+      "REF-8137",
+      "REF-8185"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "chamerion-angustifolium",
@@ -2705,7 +2753,7 @@
       "Leaf shape: fireweed has narrow, lance-shaped leaves with smooth (entire) edges, arranged spirally up the stem; white hellebore has pleated leaves on a stout stem.",
       "Leaf veins (fireweed): the side veins join together to form one continuous vein running just inside the leaf edge."
      ],
-     "key_test": "Check the leaves. Narrow, lance-shaped leaves whose side veins join into one vein just inside the edge are fireweed. Pleated leaves are not fireweed: do not eat or brew them.",
+     "key_test": "Check the leaves. Pleated leaves, folded lengthwise like a fan, are not fireweed: do not eat or brew them. Narrow, lance-shaped leaves whose side veins join into one vein just inside the edge point to fireweed. If you are unsure of a plant, leave it.",
      "references": [
       "REF-3374",
       "REF-4202",
@@ -2717,7 +2765,7 @@
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "linum-usitatissimum",
@@ -2820,22 +2868,25 @@
      "confused_part": "Non-flowering basal leaf rosette and root - the parts dug to make gentian wine, bitters, schnapps or tea, before either plant flowers.",
      "confusion_context": "One of the best-documented lethal foraging mix-ups in Europe. White hellebore (Veratrum album) and yellow gentian grow side by side in the same subalpine meadows, and before flowering their large ribbed basal leaves and thick roots look almost identical to a non-botanist. Foragers digging gentian for home-made gentian wine, bitters or herbal tea have repeatedly harvested Veratrum by mistake; poisoning begins within 30 minutes to a few hours with vomiting, then a dangerously slow heartbeat and a collapse in blood pressure. Documented in multiple European case reports.",
      "distinguishing_features": [
-      "Leaf arrangement is decisive and works even before flowering: yellow gentian has OPPOSITE leaves - a matching pair growing directly across from each other at each stem node. Veratrum album has ALTERNATE leaves, attached singly and spiralling up the stem, each clasping/sheathing it.",
-      "Yellow gentian leaves are smooth and hairless with a few (about 5–7) bold arching parallel veins. Veratrum album leaves are strongly pleated and corrugated, with many prominent parallel veins and a finely hairy underside.",
+      "Leaf arrangement: yellow gentian has OPPOSITE leaves, in matching pairs directly across from each other on the stem. White hellebore (Veratrum album) has leaves attached one at a time, spiralling up the stem, and each one sheathes it. You can see this before the plant flowers, but only once it has a stem with leaves.",
+      "Yellow gentian leaves are smooth and hairless with 5 to 7 bold, arching veins. Veratrum album leaves are strongly pleated and corrugated, with many prominent parallel veins and a finely hairy underside.",
       "If in flower only: yellow gentian has bright yellow star-shaped flowers in whorls; Veratrum album has whitish-green flowers in a branched spike. Do NOT rely on flower colour when foraging the non-flowering rosette or root."
      ],
-     "key_test": "Check how the leaves attach to the stem. A matching PAIR directly opposite each other at each node = yellow gentian. Leaves attached one at a time, spiralling and sheathing the stem = Veratrum album - do not harvest. If you cannot confirm opposite leaf pairs, do not forage.",
+     "key_test": "Check how the leaves sit on the stem before any digging. Leaves attached one at a time, spiralling up and sheathing the stem = white hellebore: do not harvest any part. Leaves in matching pairs, directly opposite each other, point to yellow gentian. If you cannot see such pairs, for example on a young plant with leaves only at the ground, leave it.",
      "references": [
       "REF-2599",
       "REF-2600",
       "REF-2601",
-      "REF-2602"
+      "REF-2602",
+      "REF-8180",
+      "REF-8181",
+      "REF-8182"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-06"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "zingiber-officinale",
@@ -2897,16 +2948,19 @@
      "kingdom": "plant",
      "severity": "dangerous",
      "confused_part": "Woodland rhizome dug as goldenseal; bloodroot grows in the same rich woods and its rhizome is gathered in mistake for goldenseal.",
-     "confusion_context": "Bloodroot (Sanguinaria canadensis) shares the same rich-woods spring habitat as goldenseal and is listed among goldenseal's harvesting look-alikes. Bloodroot is a high-severity poison: its rhizome contains isoquinoline alkaloids (sanguinarine) and, when broken, oozes a bright red-orange sap; ingestion causes vomiting, faintness, dizziness, dilated pupils and, in serious cases, heart failure, and the sap is destructive to tissue. Because both are dug for their rhizomes from the same woodland, this is a genuine hazard.",
+     "confusion_context": "Bloodroot (Sanguinaria canadensis) shares the same rich-woods spring habitat as goldenseal and is listed among goldenseal's harvesting look-alikes. Bloodroot is a high-severity poison: its rhizome contains isoquinoline alkaloids (sanguinarine) and, when broken, oozes a bright red-orange sap; ingestion causes vomiting, faintness, dizziness, dilated pupils and, in serious cases, heart failure. Salves made with bloodroot have destroyed skin tissue. Because both are dug for their rhizomes from the same woodland, this is a genuine hazard.",
      "distinguishing_features": [
-      "Sap colour (decisive): a broken bloodroot rhizome bleeds a bright RED-ORANGE sap. Goldenseal's rhizome is BRIGHT YELLOW inside, not red.",
+      "Sap: a broken bloodroot rhizome (the underground stem) bleeds a red-orange sap, and goldenseal's rhizome is bright yellow inside. Do not break a root to look at its colour.",
       "Leaf: bloodroot has a single, rounded, deeply scalloped/lobed grey-green leaf that wraps the flower stalk, and a white flower; goldenseal has a hairy stem with two ragged maple-like leaves.",
-      "Whole plant: confirm goldenseal by its paired hairy maple-like leaves and yellow root before digging."
+      "Flowers: bloodroot has one white flower, usually with 8 to 10 petals, on a bare stalk that grows straight from the ground. Goldenseal's small flower has no petals."
      ],
-     "key_test": "Break the rhizome and look at the sap and leaves. Bright YELLOW root with paired hairy maple-like leaves = goldenseal. A single scalloped leaf and a rhizome bleeding RED-ORANGE sap = bloodroot - a high-severity poison, do not use. If the sap is red, it is not goldenseal.",
+     "key_test": "Decide by the leaves and the stem above ground, before any digging. A single rounded, lobed leaf that grows straight from the ground, or a white flower with petals on a bare stalk = bloodroot: it is highly poisonous, do not use it. Two lobed leaves near the top of one hairy stem point to goldenseal. Do not break a root to look at its colour. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2702",
-      "REF-2704"
+      "REF-2704",
+      "REF-8196",
+      "REF-8198",
+      "REF-8199"
      ],
      "status": "approved"
     },
@@ -2918,20 +2972,22 @@
      "confused_part": "Woodland rhizome dug as goldenseal; mayapple shares the same rich woods and has similar lobed, maple-like leaves.",
      "confusion_context": "Goldenseal (Hydrastis canadensis) is dug from rich woodland for its yellow rhizome. Mayapple (Podophyllum peltatum) grows in the same rich-woods habitat and, once its leaves expand, its lobed maple-like leaves resemble goldenseal, so novice foragers confuse them. Mayapple contains podophyllotoxin (a potent cell poison) in all parts except the ripe fruit; ingestion causes severe vomiting and diarrhoea and can cause serious systemic toxicity. Because the plants share habitat and leaf shape, this is a genuine hazard when digging goldenseal.",
      "distinguishing_features": [
-      "Whole plant: goldenseal has a hairy upright stem bearing usually two ragged, maple-like lobed leaves and a single small flower, with a knotted BRIGHT-YELLOW rhizome. Mayapple has one or two large, smooth, umbrella-like lobed leaves on a hairless stalk and a white flower nodding beneath, with a white-ish creeping rhizome.",
-      "Rhizome colour (decisive): goldenseal's rhizome and root are vivid yellow inside (berberine). Mayapple's rhizome is not bright yellow.",
+      "Whole plant: goldenseal has a hairy, upright stem with usually two ragged, maple-like leaves near the top and one small flower without petals. Mayapple has one or two large, umbrella-like lobed leaves and one nodding white flower.",
+      "Rhizome (the underground stem): goldenseal's is bright yellow inside and mayapple's is not. Do not dig up a plant to check the colour.",
       "Leaf texture: goldenseal leaves are hairy and puckered; mayapple leaves are large, smooth and shield-like (the stalk joins near the centre)."
      ],
-     "key_test": "Dig only after matching the whole plant, and check the rhizome. A hairy stem with ragged maple-like leaves over a BRIGHT-YELLOW knotted rhizome = goldenseal. Large smooth umbrella-like leaves over a pale rhizome (no yellow) = mayapple - toxic, do not use. If the root is not bright yellow inside, do not use it.",
+     "key_test": "Decide by the leaves and the stem above ground, before any digging. An umbrella-like leaf with the stalk joined near its middle, or a nodding white flower with petals = mayapple: it is poisonous, do not use it. Two lobed leaves near the top of one hairy stem, and a small flower without petals, point to goldenseal. Do not dig up a root to check its colour. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2702",
-      "REF-2703"
+      "REF-2703",
+      "REF-8196",
+      "REF-8197"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "centella-asiatica",
@@ -2980,21 +3036,24 @@
      "confused_part": "First-year basal leaf rosette (the foraged leaf, used for tea), before either plant sends up a flower spike.",
      "confusion_context": "Foxglove is the dangerous look-alike for foraged soft-leaf rosettes: its poisonous first-year rosette resembles the plants people gather, and documented cardiac-glycoside poisonings have followed foxglove leaves eaten as comfrey or borage. Great mullein is foraged at the same woolly-rosette stage and grows in the same disturbed, sunny ground, so the same confusion applies. Foxglove leaves contain cardiac glycosides and can be fatal.",
      "distinguishing_features": [
-      "Mullein leaves are densely, evenly woolly on BOTH surfaces - a thick silvery-grey felt that gives a soft blanket-like nap and largely hides the veins. Foxglove's upper surface is green and only thinly downy, never a thick silvery felt, and shows a sunken net of veins.",
-      "Foxglove leaves have a distinctly toothed or scalloped margin; mullein margins are entire to only faintly scalloped. Use this only alongside the wool test, not on its own."
+      "Leaves: mullein leaves are thick and soft like felt, densely covered in woolly hairs. Foxglove leaves have prominent veins. Hairs alone are not proof, because first-year foxglove leaves are covered in grey-white hairs on top and are woolly or hairy underneath.",
+      "Leaf edge: foxglove leaves have a toothed or scalloped edge. Mullein leaves can have small, rounded teeth too, so teeth alone do not settle it.",
+      "Flowers: mullein has a dense spike of open yellow flowers with five petals. Foxglove has a tall spike of tube-shaped flowers, usually purple-pink."
      ],
-     "key_test": "Look at the UPPER surface: a thick, even, silvery wool that hides the veins = mullein. A green, matte, net-veined upper surface (only thinly hairy) with a toothed edge = foxglove - do not use it.",
+     "key_test": "Hairy leaves are not proof of mullein, because first-year foxglove leaves are covered in grey-white hairs too. If the veins stand out clearly, or the edge is clearly toothed, treat the plant as foxglove and do not use it. Leaves that look like thick felt, densely covered in woolly hairs, point to mullein. In flower, open yellow flowers with five petals point to mullein; tube-shaped flowers = foxglove. If you are unsure of a plant, wait for the flowers or leave it.",
      "references": [
       "REF-2604",
       "REF-2606",
       "REF-2608",
-      "REF-2609"
+      "REF-2609",
+      "REF-8184",
+      "REF-8187"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-06"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "arctium-lappa",
@@ -3332,20 +3391,21 @@
      "confused_part": "Narrow evergreen leaves gathered to brew marsh 'Labrador tea'; toxic bog rosemary shares the same bog habitat and similar narrow evergreen leaves.",
      "confusion_context": "Marsh Labrador tea (Rhododendron tomentosum) is brewed in small amounts as a traditional herbal tea. Bog rosemary (Andromeda polifolia) grows in the same acid bogs and has similar narrow, leathery, evergreen leaves; as bushcraft guidance (Paul Kirtley) warns, it is one of the poisonous bog plants that can be confused with Labrador tea. Bog rosemary contains grayanotoxins, which can cause vomiting, low blood pressure and dangerous slowing of the heart - grayanotoxin poisoning has caused complete heart block. Marsh Labrador tea is itself used only cautiously in tiny doses (it too contains grayanotoxin and ledol), so brewing the wrong bog shrub is a real hazard.",
      "distinguishing_features": [
-      "Leaf underside (decisive): marsh Labrador tea has leaves with inrolled margins and a dense rust-coloured woolly felt on the underside, and the crushed leaf is strongly aromatic. Bog rosemary leaves are smooth and pale or whitish underneath, with NO woolly felt and NO aroma.",
-      "Flowers: bog rosemary has pink, urn-shaped (bell-like) nodding flowers, whereas marsh Labrador tea has clusters of small white flowers.",
-      "General rule: a bog shrub with narrow evergreen leaves that are smooth and pale beneath and have no smell is NOT Labrador tea."
+      "Leaf underside: marsh Labrador tea has a dense, rust-coloured, woolly felt under the leaf. Bog rosemary leaves are pale or whitish underneath, without the rust-coloured felt. The leaf edges roll under on both plants, so rolled edges are not proof.",
+      "Flowers: bog rosemary has nodding, bell-shaped flowers, pink or white. Marsh Labrador tea has clusters of small white flowers, so white flowers alone are not proof.",
+      "A bog shrub with narrow evergreen leaves and no rust-coloured felt underneath is not Labrador tea. Smell is not proof."
      ],
-     "key_test": "Turn a leaf over and smell it. Marsh Labrador tea has a rusty, woolly felt on the underside of the leaf and a strong aromatic scent. If the underside is smooth and pale with no woolly felt and the leaf has no aroma - especially if the flowers are pink and bell-shaped - it is bog rosemary (or a laurel), which is toxic; do not brew it.",
+     "key_test": "Look at the underside of the leaf. No rust-coloured, woolly felt: leave it, it may be bog rosemary or another poisonous bog shrub. A dense, rust-coloured, woolly felt points to marsh Labrador tea. Bell-shaped flowers, pink or white, are a sign of bog rosemary: do not brew it. Smell is not proof. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2684",
-      "REF-2685"
+      "REF-2685",
+      "REF-8202"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "alchemilla-vulgaris",
@@ -3591,20 +3651,22 @@
      "confused_part": "Young deeply lobed leaves gathered for use; young monkshood - the most poisonous plant in Europe - has similar deeply divided leaves.",
      "confusion_context": "Mugwort (Artemisia vulgaris) is foraged for its aromatic, deeply lobed leaves. As Totally Wild UK warns, it would be a very deadly mistake to confuse young mugwort with monkshood (Aconitum napellus), whose young leaves are similarly deeply divided. Monkshood is considered the most poisonous plant in Europe: all parts contain aconitine, the lethal dose is only 2-6 mg, and poisoning can kill within hours through respiratory and cardiac failure - the toxin is even absorbed through the skin. Although monkshood is less common, its extreme toxicity makes this confusion critical to avoid.",
      "distinguishing_features": [
-      "Leaf underside (decisive): mugwort leaves have a distinctive silvery-white woolly underside. Monkshood leaves are green and hairless on both sides, with no silver felt. No silver underside = not mugwort.",
-      "Flowers: mugwort has small, dull reddish-brown flower spikes; monkshood has tall spikes of unmistakable hooded blue-purple flowers.",
+      "Leaf underside: mugwort leaves are silvery-white and woolly underneath, and monkshood leaves are not. No silvery-white underside = not mugwort.",
+      "Flowers: mugwort has many tiny, reddish-brown flowers. Monkshood has tall spikes of hooded blue-purple flowers.",
       "Handling: do not handle a suspected monkshood with bare hands - aconitine can be absorbed through the skin."
      ],
-     "key_test": "Turn the leaf over. A silvery-white woolly underside (with small dull flowers) = mugwort. Green, hairless undersides - and especially any hooded blue-purple flowers - mean monkshood, the most poisonous plant in Europe; do not gather or even handle it with bare hands.",
+     "key_test": "Look at the underside of the leaves, but do not touch the plant with bare hands until you know what it is. No silvery-white, woolly underside, or any hooded blue-purple flowers: treat it as monkshood, which is considered the most poisonous plant in Europe, and do not pick it. A silvery-white, woolly underside points to mugwort. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2691",
-      "REF-2692"
+      "REF-2692",
+      "REF-8174",
+      "REF-8175"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "morinda-citrifolia",
@@ -3800,18 +3862,19 @@
      "distinguishing_features": [
       "In flower, each little umbel of fool's parsley has three or four long, narrow bracteoles hanging downward beneath it (a 'beard'); true parsley has no such long drooping bracteoles.",
       "Fool's parsley leaves are hairless, more finely divided, and darker and glossier than culinary parsley.",
-      "Smell is not proof: crushed fool's parsley smells foul and mousy, and that is reason enough to throw it away. A parsley smell from one plant says nothing about the plant next to it."
+      "Smell is not proof: crushed fool's parsley smells unpleasant, and that is reason enough to throw it away, but it can also smell slightly of parsley. A parsley smell from one plant says nothing about the plant next to it."
      ],
      "key_test": "Look under the flower clusters for three or four long, downward-hanging bracteoles (a 'beard') - present in fool's parsley, absent in true parsley. Before flowering this check is not possible, so use only parsley you sowed yourself and can recognise, or buy it. A pleasant smell is not proof.",
      "references": [
       "REF-2613",
-      "REF-2614"
+      "REF-2614",
+      "REF-8216"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-06"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "passiflora-incarnata",
@@ -4086,22 +4149,23 @@
      "confused_part": "The whole autumn flower (a leafless lilac-purple, crocus-shaped bloom) and its style/stigma threads that can be taken for saffron, plus the corm; in spring the strap-shaped leaves are also confused with other greens.",
      "confusion_context": "Autumn crocus / meadow saffron (Colchicum autumnale, family Colchicaceae) flowers in autumn with a leafless lilac-purple crocus-like flower that closely mimics true saffron crocus (Crocus sativus, Iridaceae) and is even nicknamed 'meadow saffron'. It contains colchicine, a cell toxin with no readily available antidote; ingestion causes deceptively delayed (hours later) multi-organ failure and can be fatal. A Swiss poison-centre review lists it among the few plants that can kill (Kupper & Reichert 2009), and a documented case describes severe multi-organ injury after it was eaten in error (Gabrscek et al. 2004). University extensions warn it should definitely not be used in place of saffron, because eating any part of it can be fatal.",
      "distinguishing_features": [
-      "STAMEN COUNT (decisive): true saffron crocus has exactly THREE stamens per flower; autumn crocus (Colchicum) has SIX. Two independent university extensions confirm three-versus-six as the hard, countable difference.",
+      "STAMEN COUNT: autumn crocus (Colchicum) has SIX stamens (the pollen stalks) in each flower. Saffron crocus has THREE, but so does every other crocus, so three stamens do not prove that it is saffron.",
       "SAFFRON THREADS: saffron crocus has one style splitting into three long, deep-RED branched stigmas (the saffron threads). Colchicum has three separate pale styles with yellow anthers and does not produce the long red saffron threads.",
       "FLOWER ARCHITECTURE: saffron crocus is in the iris family (Iridaceae; 3 stamens, 1 style); Colchicum is in Colchicaceae (6 stamens, 3 styles) - a fundamentally different flower."
      ],
-     "key_test": "Count the stamens inside the open flower: exactly THREE (with three long deep-red saffron threads) = true saffron crocus. SIX stamens (pale styles, yellow anthers, no red threads) = autumn crocus (Colchicum) - do NOT eat or use as saffron; it can be fatal. If in any doubt, do not harvest.",
+     "key_test": "Count the stamens (the pollen stalks) in the open flower. Six = autumn crocus: do not eat any part, it can be fatal. Three stamens point to a true crocus, but every crocus has three, not only saffron. Saffron crocus is not known in the wild, so never pick it there: use only flowers from corms (bulbs) sold as Crocus sativus, and count the stamens in every flower. If in any doubt, do not harvest.",
      "references": [
       "REF-2618",
       "REF-2619",
       "REF-2651",
-      "REF-2652"
+      "REF-2652",
+      "REF-8178"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "salvia-officinalis",
@@ -4355,20 +4419,22 @@
      "confused_part": "Sword-shaped leaves and the aromatic rhizome gathered from wet ground; yellow flag iris grows in the same wet habitat with near-identical sword-shaped leaves.",
      "confusion_context": "Sweet flag (Acorus calamus) is foraged in marshes and pond margins for its aromatic rhizome and leaves. Yellow flag iris (Iris pseudacorus) grows in exactly the same wet habitat and has near-identical erect sword-shaped leaves - its very name pseudacorus means 'false sweet-flag.' Iris pseudacorus is a low-severity poison: all parts, especially the rhizome, cause salivation, vomiting and diarrhoea if eaten, and the sap can irritate skin. Because a non-flowering iris clump is easily taken for sweet flag, and the prized part (the rhizome) is the most toxic part of the iris, this is a genuine foraging hazard.",
      "distinguishing_features": [
-      "SMELL (decisive): crush a leaf or the rhizome. Sweet flag is strongly and sweetly aromatic (spicy/citrus). Yellow flag iris has no such fragrance - it is odourless.",
-      "Leaf detail: sweet flag has a prominent off-centre raised midrib and one crinkled/wavy leaf margin. Iris leaves are flat and plain with a central midrib and straight (not wavy) margins.",
-      "Flower/structure: sweet flag bears a unique finger-like green spadix angling out from the side of a leaf-like stalk. Yellow flag iris bears showy bright-yellow iris flowers. If it has a yellow iris flower, it is not sweet flag."
+      "Smell is not proof: sweet flag smells sweet when crushed and yellow flag iris does not, but do not crush a leaf or dig up the rhizome (the thick underground stem) to find out what it is.",
+      "Leaves: one edge of a sweet flag leaf is wavy. Both plants have sword-shaped leaves with a strong midrib (the thick middle vein), so the shape and the midrib are not proof.",
+      "Flowers: sweet flag has a finger-like flower spike, 4 to 10 cm long, that sticks out from the side of a leaf-like stem. Yellow flag iris has large yellow flowers. A plant with yellow iris flowers is not sweet flag."
      ],
-     "key_test": "Crush a leaf and smell it. A strong sweet, spicy-citrus aroma with a wavy leaf margin and an off-centre midrib = sweet flag. No fragrance, flat leaves with straight margins, and (in season) bright-yellow iris flowers = yellow flag iris - do not eat; its rhizome causes vomiting and diarrhoea. If there is no aroma, do not use it.",
+     "key_test": "Find and mark the plant while it is in flower, because the rhizome (the thick underground stem) is dug when the flowers are gone. Large yellow flowers = yellow flag iris: do not eat it, its rhizome causes vomiting and diarrhoea. A finger-like flower spike that sticks out from the side of a leaf-like stem, together with one wavy leaf edge, points to sweet flag. Leave any plant you have not seen in flower. Do not crush leaves or dig up the rhizome to find out what it is.",
      "references": [
       "REF-2667",
-      "REF-2668"
+      "REF-2668",
+      "REF-8189",
+      "REF-8190"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "viola-odorata",
@@ -4387,18 +4453,20 @@
      "confusion_context": "Sweet violet (Viola odorata) is foraged in early spring for its heart-shaped leaves and flowers. Lesser celandine (Ficaria verna, fig buttercup) grows in the same season and habitat and, as foraging guidance warns, its low-growing leaves closely resemble violet; lesser celandine is toxic to humans in most stages (it contains the acrid irritant protoanemonin). Because their spring leaves are alike, this is a genuine early-season foraging hazard, although cooking destroys the toxin and the acrid taste discourages eating much.",
      "distinguishing_features": [
       "Flowers (decisive): sweet violet has purple (sometimes white) flowers with five uneven petals. Lesser celandine has glossy, bright-yellow star-like flowers with 8-12 petals. A yellow many-petalled flower means lesser celandine, never violet.",
-      "Leaves: violet leaves are matt and heart-shaped on their own stalks from the base. Lesser celandine leaves are glossier and more kidney- to arrow-shaped, sometimes with pale mottling.",
+      "Leaves are not proof: both plants have heart-shaped leaves on long stalks, and both can be glossy.",
       "Best practice: harvest violet leaves only once you can trace every leaf to a violet plant (ideally in flower), not to a yellow-flowered plant."
      ],
-     "key_test": "Wait until the plant flowers, or trace each leaf to its flower. Purple five-petalled flowers with matt heart-shaped leaves = sweet violet. Glossy yellow flowers with 8-12 petals = lesser celandine - do not eat it raw. If you cannot confirm a violet flower, do not gather the leaves.",
+     "key_test": "Wait for the flowers. Glossy yellow, star-like flowers with 8 to 12 petals = lesser celandine: do not eat it. Purple or white flowers with five uneven petals point to sweet violet. Leaves alone are not enough: both plants have heart-shaped leaves, and both can be glossy. If you cannot trace a leaf to a violet flower, leave it.",
      "references": [
-      "REF-2686"
+      "REF-2686",
+      "REF-8214",
+      "REF-8215"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "tanacetum-vulgare",
@@ -4416,20 +4484,22 @@
      "confused_part": "Yellow-flowered plant gathered for its aromatic foliage and flowers; tansy ragwort shares the name, the yellow colour and rough ground.",
      "confusion_context": "Common tansy (Tanacetum vulgare) is gathered for its aromatic fern-like foliage and flat clusters of yellow button flowers. Tansy ragwort (Jacobaea vulgaris, syn. Senecio jacobaea) shares the 'tansy' name, the yellow colouring and the same rough grassland, and the two are confused. Ragwort contains hepatotoxic pyrrolizidine alkaloids that cause cumulative liver damage and can sicken or kill livestock and people, with the highest risk once cut or dried into hay or herbal material. Because both are yellow-flowered weeds of the same ground, correct identification matters before gathering.",
      "distinguishing_features": [
-      "Flowers (decisive): common tansy has flat-topped clusters of yellow BUTTON flowers with no petals (ray florets). Tansy ragwort has open, daisy-like yellow flowers with about 13 spreading petals. Petalled daisy flowers = ragwort, not tansy.",
+      "Flowers: tansy has flat-topped clusters of yellow, button-like flowers without petals. Ragwort has open, daisy-like yellow flowers with about 13 petals. Flowers with petals are not tansy. Buttons alone are not proof, because a coastal form of ragwort has no petals either.",
       "Leaves: common tansy has finely divided, fern-like aromatic leaves; ragwort leaves are blunter, 'kale-like', ruffled and lobed.",
-      "Smell: crushed tansy is strongly aromatic; ragwort lacks that camphor-like tansy scent."
+      "Smell is not proof: tansy leaves are strongly aromatic, but do not crush a leaf to find out what it is."
      ],
-     "key_test": "Look at the flowers. Flat clusters of petal-less yellow buttons on strongly aromatic fern-like foliage = common tansy. Open daisy-like yellow flowers with about 13 petals and ruffled 'kale-like' leaves = tansy ragwort - toxic to the liver, do not gather it. If the flowers have petals, it is not tansy.",
+     "key_test": "Look at the flowers. Daisy-like yellow flowers with petals are not tansy: leave them. With about 13 petals and ragged, lobed leaves it is ragwort, which damages the liver. Flat clusters of yellow buttons without petals, on finely divided, fern-like leaves, point to tansy. Buttons alone are not proof, because a coastal form of ragwort has no petals either, so check the leaves too. Smell is not proof. If you are unsure of a plant, leave it.",
      "references": [
       "REF-2689",
-      "REF-2690"
+      "REF-2690",
+      "REF-8210",
+      "REF-8211"
      ],
      "status": "approved"
     }
    ],
    "reviewed_by": "Omnia Sana (owner-authorized)",
-   "reviewed_date": "2026-07-07"
+   "reviewed_date": "2026-12-23"
   },
   {
    "plant_id": "camellia-sinensis",

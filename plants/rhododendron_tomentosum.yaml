@@ -210,7 +210,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: andromeda-polifolia
   severity: dangerous
@@ -224,26 +224,27 @@ dangerous_lookalikes:
     caused complete heart block. Marsh Labrador tea is itself used only cautiously in tiny doses (it too
     contains grayanotoxin and ledol), so brewing the wrong bog shrub is a real hazard.
   distinguishing_features:
-  - 'Leaf underside (decisive): marsh Labrador tea has leaves with inrolled margins and a dense rust-coloured
-    woolly felt on the underside, and the crushed leaf is strongly aromatic. Bog rosemary leaves are smooth
-    and pale or whitish underneath, with NO woolly felt and NO aroma.'
-  - 'Flowers: bog rosemary has pink, urn-shaped (bell-like) nodding flowers, whereas marsh Labrador tea
-    has clusters of small white flowers.'
-  - 'General rule: a bog shrub with narrow evergreen leaves that are smooth and pale beneath and have
-    no smell is NOT Labrador tea.'
-  key_test: Turn a leaf over and smell it. Marsh Labrador tea has a rusty, woolly felt on the underside
-    of the leaf and a strong aromatic scent. If the underside is smooth and pale with no woolly felt and
-    the leaf has no aroma - especially if the flowers are pink and bell-shaped - it is bog rosemary (or
-    a laurel), which is toxic; do not brew it.
+  - 'Leaf underside: marsh Labrador tea has a dense, rust-coloured, woolly felt under the leaf. Bog rosemary
+    leaves are pale or whitish underneath, without the rust-coloured felt. The leaf edges roll under on
+    both plants, so rolled edges are not proof.'
+  - 'Flowers: bog rosemary has nodding, bell-shaped flowers, pink or white. Marsh Labrador tea has clusters
+    of small white flowers, so white flowers alone are not proof.'
+  - A bog shrub with narrow evergreen leaves and no rust-coloured felt underneath is not Labrador tea.
+    Smell is not proof.
+  key_test: 'Look at the underside of the leaf. No rust-coloured, woolly felt: leave it, it may be bog
+    rosemary or another poisonous bog shrub. A dense, rust-coloured, woolly felt points to marsh Labrador
+    tea. Bell-shaped flowers, pink or white, are a sign of bog rosemary: do not brew it. Smell is not
+    proof. If you are unsure of a plant, leave it.'
   reference_ids:
   - REF-2684
   - REF-2685
+  - REF-8202
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -272,7 +273,9 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   trials and the Arnica + Ledum bruising study (homeopathy / combination), 1996 homeopathic
   after-bite gel trial (homeopathy), the 2014 Cree tea CYP3A4 study (its conclusion names R.
   groenlandicum and juniper, not marsh Labrador tea), Ledum palustre var. diversipilosum
-  dermatitis study (animal), methylmercury rat study. Settled for human efficacy evidence.'
+  dermatitis study (animal), methylmercury rat study. Settled for human efficacy evidence.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): bog rosemary test no longer uses the smell. Bog rosemary flowers can be white, its leaf edges roll under, and the leaves are whitish below: REF-8202.'
 drug_class_interactions:
 - drug_class: cyp3a4-substrates
   severity: insufficient

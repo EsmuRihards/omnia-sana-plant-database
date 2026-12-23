@@ -257,7 +257,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: jacobaea-vulgaris
   severity: dangerous
@@ -270,25 +270,33 @@ dangerous_lookalikes:
     into herbal material or hay. Because both are yellow-flowered plants of the same ground, correct identification
     matters before gathering.
   distinguishing_features:
-  - 'Flowers (decisive): goldenrod carries many tiny flower heads packed into a plume or spray. Ragwort
-    has larger, open, daisy-like yellow flowers (with about 13 spreading ray petals) in flat-topped clusters,
-    and fewer heads.'
-  - 'Leaves: goldenrod leaves are simple, lance-shaped and toothed; ragwort leaves are blunter, deeply
-    lobed and ruffled (''kale-like'').'
-  - 'Timing: ragwort tends to flower earlier than goldenrod.'
-  key_test: Look at the flower heads. Many tiny florets in a feathery plume on a leafy stem = goldenrod.
-    Larger open daisy-like yellow flowers with about 13 petals and ruffled lobed leaves = ragwort - liver-toxic,
-    do not gather it.
+  - 'Flowers: goldenrod has a long spray of yellow flower heads on all sides of the top of the stem. Ragwort
+    has flat-topped clusters of open, daisy-like yellow flowers with about 13 petals. The size of the
+    flowers is not proof, because those of goldenrod can be as large as those of ragwort.'
+  - 'Leaves: goldenrod leaves are not divided. Ragwort leaves along the stem are deeply lobed and ragged,
+    but its lowest leaves can be undivided, so look at the upper leaves. Undivided leaves alone are not
+    proof of goldenrod: wood ragwort (Senecio ovatus), a relative of ragwort, has them too, with its flowers
+    in flat-topped clusters.'
+  - 'Timing: ragwort tends to flower earlier than goldenrod, but that is not proof.'
+  key_test: 'Look at the shape of the flower cluster and at the leaves along the stem. A flat-topped cluster
+    of open, daisy-like yellow flowers, or deeply lobed, ragged leaves: do not gather it, it may be ragwort,
+    which damages the liver. A long spray of yellow flowers on a stem with undivided leaves points to
+    goldenrod. The size of the flowers is not proof. Check every stem in your bunch. If you are unsure
+    of a plant, leave it.'
   reference_ids:
   - REF-2705
   - REF-2689
   - REF-2690
+  - REF-8203
+  - REF-8204
+  - REF-8205
+  - REF-8206
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -329,4 +337,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (aspen + ash + goldenrod, combination) reviews, general reviews of herbs for urinary infections,
   rayless goldenrod (Isocoma pluriflora, a different genus) livestock poisoning studies, a 2017
   contact-dermatitis review whose abstract gives no goldenrod-specific findings, and a 1998
-  systemic contact dermatitis case (no abstract). Settled.'
+  systemic contact dermatitis case (no abstract). Settled.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): ragwort test was wrong for this species: its flower heads are 10-25 mm across (REF-8205), not tiny, so size does not separate it from ragwort (1.5 to 2 cm, REF-8203). Spray on all sides of the stem: REF-8204. The lowest ragwort leaves can be undivided (REF-8203), and Senecio ovatus has undivided leaves in a flat-topped cluster (REF-8206).'

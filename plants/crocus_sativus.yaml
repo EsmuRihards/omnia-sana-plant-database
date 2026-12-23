@@ -412,7 +412,7 @@ drug_class_interactions:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: colchicum-autumnale
   severity: fatal
@@ -428,28 +428,29 @@ dangerous_lookalikes:
     in error (Gabrscek et al. 2004). University extensions warn it should definitely not be used in place
     of saffron, because eating any part of it can be fatal.
   distinguishing_features:
-  - 'STAMEN COUNT (decisive): true saffron crocus has exactly THREE stamens per flower; autumn crocus
-    (Colchicum) has SIX. Two independent university extensions confirm three-versus-six as the hard, countable
-    difference.'
+  - 'STAMEN COUNT: autumn crocus (Colchicum) has SIX stamens (the pollen stalks) in each flower. Saffron
+    crocus has THREE, but so does every other crocus, so three stamens do not prove that it is saffron.'
   - 'SAFFRON THREADS: saffron crocus has one style splitting into three long, deep-RED branched stigmas
     (the saffron threads). Colchicum has three separate pale styles with yellow anthers and does not produce
     the long red saffron threads.'
   - 'FLOWER ARCHITECTURE: saffron crocus is in the iris family (Iridaceae; 3 stamens, 1 style); Colchicum
     is in Colchicaceae (6 stamens, 3 styles) - a fundamentally different flower.'
-  key_test: 'Count the stamens inside the open flower: exactly THREE (with three long deep-red saffron
-    threads) = true saffron crocus. SIX stamens (pale styles, yellow anthers, no red threads) = autumn
-    crocus (Colchicum) - do NOT eat or use as saffron; it can be fatal. If in any doubt, do not harvest.'
+  key_test: 'Count the stamens (the pollen stalks) in the open flower. Six = autumn crocus: do not eat
+    any part, it can be fatal. Three stamens point to a true crocus, but every crocus has three, not only
+    saffron. Saffron crocus is not known in the wild, so never pick it there: use only flowers from corms
+    (bulbs) sold as Crocus sativus, and count the stamens in every flower. If in any doubt, do not harvest.'
   reference_ids:
   - REF-2618
   - REF-2619
   - REF-2651
   - REF-2652
+  - REF-8178
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -524,4 +525,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   trials held in batch 10.
   | 2026-11-26: owner approved the batch-10 draft interaction anticoagulants-antiplatelets
   (rivaroxaban bleeding case REF-5306; negative coagulation study REF-5307 stated in the text) -
-  status approved.'
+  status approved.
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): autumn crocus test: three stamens fit every crocus (REF-2652), not only saffron, and saffron crocus is unknown in the wild (REF-8178).'

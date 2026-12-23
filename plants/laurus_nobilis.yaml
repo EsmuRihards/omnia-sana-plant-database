@@ -261,7 +261,7 @@ references:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: prunus-laurocerasus
   severity: dangerous
@@ -276,25 +276,28 @@ dangerous_lookalikes:
     and convulsions, and severe cases (especially in children) can be fatal. Because a single bay-like
     leaf added to a dish is a realistic swap, this is a genuine kitchen hazard.
   distinguishing_features:
-  - 'SMELL (decisive): crush the leaf. True bay smells warm, spicy and camphoraceous (the familiar bay-leaf
-    aroma). Cherry laurel smells of bitter almonds or marzipan - that almond smell is released cyanide
-    and is a danger sign, not a seasoning.'
-  - 'Leaf margin: bay leaves have smooth, slightly wavy (undulate) edges with no teeth. Cherry laurel
-    leaves have finely serrated (toothed) edges.'
-  - 'Petiole and glands: the bay leaf-stalk is reddish and the underside is plain. Cherry laurel has a
-    green leaf-stalk and 2-4 small nectary glands visible on the underside near the leaf base.'
-  - 'Shape and texture: bay is oblong and tapers to a point, up to about 10 cm; cherry laurel leaves are
-    larger, broader (widest near the tip) and very thick and leathery.'
-  key_test: Crush a leaf and smell it, then check the edge. A warm camphoraceous bay aroma with a smooth
-    wavy (untoothed) margin and a reddish stalk = true bay - safe. A bitter-almond/marzipan smell with
-    a finely toothed (serrated) margin and small green glands under the leaf base = cherry laurel - do
-    NOT cook with it; the almond smell is cyanide.
+  - 'Smell is not proof: crushed bay smells spicy and crushed cherry laurel smells of bitter almonds,
+    but do not crush a leaf to find out. The almond smell is a danger sign, because crushed cherry laurel
+    leaves release cyanide.'
+  - 'Leaf edge: cherry laurel leaves can have a finely toothed edge, but some have almost no teeth, so
+    a smooth edge is not proof of bay.'
+  - 'Stalk and glands: bay has a red leaf-stalk and no glands. Cherry laurel has a green leaf-stalk and
+    a few small glands (dots) on the underside of the leaf, close to the stalk.'
+  - 'Shape and texture: bay is oblong and tapers to a point; cherry laurel leaves are usually larger,
+    broader (widest near the tip) and very thick and leathery.'
+  key_test: 'Look at the stalk and the underside of the leaf. A green stalk, small glands (dots) on the
+    underside close to the stalk, or a toothed edge: treat it as cherry laurel and do not cook with it,
+    because it releases cyanide. Some cherry laurel leaves have almost no teeth, so a smooth edge is not
+    proof of bay. A red stalk and no glands point to bay. Do not crush a leaf to smell it. If you are
+    unsure of a leaf, do not use it.'
   reference_ids:
   - REF-2657
   - REF-2658
+  - REF-8200
+  - REF-8201
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 - dangerous_plant: nerium-oleander
   severity: fatal
   confused_part: Leaves picked for cooking or for a herbal tea; a single oleander leaf can pass for a
@@ -313,17 +316,15 @@ dangerous_lookalikes:
     tip and a prominent midrib. Bay leaves are shorter and broader, oval to oblong, tapering to a point.'
   - 'Stalk and edge: bay has a red leaf-stalk and a slightly wavy leaf edge. Oleander leaves sit on a
     short stalk.'
-  - 'Smell: bay leaves are aromatic; oil cells in the leaf give the familiar bay smell when it is crushed.
-    Use smell only as a supporting check, together with the twig.'
+  - 'Smell is not proof: bay leaves are aromatic, but do not crush a leaf to find out what it is.'
   - 'Flowers: oleander bears showy funnel-shaped flowers in white, pink, salmon or apricot at the branch
     tips from late spring to late summer.'
   - 'A loose leaf is not enough: both are leathery, dark green and glossy, so a single picked leaf is
     hard to identify on its own.'
-  key_test: Look at the twig, not just the leaf. Leaves set singly, alternating along the twig, oval to
-    oblong with a red stalk and a warm bay smell when crushed = bay. Long, narrow, sharply pointed leaves
-    in pairs or rings of 3-4 around the stem, often on a shrub with showy pink or white funnel-shaped
-    flowers = oleander - do not use it; it is a heart poison. If you cannot see how the leaves sit on
-    the twig, do not use them.
+  key_test: 'Look at the twig, not just the leaf. Leaves in pairs or in rings of 3 or 4 around the stem
+    = oleander: do not use any part, it is a heart poison. Leaves set singly, alternating along the twig,
+    point to bay, but cherry laurel has them too, so check that warning as well. If you cannot see how
+    the leaves sit on the twig, do not use them.'
   reference_ids:
   - REF-5435
   - REF-5790
@@ -331,12 +332,13 @@ dangerous_lookalikes:
   - REF-2657
   - REF-5788
   - REF-5789
+  - REF-8201
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-12-08'
+  reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -394,4 +396,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   Extension REF-5790/REF-5791), shape and size (Mantelli 2023 REF-5435; Malaspina 2022 REF-2657),
   flowers (REF-5790); fatal leaf-infusion case REF-5789. New vocab term nerium-oleander (REF-5435,
   REF-5788, REF-5789, REF-5790). The oleander caution now says external pacing (the case report),
-  not a pacemaker, and points to the entry. eFloras returned 403 (not used).'
+  not a pacemaker, and points to the entry. eFloras returned 403 (not used).
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): oleander and cherry laurel tests no longer ask people to crush a leaf, and single leaves no longer clear cherry laurel (alternate too: REF-8201). Red against green stalk, glands, almond smell: REF-2657. Cherry laurel edge more or less untoothed, green stalks: REF-8200. 2 to 8 glands under the leaf base: REF-8201.'

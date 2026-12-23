@@ -302,7 +302,7 @@ drug_class_interactions:
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 dangerous_lookalikes:
 - dangerous_plant: ficaria-verna
   severity: irritant
@@ -318,21 +318,23 @@ dangerous_lookalikes:
   - 'Flowers (decisive): sweet violet has purple (sometimes white) flowers with five uneven petals. Lesser
     celandine has glossy, bright-yellow star-like flowers with 8-12 petals. A yellow many-petalled flower
     means lesser celandine, never violet.'
-  - 'Leaves: violet leaves are matt and heart-shaped on their own stalks from the base. Lesser celandine
-    leaves are glossier and more kidney- to arrow-shaped, sometimes with pale mottling.'
+  - 'Leaves are not proof: both plants have heart-shaped leaves on long stalks, and both can be glossy.'
   - 'Best practice: harvest violet leaves only once you can trace every leaf to a violet plant (ideally
     in flower), not to a yellow-flowered plant.'
-  key_test: Wait until the plant flowers, or trace each leaf to its flower. Purple five-petalled flowers
-    with matt heart-shaped leaves = sweet violet. Glossy yellow flowers with 8-12 petals = lesser celandine
-    - do not eat it raw. If you cannot confirm a violet flower, do not gather the leaves.
+  key_test: 'Wait for the flowers. Glossy yellow, star-like flowers with 8 to 12 petals = lesser celandine:
+    do not eat it. Purple or white flowers with five uneven petals point to sweet violet. Leaves alone
+    are not enough: both plants have heart-shaped leaves, and both can be glossy. If you cannot trace
+    a leaf to a violet flower, leave it.'
   reference_ids:
   - REF-2686
+  - REF-8214
+  - REF-8215
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-07'
+  reviewed_date: '2026-12-23'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-23'
 internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herbal Reality and RxList monographs). Note:
   distinct from the book''s Viola tricolor (heartsease). Originally a skeleton imported from the
   omniasana.bio Symptom-to-Plant Lookup tool (cough, insomnia, sore-throat, headache); associations retained
@@ -373,4 +375,6 @@ internal_notes: 'Enriched 2026-06-12 from general phytotherapy literature (Herba
   violet vs metronidazole gel and violet syrup vs PEG (active comparators); violet + rose +
   coriander migraine, violet + Echium + Physalis BPH, saffron + lettuce + violet insomnia,
   liquorice + violet + Operculina asthma and Unani formulas (combinations); dry-eye nasal oil (no
-  vocabulary match); a 2019 Lebanese four-arm BP trial (full text unavailable).'
+  vocabulary match); a 2019 Lebanese four-arm BP trial (full text unavailable).
+
+  2026-12-23 (weak identification tests, the owner asked for these fixes): lesser celandine test: ''matt'' leaves are out, because violet leaves can be glossy too (REF-8215). Celandine leaves heart-shaped and glossy, 8 to 12 petals: REF-8214.'

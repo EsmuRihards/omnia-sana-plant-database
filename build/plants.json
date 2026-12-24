@@ -2429,10 +2429,10 @@
     }
    ],
    "botanical_description": {
-    "text": "Slender, downy perennial herb with a basal rosette of pinnately compound leaves and a single, unbranched, upright flowering stem. The leaflets are toothed, alternating large and small, and silvery-downy beneath. Small, five-petalled, bright yellow flowers are borne closely along a slender terminal spike (raceme), opening a few at a time from the base upwards, giving the old name 'church steeples'. After flowering, small bristly, hooked burrs form that cling to clothing and animal fur for dispersal.",
+    "text": "Slender, downy perennial herb with a basal rosette of pinnately compound leaves and a single, unbranched, upright flowering stem. The leaflets are toothed, alternating large and small, and densely covered with grey hairs beneath. Small, five-petalled, bright yellow flowers are borne closely along a slender terminal spike (raceme), opening a few at a time from the base upwards, giving the old name 'church steeples'. After flowering, small bristly, hooked burrs form that cling to clothing and animal fur for dispersal.",
     "height": "30-100 cm",
     "habit": "Erect, downy perennial herb",
-    "leaves": "Pinnately compound, toothed leaflets of alternating large and small size, silvery-downy beneath",
+    "leaves": "Pinnately compound, toothed leaflets of alternating large and small size, densely covered with grey hairs beneath",
     "flowers": "Small, five-petalled, bright yellow flowers crowded on a slender terminal spike",
     "stem": "Single, unbranched, upright, downy flowering stem",
     "root": "Woody rootstock",
@@ -2440,7 +2440,9 @@
     "flowering_period": "June-September",
     "reference_ids": [
      "REF-0386",
-     "REF-0681"
+     "REF-0681",
+     "REF-8217",
+     "REF-8218"
     ],
     "status": "verified"
    },
@@ -2736,7 +2738,7 @@
    ],
    "contraindications": [
     {
-     "note": "Traditional-use indication only: if diarrhoea persists longer than 3-4 days, or symptoms of mouth/throat inflammation persist beyond about a week, a doctor should be consulted.",
+     "note": "Traditional-use indication only: if diarrhoea persists longer than 3 days, or symptoms of mouth/throat inflammation persist for more than a week, a doctor should be consulted.",
      "severity": "info",
      "reference_ids": [
       "REF-0386"
@@ -2788,7 +2790,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-24",
    "common_slug": "agrimony"
   },
   {

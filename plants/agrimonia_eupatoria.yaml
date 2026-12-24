@@ -56,13 +56,14 @@ constituents:
   - REF-0681
 botanical_description:
   text: Slender, downy perennial herb with a basal rosette of pinnately compound leaves and a single,
-    unbranched, upright flowering stem. The leaflets are toothed, alternating large and small, and silvery-downy
-    beneath. Small, five-petalled, bright yellow flowers are borne closely along a slender terminal spike
+    unbranched, upright flowering stem. The leaflets are toothed, alternating large and small, and densely
+    covered with grey hairs beneath. Small, five-petalled, bright yellow flowers are borne closely along a slender terminal spike
     (raceme), opening a few at a time from the base upwards, giving the old name 'church steeples'. After
     flowering, small bristly, hooked burrs form that cling to clothing and animal fur for dispersal.
   height: 30-100 cm
   habit: Erect, downy perennial herb
-  leaves: Pinnately compound, toothed leaflets of alternating large and small size, silvery-downy beneath
+  leaves: Pinnately compound, toothed leaflets of alternating large and small size, densely covered with
+    grey hairs beneath
   flowers: Small, five-petalled, bright yellow flowers crowded on a slender terminal spike
   stem: Single, unbranched, upright, downy flowering stem
   root: Woody rootstock
@@ -71,6 +72,8 @@ botanical_description:
   reference_ids:
   - REF-0386
   - REF-0681
+  - REF-8217
+  - REF-8218
   status: verified
 habitat:
   text: Grows in dry grassland, hedgerows, field margins, roadsides and open woodland edges on well-drained,
@@ -282,8 +285,8 @@ indications:
   - REF-3412
   status: verified
 contraindications:
-- note: 'Traditional-use indication only: if diarrhoea persists longer than 3-4 days, or symptoms of mouth/throat
-    inflammation persist beyond about a week, a doctor should be consulted.'
+- note: 'Traditional-use indication only: if diarrhoea persists longer than 3 days, or symptoms of mouth/throat
+    inflammation persist for more than a week, a doctor should be consulted.'
   severity: info
   reference_ids:
   - REF-0386
@@ -325,7 +328,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-24'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (EMA monograph, Herbal Reality, peer-reviewed
   review). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (diarrhea,
   sore-throat, indigestion, wounds); symptom associations retained and now part-mapped and cited. Further
@@ -364,4 +367,14 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (EMA
   Chinese rhubarb-based paraquat protocol. Not added: Ribeiro 2017 (Rev Cienc Agrar) narrative
   review asserting anticoagulant/antihypertensive interactions without primary data; rat liver
   studies (already represented). The held liver-support RCT (REF-3412) and EU monograph remain the
-  human evidence.'
+  human evidence.
+  | 2026-12-24: two corrections approved by the owner. (1) Safety note: the EU monograph (REF-0386,
+  section 4.2, duration of use) says to consult a doctor if diarrhoea persists longer than 3 days and
+  if mouth/throat symptoms persist more than 1 week; the note said 3-4 days and about a week.
+  (2) Botanical description: the leaf undersides are densely grey-hairy (REF-8217 Info Flora / Flora
+  Helvetica 2018: unterseits dicht grau behaart; REF-8218 Naturblick, Museum fuer Naturkunde Berlin:
+  densely hairy undersides of leaves), not silvery-downy. No opened source says silvery, which is the
+  mark of silverweed (Potentilla anserina). REF-0386 contains no plant description; REF-0681 is
+  paywalled and was not opened. Sources disagree on two other points, left unchanged: basal rosette
+  (yes: REF-8218 and Krasnopolska et al. 2020, doi 10.5281/zenodo.12649302; no basal leaves: REF-8217)
+  and unbranched stem (usually unbranched: REF-3191; usually branched at the top: REF-8218).'

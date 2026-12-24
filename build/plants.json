@@ -51146,7 +51146,7 @@
     "Bloodroot"
    ],
    "family": "Rosaceae",
-   "summary": "Tormentil is a small yellow-flowered perennial of heaths, moors and acidic grassland, with a root very rich in tannins. A randomized trial in children suggests that the root extract shortens rotavirus diarrhoea. It is also used as a gargle for sore throats. Diarrhoea that lasts more than 3 to 4 days, or comes with fever or blood, needs medical care.",
+   "summary": "Tormentil is a small yellow-flowered perennial of heaths, moors and acidic grassland, with a root very rich in tannins. A randomized trial in children suggests that the root extract shortens rotavirus diarrhoea. It is also used as a gargle for sore throats. Diarrhoea that lasts longer than 3 days, or comes with fever or blood, needs medical care.",
    "external_ids": {
     "gbif": 5365576,
     "wikidata": "Q160098"
@@ -51417,10 +51417,11 @@
      "status": "verified"
     },
     {
-     "note": "Diarrhoea persisting more than 3-4 days, or with fever or blood in the stool, needs medical care. Use in pregnancy and breastfeeding is not recommended in the absence of data.",
+     "note": "Diarrhoea persisting longer than 3 days, or with fever or blood in the stool, needs medical care. Use in pregnancy and breastfeeding is not recommended in the absence of data.",
      "severity": "caution",
      "reference_ids": [
-      "REF-0520"
+      "REF-0520",
+      "REF-8219"
      ],
      "status": "verified"
     }
@@ -51452,7 +51453,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-25",
    "common_slug": "tormentil"
   },
   {

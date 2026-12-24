@@ -9,8 +9,8 @@ family: Rosaceae
 summary: >-
   Tormentil is a small yellow-flowered perennial of heaths, moors and acidic grassland, with a root
   very rich in tannins. A randomized trial in children suggests that the root extract shortens
-  rotavirus diarrhoea. It is also used as a gargle for sore throats. Diarrhoea that lasts more than
-  3 to 4 days, or comes with fever or blood, needs medical care.
+  rotavirus diarrhoea. It is also used as a gargle for sore throats. Diarrhoea that lasts longer than
+  3 days, or comes with fever or blood, needs medical care.
 external_ids:
   gbif: 5365576
   wikidata: Q160098
@@ -212,11 +212,12 @@ contraindications:
   reference_ids:
   - REF-0520
   status: verified
-- note: Diarrhoea persisting more than 3-4 days, or with fever or blood in the stool, needs medical care.
+- note: Diarrhoea persisting longer than 3 days, or with fever or blood in the stool, needs medical care.
     Use in pregnancy and breastfeeding is not recommended in the absence of data.
   severity: caution
   reference_ids:
   - REF-0520
+  - REF-8219
   status: verified
 references:
 - REF-0602
@@ -243,7 +244,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-25'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC and ESCOP monographs
   for Tormentillae rhizoma). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup
   tool (diarrhea, sore-throat, ibd); associations retained and now part-mapped and cited. Further enriched
@@ -273,4 +274,12 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature
   herbal medicines for paediatric GI disorders reports no tormentil-specific result in its
   abstract (the rotavirus RCT is already cited directly); IBD reviews summarise the open-label
   study already held; the 2026 oral-ulcer gel was tested in rats only; the 2023 menthol +
-  tormentil + raspberry + loosestrife oral product (held) is a combination. Settled.'
+  tormentil + raspberry + loosestrife oral product (held) is a combination. Settled.
+  | 2026-12-25: doctor advice corrected, asked for by the owner. The EU monograph (REF-0520,
+  EMA/HMPC/5513/2010, section 4.2, duration of use) says to consult a doctor if diarrhoea persists
+  longer than 3 days; the safety note and the summary said 3-4 days. For blood it says the same as the
+  note (section 4.4); it also names recurrent diarrhoea and worsening symptoms, but not fever. The EMA
+  assessment report and public summary do not name fever either. Fever now has its own source, the
+  product sheet of a German tormentil tea with medicine status (REF-8219): Bei Durchfällen, die länger
+  als 2 Tage dauern oder mit Blutbeimengungen oder Fieber einhergehen, ist die Rücksprache mit einem
+  Arzt erforderlich. That sheet is stricter on time (2 days); the note follows the EU monograph.'

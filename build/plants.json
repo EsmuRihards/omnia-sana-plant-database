@@ -40069,7 +40069,7 @@
     "sweet balm"
    ],
    "family": "Lamiaceae",
-   "summary": "Lemon balm is a lemon-scented perennial of the mint family from southern Europe, widely grown in gardens. Meta-analyses of clinical trials give strong evidence that it reduces symptoms of anxiety and depression and lowers cholesterol. It is generally very safe, but it may interact with sedatives and thyroid medicines, and high doses are avoided in pregnancy.",
+   "summary": "Lemon balm is a lemon-scented perennial of the mint family from southern Europe, widely grown in gardens. Meta-analyses of clinical trials give strong evidence that it reduces symptoms of anxiety and depression and lowers cholesterol. It is generally very safe, but it may interact with sedatives, laboratory tests suggest an effect on the thyroid, and high doses are avoided in pregnancy.",
    "external_ids": {
     "gbif": 5341501,
     "wikidata": "Q148396"
@@ -40545,11 +40545,21 @@
    ],
    "contraindications": [
     {
-     "note": "Generally very safe for adults. Theoretically may interact with thyroid medications and sedatives. Avoid high therapeutic doses during pregnancy. Long-term safety data beyond a few months is limited.",
+     "note": "Generally very safe for adults. Theoretically may interact with sedatives. Avoid high therapeutic doses during pregnancy. Long-term safety data beyond a few months is limited.",
      "severity": "caution",
      "reference_ids": [
       "REF-0112",
       "REF-0134"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Thyroid: in laboratory tests, lemon balm extracts blocked TSH, the hormone that drives the thyroid gland, from binding to its receptor (its docking site on the cell). The EU herbal monograph says it is not known what this means for people, and it has no data on interactions with medicines. If you take thyroid medicine, ask a doctor first.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-3078",
+      "REF-8220",
+      "REF-8221"
      ],
      "status": "verified"
     },
@@ -40658,7 +40668,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-25",
    "common_slug": "lemon-balm"
   },
   {
@@ -41267,24 +41277,28 @@
      "confusion_context": "Pennyroyal is a mint whose crushed leaves smell strongly of spearmint, so it can pass for an ordinary mint. Two infants were given home-brewed mint tea made from mint plants that turned out to contain pennyroyal oil; both developed liver failure with brain injury, and one died. Pennyroyal tea can be fatal to infants and children, and pennyroyal oil has caused fatal liver failure in adults.",
      "distinguishing_features": [
       "Flowers: pennyroyal's small flowers are packed in rings at the leaf joints, widely separated along the stem. Peppermint's small, pale purple flowers are gathered into dense spikes at the tips of the stems.",
-      "Leaves: pennyroyal leaves are small, narrowly oval and downy, only 2-3 cm long and about 1 cm wide.",
+      "Leaves: pennyroyal leaves are small, usually no more than about 3 cm long, oval and mostly blunt at the tip, with smooth edges or a few shallow teeth. Peppermint leaves are usually pointed, clearly toothed and can grow to 8 cm.",
       "Habit: pennyroyal is low, creeping or upright to about 40 cm; peppermint stands 30-90 cm tall."
      ],
-     "key_test": "Look at the flowers - rings of flowers spaced out down the stem mean it is not peppermint. Never give a home-made mint tea to a baby or young child.",
+     "key_test": "Before it flowers, look at the full-grown leaves. Leaves no longer than about 3 cm, or with smooth or barely toothed edges: treat the plant as pennyroyal and leave it. Longer leaves with a pointed tip and clear teeth, up to 8 cm, fit peppermint. A mint smell is not proof, because pennyroyal smells of mint too. In flower, rings of flowers spaced out down the stem mean it is not peppermint. If you are unsure of a plant, leave it. Never give a home-made mint tea to a baby or young child.",
      "reference_ids": [
       "REF-3950",
       "REF-3949",
       "REF-3952",
-      "REF-1204"
+      "REF-1204",
+      "REF-8222",
+      "REF-8223",
+      "REF-8224",
+      "REF-8225"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-11-19"
+     "reviewed_date": "2026-12-25"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-25",
    "common_slug": "peppermint"
   },
   {
@@ -68129,7 +68143,7 @@
     "common nettle"
    ],
    "family": "Urticaceae",
-   "summary": "Stinging nettle is a common perennial of disturbed ground near people, which loses its sting when heated or dried. Meta-analyses give good evidence that it lowers fasting blood sugar in type 2 diabetes, and trials show that the root eases urinary symptoms of an enlarged prostate. It may add to the effect of diabetes and blood pressure medicines.",
+   "summary": "Stinging nettle is a common perennial of disturbed ground near people, which loses its sting when heated or dried. Meta-analyses give good evidence that it lowers fasting blood sugar in type 2 diabetes, and trials show that the root eases urinary symptoms of an enlarged prostate.",
    "external_ids": {
     "gbif": 7960979,
     "powo": "urn:lsid:ipni.org:names:260630-2",
@@ -68513,7 +68527,7 @@
    ],
    "contraindications": [
     {
-     "note": "The fresh plant stings; heat, wilting or drying removes the sting, and a strong decoction drunk too freely has caused burning over the whole body (Grieve). The EU herbal monograph on the leaf advises against it where reduced fluid intake is recommended (for example severe heart or kidney disease), in pregnancy and breastfeeding, and under 12 years; mild stomach upset and skin reactions may occur. No interactions are reported for the leaf or the root, and root preparations can cause stomach upset or allergic skin reactions.",
+     "note": "The fresh plant stings; heat, wilting or drying removes the sting, and a strong decoction drunk too freely has caused burning over the whole body (Grieve). The EU herbal monograph on the leaf advises against it where reduced fluid intake is recommended (for example severe heart or kidney disease), in pregnancy and breastfeeding, and under 12 years; mild stomach upset and skin reactions may occur. The EU herbal monographs on the leaf and the root report no interactions with medicines. Root preparations can cause stomach upset or allergic skin reactions.",
      "severity": "caution",
      "reference_ids": [
       "REF-3844",
@@ -68594,7 +68608,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-25",
    "common_slug": "stinging-nettle"
   },
   {

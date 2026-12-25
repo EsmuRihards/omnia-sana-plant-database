@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/knowledge-finder@2",
- "count": 6994,
+ "count": 7000,
  "citations": [
   {
    "ref_id": "REF-5100",
@@ -37350,6 +37350,75 @@
    ],
    "actions": [],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-3080",
+   "key": "ema2018foeniculum",
+   "type": "misc",
+   "title": "European Union herbal monograph on Foeniculum vulgare Miller subsp. vulgare var. vulgare, fructus, Revision 1",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2024",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-revision-1_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-revision-1_en.pdf",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2024) 'European Union herbal monograph on Foeniculum vulgare Miller subsp. vulgare var. vulgare, fructus, Revision 1'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-revision-1_en.pdf",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Foeniculum vulgare Miller subsp. vulgare var. vulgare, fructus, Revision 1",
+   "plants": [
+    "Common Fennel",
+    "Fennel",
+    "Florence Fennel"
+   ],
+   "scientific": [
+    "Foeniculum vulgare"
+   ],
+   "actions": [],
+   "conditions": [
+    "Cough",
+    "Menstrual cramps",
+    "Respiratory support"
+   ]
+  },
+  {
+   "ref_id": "REF-4314",
+   "key": "ema2021rosmarinus",
+   "type": "misc",
+   "title": "European Union herbal monograph on Rosmarinus officinalis L., folium, Revision 1",
+   "authors": "European Medicines Agency",
+   "journal": "",
+   "year": "2024",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium",
+   "link_type": "url",
+   "citation": "European Medicines Agency (2024) 'European Union herbal monograph on Rosmarinus officinalis L., folium, Revision 1'. Available at: https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Rosmarinus officinalis L., folium, Revision 1",
+   "plants": [
+    "Rosemary",
+    "garden rosemary"
+   ],
+   "scientific": [
+    "Salvia rosmarinus"
+   ],
+   "actions": [
+    "Antispasmodic"
+   ],
+   "conditions": [
+    "Arthritis / joint pain",
+    "Cardiovascular / heart health",
+    "Indigestion"
+   ]
   },
   {
    "ref_id": "REF-6044",
@@ -86447,41 +86516,6 @@
    "conditions": []
   },
   {
-   "ref_id": "REF-4314",
-   "key": "ema2021rosmarinus",
-   "type": "misc",
-   "title": "European Union herbal monograph on Rosmarinus officinalis L., folium, Revision 1",
-   "authors": "European Medicines Agency",
-   "journal": "",
-   "year": "2021",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium",
-   "link_type": "url",
-   "citation": "European Medicines Agency (2021) 'European Union herbal monograph on Rosmarinus officinalis L., folium, Revision 1'. Available at: https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Rosmarinus officinalis L., folium, Revision 1",
-   "plants": [
-    "Rosemary",
-    "garden rosemary"
-   ],
-   "scientific": [
-    "Salvia rosmarinus"
-   ],
-   "actions": [
-    "Antispasmodic"
-   ],
-   "conditions": [
-    "Arthritis / joint pain",
-    "Cardiovascular / heart health",
-    "Indigestion"
-   ]
-  },
-  {
    "ref_id": "REF-3149",
    "key": "emahmpc2021taraxacum",
    "type": "standard",
@@ -124635,40 +124669,6 @@
    "scientific": [],
    "actions": [],
    "conditions": []
-  },
-  {
-   "ref_id": "REF-3080",
-   "key": "ema2018foeniculum",
-   "type": "misc",
-   "title": "European Union herbal monograph on Foeniculum vulgare Miller subsp. vulgare var. vulgare, fructus, Revision 1",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "2018",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-revision-1_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-revision-1_en.pdf",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2018) 'European Union herbal monograph on Foeniculum vulgare Miller subsp. vulgare var. vulgare, fructus, Revision 1'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-revision-1_en.pdf",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Foeniculum vulgare Miller subsp. vulgare var. vulgare, fructus, Revision 1",
-   "plants": [
-    "Common Fennel",
-    "Fennel",
-    "Florence Fennel"
-   ],
-   "scientific": [
-    "Foeniculum vulgare"
-   ],
-   "actions": [],
-   "conditions": [
-    "Cough",
-    "Menstrual cramps",
-    "Respiratory support"
-   ]
   },
   {
    "ref_id": "REF-8126",
@@ -177801,6 +177801,35 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-3082",
+   "key": "ema2008urtica",
+   "type": "misc",
+   "title": "Community herbal monograph on Urtica dioica L.; Urtica urens L., folium",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2010",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2010) 'Community herbal monograph on Urtica dioica L.; Urtica urens L., folium'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Community herbal monograph on Urtica dioica L.; Urtica urens L., folium",
+   "plants": [
+    "Stinging Nettle",
+    "common nettle"
+   ],
+   "scientific": [
+    "Urtica dioica"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3074",
    "key": "ema2009viola",
    "type": "misc",
@@ -183753,35 +183782,6 @@
    "conditions": [
     "Urinary support"
    ]
-  },
-  {
-   "ref_id": "REF-3082",
-   "key": "ema2008urtica",
-   "type": "misc",
-   "title": "Community herbal monograph on Urtica dioica L.; Urtica urens L., folium",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "2008",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2008) 'Community herbal monograph on Urtica dioica L.; Urtica urens L., folium'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "Community herbal monograph on Urtica dioica L.; Urtica urens L., folium",
-   "plants": [
-    "Stinging Nettle",
-    "common nettle"
-   ],
-   "scientific": [
-    "Urtica dioica"
-   ],
-   "actions": [],
-   "conditions": []
   },
   {
    "ref_id": "REF-1566",
@@ -196074,6 +196074,36 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8220",
+   "key": "santini2003thyroid",
+   "type": "article",
+   "title": "In vitro assay of thyroid disruptors affecting TSH-stimulated adenylate cyclase activity",
+   "authors": "Santini, F., Vitti, P., Ceccarini, G., Mammoli, C., Rosellini, V., Pelosini, C., Marsili, A., Tonacchera, M., Agretti, P., Santoni, T., Chiovato, L. and Pinchera, A.",
+   "journal": "Journal of Endocrinological Investigation",
+   "year": "2003",
+   "doi": "10.1007/BF03348190",
+   "url": "",
+   "link": "https://doi.org/10.1007/BF03348190",
+   "link_type": "doi",
+   "citation": "Santini, F., Vitti, P., Ceccarini, G., Mammoli, C., Rosellini, V., Pelosini, C., Marsili, A., Tonacchera, M., Agretti, P., Santoni, T., Chiovato, L. and Pinchera, A (2003) 'In vitro assay of thyroid disruptors affecting TSH-stimulated adenylate cyclase activity', Journal of Endocrinological Investigation, 26(10), pp. 950--955. doi:10.1007/BF03348190",
+   "abstract": "Several natural or synthetic chemicals have been indicated as potential thyroid disruptors. The development of in vitro assays has been recommended to comprehensively assess the potential thyroid disrupting activity of a substance or a complex mixture. In this study, 12 substances suspected for acting as thyroid disruptors were tested for their ability to inhibit TSH-stimulated cAMP production in vitro. Those substances producing an inhibition were further studied to establish the level at which they interfere with this step of thyroid cell function. Using Chinese hamster ovary cells (CHO) transfected with the recombinant human TSH receptor, a dose-dependent inhibition of TSH-stimulated adenylate cyclase activity was produced by 1,1-bis-(4-chlorphenyl)-2,2,2-trichloroethan (DDT), Aroclor 1254 and Melissa Officinalis. All three substances also inhibited the cAMP production stimulated by TSH receptor antibody. Melissa Officinalis produced a significant inhibition of TSH binding to its receptor and of antibody binding to TSH, while no significant changes were produced by Aroclor 1254 or DDT in these assays. These data suggest that principles contained in Melissa Officinalis may block the binding of TSH to its receptor by acting both on the hormone and the receptor itself, while DDT and Aroclor 1254 affect cAMP production mainly at post-receptor step. In conclusion, we have developed a set of in vitro assays that allow investigation into the effect of thyroid disruptors on the TSH-mediated activation of the cAMP cascade. These assays may be useful to identify the mechanism of action of thyroid disruptors, coming beside and supporting animal studies or epidemiological surveys.",
+   "tier": "preclinical",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "In vitro assay of thyroid disruptors affecting TSH-stimulated adenylate cyclase activity",
+   "plants": [
+    "Lemon balm",
+    "bee balm",
+    "sweet balm"
+   ],
+   "scientific": [
+    "Melissa officinalis"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-2995",
    "key": "chiang2003vitro",
    "type": "article",
@@ -205169,6 +205199,54 @@
    ]
   },
   {
+   "ref_id": "REF-8223",
+   "key": "conn1992menthapulegium",
+   "type": "misc",
+   "title": "Mentha pulegium L., Pennyroyal. Flora of New South Wales, vol. 3 (PlantNET, New South Wales Flora Online)",
+   "authors": "Conn, B.J.",
+   "journal": "",
+   "year": "1992",
+   "doi": "",
+   "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Mentha~pulegium",
+   "link": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Mentha~pulegium",
+   "link_type": "url",
+   "citation": "Conn, B.J (1992) 'Mentha pulegium L., Pennyroyal. Flora of New South Wales, vol. 3 (PlantNET, New South Wales Flora Online)'. Available at: https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Mentha~pulegium",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Mentha pulegium L., Pennyroyal. Flora of New South Wales, vol. 3 (PlantNET, New South Wales Flora Online)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8222",
+   "key": "conn1992menthapiperita",
+   "type": "misc",
+   "title": "Mentha x piperita L., Peppermint. Flora of New South Wales, vol. 3 (PlantNET, New South Wales Flora Online)",
+   "authors": "Conn, B.J.",
+   "journal": "",
+   "year": "1992",
+   "doi": "",
+   "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Mentha~X+piperita",
+   "link": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Mentha~X+piperita",
+   "link_type": "url",
+   "citation": "Conn, B.J (1992) 'Mentha x piperita L., Peppermint. Flora of New South Wales, vol. 3 (PlantNET, New South Wales Flora Online)'. Available at: https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Mentha~X+piperita",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Mentha x piperita L., Peppermint. Flora of New South Wales, vol. 3 (PlantNET, New South Wales Flora Online)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-2564",
    "key": "spies1992fructan",
    "type": "article",
@@ -205681,6 +205759,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8225",
+   "key": "webb1988menthapiperita",
+   "type": "misc",
+   "title": "Mentha x piperita L. Flora of New Zealand, vol. IV: Naturalised Pteridophytes, Gymnosperms, Dicotyledons",
+   "authors": "Webb, C.J., Sykes, W.R. and Garnock-Jones, P.J.",
+   "journal": "",
+   "year": "1988",
+   "doi": "",
+   "url": "https://nzflora.info/factsheet/Taxon/Mentha-xpiperita.html",
+   "link": "https://nzflora.info/factsheet/Taxon/Mentha-xpiperita.html",
+   "link_type": "url",
+   "citation": "Webb, C.J., Sykes, W.R. and Garnock-Jones, P.J (1988) 'Mentha x piperita L. Flora of New Zealand, vol. IV: Naturalised Pteridophytes, Gymnosperms, Dicotyledons'. Available at: https://nzflora.info/factsheet/Taxon/Mentha-xpiperita.html",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Mentha x piperita L. Flora of New Zealand, vol. IV: Naturalised Pteridophytes, Gymnosperms, Dicotyledons",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-2054",
    "key": "vennat1988hamamelis",
    "type": "article",
@@ -206101,6 +206203,36 @@
    ],
    "scientific": [
     "Psilocybe cubensis"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8221",
+   "key": "aufmkolk1984tsh",
+   "type": "article",
+   "title": "Inhibition by certain plant extracts of the binding and adenylate cyclase stimulatory effect of bovine thyrotropin in human thyroid membranes",
+   "authors": "Auf'mkolk, M., Ingbar, J.C., Amir, S.M., Winterhoff, H., Sourgens, H., Hesch, R.D. and Ingbar, S.H.",
+   "journal": "Endocrinology",
+   "year": "1984",
+   "doi": "10.1210/endo-115-2-527",
+   "url": "",
+   "link": "https://doi.org/10.1210/endo-115-2-527",
+   "link_type": "doi",
+   "citation": "Auf'mkolk, M., Ingbar, J.C., Amir, S.M., Winterhoff, H., Sourgens, H., Hesch, R.D. and Ingbar, S.H (1984) 'Inhibition by certain plant extracts of the binding and adenylate cyclase stimulatory effect of bovine thyrotropin in human thyroid membranes', Endocrinology, 115(2), pp. 527--534. doi:10.1210/endo-115-2-527",
+   "abstract": "The present studies were undertaken to explore the mechanism by which, as previous studies have shown, freeze-dried aqueous extracts (FDE) of plants of the species Lycopus virginicus and Lycopus europaeus, Melissa officinalis (Laminaceae), and Lithospermum officinale (Boraginaceae) have the ability to inhibit at least many of the effects of exogenous and endogenous TSH on the thyroid gland. To this end, we have examined the in vitro effects of FDE from these plants on the ability of bovine TSH (bTSH) to both bind to human thyroid plasma membranes (TPM) and activate adenylate cyclase therein. FDE of these four species produced a dose-related, ultimately complete, inhibition of the binding of 125I-labeled bTSH when studied at 4 C in a 20 mM Tris-HCl-0.5% BSA buffer, pH 7.45. Half-maximum inhibition of bTSH binding was produced by approximately 50 mU/ml bTSH and only about 10-30 micrograms/ml of the four active FDE. When studied in Tris-BSA-50 mM NaCl buffer at 37 C, these FDE remained inhibitory to bTSH binding, but their potency was decreased to about one fifth of that seen in the absence of NaCl. The binding of [125I]hCG to rat testis membranes was also inhibited by all of these FDE, but no effect on the binding of [125I]insulin to crude rat liver membranes was observed. In concentrations as high as 1 mg/ml, FDE of Verbena officinalis (Verbenaceae), which belongs to the same order (Tubiflorae) as the other plants, but exhibits no antithyrotropic or antigonadotropic activity in vivo, had no effect on either the binding of bTSH to thyroid membranes or the binding of hCG to rat testis membranes. No inhibition of [125I]bTSH binding occurred when TPM were preincubated with the four active FDE, washed, and then incubated with [125I]bTSH in medium devoid of FDE. Hence, the inhibition of [125I]bTSH binding seen when labeled hormone and active FDE were added together was not due to irreversible binding of FDE to TPM or damage to the TSH receptor. When [125I]bTSH was incubated with the active FDE in Tris-BSA and the mixture was chromatographed on Sephadex G-100 using the same buffer, [125I]bTSH was shifted from an apparent mol wt of 30,000 and eluted at the void volume. Direct binding of [125I]bTSH in fractions from the new, large molecular peak was nil. Addition of a large excess of unlabeled bTSH during preincubation prevented the shift in the elution pattern of [125I] bTSH produced by these FDE.(ABSTRACT TRUNCATED AT 400 WORDS)",
+   "tier": "preclinical",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Inhibition by certain plant extracts of the binding and adenylate cyclase stimulatory effect of bovine thyrotropin in human thyroid membranes",
+   "plants": [
+    "Lemon balm",
+    "bee balm",
+    "sweet balm"
+   ],
+   "scientific": [
+    "Melissa officinalis"
    ],
    "actions": [],
    "conditions": []
@@ -206993,6 +207125,30 @@
    "scientific": [
     "Campanula persicifolia"
    ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8224",
+   "key": "tutin1972menthapulegium",
+   "type": "misc",
+   "title": "Mentha pulegium L. Flora Europaea, vol. 3, p. 184, Cambridge University Press (text at Plazi TreatmentBank)",
+   "authors": "Tutin, T.G., Heywood, V.H., Burges, N.A., Moore, D.M., Valentine, D.H., Walters, S.M. and Webb, D.A.",
+   "journal": "",
+   "year": "1972",
+   "doi": "",
+   "url": "https://treatment.plazi.org/id/03C287E6FF5B55CCEE6F6FD7FC5C110D",
+   "link": "https://treatment.plazi.org/id/03C287E6FF5B55CCEE6F6FD7FC5C110D",
+   "link_type": "url",
+   "citation": "Tutin, T.G., Heywood, V.H., Burges, N.A., Moore, D.M., Valentine, D.H., Walters, S.M. and Webb, D.A (1972) 'Mentha pulegium L. Flora Europaea, vol. 3, p. 184, Cambridge University Press (text at Plazi TreatmentBank)'. Available at: https://treatment.plazi.org/id/03C287E6FF5B55CCEE6F6FD7FC5C110D",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Mentha pulegium L. Flora Europaea, vol. 3, p. 184, Cambridge University Press (text at Plazi TreatmentBank)",
+   "plants": [],
+   "scientific": [],
    "actions": [],
    "conditions": []
   },

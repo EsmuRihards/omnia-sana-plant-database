@@ -3,9 +3,9 @@
  "artifacts": {
   "citations.json": {
    "schema": "omnia-sana/knowledge-finder@2",
-   "count": 6994,
-   "bytes": 18273223,
-   "sha256": "0294241773a37e6a792e27316e4028b4980b4cfd9d9798254f4726e2db5d2640"
+   "count": 7000,
+   "bytes": 18284238,
+   "sha256": "3168a86dfebea428bbe6145562b3928cb50c9a110872de2b01a05c74fcbb38f6"
   },
   "symptoms.json": {
    "schema": "omnia-sana/symptom-lookup@1",
@@ -16,8 +16,8 @@
   "plants.json": {
    "schema": "omnia-sana/plants@1",
    "count": 189,
-   "bytes": 2622475,
-   "sha256": "5625d3fb957761b10e65cc0a0cc17ba89c051dc6c261593d216f9fc817a5d0ef"
+   "bytes": 2623493,
+   "sha256": "e17a896743edb5a192400574ed955016e484122c4b5ba1191992b5115345ddc4"
   },
   "vocab.json": {
    "schema": "omnia-sana/vocab@1",
@@ -46,8 +46,8 @@
   "lookalikes.v1.json": {
    "schema": "omnia-sana/lookalikes@1",
    "count": 83,
-   "bytes": 266573,
-   "sha256": "506d6d894fa0518e3f9a59673e802c2081ae15bbff984222063bf4dd2f67f55a"
+   "bytes": 267114,
+   "sha256": "e84d25290e03f7d5bc984a10e1aa681f9f6b7dd5410ecc18c39b9cbde9b76504"
   },
   "practice.v1.json": {
    "schema": "omnia-sana/practice@1",

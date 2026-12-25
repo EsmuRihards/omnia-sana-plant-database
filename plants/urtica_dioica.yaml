@@ -7,8 +7,7 @@ family: Urticaceae
 summary: >-
   Stinging nettle is a common perennial of disturbed ground near people, which loses its sting when
   heated or dried. Meta-analyses give good evidence that it lowers fasting blood sugar in type 2
-  diabetes, and trials show that the root eases urinary symptoms of an enlarged prostate. It may add
-  to the effect of diabetes and blood pressure medicines.
+  diabetes, and trials show that the root eases urinary symptoms of an enlarged prostate.
 external_ids:
   gbif: 7960979
   powo: urn:lsid:ipni.org:names:260630-2
@@ -292,8 +291,8 @@ contraindications:
     too freely has caused burning over the whole body (Grieve). The EU herbal monograph on the leaf advises
     against it where reduced fluid intake is recommended (for example severe heart or kidney disease),
     in pregnancy and breastfeeding, and under 12 years; mild stomach upset and skin reactions may occur.
-    No interactions are reported for the leaf or the root, and root preparations can cause stomach upset
-    or allergic skin reactions.
+    The EU herbal monographs on the leaf and the root report no interactions with medicines. Root preparations
+    can cause stomach upset or allergic skin reactions.
   severity: caution
   reference_ids:
   - REF-3844
@@ -369,7 +368,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2026-12-25'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -430,4 +429,11 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   nettle-cream OA trial, 2020 haemodialysis sleep RCT and 2022 nettle-root BPH RCT (no abstract);
   Prostagutt/sabal + urtica, pygeum + urtica, urtica + evening primrose and other combinations;
   galactagogue teas; cumin vs nettle drops (active comparator); a 2026 retrospective OA cohort;
-  the NUTS trial (treatments for nettle stings); Urtica urens and Dendrocnide (other species).'
+  the NUTS trial (treatments for nettle stings); Urtica urens and Dendrocnide (other species).
+  | 2026-12-25: the last sentence of the summary (''It may add to the effect of diabetes and blood
+  pressure medicines'', added 2026-12-17 without a source) contradicted the first caution. Asked, the
+  owner chose the EU statement only: the sentence is out and the caution names the two EU monographs
+  (REF-3082 and REF-4029, section 4.5: none reported). For a later review, not on the page: Kianbakht
+  2013 (PMID 24273930; leaf extract 500 mg every 8 hours for 3 months with the usual oral diabetes
+  medicines, 46 v 46) found lower fasting and 2-hour glucose and HbA1c than with placebo and no effect
+  on blood pressure; the pooled analysis REF-3822 found a lower systolic pressure (about 5 mmHg).'

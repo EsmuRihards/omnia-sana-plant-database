@@ -9,7 +9,8 @@ summary: >-
   Lemon balm is a lemon-scented perennial of the mint family from southern Europe, widely grown in
   gardens. Meta-analyses of clinical trials give strong evidence that it reduces symptoms of anxiety
   and depression and lowers cholesterol. It is generally very safe, but it may interact with
-  sedatives and thyroid medicines, and high doses are avoided in pregnancy.
+  sedatives, laboratory tests suggest an effect on the thyroid, and high doses are avoided in
+  pregnancy.
 external_ids:
   gbif: 5341501
   wikidata: Q148396
@@ -344,12 +345,22 @@ indications:
   - REF-7089
   status: needs-review
 contraindications:
-- note: Generally very safe for adults. Theoretically may interact with thyroid medications and sedatives.
-    Avoid high therapeutic doses during pregnancy. Long-term safety data beyond a few months is limited.
+- note: Generally very safe for adults. Theoretically may interact with sedatives. Avoid high therapeutic
+    doses during pregnancy. Long-term safety data beyond a few months is limited.
   severity: caution
   reference_ids:
   - REF-0112
   - REF-0134
+  status: verified
+- note: 'Thyroid: in laboratory tests, lemon balm extracts blocked TSH, the hormone that drives the thyroid
+    gland, from binding to its receptor (its docking site on the cell). The EU herbal monograph says it
+    is not known what this means for people, and it has no data on interactions with medicines. If you
+    take thyroid medicine, ask a doctor first.'
+  severity: caution
+  reference_ids:
+  - REF-3078
+  - REF-8220
+  - REF-8221
   status: verified
 - note: Duke (2002) does not include a dedicated entry under 'Lemon Balm' or 'Melissa' in the Handbook
     of Medicinal Herbs, Second Edition.
@@ -442,7 +453,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2026-12-25'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -501,4 +512,12 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   menstrual bleeding/systemic symptoms RCT (secondary outcomes only); 2026 Melissa phospholipid
   sleep study (dose comparison; insomnia already 6); valerian, Nepeta, Echium, Ze 185 and other
   combinations; vs-citalopram, vs-fluoxetine and vs-clonidine trials (active comparators);
-  AV-block case with a seven-ingredient product; homeopathic preparations.'
+  AV-block case with a seven-ingredient product; homeopathic preparations.
+  | 2026-12-25: the thyroid caution cited REF-0112 (handbook, no page) and REF-0134 (mood and memory
+  trial); neither supports it. It is now a caution of its own, worded as laboratory evidence: REF-3078
+  (section 5.3: in vitro and animal data indicate that the water extract may inhibit TSH activity,
+  ''the clinical relevance of these findings is not known''; section 4.5: no data available), REF-8220
+  and REF-8221 (both read as abstracts only). No study with thyroid medicines in people was found in
+  PubMed. Sourgens 1982 (PMID 7202226) has no abstract and was not cited. Open: the first caution
+  still rests on REF-0112 and REF-0134, and REF-3078 (section 4.6) does not recommend any use in
+  pregnancy and breastfeeding, which is stricter than ''avoid high therapeutic doses''.'

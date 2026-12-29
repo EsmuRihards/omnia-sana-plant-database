@@ -3,7 +3,6 @@ scientific_name: Crocus sativus
 common_names:
 - Saffron
 - true saffron
-- autumn crocus
 family: Iridaceae
 summary: >-
   Saffron is the dried stigma of an autumn-flowering crocus, grown mainly in Iran, Kashmir and the
@@ -529,4 +528,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
 
   2026-12-23 (weak identification tests, the owner asked for these fixes): autumn crocus test: three stamens fit every crocus (REF-2652), not only saffron, and saffron crocus is unknown in the wild (REF-8178).
 
-  2026-12-29 (harvest note, the owner asked for this): the harvest_readiness note repeated the 3-vs-6 stamen test that was withdrawn from the lookalike card on 2026-12-23. The repeated test is taken out; the note now only points to the card, where the test stands in its current wording.'
+  2026-12-29 (harvest note, the owner asked for this): the harvest_readiness note repeated the 3-vs-6 stamen test that was withdrawn from the lookalike card on 2026-12-23. The repeated test is taken out; the note now only points to the card, where the test stands in its current wording.
+
+  2026-12-29 (names, the owner asked for this): "autumn crocus" is taken out of common_names. Reference lists do use it for this species (Catalogue of Life, GRIN - see names/crocus-sativus.yaml, unchanged), but it is also the name of the fatal lookalike Colchicum autumnale, so a search for it must not lead to saffron. Do not add it back.'

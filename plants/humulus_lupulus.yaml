@@ -221,13 +221,20 @@ indications:
   - REF-5410
   status: verified
 contraindications:
-- note: Generally safe at therapeutic doses for short-term use. Hop preparations may enhance the sedative
-    effects of alcohol, benzodiazepines, and other CNS depressants - avoid combination. Not recommended
-    during pregnancy or breastfeeding. May have mild oestrogenic effects due to 8-prenylnaringenin - caution
-    in hormone-sensitive conditions. Fresh hops can cause contact dermatitis in pickers.
+- note: Not recommended during pregnancy or breastfeeding, because its safety has not been established
+    (EU herbal monograph). Hops may cause drowsiness and may impair the ability to drive and use machines
+    (EU herbal monograph; Health Canada). Health Canada advises against taking hops with alcohol or with
+    other products that cause drowsiness. Hops contain 8-prenylnaringenin, a potent plant oestrogen. A
+    2018 review states that the safety risks of its use as a medicine still need to be defined, and that
+    plant oestrogens should not be used to relieve the hormone-related side effects of breast cancer treatment.
+    People with hormone-sensitive conditions should therefore consult a doctor before using hops. Fresh
+    hops can cause contact dermatitis in pickers.
   severity: caution
   reference_ids:
-  - REF-0226
+  - REF-3077
+  - REF-8226
+  - REF-8228
+  - REF-5412
   status: verified
 - note: 'Duke (2002) rates hops as +++ and provides clinical evidence (score 2) for sedative activity,
     consistent with Commission E approval for nervousness, unrest, and sleep disturbances. The primary
@@ -347,7 +354,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -394,4 +401,11 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   Not added: hop vaginal gel vs oestradiol in sexual dysfunction (active comparator), hop +
   valerian, soy + hop, Lactium and other combinations, xanthohumol-only safety and microbiome
   trials (compound), bitter-hop appetite studies (no vocab condition), dental biofilm studies
-  (plaque, a surrogate), 8-prenylnaringenin bone trial (no vocab condition).'
+  (plaque, a surrogate), 8-prenylnaringenin bone trial (no vocab condition).
+  | 2026-12-29 (corrections from the tea calendar fact-check, asked for by the owner):
+  contraindications[0] cited only Kew (REF-0226), a site for plant names that says nothing about
+  safety. Each statement now has its own source: EU monograph sections 4.6 and 4.7 (REF-3077),
+  Health Canada (REF-8226), the review of 8-prenylnaringenin, section 7 (REF-8228) and REF-5412 for
+  the skin of hop workers. "Generally safe at therapeutic doses for short-term use" had no source
+  and is removed. The EU text reports no interactions; in mice hop extracts even weakened
+  pentobarbital and diazepam (PMID 17702195), so the advice about sedatives rests on Health Canada.'

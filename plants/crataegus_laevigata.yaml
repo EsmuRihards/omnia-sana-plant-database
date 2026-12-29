@@ -9,7 +9,8 @@ summary: >-
   Midland hawthorn is a small thorny tree of European woodland and hedgerows, used in the same way
   as common hawthorn. A Cochrane review found that hawthorn extract eases symptoms of chronic heart
   failure as an addition to standard treatment, but two large trials found no benefit on their main
-  outcomes. It can interact with digoxin and blood pressure medicines.
+  outcomes. Consult a doctor before using it with digoxin, blood pressure medicines or other
+  heart medicines.
 external_ids:
   gbif: 8252683
   wikidata: Q159553
@@ -196,15 +197,21 @@ indications:
   null_result_ids:
   - REF-5283
 contraindications:
-- note: Generally safe and well tolerated. High doses may cause low blood pressure and sedation. May interact
-    with cardiac glycosides (digoxin) and antihypertensive drugs. Consult a physician before using with
-    existing heart medications.
+- note: Generally safe and well tolerated. High doses may cause low blood pressure and sedation. Health
+    Canada advises consulting a doctor before using hawthorn when taking cardiac glycosides (such as digoxin),
+    antihypertensive drugs (blood pressure medicines) or other heart medicines, or in the case of chest
+    pain, an irregular heartbeat or shortness of breath. However, the EU herbal monograph reports no interactions
+    with medicines, and a study involving eight healthy volunteers found no significant change in digoxin
+    levels.
   severity: caution
   reference_ids:
   - REF-0108
   - REF-2442
   - REF-5285
   - REF-5286
+  - REF-0082
+  - REF-8227
+  - REF-2441
   status: verified
 - note: Duke (2002) rates hawthorn (Crataegus spp., including C. laevigata) as a triple-plus herb (+++)
     with Commission E approval (score 2-3) for decreasing cardiac output in functional Stage II heart
@@ -275,7 +282,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -322,6 +329,12 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   abstract), C. mexicana root intoxication (different species).
   | 2026-12-29 (EU monograph dates, docs/audits/2026-12-29-eu-monograph-years.md): REF-0082 checked:
   5 April 2016, EMA/HMPC/159075/2014. OPEN, put to the owner: dosage[0] gives 570-1750 mg a day for
-  one quantified extract; in the text that is the powdered herb. Dry extracts are 240-900 mg a day.'
+  one quantified extract; in the text that is the powdered herb. Dry extracts are 240-900 mg a day.
+  | 2026-12-29 (corrections from the tea calendar fact-check, asked for by the owner): same
+  correction as in Crataegus monogyna, because the EU monograph (REF-0082) and Health Canada
+  (REF-8227) cover both species: the advice about heart medicines had no source that states it and
+  now names Health Canada, the EU text (no interactions reported) and the digoxin study (REF-2441).
+  Not checked: "High doses may cause low blood pressure and sedation" rests on REF-0108, a book
+  without a page number.'
 synonyms:
 - Crataegus oxyacantha

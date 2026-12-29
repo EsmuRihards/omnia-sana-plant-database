@@ -445,8 +445,7 @@ indications:
 contraindications:
 - note: Generally very safe. Rarely causes contact dermatitis in sensitive individuals (sesquiterpene
     lactones, same Asteraceae family). Avoid high doses during pregnancy (emmenagogue at large doses).
-    May increase photosensitivity. Allergic reactions uncommon but possible in those sensitive to Asteraceae
-    plants.
+    Allergic reactions uncommon but possible in those sensitive to Asteraceae plants.
   severity: caution
   reference_ids:
   - REF-0011
@@ -469,7 +468,7 @@ contraindications:
   - REF-0063
   status: verified
 - note: As a member of the daisy family (Asteraceae) it can cause allergic reactions or contact dermatitis
-    in sensitive people, and handling the fresh plant in sunlight can occasionally cause photosensitivity.
+    in sensitive people.
   severity: info
   reference_ids:
   - REF-0369
@@ -586,7 +585,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-22'
 provenance: book+website+pubmed
 status: verified
-last_updated: '2026-12-22'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -663,4 +662,12 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   | 2026-12-29 (EU monograph dates, docs/audits/2026-12-29-eu-monograph-years.md): REF-3064 was
   adopted on 23 September 2020, not in 2019 (EMA/HMPC/376416/2019 Revision 1). Doses stand. OPEN,
   put to the owner: preparations[1] says the monograph states no drug-extract ratio; its section 2
-  gives 1:5 for both tinctures (ethanol 45% and 31.5%).'
+  gives 1:5 for both tinctures (ethanol 45% and 31.5%).
+  | 2026-12-29 (corrections from the tea calendar fact-check, asked for by the owner): both
+  statements that yarrow can make the skin sensitive to sunlight are removed from
+  contraindications[0] and [2]. None of the sources cited there shows it. Searched PubMed and Europe
+  PMC (yarrow or Achillea millefolium with photosensitivity, phototoxic, photopatch, sunlight): the
+  2001 safety report on yarrow extract found no phototoxic response in clinical testing (PMID
+  11558643), and light testing of a man with an allergy to daisy-family plants including yarrow was
+  normal (PMID 10583117). PFAF mentions it in one sentence that rests on two general books, which is
+  not enough for a warning.'

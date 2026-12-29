@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/knowledge-finder@2",
- "count": 7000,
+ "count": 7004,
  "citations": [
   {
    "ref_id": "REF-5100",
@@ -9804,6 +9804,40 @@
    "display": "Natural Health Product Monograph: Catnip - Nepeta cataria",
    "plants": [],
    "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8227",
+   "key": "hchawthorn2026",
+   "type": "misc",
+   "title": "Natural Health Product Monograph: Hawthorn - Crataegus laevigata, Crataegus monogyna",
+   "authors": "Health Canada, Natural and Non-prescription Health Products Directorate",
+   "journal": "",
+   "year": "2026",
+   "doi": "",
+   "url": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/atReq?atid=crataegus.monogyna&lang=eng",
+   "link": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/atReq?atid=crataegus.monogyna&lang=eng",
+   "link_type": "url",
+   "citation": "Health Canada, Natural and Non-prescription Health Products Directorate (2026) 'Natural Health Product Monograph: Hawthorn - Crataegus laevigata, Crataegus monogyna'. Available at: https://webprod.hc-sc.gc.ca/nhpid-bdipsn/atReq?atid=crataegus.monogyna&lang=eng",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Natural Health Product Monograph: Hawthorn - Crataegus laevigata, Crataegus monogyna",
+   "plants": [
+    "Hawthorn",
+    "Midland Hawthorn",
+    "common hawthorn",
+    "may tree",
+    "whitethorn",
+    "woodland hawthorn"
+   ],
+   "scientific": [
+    "Crataegus laevigata",
+    "Crataegus monogyna"
+   ],
    "actions": [],
    "conditions": []
   },
@@ -32855,6 +32889,38 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8229",
+   "key": "national2024chamomile",
+   "type": "misc",
+   "title": "Chamomile: Usefulness and Safety",
+   "authors": "National Center for Complementary and Integrative Health (NCCIH)",
+   "journal": "",
+   "year": "2024",
+   "doi": "",
+   "url": "https://www.nccih.nih.gov/health/chamomile",
+   "link": "https://www.nccih.nih.gov/health/chamomile",
+   "link_type": "url",
+   "citation": "National Center for Complementary and Integrative Health (NCCIH) (2024) 'Chamomile: Usefulness and Safety'. Available at: https://www.nccih.nih.gov/health/chamomile",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Chamomile: Usefulness and Safety",
+   "plants": [
+    "Chamomile",
+    "German chamomile",
+    "Scented Mayweed",
+    "blue chamomile",
+    "wild chamomile"
+   ],
+   "scientific": [
+    "Matricaria chamomilla"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-0814",
    "key": "ververis2024euphrasia",
    "type": "article",
@@ -41571,6 +41637,37 @@
    ],
    "scientific": [
     "Coffea arabica"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8226",
+   "key": "hchops2024",
+   "type": "misc",
+   "title": "Natural Health Product Monograph: Hops - Humulus lupulus",
+   "authors": "Health Canada, Natural and Non-prescription Health Products Directorate",
+   "journal": "",
+   "year": "2024",
+   "doi": "",
+   "url": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/atReq?atid=hops.houblon&lang=eng",
+   "link": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/atReq?atid=hops.houblon&lang=eng",
+   "link_type": "url",
+   "citation": "Health Canada, Natural and Non-prescription Health Products Directorate (2024) 'Natural Health Product Monograph: Hops - Humulus lupulus'. Available at: https://webprod.hc-sc.gc.ca/nhpid-bdipsn/atReq?atid=hops.houblon&lang=eng",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Natural Health Product Monograph: Hops - Humulus lupulus",
+   "plants": [
+    "Hop",
+    "Hops",
+    "common hop",
+    "hop vine"
+   ],
+   "scientific": [
+    "Humulus lupulus"
    ],
    "actions": [],
    "conditions": []
@@ -129039,6 +129136,37 @@
    "actions": [
     "Vulnerary (wound healing)"
    ],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8228",
+   "key": "stulikova2018prenylnaringenin",
+   "type": "article",
+   "title": "Therapeutic Perspectives of 8-Prenylnaringenin, a Potent Phytoestrogen from Hops",
+   "authors": "Štulíková, K., Karabín, M., Nešpor, J. and Dostálek, P.",
+   "journal": "Molecules",
+   "year": "2018",
+   "doi": "10.3390/molecules23030660",
+   "url": "",
+   "link": "https://doi.org/10.3390/molecules23030660",
+   "link_type": "doi",
+   "citation": "Štulíková, K., Karabín, M., Nešpor, J. and Dostálek, P (2018) 'Therapeutic Perspectives of 8-Prenylnaringenin, a Potent Phytoestrogen from Hops', Molecules, 23(3), pp. 660. doi:10.3390/molecules23030660",
+   "abstract": "Hop (Humulus lupulus L.), as a key ingredient for beer brewing, is also a source of many biologically active molecules. A notable compound, 8-prenylnaringenin (8-PN), structurally belonging to the group of prenylated flavonoids, was shown to be a potent phytoestrogen, and thus, became the topic of active research. Here, we overview the pharmacological properties of 8-PN and its therapeutic opportunities. Due to its estrogenic effects, administration of 8-PN represents a novel therapeutic approach to the treatment of menopausal and post-menopausal symptoms that occur as a consequence of a progressive decline in hormone levels in women. Application of 8-PN in the treatment of menopause has been clinically examined with promising results. Other activities that have already been assessed include the potential to prevent bone-resorption or inhibition of tumor growth. On the other hand, the use of phytoestrogens is frequently questioned regarding possible adverse effects associated with long-term consumption. In conclusion, we emphasize the implications of using 8-PN in future treatments of menopausal and post-menopausal symptoms, including the need for precise evidence and further investigations to define the safety risks related to its therapeutic use.",
+   "tier": "narrative",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Therapeutic Perspectives of 8-Prenylnaringenin, a Potent Phytoestrogen from Hops",
+   "plants": [
+    "Hop",
+    "Hops",
+    "common hop",
+    "hop vine"
+   ],
+   "scientific": [
+    "Humulus lupulus"
+   ],
+   "actions": [],
    "conditions": []
   },
   {

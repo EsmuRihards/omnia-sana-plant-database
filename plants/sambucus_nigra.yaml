@@ -228,10 +228,12 @@ indications:
 contraindications:
 - note: Raw or unripe elderberries and the leaves and stems contain cyanide-producing substances that
     can cause nausea, vomiting and severe diarrhoea; cooking the berries eliminates the toxin, and large
-    amounts may cause serious illness (NCCIH). Use in pregnancy and breastfeeding is not recommended because
-    safety has not been established (EU herbal monograph; NCCIH). Do not use if allergic to elder. If
-    you take any medicine, talk with your health care provider first, as some herbs and medicines interact
-    (NCCIH).
+    amounts may cause serious illness (US National Center for Complementary and Integrative Health, NCCIH).
+    The EU herbal monograph does not recommend elder flower during pregnancy and breastfeeding, because
+    its safety has not been established, and reports no interactions with medicines. Little is known about
+    the safety of elderberry during pregnancy and breastfeeding, and NCCIH advises anyone taking a medicine
+    to consult a healthcare professional before using elderberry. Do not use elder if you are allergic
+    to it.
   severity: caution
   reference_ids:
   - REF-3763
@@ -326,7 +328,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-23'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -368,7 +370,12 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   + violet + calendula COPD study, Sinupret-type combinations and pediatric immune blends
   (combinations), 2020 pancreatitis case (no abstract).
 
-  2026-12-23 (weak identification tests, the owner asked for these fixes): dwarf elder test: a woody stem only ''points to'' elder, and ''safe food'' is out. Same sources.'
+  2026-12-23 (weak identification tests, the owner asked for these fixes): dwarf elder test: a woody stem only ''points to'' elder, and ''safe food'' is out. Same sources.
+  | 2026-12-29 (corrections from the tea calendar fact-check, asked for by the owner):
+  contraindications[0] now says which part of the plant each source is about. The advice to ask
+  first about medicines comes from the NCCIH page on elderberry (REF-3763); the EU monograph on the
+  flower (REF-0085, section 4.5) reports no interactions. "Not recommended in pregnancy" is the EU
+  wording for the flower; NCCIH only says that little is known about elderberry.'
 drug_class_interactions:
 - drug_class: chemotherapy-agents
   severity: insufficient

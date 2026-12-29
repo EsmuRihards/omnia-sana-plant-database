@@ -222,8 +222,7 @@ contraindications:
   - REF-0481
   - REF-0482
   status: verified
-- note: It may mildly lower blood sugar (caution alongside antidiabetic medicines). Use in pregnancy and
-    breastfeeding is not recommended in the absence of adequate data.
+- note: Use in pregnancy and breastfeeding is not recommended in the absence of adequate data.
   severity: caution
   reference_ids:
   - REF-0481
@@ -251,7 +250,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-29'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC monograph for
   Althaeae radix; ESCOP monograph). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant
   Lookup tool (cough, sore-throat, indigestion, acid-reflux, skin-irritation); associations retained and
@@ -302,4 +301,13 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature
   | 2026-12-29 (EU monograph dates, docs/audits/2026-12-29-eu-monograph-years.md): REF-0481 had no
   year: adopted on 12 July 2016 (EMA/HMPC/436679/2015). The hour between marshmallow and other
   medicines stands. OPEN, put to the owner: the blood-sugar remark in contraindications[1] cites
-  only this text, which does not contain it.'
+  only this text, which does not contain it.
+  | 2026-12-29 (corrections from the tea calendar fact-check, asked for by the owner): "may mildly
+  lower blood sugar (caution alongside antidiabetic medicines)" is removed. It was credited to the
+  EU herbal monograph (REF-0481), whose section 4.5 reports no interactions and which says nothing
+  about blood sugar; Health Canada''s monograph on the root (19 December 2025) does not mention it
+  either. Searched Europe PMC (Althaea officinalis or marshmallow with blood sugar, glucose,
+  hypoglycaemic, diabetes): the only human data are a randomised placebo-controlled trial in 70
+  people with high blood pressure, in which two weeks of an extract did not significantly change
+  fasting blood sugar (Afshani 2026, PMID 43246071). That trial also reports lower blood pressure;
+  it is not added here and is reported to the owner.'

@@ -605,7 +605,7 @@
    ],
    "contraindications": [
     {
-     "note": "Generally very safe. Rarely causes contact dermatitis in sensitive individuals (sesquiterpene lactones, same Asteraceae family). Avoid high doses during pregnancy (emmenagogue at large doses). May increase photosensitivity. Allergic reactions uncommon but possible in those sensitive to Asteraceae plants.",
+     "note": "Generally very safe. Rarely causes contact dermatitis in sensitive individuals (sesquiterpene lactones, same Asteraceae family). Avoid high doses during pregnancy (emmenagogue at large doses). Allergic reactions uncommon but possible in those sensitive to Asteraceae plants.",
      "severity": "caution",
      "reference_ids": [
       "REF-0011",
@@ -626,7 +626,7 @@
      "status": "verified"
     },
     {
-     "note": "As a member of the daisy family (Asteraceae) it can cause allergic reactions or contact dermatitis in sensitive people, and handling the fresh plant in sunlight can occasionally cause photosensitivity.",
+     "note": "As a member of the daisy family (Asteraceae) it can cause allergic reactions or contact dermatitis in sensitive people.",
      "severity": "info",
      "reference_ids": [
       "REF-0369",
@@ -748,7 +748,7 @@
    ],
    "provenance": "book+website+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-29",
    "common_slug": "yarrow"
   },
   {
@@ -4961,7 +4961,7 @@
      "status": "verified"
     },
     {
-     "note": "It may mildly lower blood sugar (caution alongside antidiabetic medicines). Use in pregnancy and breastfeeding is not recommended in the absence of adequate data.",
+     "note": "Use in pregnancy and breastfeeding is not recommended in the absence of adequate data.",
      "severity": "caution",
      "reference_ids": [
       "REF-0481"
@@ -4994,7 +4994,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-29",
    "common_slug": "marshmallow-root"
   },
   {
@@ -17831,7 +17831,7 @@
     "may tree"
    ],
    "family": "Rosaceae",
-   "summary": "Midland hawthorn is a small thorny tree of European woodland and hedgerows, used in the same way as common hawthorn. A Cochrane review found that hawthorn extract eases symptoms of chronic heart failure as an addition to standard treatment, but two large trials found no benefit on their main outcomes. It can interact with digoxin and blood pressure medicines.",
+   "summary": "Midland hawthorn is a small thorny tree of European woodland and hedgerows, used in the same way as common hawthorn. A Cochrane review found that hawthorn extract eases symptoms of chronic heart failure as an addition to standard treatment, but two large trials found no benefit on their main outcomes. Consult a doctor before using it with digoxin, blood pressure medicines or other heart medicines.",
    "external_ids": {
     "gbif": 8252683,
     "wikidata": "Q159553"
@@ -18067,13 +18067,16 @@
    ],
    "contraindications": [
     {
-     "note": "Generally safe and well tolerated. High doses may cause low blood pressure and sedation. May interact with cardiac glycosides (digoxin) and antihypertensive drugs. Consult a physician before using with existing heart medications.",
+     "note": "Generally safe and well tolerated. High doses may cause low blood pressure and sedation. Health Canada advises consulting a doctor before using hawthorn when taking cardiac glycosides (such as digoxin), antihypertensive drugs (blood pressure medicines) or other heart medicines, or in the case of chest pain, an irregular heartbeat or shortness of breath. However, the EU herbal monograph reports no interactions with medicines, and a study involving eight healthy volunteers found no significant change in digoxin levels.",
      "severity": "caution",
      "reference_ids": [
       "REF-0108",
       "REF-2442",
       "REF-5285",
-      "REF-5286"
+      "REF-5286",
+      "REF-0082",
+      "REF-8227",
+      "REF-2441"
      ],
      "status": "verified"
     },
@@ -18150,7 +18153,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-29",
    "synonyms": [
     "Crataegus oxyacantha"
    ],
@@ -18166,7 +18169,7 @@
     "whitethorn"
    ],
    "family": "Rosaceae",
-   "summary": "Hawthorn is a thorny tree, one of the most common in European hedgerows, whose flowers, leaves and berries are used for the heart. A Cochrane review found that the extract eases symptoms of chronic heart failure alongside standard treatment, but two large trials did not confirm a clear benefit. Effects on cancer cells are from the laboratory. It can interact with digoxin.",
+   "summary": "Hawthorn is a thorny tree, one of the most common in European hedgerows, whose flowers, leaves and berries are used for the heart. A Cochrane review found that the extract eases symptoms of chronic heart failure alongside standard treatment, but two large trials did not confirm a clear benefit. Effects on cancer cells are from the laboratory. Consult a doctor before using it with digoxin or other heart medicines.",
    "external_ids": {
     "gbif": 9220780,
     "wikidata": "Q161511"
@@ -18419,13 +18422,14 @@
    ],
    "contraindications": [
     {
-     "note": "Generally well tolerated. Hawthorn should not replace prescribed cardiac medications without medical supervision. May potentiate the effects of cardiac glycosides (digoxin), antihypertensive drugs, and coronary dilators. Not recommended during pregnancy and breastfeeding due to insufficient safety data. Mild side effects (nausea, dizziness, GI upset) occasionally reported.",
+     "note": "Generally well tolerated. In systematic reviews, reported side effects were infrequent and mostly mild to moderate; they included dizziness, nausea and digestive complaints. Hawthorn should not replace prescribed heart medicines without medical supervision. Health Canada advises consulting a doctor before using hawthorn when taking cardiac glycosides (such as digoxin), antihypertensive drugs (blood pressure medicines) or other heart medicines, or in the case of chest pain, an irregular heartbeat or shortness of breath. However, the EU herbal monograph reports no interactions with medicines, and a study involving eight healthy volunteers found no significant change in digoxin levels. Not recommended during pregnancy and breastfeeding, because its safety has not been established (EU herbal monograph).",
      "severity": "caution",
      "reference_ids": [
       "REF-0082",
       "REF-2442",
-      "REF-0220",
-      "REF-5285"
+      "REF-5285",
+      "REF-8227",
+      "REF-2441"
      ],
      "status": "verified"
     },
@@ -18505,7 +18509,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-29",
    "common_slug": "hawthorn"
   },
   {
@@ -32076,10 +32080,13 @@
    ],
    "contraindications": [
     {
-     "note": "Generally safe at therapeutic doses for short-term use. Hop preparations may enhance the sedative effects of alcohol, benzodiazepines, and other CNS depressants - avoid combination. Not recommended during pregnancy or breastfeeding. May have mild oestrogenic effects due to 8-prenylnaringenin - caution in hormone-sensitive conditions. Fresh hops can cause contact dermatitis in pickers.",
+     "note": "Not recommended during pregnancy or breastfeeding, because its safety has not been established (EU herbal monograph). Hops may cause drowsiness and may impair the ability to drive and use machines (EU herbal monograph; Health Canada). Health Canada advises against taking hops with alcohol or with other products that cause drowsiness. Hops contain 8-prenylnaringenin, a potent plant oestrogen. A 2018 review states that the safety risks of its use as a medicine still need to be defined, and that plant oestrogens should not be used to relieve the hormone-related side effects of breast cancer treatment. People with hormone-sensitive conditions should therefore consult a doctor before using hops. Fresh hops can cause contact dermatitis in pickers.",
      "severity": "caution",
      "reference_ids": [
-      "REF-0226"
+      "REF-3077",
+      "REF-8226",
+      "REF-8228",
+      "REF-5412"
      ],
      "status": "verified"
     },
@@ -32202,7 +32209,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-29",
    "common_slug": "hop"
   },
   {
@@ -39829,7 +39836,7 @@
    ],
    "contraindications": [
     {
-     "note": "Generally considered very safe when used as tea or topical preparations. Allergy risk: People allergic to ragweed, daisies, or other Asteraceae plants may react (itching, rash). Blood thinners: Chamomile may slightly enhance effects of anticoagulants-use large amounts cautiously. Pregnancy: Normal tea amounts are usually considered safe, but concentrated extracts should be used with caution. Topical use: Rare skin irritation in sensitive individuals.",
+     "note": "Generally considered very safe when used as tea or topical preparations. Allergy risk: People allergic to ragweed, daisies, or other Asteraceae plants may react (itching, rash). Blood thinners: Chamomile may slightly enhance effects of anticoagulants, so use large amounts cautiously. Topical use: Rare skin irritation in sensitive individuals.",
      "severity": "caution",
      "reference_ids": [
       "REF-0079",
@@ -39837,6 +39844,16 @@
       "REF-0189",
       "REF-0231",
       "REF-0280"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Pregnancy and breastfeeding: official sources differ. The EU herbal monograph considers the safety of chamomile tea during pregnancy and breastfeeding to be established, but does not recommend extracts and other preparations, because sufficient data are not available. The US National Institutes of Health state that little is known about the safety of chamomile during pregnancy and breastfeeding, and a 2025 systematic review of side effects concludes that data on use in pregnancy and breastfeeding are insufficient. It is therefore advisable to consult a midwife or doctor before using chamomile during pregnancy or while breastfeeding.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-0079",
+      "REF-8229",
+      "REF-5487"
      ],
      "status": "verified"
     },
@@ -39854,7 +39871,7 @@
      "status": "verified"
     },
     {
-     "note": "Generally very safe. Rare allergic reactions in individuals sensitive to the Asteraceae family (ragweed, chrysanthemums). May cause contact dermatitis with topical essential oil use. Avoid very high doses in pregnancy. Well tolerated by children in appropriate amounts.",
+     "note": "Generally very safe. Rare allergic reactions in individuals sensitive to the Asteraceae family (ragweed, chrysanthemums). May cause contact dermatitis with topical essential oil use. Well tolerated by children in appropriate amounts.",
      "severity": "caution",
      "reference_ids": [
       "REF-0079",
@@ -39880,7 +39897,7 @@
      "status": "verified"
     },
     {
-     "note": "Side effects: in a 2025 systematic review of 72 trials in which 2,896 people took chamomile, side effects were uncommon and mild, mainly digestive upset and drowsiness. No allergic reactions occurred in the trials, but case reports describe allergic reactions including anaphylaxis (for example a man who reacted an hour after a cup of chamomile tea). Data on use in pregnancy and breastfeeding are insufficient.",
+     "note": "Side effects: in a 2025 systematic review of 72 trials in which 2,896 people took chamomile, side effects were uncommon and mild, mainly digestive upset and drowsiness. No allergic reactions occurred in the trials, but case reports describe allergic reactions including anaphylaxis (for example a man who reacted an hour after a cup of chamomile tea).",
      "severity": "info",
      "reference_ids": [
       "REF-5487",
@@ -40053,7 +40070,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-29",
    "synonyms": [
     "Matricaria recutita",
     "Chamomilla recutita"
@@ -55605,7 +55622,7 @@
     {
      "part": "leaf",
      "signals": [
-      "Gather the young leaves in spring, as they emerge - the young leaves are best for tea."
+      "Collect the young leaves, which are considered the best for tea."
      ],
      "basis": "traditional",
      "source_quote": "A tea is made from the dried leaves - the young leaves are best",
@@ -55615,7 +55632,7 @@
      "independent_confirmation": null,
      "species_confirmed": true,
      "status": "provisional",
-     "notes": "PFAF (REF-3324); the young leaves (best for tea) are gathered in spring as the shoots emerge. Single lineage -> provisional."
+     "notes": "PFAF (REF-3324) says that the young leaves are best for tea and gives no season for them; its words about spring are about the young shoots, which are eaten raw. Single lineage -> provisional."
     }
    ],
    "traditional_uses": {
@@ -55847,7 +55864,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-29",
    "common_slug": "blackberry-leaf"
   },
   {
@@ -58497,7 +58514,7 @@
    ],
    "contraindications": [
     {
-     "note": "Raw or unripe elderberries and the leaves and stems contain cyanide-producing substances that can cause nausea, vomiting and severe diarrhoea; cooking the berries eliminates the toxin, and large amounts may cause serious illness (NCCIH). Use in pregnancy and breastfeeding is not recommended because safety has not been established (EU herbal monograph; NCCIH). Do not use if allergic to elder. If you take any medicine, talk with your health care provider first, as some herbs and medicines interact (NCCIH).",
+     "note": "Raw or unripe elderberries and the leaves and stems contain cyanide-producing substances that can cause nausea, vomiting and severe diarrhoea; cooking the berries eliminates the toxin, and large amounts may cause serious illness (US National Center for Complementary and Integrative Health, NCCIH). The EU herbal monograph does not recommend elder flower during pregnancy and breastfeeding, because its safety has not been established, and reports no interactions with medicines. Little is known about the safety of elderberry during pregnancy and breastfeeding, and NCCIH advises anyone taking a medicine to consult a healthcare professional before using elderberry. Do not use elder if you are allergic to it.",
      "severity": "caution",
      "reference_ids": [
       "REF-3763",
@@ -58593,7 +58610,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-29",
    "drug_class_interactions": [],
    "common_slug": "elder"
   },
@@ -64895,10 +64912,11 @@
    ],
    "contraindications": [
     {
-     "note": "Generally safe at culinary doses. Essential oil is highly concentrated and must be diluted before topical use; undiluted application can cause skin sensitisation. Not recommended internally during pregnancy (uterine stimulant effects possible). Phenol-rich thyme preparations should be avoided long-term in high doses. May potentiate anticoagulant medications.",
+     "note": "A 2024 review of the research on wild thyme concludes that the herb and its preparations are safe in food, food supplements and herbal medicines when their quality is controlled. It found no reports of interactions with medicines, and a single possible report of acute kidney injury, in a woman over 75 years of age. The review provides no data on use during pregnancy or breastfeeding. Grieve's A Modern Herbal (1931) lists wild thyme as an emmenagogue, a herb used to bring on a period, so a midwife or doctor should be consulted before using more than culinary amounts during pregnancy. The undiluted essential oil may irritate the skin and mucous membranes and must be diluted before it is applied to the skin.",
      "severity": "caution",
      "reference_ids": [
-      "REF-0250"
+      "REF-1094",
+      "REF-3814"
      ],
      "status": "verified"
     },
@@ -64937,7 +64955,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-29",
    "common_slug": "breckland-thyme"
   },
   {

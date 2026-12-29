@@ -68,15 +68,16 @@ harvesting:
 harvest_readiness:
 - part: leaf
   signals:
-  - "Gather the young leaves in spring, as they emerge - the young leaves are best for tea."
+  - Collect the young leaves, which are considered the best for tea.
   basis: traditional
-  source_quote: "A tea is made from the dried leaves - the young leaves are best"
+  source_quote: A tea is made from the dried leaves - the young leaves are best
   reference_ids:
   - REF-3324
   independent_confirmation: null
   species_confirmed: true
   status: provisional
-  notes: "PFAF (REF-3324); the young leaves (best for tea) are gathered in spring as the shoots emerge. Single lineage -> provisional."
+  notes: PFAF (REF-3324) says that the young leaves are best for tea and gives no season for them; its
+    words about spring are about the young shoots, which are eaten raw. Single lineage -> provisional.
 traditional_uses:
   text: Blackberry leaf has a long European folk-medicine tradition as an astringent gargle for sore throat
     and mouth ulcers, and as a remedy for mild diarrhoea, reflecting its high tannin content; the berries
@@ -230,7 +231,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-29'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Pharmacognosy Reviews herbal-medicine
   review; Molecules antioxidant/antibacterial study). Note: Rubus fruticosus is an aggregate of many microspecies.
   Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (diarrhea, sore-throat,
@@ -256,4 +257,9 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Pha
   sensitivity; cultivated blackberry, species not stated, fruit), xylitol + blackberry chewing gum
   and blackberry + dill skin cream (combinations), a 2015 "blackberry" lipid study that used Morus
   nigra (black mulberry, a different plant), a sunitinib hand-foot reaction case caused by
-  BlackBerry phone use, pharmacokinetic studies. Settled.'
+  BlackBerry phone use, pharmacokinetic studies. Settled.
+  | 2026-12-29 (corrections from the tea calendar fact-check, asked for by the owner):
+  harvest_readiness for the leaf no longer says "in spring, as they emerge". PFAF (REF-3324), read
+  again, says that only of the young shoots that are eaten raw. OPEN, reported to the owner:
+  harvesting.text (leaves picked throughout the growing season, berries in late summer) cites
+  REF-2549, and that paper says nothing about when leaves are picked.'

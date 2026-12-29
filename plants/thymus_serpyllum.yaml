@@ -176,13 +176,18 @@ indications:
   - REF-3814
   status: verified
 contraindications:
-- note: Generally safe at culinary doses. Essential oil is highly concentrated and must be diluted before
-    topical use; undiluted application can cause skin sensitisation. Not recommended internally during
-    pregnancy (uterine stimulant effects possible). Phenol-rich thyme preparations should be avoided long-term
-    in high doses. May potentiate anticoagulant medications.
+- note: A 2024 review of the research on wild thyme concludes that the herb and its preparations are safe
+    in food, food supplements and herbal medicines when their quality is controlled. It found no reports
+    of interactions with medicines, and a single possible report of acute kidney injury, in a woman over
+    75 years of age. The review provides no data on use during pregnancy or breastfeeding. Grieve's A
+    Modern Herbal (1931) lists wild thyme as an emmenagogue, a herb used to bring on a period, so a midwife
+    or doctor should be consulted before using more than culinary amounts during pregnancy. The undiluted
+    essential oil may irritate the skin and mucous membranes and must be diluted before it is applied
+    to the skin.
   severity: caution
   reference_ids:
-  - REF-0250
+  - REF-1094
+  - REF-3814
   status: verified
 - note: 'Duke (2002) rates Thymus vulgaris (garden thyme, closely related to breckland thyme) as +++ with
     clinical evidence (score 2) for antibacterial, bronchospasmolytic, and antispasmodic activities, consistent
@@ -218,7 +223,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -270,4 +275,12 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   wild-thyme oil capsules (autonomic and blood markers only), a 2014 case of a psychotic patient
   smoking thyme (no abstract; species not given), feed-additive opinions, root-canal irrigant lab
   tests and in silico studies. Registered and not yet published: NCT07939425 (wild thyme extract
-  for overweight). Settled for now.'
+  for overweight). Settled for now.
+  | 2026-12-29 (corrections from the tea calendar fact-check, asked for by the owner):
+  contraindications[0] cited only Kew (REF-0250), a site for plant names that says nothing about
+  safety. Rewritten from section 3.8 of the 2024 review (REF-1094, read in full, partly based on the
+  ESCOP monograph Serpylli herba 2014) and from Grieve (REF-3814: "diuretic and emmenagogue").
+  Removed because nothing supports them for this species: effect of blood thinners increased,
+  long-term use in high doses to be avoided, skin sensitisation (the review speaks of irritation).
+  There is no EU herbal monograph for wild thyme; Health Canada''s monographs on thyme cover Thymus
+  vulgaris only.'

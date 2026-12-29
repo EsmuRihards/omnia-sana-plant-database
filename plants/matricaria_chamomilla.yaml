@@ -442,8 +442,7 @@ indications:
 contraindications:
 - note: 'Generally considered very safe when used as tea or topical preparations. Allergy risk: People
     allergic to ragweed, daisies, or other Asteraceae plants may react (itching, rash). Blood thinners:
-    Chamomile may slightly enhance effects of anticoagulants-use large amounts cautiously. Pregnancy: Normal
-    tea amounts are usually considered safe, but concentrated extracts should be used with caution. Topical
+    Chamomile may slightly enhance effects of anticoagulants, so use large amounts cautiously. Topical
     use: Rare skin irritation in sensitive individuals.'
   severity: caution
   reference_ids:
@@ -452,6 +451,19 @@ contraindications:
   - REF-0189
   - REF-0231
   - REF-0280
+  status: verified
+- note: 'Pregnancy and breastfeeding: official sources differ. The EU herbal monograph considers the safety
+    of chamomile tea during pregnancy and breastfeeding to be established, but does not recommend extracts
+    and other preparations, because sufficient data are not available. The US National Institutes of Health
+    state that little is known about the safety of chamomile during pregnancy and breastfeeding, and a
+    2025 systematic review of side effects concludes that data on use in pregnancy and breastfeeding are
+    insufficient. It is therefore advisable to consult a midwife or doctor before using chamomile during
+    pregnancy or while breastfeeding.'
+  severity: caution
+  reference_ids:
+  - REF-0079
+  - REF-8229
+  - REF-5487
   status: verified
 - note: 'Duke (2002) rates German chamomile (Matricaria chamomilla) highly for anti-inflammatory, antispasmodic,
     and wound-healing activities. The essential oil contains the potent anti-inflammatory compound alpha-bisabolol.
@@ -470,8 +482,8 @@ contraindications:
   - REF-0063
   status: verified
 - note: Generally very safe. Rare allergic reactions in individuals sensitive to the Asteraceae family
-    (ragweed, chrysanthemums). May cause contact dermatitis with topical essential oil use. Avoid very
-    high doses in pregnancy. Well tolerated by children in appropriate amounts.
+    (ragweed, chrysanthemums). May cause contact dermatitis with topical essential oil use. Well tolerated
+    by children in appropriate amounts.
   severity: caution
   reference_ids:
   - REF-0079
@@ -497,8 +509,7 @@ contraindications:
 - note: 'Side effects: in a 2025 systematic review of 72 trials in which 2,896 people took chamomile,
     side effects were uncommon and mild, mainly digestive upset and drowsiness. No allergic reactions
     occurred in the trials, but case reports describe allergic reactions including anaphylaxis (for example
-    a man who reacted an hour after a cup of chamomile tea). Data on use in pregnancy and breastfeeding
-    are insufficient.'
+    a man who reacted an hour after a cup of chamomile tea).'
   severity: info
   reference_ids:
   - REF-5487
@@ -654,7 +665,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-23'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -714,7 +725,12 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (OWNER_REVIEW.md): F17 - anticoagulants interaction re-graded caution -> insufficient (one case;
   two small RCTs in people not on warfarin found little or no effect).
 
-  2026-12-23 (new look-alike warning, approved by the owner the same day): dangerous_lookalikes: added anthemis-cotula (irritant). Replaces the 2026-07-07 verdict none-known. Confusion and poisonous: REF-8155. Skin tests: REF-8156. Hollow against filled centre: REF-8162. Scales only in the middle: REF-8160, REF-8161. Smell: REF-8159, REF-8161. Agrees with the chamomile identification guide on the site.'
+  2026-12-23 (new look-alike warning, approved by the owner the same day): dangerous_lookalikes: added anthemis-cotula (irritant). Replaces the 2026-07-07 verdict none-known. Confusion and poisonous: REF-8155. Skin tests: REF-8156. Hollow against filled centre: REF-8162. Scales only in the middle: REF-8160, REF-8161. Smell: REF-8159, REF-8161. Agrees with the chamomile identification guide on the site.
+  | 2026-12-29 (corrections from the tea calendar fact-check, asked for by the owner): three
+  different statements about pregnancy (contraindications[0], [2] and [4]) are replaced by one note
+  that says what each official source states: EU monograph section 4.6 (preparation a, the tea:
+  safety established; preparations b to o: not recommended), the NCCIH page of November 2024
+  (REF-8229) and the conclusion of REF-5487.'
 synonyms:
 - Matricaria recutita
 - Chamomilla recutita

@@ -56,7 +56,7 @@ harvest_readiness:
   independent_confirmation: "Wikipedia (REF-3240), an independent non-Ken-Fern prism, confirms the same autumn/dawn stage: 'Only in October ... do its brilliantly hued flowers develop' and 'after blossoming at dawn, flowers quickly wilt as the day passes.'"
   species_confirmed: true
   status: verified
-  notes: "PFAF (REF-3239, Ken Fern lineage) and Wikipedia (REF-3240, independent) agree: autumn flowering, stigmas gathered as the flowers open at dawn. SAFETY: the autumn-flowering harvest stage coincides exactly with the deadly Colchicum autumnale (autumn crocus / meadow saffron), a classic fatal confusion. Confirm identity before gathering - see Dangerous Lookalikes: true saffron (Crocus sativus, Iridaceae) has exactly THREE stamens and three long deep-red saffron threads, whereas Colchicum (Colchicaceae) has SIX stamens and no red threads and is lethally toxic (colchicine, no ready antidote). If in any doubt, do not harvest."
+  notes: "PFAF (REF-3239, Ken Fern lineage) and Wikipedia (REF-3240, independent) agree: autumn flowering, stigmas gathered as the flowers open at dawn. SAFETY: the autumn-flowering harvest stage coincides exactly with the deadly Colchicum autumnale (autumn crocus / meadow saffron), a classic fatal confusion. Confirm identity before gathering - see Dangerous Lookalikes. If in any doubt, do not harvest."
 traditional_uses:
   text: In traditional medicine saffron was used as an emmenagogue and for absent periods, abdominal pain,
     coughs, depression, digestive ailments, fever and the pain of wounds, and also as an aphrodisiac,
@@ -450,7 +450,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-23'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -527,4 +527,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (rivaroxaban bleeding case REF-5306; negative coagulation study REF-5307 stated in the text) -
   status approved.
 
-  2026-12-23 (weak identification tests, the owner asked for these fixes): autumn crocus test: three stamens fit every crocus (REF-2652), not only saffron, and saffron crocus is unknown in the wild (REF-8178).'
+  2026-12-23 (weak identification tests, the owner asked for these fixes): autumn crocus test: three stamens fit every crocus (REF-2652), not only saffron, and saffron crocus is unknown in the wild (REF-8178).
+
+  2026-12-29 (harvest note, the owner asked for this): the harvest_readiness note repeated the 3-vs-6 stamen test that was withdrawn from the lookalike card on 2026-12-23. The repeated test is taken out; the note now only points to the card, where the test stands in its current wording.'

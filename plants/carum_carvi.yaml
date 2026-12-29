@@ -339,7 +339,11 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   re-analyses of the obesity trial.
   | 2026-11-25: owner approved the research-deepening draft herb-drug interaction(s): antibiotics.
 
-  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed.'
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed.
+  | 2026-12-29 (EU monograph dates, docs/audits/2026-12-29-eu-monograph-years.md): REF-0078 was
+  adopted on 7 July 2015, not in 2014 (EMA/HMPC/715092/2013). What this record cites from it was
+  compared with the text and stands. The text also advises against use in liver disease, cholangitis
+  and lack of stomach acid, which contraindications[0] does not name.'
 drug_class_interactions:
 - drug_class: antibiotics
   severity: caution

@@ -337,4 +337,9 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and scientific literature (
   mouthwash/lozenge combinations, 2012 ADT hot-flash pilot (single-arm), 2012 child seizure letter
   (no abstract).
 
-  2026-12-22 (integrity audit; the owner asked for these fixes): dosage[0] re-derived from the EU monograph text (REF-0501, EMA/HMPC/277152/2015, 4.2, 4.4, 4.6, 6). The old text said 1-3 g per cup (EU: 1-2 g) and left out the under-18 limit.'
+  2026-12-22 (integrity audit; the owner asked for these fixes): dosage[0] re-derived from the EU monograph text (REF-0501, EMA/HMPC/277152/2015, 4.2, 4.4, 4.6, 6). The old text said 1-3 g per cup (EU: 1-2 g) and left out the under-18 limit.
+  | 2026-12-29 (EU monograph dates, docs/audits/2026-12-29-eu-monograph-years.md): REF-0501 had no
+  year: adopted on 20 September 2016 (EMA/HMPC/277152/2015). Doses, thujone limit, age limit and
+  pregnancy stand. OPEN, put to the owner: avoiding medicinal doses in epilepsy, less breast milk
+  and safe culinary amounts (contraindications[0] and [1]) cite only this text, which does not
+  contain them.'

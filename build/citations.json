@@ -6489,6 +6489,42 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-3081",
+   "key": "ema2013glycyrrhiza",
+   "type": "misc",
+   "title": "European Union herbal monograph on Glycyrrhiza glabra L.; Glycyrrhiza inflata Bat.; Glycyrrhiza uralensis Fisch., radix, Revision 1",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2026",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-glycyrrhiza-glabra-l-glycyrrhiza-inflata-bat-glycyrrhiza-uralensis-fisch-radix-revision-1_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-glycyrrhiza-glabra-l-glycyrrhiza-inflata-bat-glycyrrhiza-uralensis-fisch-radix-revision-1_en.pdf",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2026) 'European Union herbal monograph on Glycyrrhiza glabra L.; Glycyrrhiza inflata Bat.; Glycyrrhiza uralensis Fisch., radix, Revision 1'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-glycyrrhiza-glabra-l-glycyrrhiza-inflata-bat-glycyrrhiza-uralensis-fisch-radix-revision-1_en.pdf",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Glycyrrhiza glabra L.; Glycyrrhiza inflata Bat.; Glycyrrhiza uralensis Fisch., radix, Revision 1",
+   "plants": [
+    "Licorice root",
+    "liquorice",
+    "sweet root"
+   ],
+   "scientific": [
+    "Glycyrrhiza glabra"
+   ],
+   "actions": [],
+   "conditions": [
+    "Acid reflux",
+    "Cold & flu",
+    "Cough",
+    "Indigestion",
+    "Respiratory support"
+   ]
+  },
+  {
    "ref_id": "REF-5140",
    "key": "singh2026bioimmuneandrographolideurti",
    "type": "article",
@@ -20590,6 +20626,47 @@
    ],
    "actions": [],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-0499",
+   "key": "europeanndeuropean7",
+   "type": "misc",
+   "title": "European Union herbal monograph on Plantago lanceolata L., folium (Plantaginis lanceolatae folium)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2025",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-lanceolatae-folium",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-lanceolatae-folium",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2025) 'European Union herbal monograph on Plantago lanceolata L., folium (Plantaginis lanceolatae folium)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/plantaginis-lanceolatae-folium",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Plantago lanceolata L., folium (Plantaginis lanceolatae folium)",
+   "plants": [
+    "English plantain",
+    "Lamb's tongue",
+    "Narrowleaf plantain",
+    "Ribwort Plantain"
+   ],
+   "scientific": [
+    "Plantago lanceolata"
+   ],
+   "actions": [
+    "Anti-inflammatory",
+    "Antimicrobial",
+    "Antiviral",
+    "Demulcent (soothing mucilage)",
+    "Immunomodulator / immune support",
+    "Vulnerary (wound healing)"
+   ],
+   "conditions": [
+    "Cough",
+    "Sore throat"
+   ]
   },
   {
    "ref_id": "REF-4029",
@@ -70125,6 +70202,30 @@
    ]
   },
   {
+   "ref_id": "REF-3085",
+   "key": "ema2018centella",
+   "type": "misc",
+   "title": "European Union herbal monograph on Centella asiatica (L.) Urb., herba, Revision 1",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2022",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-centella-asiatica-l-urb-herba-revision-1_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-centella-asiatica-l-urb-herba-revision-1_en.pdf",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2022) 'European Union herbal monograph on Centella asiatica (L.) Urb., herba, Revision 1'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-centella-asiatica-l-urb-herba-revision-1_en.pdf",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Centella asiatica (L.) Urb., herba, Revision 1",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-6104",
    "key": "neumann2022officinalis",
    "type": "article",
@@ -86516,6 +86617,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-3079",
+   "key": "ema2018aloysia",
+   "type": "misc",
+   "title": "European Union herbal monograph on Aloysia citrodora Paláu (syn. Aloysia triphylla (L'Hér.) Kuntze; Verbena triphylla L'Hér.; Lippia citriodora Kunth), folium",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2021",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloysia-citrodora-palau-syn-aloysia-triphylla-lher-kuntze-verbena-triphylla-lher-lippia-citriodora-kunth-folium_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloysia-citrodora-palau-syn-aloysia-triphylla-lher-kuntze-verbena-triphylla-lher-lippia-citriodora-kunth-folium_en.pdf",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2021) 'European Union herbal monograph on Aloysia citrodora Paláu (syn. Aloysia triphylla (L'Hér.) Kuntze; Verbena triphylla L'Hér.; Lippia citriodora Kunth), folium'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloysia-citrodora-palau-syn-aloysia-triphylla-lher-kuntze-verbena-triphylla-lher-lippia-citriodora-kunth-folium_en.pdf",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Aloysia citrodora Paláu (syn. Aloysia triphylla (L'Hér.) Kuntze; Verbena triphylla L'Hér.; Lippia citriodora Kunth), folium",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3149",
    "key": "emahmpc2021taraxacum",
    "type": "standard",
@@ -102009,6 +102134,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-3064",
+   "key": "ema2019achillea",
+   "type": "misc",
+   "title": "European Union herbal monograph on Achillea millefolium L., herba, Revision 1",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2020",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-opinion/final-european-union-herbal-monograph-achillea-millefolium-l-herba-revision-1_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-opinion/final-european-union-herbal-monograph-achillea-millefolium-l-herba-revision-1_en.pdf",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2020) 'European Union herbal monograph on Achillea millefolium L., herba, Revision 1'. Available at: https://www.ema.europa.eu/en/documents/herbal-opinion/final-european-union-herbal-monograph-achillea-millefolium-l-herba-revision-1_en.pdf",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Achillea millefolium L., herba, Revision 1",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3086",
    "key": "ema2023aesculus",
    "type": "misc",
@@ -114823,30 +114972,6 @@
    "conditions": []
   },
   {
-   "ref_id": "REF-3064",
-   "key": "ema2019achillea",
-   "type": "misc",
-   "title": "European Union herbal monograph on Achillea millefolium L., herba, Revision 1",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "2019",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-opinion/final-european-union-herbal-monograph-achillea-millefolium-l-herba-revision-1_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-opinion/final-european-union-herbal-monograph-achillea-millefolium-l-herba-revision-1_en.pdf",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2019) 'European Union herbal monograph on Achillea millefolium L., herba, Revision 1'. Available at: https://www.ema.europa.eu/en/documents/herbal-opinion/final-european-union-herbal-monograph-achillea-millefolium-l-herba-revision-1_en.pdf",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Achillea millefolium L., herba, Revision 1",
-   "plants": [],
-   "scientific": [],
-   "actions": [],
-   "conditions": []
-  },
-  {
    "ref_id": "REF-5975",
    "key": "alsheddi2019graveolens",
    "type": "article",
@@ -124498,30 +124623,6 @@
    "conditions": []
   },
   {
-   "ref_id": "REF-3079",
-   "key": "ema2018aloysia",
-   "type": "misc",
-   "title": "European Union herbal monograph on Aloysia citrodora Paláu (syn. Aloysia triphylla (L'Hér.) Kuntze; Verbena triphylla L'Hér.; Lippia citriodora Kunth), folium",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "2018",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloysia-citrodora-palau-syn-aloysia-triphylla-lher-kuntze-verbena-triphylla-lher-lippia-citriodora-kunth-folium_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloysia-citrodora-palau-syn-aloysia-triphylla-lher-kuntze-verbena-triphylla-lher-lippia-citriodora-kunth-folium_en.pdf",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2018) 'European Union herbal monograph on Aloysia citrodora Paláu (syn. Aloysia triphylla (L'Hér.) Kuntze; Verbena triphylla L'Hér.; Lippia citriodora Kunth), folium'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloysia-citrodora-palau-syn-aloysia-triphylla-lher-kuntze-verbena-triphylla-lher-lippia-citriodora-kunth-folium_en.pdf",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Aloysia citrodora Paláu (syn. Aloysia triphylla (L'Hér.) Kuntze; Verbena triphylla L'Hér.; Lippia citriodora Kunth), folium",
-   "plants": [],
-   "scientific": [],
-   "actions": [],
-   "conditions": []
-  },
-  {
    "ref_id": "REF-0405",
    "key": "european2018european2",
    "type": "misc",
@@ -124623,30 +124724,6 @@
    ]
   },
   {
-   "ref_id": "REF-3085",
-   "key": "ema2018centella",
-   "type": "misc",
-   "title": "European Union herbal monograph on Centella asiatica (L.) Urb., herba, Revision 1",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "2018",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-centella-asiatica-l-urb-herba-revision-1_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-centella-asiatica-l-urb-herba-revision-1_en.pdf",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2018) 'European Union herbal monograph on Centella asiatica (L.) Urb., herba, Revision 1'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-centella-asiatica-l-urb-herba-revision-1_en.pdf",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Centella asiatica (L.) Urb., herba, Revision 1",
-   "plants": [],
-   "scientific": [],
-   "actions": [],
-   "conditions": []
-  },
-  {
    "ref_id": "REF-3100",
    "key": "ema2018cimicifuga",
    "type": "misc",
@@ -124669,6 +124746,117 @@
    "scientific": [],
    "actions": [],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-0462",
+   "key": "europeanndeuropean3",
+   "type": "misc",
+   "title": "European Union herbal monograph on Cynara cardunculus L. (syn. Cynara scolymus L.), folium (Cynarae folium)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2018",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2018) 'European Union herbal monograph on Cynara cardunculus L. (syn. Cynara scolymus L.), folium (Cynarae folium)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Cynara cardunculus L. (syn. Cynara scolymus L.), folium (Cynarae folium)",
+   "plants": [
+    "Artichoke",
+    "Garden artichoke",
+    "Globe artichoke"
+   ],
+   "scientific": [
+    "Cynara scolymus"
+   ],
+   "actions": [
+    "Choleretic / cholagogue (bile flow)",
+    "Digestive aid"
+   ],
+   "conditions": [
+    "Bloating",
+    "Indigestion"
+   ]
+  },
+  {
+   "ref_id": "REF-0453",
+   "key": "europeanndeuropean2",
+   "type": "misc",
+   "title": "European Union herbal monograph on Gentiana lutea L., radix (Gentianae radix)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2018",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2018) 'European Union herbal monograph on Gentiana lutea L., radix (Gentianae radix)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Gentiana lutea L., radix (Gentianae radix)",
+   "plants": [
+    "Bitterwort",
+    "Gentian",
+    "Great yellow gentian",
+    "Yellow gentian"
+   ],
+   "scientific": [
+    "Gentiana lutea"
+   ],
+   "actions": [
+    "Bitter digestive tonic / stomachic",
+    "Digestive aid"
+   ],
+   "conditions": [
+    "Indigestion",
+    "Loss of appetite"
+   ]
+  },
+  {
+   "ref_id": "REF-0480",
+   "key": "europeanndeuropean4",
+   "type": "misc",
+   "title": "European Union herbal monograph on Malva sylvestris L., folium and flos (Malvae folium / Malvae sylvestris flos)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2018",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/malvae-folium",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/malvae-folium",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2018) 'European Union herbal monograph on Malva sylvestris L., folium and flos (Malvae folium / Malvae sylvestris flos)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/malvae-folium",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Malva sylvestris L., folium and flos (Malvae folium / Malvae sylvestris flos)",
+   "plants": [
+    "Blue mallow",
+    "Common mallow",
+    "High mallow",
+    "Mallow"
+   ],
+   "scientific": [
+    "Malva sylvestris"
+   ],
+   "actions": [
+    "Demulcent (soothing mucilage)",
+    "Laxative"
+   ],
+   "conditions": [
+    "Cough",
+    "Oral & throat health",
+    "Sore throat"
+   ]
   },
   {
    "ref_id": "REF-8126",
@@ -124733,6 +124921,51 @@
     "Cold & flu",
     "Infection (general)",
     "Respiratory support"
+   ]
+  },
+  {
+   "ref_id": "REF-0441",
+   "key": "europeanndeuropean",
+   "type": "misc",
+   "title": "European Union herbal monograph on Verbascum thapsus L., V. densiflorum Bertol. and V. phlomoides L., flos (Verbasci flos)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2018",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/verbasci-flos",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/verbasci-flos",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2018) 'European Union herbal monograph on Verbascum thapsus L., V. densiflorum Bertol. and V. phlomoides L., flos (Verbasci flos)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/verbasci-flos",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Verbascum thapsus L., V. densiflorum Bertol. and V. phlomoides L., flos (Verbasci flos)",
+   "plants": [
+    "Aaron's rod",
+    "Dense-flowered Mullein",
+    "Denseflower mullein",
+    "Great Mullein",
+    "Great mullein",
+    "Mullein",
+    "common mullein",
+    "flannel leaf",
+    "velvet plant"
+   ],
+   "scientific": [
+    "Verbascum densiflorum",
+    "Verbascum thapsus"
+   ],
+   "actions": [
+    "Demulcent (soothing mucilage)",
+    "Expectorant"
+   ],
+   "conditions": [
+    "Cold & flu",
+    "Cough",
+    "Respiratory support",
+    "Sore throat"
    ]
   },
   {
@@ -133243,6 +133476,46 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-0530",
+   "key": "europeanndeuropean12",
+   "type": "misc",
+   "title": "European Union herbal monograph on Salix [various species], cortex (Salicis cortex)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2017",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2017) 'European Union herbal monograph on Salix [various species], cortex (Salicis cortex)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Salix [various species], cortex (Salicis cortex)",
+   "plants": [
+    "European willow",
+    "White willow",
+    "Willow Bark"
+   ],
+   "scientific": [
+    "Salix alba"
+   ],
+   "actions": [
+    "Analgesic (pain relief)",
+    "Anti-inflammatory",
+    "Antipyretic (reduces fever)"
+   ],
+   "conditions": [
+    "Arthritis / joint pain",
+    "Back pain",
+    "Fever",
+    "Headache",
+    "Pain (general)"
+   ]
+  },
+  {
    "ref_id": "REF-5820",
    "key": "kazemian2017millefolium",
    "type": "article",
@@ -141640,6 +141913,43 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-0481",
+   "key": "europeanndeuropean5",
+   "type": "misc",
+   "title": "European Union herbal monograph on Althaea officinalis L., radix (Althaeae radix)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2016",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2016) 'European Union herbal monograph on Althaea officinalis L., radix (Althaeae radix)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Althaea officinalis L., radix (Althaeae radix)",
+   "plants": [
+    "Marsh mallow",
+    "Marshmallow Root",
+    "White mallow"
+   ],
+   "scientific": [
+    "Althaea officinalis"
+   ],
+   "actions": [
+    "Antitussive (cough suppressant)",
+    "Demulcent (soothing mucilage)"
+   ],
+   "conditions": [
+    "Cough",
+    "Indigestion",
+    "Sore throat"
+   ]
+  },
+  {
    "ref_id": "REF-0082",
    "key": "european2016european",
    "type": "misc",
@@ -141777,6 +142087,45 @@
    ],
    "actions": [],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-0501",
+   "key": "europeanndeuropean8",
+   "type": "misc",
+   "title": "European Union herbal monograph on Salvia officinalis L., folium (Salviae officinalis folium)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2016",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-folium",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-folium",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2016) 'European Union herbal monograph on Salvia officinalis L., folium (Salviae officinalis folium)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-folium",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Salvia officinalis L., folium (Salviae officinalis folium)",
+   "plants": [
+    "Common sage",
+    "Garden sage",
+    "Sage",
+    "True sage"
+   ],
+   "scientific": [
+    "Salvia officinalis"
+   ],
+   "actions": [
+    "Carminative"
+   ],
+   "conditions": [
+    "Bloating",
+    "Hot flashes",
+    "Indigestion",
+    "Inflammation (general)",
+    "Sore throat"
+   ]
   },
   {
    "ref_id": "REF-3140",
@@ -149741,30 +150090,6 @@
    ]
   },
   {
-   "ref_id": "REF-3076",
-   "key": "ema2014betula",
-   "type": "misc",
-   "title": "European Union herbal monograph on Betula pendula Roth and/or Betula pubescens Ehrh. as well as hybrids of both species, folium",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "2015",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-betula-pendula-roth-betula-pubescens-ehrh-folium_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-betula-pendula-roth-betula-pubescens-ehrh-folium_en.pdf",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2015) 'European Union herbal monograph on Betula pendula Roth and/or Betula pubescens Ehrh. as well as hybrids of both species, folium'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-betula-pendula-roth-betula-pubescens-ehrh-folium_en.pdf",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Betula pendula Roth and/or Betula pubescens Ehrh. as well as hybrids of both species, folium",
-   "plants": [],
-   "scientific": [],
-   "actions": [],
-   "conditions": []
-  },
-  {
    "ref_id": "REF-3090",
    "key": "ema2015capsicum",
    "type": "misc",
@@ -149787,6 +150112,40 @@
    "scientific": [],
    "actions": [],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-0078",
+   "key": "european2014european",
+   "type": "misc",
+   "title": "European Union herbal monograph on Carum carvi L., fructus",
+   "authors": "European Medicines Agency",
+   "journal": "",
+   "year": "2015",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/carvi-fructus",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/carvi-fructus",
+   "link_type": "url",
+   "citation": "European Medicines Agency (2015) 'European Union herbal monograph on Carum carvi L., fructus'. Available at: https://www.ema.europa.eu/en/medicines/herbal/carvi-fructus",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Carum carvi L., fructus",
+   "plants": [
+    "Caraway",
+    "meridian fennel",
+    "wild caraway"
+   ],
+   "scientific": [
+    "Carum carvi"
+   ],
+   "actions": [
+    "Digestive aid"
+   ],
+   "conditions": [
+    "Bloating"
+   ]
   },
   {
    "ref_id": "REF-3067",
@@ -149984,6 +150343,50 @@
     "Inflammation (general)",
     "Skin irritation",
     "Wounds"
+   ]
+  },
+  {
+   "ref_id": "REF-0074",
+   "key": "european2011european",
+   "type": "misc",
+   "title": "European Union herbal monograph on Symphytum officinale L., radix",
+   "authors": "European Medicines Agency",
+   "journal": "",
+   "year": "2015",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix",
+   "link_type": "url",
+   "citation": "European Medicines Agency (2015) 'European Union herbal monograph on Symphytum officinale L., radix'. Available at: https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Symphytum officinale L., radix",
+   "plants": [
+    "Comfrey",
+    "Common Comfrey",
+    "boneset",
+    "bruisewort",
+    "knitbone"
+   ],
+   "scientific": [
+    "Symphytum officinale"
+   ],
+   "actions": [
+    "Analgesic (pain relief)",
+    "Anti-inflammatory",
+    "Anti-oedematous (reduces swelling)",
+    "Vulnerary (wound healing)"
+   ],
+   "conditions": [
+    "Arthritis / joint pain",
+    "Back pain",
+    "Bruising",
+    "Inflammation (general)",
+    "Pain (general)",
+    "Swelling / fluid retention"
    ]
   },
   {
@@ -155755,6 +156158,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-3073",
+   "key": "ema2012arnica",
+   "type": "misc",
+   "title": "Community herbal monograph on Arnica montana L., flos",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2014",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arnica-montana-l-flos_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arnica-montana-l-flos_en.pdf",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2014) 'Community herbal monograph on Arnica montana L., flos'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arnica-montana-l-flos_en.pdf",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Community herbal monograph on Arnica montana L., flos",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-3089",
    "key": "ema2014eleutherococcus",
    "type": "misc",
@@ -157078,37 +157505,64 @@
    "conditions": []
   },
   {
-   "ref_id": "REF-0078",
-   "key": "european2014european",
+   "ref_id": "REF-3076",
+   "key": "ema2014betula",
    "type": "misc",
-   "title": "European Union herbal monograph on Carum carvi L., fructus",
-   "authors": "European Medicines Agency",
+   "title": "European Union herbal monograph on Betula pendula Roth and/or Betula pubescens Ehrh. as well as hybrids of both species, folium",
+   "authors": "European Medicines Agency (HMPC)",
    "journal": "",
    "year": "2014",
    "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/carvi-fructus",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/carvi-fructus",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-betula-pendula-roth-betula-pubescens-ehrh-folium_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-betula-pendula-roth-betula-pubescens-ehrh-folium_en.pdf",
    "link_type": "url",
-   "citation": "European Medicines Agency (2014) 'European Union herbal monograph on Carum carvi L., fructus'. Available at: https://www.ema.europa.eu/en/medicines/herbal/carvi-fructus",
+   "citation": "European Medicines Agency (HMPC) (2014) 'European Union herbal monograph on Betula pendula Roth and/or Betula pubescens Ehrh. as well as hybrids of both species, folium'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-betula-pendula-roth-betula-pubescens-ehrh-folium_en.pdf",
    "abstract": "",
    "tier": "traditional",
    "corpus": [
     "clinical"
    ],
-   "display": "European Union herbal monograph on Carum carvi L., fructus",
+   "display": "European Union herbal monograph on Betula pendula Roth and/or Betula pubescens Ehrh. as well as hybrids of both species, folium",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-0491",
+   "key": "europeanndeuropean6",
+   "type": "misc",
+   "title": "European Union herbal monograph on Passiflora incarnata L., herba (Passiflorae herba)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2014",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2014) 'European Union herbal monograph on Passiflora incarnata L., herba (Passiflorae herba)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Passiflora incarnata L., herba (Passiflorae herba)",
    "plants": [
-    "Caraway",
-    "meridian fennel",
-    "wild caraway"
+    "Maypop",
+    "Passion vine",
+    "Passionflower",
+    "Purple passionflower"
    ],
    "scientific": [
-    "Carum carvi"
+    "Passiflora incarnata"
    ],
    "actions": [
-    "Digestive aid"
+    "Anxiolytic / calming",
+    "Sedative / sleep support"
    ],
    "conditions": [
-    "Bloating"
+    "Insomnia / sleeplessness",
+    "Stress"
    ]
   },
   {
@@ -162688,42 +163142,6 @@
    ]
   },
   {
-   "ref_id": "REF-3081",
-   "key": "ema2013glycyrrhiza",
-   "type": "misc",
-   "title": "Community herbal monograph on Glycyrrhiza glabra L. and/or Glycyrrhiza inflata Bat. and/or Glycyrrhiza uralensis Fisch., radix",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "2013",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-glycyrrhiza-glabra-l-andor-glycyrrhiza-inflata-bat-andor-glycyrrhiza-uralensis-fisch-radix-first-version_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-glycyrrhiza-glabra-l-andor-glycyrrhiza-inflata-bat-andor-glycyrrhiza-uralensis-fisch-radix-first-version_en.pdf",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2013) 'Community herbal monograph on Glycyrrhiza glabra L. and/or Glycyrrhiza inflata Bat. and/or Glycyrrhiza uralensis Fisch., radix'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-glycyrrhiza-glabra-l-andor-glycyrrhiza-inflata-bat-andor-glycyrrhiza-uralensis-fisch-radix-first-version_en.pdf",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "Community herbal monograph on Glycyrrhiza glabra L. and/or Glycyrrhiza inflata Bat. and/or Glycyrrhiza uralensis Fisch., radix",
-   "plants": [
-    "Licorice root",
-    "liquorice",
-    "sweet root"
-   ],
-   "scientific": [
-    "Glycyrrhiza glabra"
-   ],
-   "actions": [],
-   "conditions": [
-    "Acid reflux",
-    "Cold & flu",
-    "Cough",
-    "Indigestion",
-    "Respiratory support"
-   ]
-  },
-  {
    "ref_id": "REF-3078",
    "key": "ema2013melissa",
    "type": "misc",
@@ -163773,6 +164191,46 @@
     "Cough",
     "Indigestion",
     "Loss of appetite",
+    "Respiratory support"
+   ]
+  },
+  {
+   "ref_id": "REF-0519",
+   "key": "europeanndeuropean9",
+   "type": "misc",
+   "title": "European Union herbal monograph on Thymus vulgaris L. and Thymus zygis L., herba (Thymi herba)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2013",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2013) 'European Union herbal monograph on Thymus vulgaris L. and Thymus zygis L., herba (Thymi herba)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/thymi-herba",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Thymus vulgaris L. and Thymus zygis L., herba (Thymi herba)",
+   "plants": [
+    "Common thyme",
+    "Garden thyme",
+    "Thyme"
+   ],
+   "scientific": [
+    "Thymus vulgaris"
+   ],
+   "actions": [
+    "Antimicrobial",
+    "Antispasmodic",
+    "Antitussive (cough suppressant)",
+    "Expectorant"
+   ],
+   "conditions": [
+    "Bronchitis",
+    "Cold & flu",
+    "Cough",
     "Respiratory support"
    ]
   },
@@ -168458,30 +168916,6 @@
    ]
   },
   {
-   "ref_id": "REF-3073",
-   "key": "ema2012arnica",
-   "type": "misc",
-   "title": "Community herbal monograph on Arnica montana L., flos",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "2012",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arnica-montana-l-flos_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arnica-montana-l-flos_en.pdf",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2012) 'Community herbal monograph on Arnica montana L., flos'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arnica-montana-l-flos_en.pdf",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "Community herbal monograph on Arnica montana L., flos",
-   "plants": [],
-   "scientific": [],
-   "actions": [],
-   "conditions": []
-  },
-  {
    "ref_id": "REF-3071",
    "key": "ema2010lavandula",
    "type": "misc",
@@ -169612,10 +170046,10 @@
    "journal": "",
    "year": "2012",
    "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma_en.pdf",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/superseded-community-herbal-monograph-zingiber-officinale-roscoe-rhizoma_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/superseded-community-herbal-monograph-zingiber-officinale-roscoe-rhizoma_en.pdf",
    "link_type": "url",
-   "citation": "European Medicines Agency (2012) 'European Union herbal monograph on Zingiber officinale Roscoe, rhizoma (Zingiberis rhizoma)'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma_en.pdf",
+   "citation": "European Medicines Agency (2012) 'European Union herbal monograph on Zingiber officinale Roscoe, rhizoma (Zingiberis rhizoma)'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/superseded-community-herbal-monograph-zingiber-officinale-roscoe-rhizoma_en.pdf",
    "abstract": "",
    "tier": "traditional",
    "corpus": [
@@ -173662,24 +174096,24 @@
    ]
   },
   {
-   "ref_id": "REF-3088",
-   "key": "ema2011arctium",
+   "ref_id": "REF-3068",
+   "key": "ema2010capsella",
    "type": "misc",
-   "title": "Community herbal monograph on Arctium lappa L., radix",
+   "title": "Community herbal monograph on Capsella bursa-pastoris (L.) Medikus, herba",
    "authors": "European Medicines Agency (HMPC)",
    "journal": "",
    "year": "2011",
    "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arctium-lappa-l-radix_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arctium-lappa-l-radix_en.pdf",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-capsella-bursa-pastoris-l-medikus-herba-first-version_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-capsella-bursa-pastoris-l-medikus-herba-first-version_en.pdf",
    "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2011) 'Community herbal monograph on Arctium lappa L., radix'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arctium-lappa-l-radix_en.pdf",
+   "citation": "European Medicines Agency (HMPC) (2011) 'Community herbal monograph on Capsella bursa-pastoris (L.) Medikus, herba'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-capsella-bursa-pastoris-l-medikus-herba-first-version_en.pdf",
    "abstract": "",
    "tier": "traditional",
    "corpus": [
     "clinical"
    ],
-   "display": "Community herbal monograph on Arctium lappa L., radix",
+   "display": "Community herbal monograph on Capsella bursa-pastoris (L.) Medikus, herba",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -174325,50 +174759,6 @@
    "actions": [],
    "conditions": [
     "Menstrual cramps"
-   ]
-  },
-  {
-   "ref_id": "REF-0074",
-   "key": "european2011european",
-   "type": "misc",
-   "title": "European Union herbal monograph on Symphytum officinale L., radix",
-   "authors": "European Medicines Agency",
-   "journal": "",
-   "year": "2011",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix",
-   "link_type": "url",
-   "citation": "European Medicines Agency (2011) 'European Union herbal monograph on Symphytum officinale L., radix'. Available at: https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Symphytum officinale L., radix",
-   "plants": [
-    "Comfrey",
-    "Common Comfrey",
-    "boneset",
-    "bruisewort",
-    "knitbone"
-   ],
-   "scientific": [
-    "Symphytum officinale"
-   ],
-   "actions": [
-    "Analgesic (pain relief)",
-    "Anti-inflammatory",
-    "Anti-oedematous (reduces swelling)",
-    "Vulnerary (wound healing)"
-   ],
-   "conditions": [
-    "Arthritis / joint pain",
-    "Back pain",
-    "Bruising",
-    "Inflammation (general)",
-    "Pain (general)",
-    "Swelling / fluid retention"
    ]
   },
   {
@@ -177722,24 +178112,24 @@
    "conditions": []
   },
   {
-   "ref_id": "REF-3068",
-   "key": "ema2010capsella",
+   "ref_id": "REF-3088",
+   "key": "ema2011arctium",
    "type": "misc",
-   "title": "Community herbal monograph on Capsella bursa-pastoris (L.) Medikus, herba",
+   "title": "Community herbal monograph on Arctium lappa L., radix",
    "authors": "European Medicines Agency (HMPC)",
    "journal": "",
    "year": "2010",
    "doi": "",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-capsella-bursa-pastoris-l-medikus-herba-first-version_en.pdf",
-   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-capsella-bursa-pastoris-l-medikus-herba-first-version_en.pdf",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arctium-lappa-l-radix_en.pdf",
+   "link": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arctium-lappa-l-radix_en.pdf",
    "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (2010) 'Community herbal monograph on Capsella bursa-pastoris (L.) Medikus, herba'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-capsella-bursa-pastoris-l-medikus-herba-first-version_en.pdf",
+   "citation": "European Medicines Agency (HMPC) (2010) 'Community herbal monograph on Arctium lappa L., radix'. Available at: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arctium-lappa-l-radix_en.pdf",
    "abstract": "",
    "tier": "traditional",
    "corpus": [
     "clinical"
    ],
-   "display": "Community herbal monograph on Capsella bursa-pastoris (L.) Medikus, herba",
+   "display": "Community herbal monograph on Arctium lappa L., radix",
    "plants": [],
    "scientific": [],
    "actions": [],
@@ -178334,6 +178724,45 @@
     "Vulnerary (wound healing)"
    ],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-0520",
+   "key": "europeanndeuropean10",
+   "type": "misc",
+   "title": "European Union herbal monograph on Potentilla erecta (L.) Raeusch., rhizoma (Tormentillae rhizoma)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2010",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/tormentillae-rhizoma",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/tormentillae-rhizoma",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2010) 'European Union herbal monograph on Potentilla erecta (L.) Raeusch., rhizoma (Tormentillae rhizoma)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/tormentillae-rhizoma",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Potentilla erecta (L.) Raeusch., rhizoma (Tormentillae rhizoma)",
+   "plants": [
+    "Bloodroot",
+    "Common tormentil",
+    "Septfoil",
+    "Tormentil"
+   ],
+   "scientific": [
+    "Potentilla erecta"
+   ],
+   "actions": [
+    "Anti-inflammatory",
+    "Antidiarrhoeal",
+    "Astringent"
+   ],
+   "conditions": [
+    "Diarrhoea",
+    "Inflammation (general)",
+    "Sore throat"
+   ]
   },
   {
    "ref_id": "REF-5985",
@@ -181488,6 +181917,46 @@
    ],
    "actions": [],
    "conditions": []
+  },
+  {
+   "ref_id": "REF-0531",
+   "key": "europeanndeuropean13",
+   "type": "misc",
+   "title": "European Union herbal monograph on Hamamelis virginiana L., cortex/folium/aqua (Hamamelidis cortex)",
+   "authors": "European Medicines Agency (HMPC)",
+   "journal": "",
+   "year": "2009",
+   "doi": "",
+   "url": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-cortex",
+   "link": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-cortex",
+   "link_type": "url",
+   "citation": "European Medicines Agency (HMPC) (2009) 'European Union herbal monograph on Hamamelis virginiana L., cortex/folium/aqua (Hamamelidis cortex)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-cortex",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "European Union herbal monograph on Hamamelis virginiana L., cortex/folium/aqua (Hamamelidis cortex)",
+   "plants": [
+    "Common witch hazel",
+    "Snapping hazelnut",
+    "Winterbloom",
+    "Witch Hazel"
+   ],
+   "scientific": [
+    "Hamamelis virginiana"
+   ],
+   "actions": [
+    "Anti-inflammatory",
+    "Astringent",
+    "Vulnerary (wound healing)"
+   ],
+   "conditions": [
+    "Haemorrhoids",
+    "Inflammation (general)",
+    "Oral & throat health",
+    "Skin irritation"
+   ]
   },
   {
    "ref_id": "REF-7169",
@@ -213179,475 +213648,6 @@
    "scientific": [],
    "actions": [],
    "conditions": []
-  },
-  {
-   "ref_id": "REF-0481",
-   "key": "europeanndeuropean5",
-   "type": "misc",
-   "title": "European Union herbal monograph on Althaea officinalis L., radix (Althaeae radix)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Althaea officinalis L., radix (Althaeae radix)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Althaea officinalis L., radix (Althaeae radix)",
-   "plants": [
-    "Marsh mallow",
-    "Marshmallow Root",
-    "White mallow"
-   ],
-   "scientific": [
-    "Althaea officinalis"
-   ],
-   "actions": [
-    "Antitussive (cough suppressant)",
-    "Demulcent (soothing mucilage)"
-   ],
-   "conditions": [
-    "Cough",
-    "Indigestion",
-    "Sore throat"
-   ]
-  },
-  {
-   "ref_id": "REF-0462",
-   "key": "europeanndeuropean3",
-   "type": "misc",
-   "title": "European Union herbal monograph on Cynara cardunculus L. (syn. Cynara scolymus L.), folium (Cynarae folium)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Cynara cardunculus L. (syn. Cynara scolymus L.), folium (Cynarae folium)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Cynara cardunculus L. (syn. Cynara scolymus L.), folium (Cynarae folium)",
-   "plants": [
-    "Artichoke",
-    "Garden artichoke",
-    "Globe artichoke"
-   ],
-   "scientific": [
-    "Cynara scolymus"
-   ],
-   "actions": [
-    "Choleretic / cholagogue (bile flow)",
-    "Digestive aid"
-   ],
-   "conditions": [
-    "Bloating",
-    "Indigestion"
-   ]
-  },
-  {
-   "ref_id": "REF-0453",
-   "key": "europeanndeuropean2",
-   "type": "misc",
-   "title": "European Union herbal monograph on Gentiana lutea L., radix (Gentianae radix)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Gentiana lutea L., radix (Gentianae radix)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Gentiana lutea L., radix (Gentianae radix)",
-   "plants": [
-    "Bitterwort",
-    "Gentian",
-    "Great yellow gentian",
-    "Yellow gentian"
-   ],
-   "scientific": [
-    "Gentiana lutea"
-   ],
-   "actions": [
-    "Bitter digestive tonic / stomachic",
-    "Digestive aid"
-   ],
-   "conditions": [
-    "Indigestion",
-    "Loss of appetite"
-   ]
-  },
-  {
-   "ref_id": "REF-0531",
-   "key": "europeanndeuropean13",
-   "type": "misc",
-   "title": "European Union herbal monograph on Hamamelis virginiana L., cortex/folium/aqua (Hamamelidis cortex)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-cortex",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-cortex",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Hamamelis virginiana L., cortex/folium/aqua (Hamamelidis cortex)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-cortex",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Hamamelis virginiana L., cortex/folium/aqua (Hamamelidis cortex)",
-   "plants": [
-    "Common witch hazel",
-    "Snapping hazelnut",
-    "Winterbloom",
-    "Witch Hazel"
-   ],
-   "scientific": [
-    "Hamamelis virginiana"
-   ],
-   "actions": [
-    "Anti-inflammatory",
-    "Astringent",
-    "Vulnerary (wound healing)"
-   ],
-   "conditions": [
-    "Haemorrhoids",
-    "Inflammation (general)",
-    "Oral & throat health",
-    "Skin irritation"
-   ]
-  },
-  {
-   "ref_id": "REF-0480",
-   "key": "europeanndeuropean4",
-   "type": "misc",
-   "title": "European Union herbal monograph on Malva sylvestris L., folium and flos (Malvae folium / Malvae sylvestris flos)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/malvae-folium",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/malvae-folium",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Malva sylvestris L., folium and flos (Malvae folium / Malvae sylvestris flos)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/malvae-folium",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Malva sylvestris L., folium and flos (Malvae folium / Malvae sylvestris flos)",
-   "plants": [
-    "Blue mallow",
-    "Common mallow",
-    "High mallow",
-    "Mallow"
-   ],
-   "scientific": [
-    "Malva sylvestris"
-   ],
-   "actions": [
-    "Demulcent (soothing mucilage)",
-    "Laxative"
-   ],
-   "conditions": [
-    "Cough",
-    "Oral & throat health",
-    "Sore throat"
-   ]
-  },
-  {
-   "ref_id": "REF-0491",
-   "key": "europeanndeuropean6",
-   "type": "misc",
-   "title": "European Union herbal monograph on Passiflora incarnata L., herba (Passiflorae herba)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Passiflora incarnata L., herba (Passiflorae herba)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Passiflora incarnata L., herba (Passiflorae herba)",
-   "plants": [
-    "Maypop",
-    "Passion vine",
-    "Passionflower",
-    "Purple passionflower"
-   ],
-   "scientific": [
-    "Passiflora incarnata"
-   ],
-   "actions": [
-    "Anxiolytic / calming",
-    "Sedative / sleep support"
-   ],
-   "conditions": [
-    "Insomnia / sleeplessness",
-    "Stress"
-   ]
-  },
-  {
-   "ref_id": "REF-0499",
-   "key": "europeanndeuropean7",
-   "type": "misc",
-   "title": "European Union herbal monograph on Plantago lanceolata L., folium (Plantaginis lanceolatae folium)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-lanceolatae-folium",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-lanceolatae-folium",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Plantago lanceolata L., folium (Plantaginis lanceolatae folium)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/plantaginis-lanceolatae-folium",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Plantago lanceolata L., folium (Plantaginis lanceolatae folium)",
-   "plants": [
-    "English plantain",
-    "Lamb's tongue",
-    "Narrowleaf plantain",
-    "Ribwort Plantain"
-   ],
-   "scientific": [
-    "Plantago lanceolata"
-   ],
-   "actions": [
-    "Anti-inflammatory",
-    "Antimicrobial",
-    "Antiviral",
-    "Demulcent (soothing mucilage)",
-    "Immunomodulator / immune support",
-    "Vulnerary (wound healing)"
-   ],
-   "conditions": [
-    "Cough",
-    "Sore throat"
-   ]
-  },
-  {
-   "ref_id": "REF-0520",
-   "key": "europeanndeuropean10",
-   "type": "misc",
-   "title": "European Union herbal monograph on Potentilla erecta (L.) Raeusch., rhizoma (Tormentillae rhizoma)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/tormentillae-rhizoma",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/tormentillae-rhizoma",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Potentilla erecta (L.) Raeusch., rhizoma (Tormentillae rhizoma)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/tormentillae-rhizoma",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Potentilla erecta (L.) Raeusch., rhizoma (Tormentillae rhizoma)",
-   "plants": [
-    "Bloodroot",
-    "Common tormentil",
-    "Septfoil",
-    "Tormentil"
-   ],
-   "scientific": [
-    "Potentilla erecta"
-   ],
-   "actions": [
-    "Anti-inflammatory",
-    "Antidiarrhoeal",
-    "Astringent"
-   ],
-   "conditions": [
-    "Diarrhoea",
-    "Inflammation (general)",
-    "Sore throat"
-   ]
-  },
-  {
-   "ref_id": "REF-0530",
-   "key": "europeanndeuropean12",
-   "type": "misc",
-   "title": "European Union herbal monograph on Salix [various species], cortex (Salicis cortex)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Salix [various species], cortex (Salicis cortex)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Salix [various species], cortex (Salicis cortex)",
-   "plants": [
-    "European willow",
-    "White willow",
-    "Willow Bark"
-   ],
-   "scientific": [
-    "Salix alba"
-   ],
-   "actions": [
-    "Analgesic (pain relief)",
-    "Anti-inflammatory",
-    "Antipyretic (reduces fever)"
-   ],
-   "conditions": [
-    "Arthritis / joint pain",
-    "Back pain",
-    "Fever",
-    "Headache",
-    "Pain (general)"
-   ]
-  },
-  {
-   "ref_id": "REF-0501",
-   "key": "europeanndeuropean8",
-   "type": "misc",
-   "title": "European Union herbal monograph on Salvia officinalis L., folium (Salviae officinalis folium)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-folium",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-folium",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Salvia officinalis L., folium (Salviae officinalis folium)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-folium",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Salvia officinalis L., folium (Salviae officinalis folium)",
-   "plants": [
-    "Common sage",
-    "Garden sage",
-    "Sage",
-    "True sage"
-   ],
-   "scientific": [
-    "Salvia officinalis"
-   ],
-   "actions": [
-    "Carminative"
-   ],
-   "conditions": [
-    "Bloating",
-    "Hot flashes",
-    "Indigestion",
-    "Inflammation (general)",
-    "Sore throat"
-   ]
-  },
-  {
-   "ref_id": "REF-0519",
-   "key": "europeanndeuropean9",
-   "type": "misc",
-   "title": "European Union herbal monograph on Thymus vulgaris L. and Thymus zygis L., herba (Thymi herba)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Thymus vulgaris L. and Thymus zygis L., herba (Thymi herba)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/thymi-herba",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Thymus vulgaris L. and Thymus zygis L., herba (Thymi herba)",
-   "plants": [
-    "Common thyme",
-    "Garden thyme",
-    "Thyme"
-   ],
-   "scientific": [
-    "Thymus vulgaris"
-   ],
-   "actions": [
-    "Antimicrobial",
-    "Antispasmodic",
-    "Antitussive (cough suppressant)",
-    "Expectorant"
-   ],
-   "conditions": [
-    "Bronchitis",
-    "Cold & flu",
-    "Cough",
-    "Respiratory support"
-   ]
-  },
-  {
-   "ref_id": "REF-0441",
-   "key": "europeanndeuropean",
-   "type": "misc",
-   "title": "European Union herbal monograph on Verbascum thapsus L., V. densiflorum Bertol. and V. phlomoides L., flos (Verbasci flos)",
-   "authors": "European Medicines Agency (HMPC)",
-   "journal": "",
-   "year": "n.d.",
-   "doi": "",
-   "url": "https://www.ema.europa.eu/en/medicines/herbal/verbasci-flos",
-   "link": "https://www.ema.europa.eu/en/medicines/herbal/verbasci-flos",
-   "link_type": "url",
-   "citation": "European Medicines Agency (HMPC) (n.d.) 'European Union herbal monograph on Verbascum thapsus L., V. densiflorum Bertol. and V. phlomoides L., flos (Verbasci flos)'. Available at: https://www.ema.europa.eu/en/medicines/herbal/verbasci-flos",
-   "abstract": "",
-   "tier": "traditional",
-   "corpus": [
-    "clinical"
-   ],
-   "display": "European Union herbal monograph on Verbascum thapsus L., V. densiflorum Bertol. and V. phlomoides L., flos (Verbasci flos)",
-   "plants": [
-    "Aaron's rod",
-    "Dense-flowered Mullein",
-    "Denseflower mullein",
-    "Great Mullein",
-    "Great mullein",
-    "Mullein",
-    "common mullein",
-    "flannel leaf",
-    "velvet plant"
-   ],
-   "scientific": [
-    "Verbascum densiflorum",
-    "Verbascum thapsus"
-   ],
-   "actions": [
-    "Demulcent (soothing mucilage)",
-    "Expectorant"
-   ],
-   "conditions": [
-    "Cold & flu",
-    "Cough",
-    "Respiratory support",
-    "Sore throat"
-   ]
   },
   {
    "ref_id": "REF-2700",

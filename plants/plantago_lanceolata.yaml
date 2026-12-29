@@ -342,4 +342,8 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature
 
   2026-12-22 (integrity audit; the owner asked for these fixes): dosage[0] re-derived from the EU monograph text (REF-0499, EMA/HMPC/887979/2022, 4.2, preparation a). The old text (2-4 g up to three times daily, i.e. up to 12 g) was twice the EU maximum. REF-0500 (ESCOP) dropped from the dose: its figure was never seen.
 
-  2026-12-23 (new look-alike warning, approved by the owner the same day): dangerous_lookalikes: added digitalis-lanata (fatal). Replaces the 2026-07-07 verdict none-known. Leaf mix-up: REF-8140 p. 4. Supplements labelled as plantain: REF-8142 citing REF-8141 (the REF-8141 full text was not open; title and index terms only). Woolly leaf base, flowers: REF-8143. Grooved leafless stalk, 3-7 veins, hairy to almost bald leaves: REF-8144.'
+  2026-12-23 (new look-alike warning, approved by the owner the same day): dangerous_lookalikes: added digitalis-lanata (fatal). Replaces the 2026-07-07 verdict none-known. Leaf mix-up: REF-8140 p. 4. Supplements labelled as plantain: REF-8142 citing REF-8141 (the REF-8141 full text was not open; title and index terms only). Woolly leaf base, flowers: REF-8143. Grooved leafless stalk, 3-7 veins, hairy to almost bald leaves: REF-8144.
+  | 2026-12-29 (EU monograph dates, docs/audits/2026-12-29-eu-monograph-years.md): REF-0499 had no
+  year: Revision 1 was adopted on 9 July 2025 (EMA/HMPC/887979/2022). The dose stands. OPEN, put to
+  the owner: traditional_uses says the EU accepts it for minor skin wounds; the text says minor
+  inflammation of the skin. It also contraindicates it in allergy to ribwort plantain pollen.'

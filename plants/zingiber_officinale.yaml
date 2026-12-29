@@ -521,7 +521,12 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   neither edition says so). The eight plant-level references pasted on this note (REF-0007, REF-0077,
   REF-0639, REF-0162, REF-0164, REF-0255, REF-0269, REF-0295) were removed from this note only; all are
   still cited elsewhere in this record. Not changed, for the owner: the same paste remains on the two
-  neighbouring safety notes, and REF-0077 is the superseded 2012 monograph, whose url now returns 404.'
+  neighbouring safety notes, and REF-0077 is the superseded 2012 monograph, whose url now returns 404.
+  | 2026-12-29 (EU monograph dates, docs/audits/2026-12-29-eu-monograph-years.md): REF-0077 is the
+  first version of the monograph (EMA/HMPC/749154/2010, adopted 27 March 2012), superseded by
+  Revision 1 = REF-3142 (adopted 7 May 2025). Its old address was dead and now points to the file
+  EMA moved. What cites it stands in Revision 1. OPEN, put to the owner: drop the superseded version
+  and cite REF-3142 instead.'
 references:
 - REF-0050
 - REF-0269

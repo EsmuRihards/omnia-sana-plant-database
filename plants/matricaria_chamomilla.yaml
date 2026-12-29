@@ -465,6 +465,22 @@ contraindications:
   - REF-8229
   - REF-5487
   status: verified
+- note: 'Hormone-sensitive conditions: chamomile may have some of the same effects as oestrogen and might
+    worsen conditions that are sensitive to it, such as breast cancer or cancer of the uterus (womb) (US
+    National Institutes of Health). People with such a condition should consult a doctor before using
+    chamomile.'
+  severity: caution
+  reference_ids:
+  - REF-8229
+  status: verified
+- note: 'Hay fever: people with an allergy to mugwort pollen may also react to chamomile. Two published
+    cases describe a severe allergic reaction (anaphylaxis) after drinking chamomile tea in people with
+    mugwort hay fever, one of them an eight-year-old boy.'
+  severity: caution
+  reference_ids:
+  - REF-8242
+  - REF-8243
+  status: verified
 - note: 'Duke (2002) rates German chamomile (Matricaria chamomilla) highly for anti-inflammatory, antispasmodic,
     and wound-healing activities. The essential oil contains the potent anti-inflammatory compound alpha-bisabolol.
     Chamomile is Commission E approved for digestive complaints and topical wound care. Dose: 3 g dried
@@ -604,6 +620,26 @@ drug_class_interactions:
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-03'
+- drug_class: hormonal-therapies
+  severity: insufficient
+  mechanism: The US National Institutes of Health refer to preliminary studies suggesting that chamomile
+    might reduce the effect of the contraceptive pill. People taking hormonal medicines should consult
+    a healthcare professional before using chamomile.
+  reference_ids:
+  - REF-8229
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-29'
+- drug_class: immunosuppressants
+  severity: caution
+  mechanism: The EU herbal monograph states that interactions have been reported in kidney transplant
+    patients taking high doses of chamomile for about two months. People taking medicines after an organ
+    transplant should consult their doctor before using chamomile.
+  reference_ids:
+  - REF-0079
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-29'
 pairings:
 - partner_id: valeriana-officinalis
   type: synergy
@@ -730,7 +766,10 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   different statements about pregnancy (contraindications[0], [2] and [4]) are replaced by one note
   that says what each official source states: EU monograph section 4.6 (preparation a, the tea:
   safety established; preparations b to o: not recommended), the NCCIH page of November 2024
-  (REF-8229) and the conclusion of REF-5487.'
+  (REF-8229) and the conclusion of REF-5487.
+  | 2026-12-29 (missing warnings, wording approved by the owner): New caution "Hormone-sensitive
+  conditions" (REF-8229). New caution "Hay fever" (REF-8242, REF-8243). New medicine interactions:
+  hormonal-therapies, insufficient (REF-8229); immunosuppressants, caution (REF-0079).'
 synonyms:
 - Matricaria recutita
 - Chamomilla recutita

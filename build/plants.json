@@ -18081,6 +18081,14 @@
      "status": "verified"
     },
     {
+     "note": "Before an operation: in an observational study involving 116 patients, 10% of those who had recently taken hawthorn extract needed a second operation because of bleeding after heart surgery, compared with 1% of those who had never taken it. The published summary does not specify the hawthorn species, and an observational study cannot establish that hawthorn was the cause. People preparing for surgery should inform their doctor about their use of hawthorn.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-8237"
+     ],
+     "status": "verified"
+    },
+    {
      "note": "Duke (2002) rates hawthorn (Crataegus spp., including C. laevigata) as a triple-plus herb (+++) with Commission E approval (score 2-3) for decreasing cardiac output in functional Stage II heart insufficiency (NYHA). Clinical evidence supports hawthorn standardized extracts (80-500 mg, standardized to flavonoids or procyanidins) for angina, arrhythmia, atherosclerosis, and hypertension. Hawthorn may potentiate digitalis and other cardiac medications and is not considered suitable for self-medication without professional guidance (Duke, 2002).",
      "severity": "info",
      "reference_ids": [
@@ -18144,6 +18152,18 @@
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
      "reviewed_date": "2026-07-03"
+    },
+    {
+     "drug_class": "anticoagulants-antiplatelets",
+     "severity": "insufficient",
+     "mechanism": "In the laboratory, an extract of the flower heads inhibited the formation of thromboxane A2, a substance that promotes blood clotting. Whether this affects people taking medicines that prevent blood clots (anticoagulants and antiplatelet drugs) has not been established, and the EU herbal monograph reports no interactions with medicines.",
+     "reference_ids": [
+      "REF-8239",
+      "REF-0082"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-29"
     }
    ],
    "lookalikes_review": {
@@ -18434,6 +18454,14 @@
      "status": "verified"
     },
     {
+     "note": "Before an operation: in an observational study involving 116 patients, 10% of those who had recently taken hawthorn extract needed a second operation because of bleeding after heart surgery, compared with 1% of those who had never taken it. The published summary does not specify the hawthorn species, and an observational study cannot establish that hawthorn was the cause. People preparing for surgery should inform their doctor about their use of hawthorn.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-8237"
+     ],
+     "status": "verified"
+    },
+    {
      "note": "Duke (2002) rates hawthorn as +++ - one of the most clinically supported cardiovascular herbs. Clinical evidence (score 2) supports its use for decreasing cardiac output (NYHA functional Stage II heart failure), as recognized by Commission E. Key activities include vasodilation, positive inotropic effects, and antioxidant protection of vascular tissue. Dose: 160–900 mg standardized leaf/flower extract (containing 18.75% oligomeric proanthocyanidins) daily. Duke emphasizes that hawthorn should not replace conventional heart failure therapy, and therapeutic effects may take 4–8 weeks to emerge. Mild interactions with cardiac glycosides (digitalis) are possible (Duke, 2002).",
      "severity": "caution",
      "reference_ids": [
@@ -18500,6 +18528,18 @@
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
      "reviewed_date": "2026-07-03"
+    },
+    {
+     "drug_class": "anticoagulants-antiplatelets",
+     "severity": "insufficient",
+     "mechanism": "In rats, an extract of hawthorn leaf and flower altered two blood-clotting markers, and the authors advise caution when hawthorn is combined with medicines that prevent blood clots (anticoagulants and antiplatelet drugs). The EU herbal monograph reports no interactions with medicines.",
+     "reference_ids": [
+      "REF-8238",
+      "REF-0082"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-29"
     }
    ],
    "lookalikes_review": {
@@ -26209,6 +26249,19 @@
     "REF-6622",
     "REF-6623"
    ],
+   "drug_class_interactions": [
+    {
+     "drug_class": "antibiotics",
+     "severity": "insufficient",
+     "mechanism": "In rats, a water extract of fennel given together with the antibiotic ciprofloxacin reduced the peak level of the antibiotic in the blood by 83%. No studies in humans have been identified. The authors advise leaving an adequate interval between the two.",
+     "reference_ids": [
+      "REF-8241"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-29"
+    }
+   ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
@@ -26263,7 +26316,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-29",
    "common_slug": "fennel"
   },
   {
@@ -32193,17 +32246,19 @@
      "confused_part": "Young climbing spring shoots gathered and cooked like asparagus; toxic bryony vines send up similar shoots in the same hedgerows.",
      "confusion_context": "Hop (Humulus lupulus) shoots are foraged in spring and cooked like asparagus. As Totally Wild UK warns, they can be confused with other climbing plants such as white bryony (Bryonia dioica) and black bryony (Dioscorea communis), which are poisonous and often scramble through the same hedgerows, sometimes twined around the hops themselves. White bryony contains cucurbitacins that cause severe vomiting, diarrhoea and colic, and a few of its berries can seriously poison a child. Because the young shoots are gathered before the tell-tale hop cones form, careful leaf checking is essential.",
      "distinguishing_features": [
-      "Leaves (decisive): hop leaves have a nettle-like toothed margin and are lobed, and hops have NO tendrils. The bryony lookalikes do not have that toothed, lobed hop-leaf and white bryony climbs by curling tendrils.",
-      "Leaf arrangement: hop leaves are opposite (in pairs); white bryony leaves are alternate.",
+      "Leaves (decisive): hop leaves have a nettle-like toothed margin and are mostly lobed, and hops have NO tendrils. The bryony lookalikes do not have that toothed, lobed hop-leaf and white bryony climbs by curling tendrils.",
+      "Leaf arrangement: the lower leaves of hops are opposite (in pairs), while leaves near the top may be arranged singly; white bryony leaves are alternate (single).",
       "Later signs: only hops produce the papery green cones; white bryony bears red berries and black bryony shiny red berries - never gather shoots from a vine that carries or grew red berries."
      ],
-     "key_test": "Check every shoot for true hop leaves - toothed, lobed, in opposite pairs, with no tendrils. Any shoot with untoothed leaves, curling tendrils, alternate leaves, or that grew red berries is not hops and may be toxic bryony - discard it.",
+     "key_test": "Check every shoot, starting with the lower leaves. In hops, these are toothed, mostly lobed and arranged in opposite pairs, and the shoot has no tendrils. Only leaves near the top may be arranged singly or be unlobed. Any shoot with curling tendrils, untoothed leaves, lower leaves arranged singly, or red berries is not hops and may be toxic bryony - discard it.",
      "reference_ids": [
-      "REF-2687"
+      "REF-2687",
+      "REF-8245",
+      "REF-8244"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-29"
     }
    ],
    "provenance": "book+pubmed",
@@ -39857,6 +39912,23 @@
      "status": "verified"
     },
     {
+     "note": "Hormone-sensitive conditions: chamomile may have some of the same effects as oestrogen and might worsen conditions that are sensitive to it, such as breast cancer or cancer of the uterus (womb) (US National Institutes of Health). People with such a condition should consult a doctor before using chamomile.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-8229"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Hay fever: people with an allergy to mugwort pollen may also react to chamomile. Two published cases describe a severe allergic reaction (anaphylaxis) after drinking chamomile tea in people with mugwort hay fever, one of them an eight-year-old boy.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-8242",
+      "REF-8243"
+     ],
+     "status": "verified"
+    },
+    {
      "note": "Duke (2002) rates German chamomile (Matricaria chamomilla) highly for anti-inflammatory, antispasmodic, and wound-healing activities. The essential oil contains the potent anti-inflammatory compound alpha-bisabolol. Chamomile is Commission E approved for digestive complaints and topical wound care. Dose: 3 g dried flower heads per cup of water, three times daily. Alpha-bisabolol is noted as one of the most active natural anti-inflammatory compounds known. Caution: chamomile belongs to the Asteraceae family and can cause allergic reactions in individuals sensitive to ragweed, chrysanthemums, or related plants (Duke, 2002).",
      "severity": "caution",
      "reference_ids": [
@@ -39997,6 +40069,28 @@
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
      "reviewed_date": "2026-07-03"
+    },
+    {
+     "drug_class": "hormonal-therapies",
+     "severity": "insufficient",
+     "mechanism": "The US National Institutes of Health refer to preliminary studies suggesting that chamomile might reduce the effect of the contraceptive pill. People taking hormonal medicines should consult a healthcare professional before using chamomile.",
+     "reference_ids": [
+      "REF-8229"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-29"
+    },
+    {
+     "drug_class": "immunosuppressants",
+     "severity": "caution",
+     "mechanism": "The EU herbal monograph states that interactions have been reported in kidney transplant patients taking high doses of chamomile for about two months. People taking medicines after an organ transplant should consult their doctor before using chamomile.",
+     "reference_ids": [
+      "REF-0079"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-29"
     }
    ],
    "pairings": [
@@ -45059,8 +45153,10 @@
    "dosage": [
     {
      "name": "Infusion (tea)",
-     "text": "Duke (2002) suggests about 1-2 g dried herb as tea, three times daily, or equivalent preparations. Educational reference only, not a prescription; avoid medicinal doses in pregnancy.",
+     "text": "The EU herbal monograph specifies 2-4 g of the dried herb in 150 ml of boiling water as an infusion, once or twice daily before a meal, for bloating and flatulence in adults. Duke (2002) suggests about 1-2 g dried herb as tea, three times daily, or equivalent preparations. Educational reference only, not a prescription; avoid medicinal doses in pregnancy.",
      "reference_ids": [
+      "REF-8231",
+      "REF-0063",
       "REF-0020",
       "REF-0112"
      ],
@@ -45282,6 +45378,14 @@
      "status": "verified"
     },
     {
+     "note": "The EU herbal monograph does not recommend the medicinal use of marjoram during pregnancy and breastfeeding, because sufficient data are not available. People with an allergy to marjoram or to other plants of the mint family (Lamiaceae) should not use it as a medicine.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-8231"
+     ],
+     "status": "verified"
+    },
+    {
      "note": "Duke (2002) rates marjoram (Origanum majorana) as +++ and notes antiviral, antispasmodic, COX-2 inhibitory, and antiseptic activities at the experimental level (score 1). It demonstrates antiherpetic activity in vitro. The plant contains rosmarinic acid and thymol, which contribute to antioxidant and antimicrobial effects. Dose: 1–2 g dried herb as tea three times daily or equivalent preparations. Duke notes the plant is generally well-tolerated with no significant contraindications at usual herbal doses (Duke, 2002).",
      "severity": "caution",
      "reference_ids": [
@@ -45360,7 +45464,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-29",
    "common_slug": "marjoram"
   },
   {
@@ -54600,8 +54704,9 @@
    "dosage": [
     {
      "name": "Leaf infusion",
-     "text": "EMA-style traditional-use guidance for the leaf suggests roughly 2-4 g dried leaf per cup as an infusion, up to three times daily, for short-term joint or urinary support (not recommended under 18, or with fluid retention linked to heart/kidney disease). Berries and juice are food-safe at normal dietary amounts. Educational reference only, not a prescription.",
+     "text": "The EU herbal monograph on the leaf specifies 2-4 g of the dried leaf in 200 ml of boiling water as an infusion, three times daily, for minor joint pain in adults. It does not recommend use under 18 years of age. Berries and juice are food-safe at normal dietary amounts. Educational reference only, not a prescription.",
      "reference_ids": [
+      "REF-8230",
       "REF-0097",
       "REF-0238"
      ],
@@ -54802,11 +54907,19 @@
    ],
    "contraindications": [
     {
-     "note": "Fruit (berries) • Generally safe as food for most people; adverse effects mainly GI discomfort or allergy in sensitive individuals. • If using high-dose extracts, use extra caution with blood-thinners/anticoagulants (evidence is not definitive, but polyphenol-rich supplements are often treated cautiously in practice). Leaf (folium) • EMA classifies blackcurrant leaf as a traditional herbal medicinal product (not “well-established use”): minor joint pain and urinary-tract flushing. • Typical label cautions (EMA-style): not recommended <18, avoid if you have edema due to impaired heart/kidney function, and seek medical advice if urinary symptoms persist/worsen. • Pregnancy/lactation: food use is fine, but medicinal leaf dosing is generally used cautiously due to limited robust safety data. Seed (seed oil) • Usually well tolerated, but may cause GI upset in some people. • Caution with anticoagulants/antiplatelet drugs (PUFA supplements are often used cautiously here). • Note: some trials explored maternal/infant contexts, but that does not automatically mean “recommended in pregnancy” outside medical supervision.",
+     "note": "Fruit (berries) • Generally safe as food for most people; adverse effects mainly GI discomfort or allergy in sensitive individuals. • If using high-dose extracts, use extra caution with blood-thinners/anticoagulants (evidence is not definitive, but polyphenol-rich supplements are often treated cautiously in practice). Seed (seed oil) • Usually well tolerated, but may cause GI upset in some people. • Caution with anticoagulants/antiplatelet drugs (PUFA supplements are often used cautiously here). • Note: some trials explored maternal/infant contexts, but that does not automatically mean “recommended in pregnancy” outside medical supervision.",
      "severity": "caution",
      "reference_ids": [
       "REF-0097",
       "REF-0238"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Leaf: the EU herbal monograph does not recommend the medicinal use of blackcurrant leaf for anyone under 18 years of age, or during pregnancy and breastfeeding, because sufficient data are not available. When the leaf is used to flush the urinary tract, it must not be used by people who have been advised to reduce their fluid intake, for example because of severe heart or kidney disease. People with fever, painful urination, cramps or blood in the urine should consult a doctor.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-8230"
      ],
      "status": "verified"
     },
@@ -54851,7 +54964,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-29",
    "common_slug": "blackcurrant"
   },
   {
@@ -61414,6 +61527,19 @@
     "REF-7795",
     "REF-7796"
    ],
+   "drug_class_interactions": [
+    {
+     "drug_class": "diuretics",
+     "severity": "caution",
+     "mechanism": "The EU herbal monograph does not recommend taking European goldenrod together with synthetic diuretics (water tablets).",
+     "reference_ids": [
+      "REF-0069"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-29"
+    }
+   ],
    "lookalikes_review": {
     "outcome": "has-lookalikes",
     "reviewed_by": "Omnia Sana (owner-authorized)",
@@ -61447,7 +61573,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-23"
+   "last_updated": "2026-12-29"
   },
   {
    "id": "stachys-officinalis",
@@ -64160,10 +64286,21 @@
      "status": "verified"
     },
     {
-     "note": "Avoid medicinal use in anyone with a blocked bile duct or gallstones; use caution with gallbladder or serious liver disease.",
+     "note": "Dandelion leaf must not be used as a medicine by people with a blocked or inflamed bile duct, gallstones or another bile disorder, liver disease, or an active stomach or duodenal ulcer. Dandelion root is not recommended for people with a blocked or inflamed bile duct, gallstones or another bile disorder, or liver disease, because it may stimulate the flow of bile (EU herbal monographs).",
      "severity": "caution",
      "reference_ids": [
-      "REF-0328"
+      "REF-8232",
+      "REF-8233"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Kidneys, heart and diabetes: the EU herbal monograph advises against using dandelion leaf in kidney failure, heart failure or diabetes, because of a possible rise in blood potassium. The EU monograph on the root does not recommend it for people who have been advised to reduce their fluid intake. Health Canada advises people with diabetes or a blood pressure, kidney or heart disorder, and people taking heart medicines or other products containing diuretics (water tablets), not to use products providing 10 g or more of dried dandelion leaf or root per day.",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-8232",
+      "REF-8233",
+      "REF-8235"
      ],
      "status": "verified"
     },
@@ -64269,6 +64406,31 @@
     "REF-7858",
     "REF-7859"
    ],
+   "drug_class_interactions": [
+    {
+     "drug_class": "antidiabetics",
+     "severity": "caution",
+     "mechanism": "One published case describes low blood sugar after dandelion was taken by mouth, in a woman with type 2 diabetes who used insulin. A single report cannot establish that dandelion was the cause. The US National Institutes of Health state that there are theoretical reasons to suspect an interaction between dandelion and diabetes medicines.",
+     "reference_ids": [
+      "REF-8236",
+      "REF-8234"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-29"
+    },
+    {
+     "drug_class": "anticoagulants-antiplatelets",
+     "severity": "insufficient",
+     "mechanism": "The US National Institutes of Health state that there are theoretical reasons to suspect an interaction between dandelion and medicines that prevent blood clots (anticoagulants and antiplatelet drugs). They advise people taking any medicine to consult a healthcare professional before using dandelion.",
+     "reference_ids": [
+      "REF-8234"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-29"
+    }
+   ],
    "lookalikes_review": {
     "outcome": "none-known",
     "reviewed_by": "Omnia Sana (owner-authorized)",
@@ -64276,7 +64438,7 @@
    },
    "provenance": "website+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-29",
    "common_slug": "dandelion"
   },
   {
@@ -66872,6 +67034,17 @@
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
      "reviewed_date": "2026-07-03"
+    },
+    {
+     "drug_class": "immunosuppressants",
+     "severity": "caution",
+     "mechanism": "One published case describes severe vomiting and upper stomach pain in a woman receiving weekly methotrexate injections for psoriasis, after three days of taking red clover capsules. Her symptoms suggested methotrexate toxicity, and she recovered after stopping red clover. A single report cannot establish that red clover was the cause, but people taking methotrexate should consult their doctor before using red clover.",
+     "reference_ids": [
+      "REF-8240"
+     ],
+     "status": "approved",
+     "reviewed_by": "Omnia Sana (owner-authorized)",
+     "reviewed_date": "2026-12-29"
     }
    ],
    "lookalikes_review": {
@@ -66881,7 +67054,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-29",
    "common_slug": "red-clover"
   },
   {

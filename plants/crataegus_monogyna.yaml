@@ -217,6 +217,15 @@ contraindications:
   - REF-8227
   - REF-2441
   status: verified
+- note: 'Before an operation: in an observational study involving 116 patients, 10% of those who had recently
+    taken hawthorn extract needed a second operation because of bleeding after heart surgery, compared
+    with 1% of those who had never taken it. The published summary does not specify the hawthorn species,
+    and an observational study cannot establish that hawthorn was the cause. People preparing for surgery
+    should inform their doctor about their use of hawthorn.'
+  severity: caution
+  reference_ids:
+  - REF-8237
+  status: verified
 - note: 'Duke (2002) rates hawthorn as +++ - one of the most clinically supported cardiovascular herbs.
     Clinical evidence (score 2) supports its use for decreasing cardiac output (NYHA functional Stage
     II heart failure), as recognized by Commission E. Key activities include vasodilation, positive inotropic
@@ -284,6 +293,17 @@ drug_class_interactions:
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-03'
+- drug_class: anticoagulants-antiplatelets
+  severity: insufficient
+  mechanism: In rats, an extract of hawthorn leaf and flower altered two blood-clotting markers, and the
+    authors advise caution when hawthorn is combined with medicines that prevent blood clots (anticoagulants
+    and antiplatelet drugs). The EU herbal monograph reports no interactions with medicines.
+  reference_ids:
+  - REF-8238
+  - REF-0082
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-29'
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)
@@ -340,4 +360,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   2010 and Bradley 2006) and names the digoxin study in volunteers (REF-2441). REF-5285 found no
   reports of drug interactions but warns against unsupervised use together with other medicines.
   "Coronary dilators" had no source and is removed; Kew (REF-0220), a site for plant names, is no
-  longer cited for safety in this note. The summary said "can interact with digoxin" as a fact.'
+  longer cited for safety in this note. The summary said "can interact with digoxin" as a fact.
+  | 2026-12-29 (missing warnings, wording approved by the owner): New caution "Before an operation"
+  (REF-8237). New medicine interactions: anticoagulants-antiplatelets, insufficient (REF-8238,
+  REF-0082).'

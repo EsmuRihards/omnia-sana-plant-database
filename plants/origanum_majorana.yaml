@@ -102,9 +102,13 @@ preparations:
   status: draft
 dosage:
 - name: Infusion (tea)
-  text: Duke (2002) suggests about 1-2 g dried herb as tea, three times daily, or equivalent preparations.
-    Educational reference only, not a prescription; avoid medicinal doses in pregnancy.
+  text: The EU herbal monograph specifies 2-4 g of the dried herb in 150 ml of boiling water as an infusion,
+    once or twice daily before a meal, for bloating and flatulence in adults. Duke (2002) suggests about
+    1-2 g dried herb as tea, three times daily, or equivalent preparations. Educational reference only,
+    not a prescription; avoid medicinal doses in pregnancy.
   reference_ids:
+  - REF-8231
+  - REF-0063
   - REF-0020
   - REF-0112
   status: verified
@@ -243,6 +247,13 @@ contraindications:
   - REF-0020
   - REF-0112
   status: verified
+- note: The EU herbal monograph does not recommend the medicinal use of marjoram during pregnancy and
+    breastfeeding, because sufficient data are not available. People with an allergy to marjoram or to
+    other plants of the mint family (Lamiaceae) should not use it as a medicine.
+  severity: caution
+  reference_ids:
+  - REF-8231
+  status: verified
 - note: 'Duke (2002) rates marjoram (Origanum majorana) as +++ and notes antiviral, antispasmodic, COX-2
     inhibitory, and antiseptic activities at the experimental level (score 1). It demonstrates antiherpetic
     activity in vitro. The plant contains rosmarinic acid and thymol, which contribute to antioxidant
@@ -318,7 +329,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -353,4 +364,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   biomarkers, marjoram + cinnamon PCOS tea (combination; the earlier PCOS hormone RCT REF-1227 is
   already held), aromatherapy blends with lavender, clary sage or neroli (dysmenorrhoea, neck
   pain, blood pressure, arthritis), bruxism inhalation pilots (no vocab condition), heavy-metal
-  risk assessments of marjoram ointments.'
+  risk assessments of marjoram ointments.
+  | 2026-12-29 (missing warnings, wording approved by the owner): The EU monograph (REF-8231) is now
+  cited: pregnancy, allergy and tea dose (its age limit is left out, the owner said "not now" to age
+  lines); Duke (REF-0063), named in the dose text, is now among its sources.'

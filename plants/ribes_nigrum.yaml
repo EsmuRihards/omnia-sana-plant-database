@@ -111,11 +111,12 @@ preparations:
   status: verified
 dosage:
 - name: Leaf infusion
-  text: EMA-style traditional-use guidance for the leaf suggests roughly 2-4 g dried leaf per cup as an
-    infusion, up to three times daily, for short-term joint or urinary support (not recommended under
-    18, or with fluid retention linked to heart/kidney disease). Berries and juice are food-safe at normal
-    dietary amounts. Educational reference only, not a prescription.
+  text: The EU herbal monograph on the leaf specifies 2-4 g of the dried leaf in 200 ml of boiling water
+    as an infusion, three times daily, for minor joint pain in adults. It does not recommend use under
+    18 years of age. Berries and juice are food-safe at normal dietary amounts. Educational reference
+    only, not a prescription.
   reference_ids:
+  - REF-8230
   - REF-0097
   - REF-0238
   status: verified
@@ -242,18 +243,22 @@ contraindications:
 - note: 'Fruit (berries) • Generally safe as food for most people; adverse effects mainly GI discomfort
     or allergy in sensitive individuals. • If using high-dose extracts, use extra caution with blood-thinners/anticoagulants
     (evidence is not definitive, but polyphenol-rich supplements are often treated cautiously in practice).
-    Leaf (folium) • EMA classifies blackcurrant leaf as a traditional herbal medicinal product (not “well-established
-    use”): minor joint pain and urinary-tract flushing. • Typical label cautions (EMA-style): not recommended
-    <18, avoid if you have edema due to impaired heart/kidney function, and seek medical advice if urinary
-    symptoms persist/worsen. • Pregnancy/lactation: food use is fine, but medicinal leaf dosing is generally
-    used cautiously due to limited robust safety data. Seed (seed oil) • Usually well tolerated, but may
-    cause GI upset in some people. • Caution with anticoagulants/antiplatelet drugs (PUFA supplements
-    are often used cautiously here). • Note: some trials explored maternal/infant contexts, but that does
-    not automatically mean “recommended in pregnancy” outside medical supervision.'
+    Seed (seed oil) • Usually well tolerated, but may cause GI upset in some people. • Caution with anticoagulants/antiplatelet
+    drugs (PUFA supplements are often used cautiously here). • Note: some trials explored maternal/infant
+    contexts, but that does not automatically mean “recommended in pregnancy” outside medical supervision.'
   severity: caution
   reference_ids:
   - REF-0097
   - REF-0238
+  status: verified
+- note: 'Leaf: the EU herbal monograph does not recommend the medicinal use of blackcurrant leaf for anyone
+    under 18 years of age, or during pregnancy and breastfeeding, because sufficient data are not available.
+    When the leaf is used to flush the urinary tract, it must not be used by people who have been advised
+    to reduce their fluid intake, for example because of severe heart or kidney disease. People with fever,
+    painful urination, cramps or blood in the urine should consult a doctor.'
+  severity: caution
+  reference_ids:
+  - REF-8230
   status: verified
 - note: Duke (2002) rates blackcurrant fruit highly (+++), with evidence for anti-inflammatory, angioprotective,
     and antioxidant activities. Ribes nigrum extracts showed the richest anthocyanin and polyphenol content
@@ -294,7 +299,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -335,4 +340,8 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   GI-symptom trial, osteoporosis pilot (no vocabulary condition), asthma feasibility study (5
   people), Chinese blackcurrant-oil capsule study (observational), postprandial glucose studies
   (blood-sugar not padded), mixed berry, polyphenol-juice and anthocyanin-blend trials
-  (combinations).'
+  (combinations).
+  | 2026-12-29 (missing warnings, wording approved by the owner): The leaf part of
+  contraindications[0] ("EMA-style", no EU source cited) is now a caution of its own with the EU
+  monograph (REF-8230), with the same age as before (18); the dose text gives the EU dose, which for
+  the tea is for joint pain only, not for the urinary use.'

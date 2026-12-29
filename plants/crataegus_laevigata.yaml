@@ -213,6 +213,15 @@ contraindications:
   - REF-8227
   - REF-2441
   status: verified
+- note: 'Before an operation: in an observational study involving 116 patients, 10% of those who had recently
+    taken hawthorn extract needed a second operation because of bleeding after heart surgery, compared
+    with 1% of those who had never taken it. The published summary does not specify the hawthorn species,
+    and an observational study cannot establish that hawthorn was the cause. People preparing for surgery
+    should inform their doctor about their use of hawthorn.'
+  severity: caution
+  reference_ids:
+  - REF-8237
+  status: verified
 - note: Duke (2002) rates hawthorn (Crataegus spp., including C. laevigata) as a triple-plus herb (+++)
     with Commission E approval (score 2-3) for decreasing cardiac output in functional Stage II heart
     insufficiency (NYHA). Clinical evidence supports hawthorn standardized extracts (80-500 mg, standardized
@@ -276,6 +285,18 @@ drug_class_interactions:
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-03'
+- drug_class: anticoagulants-antiplatelets
+  severity: insufficient
+  mechanism: In the laboratory, an extract of the flower heads inhibited the formation of thromboxane
+    A2, a substance that promotes blood clotting. Whether this affects people taking medicines that prevent
+    blood clots (anticoagulants and antiplatelet drugs) has not been established, and the EU herbal monograph
+    reports no interactions with medicines.
+  reference_ids:
+  - REF-8239
+  - REF-0082
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-29'
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)
@@ -335,6 +356,9 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (REF-8227) cover both species: the advice about heart medicines had no source that states it and
   now names Health Canada, the EU text (no interactions reported) and the digoxin study (REF-2441).
   Not checked: "High doses may cause low blood pressure and sedation" rests on REF-0108, a book
-  without a page number.'
+  without a page number.
+  | 2026-12-29 (missing warnings, wording approved by the owner): New caution "Before an operation"
+  (REF-8237). New medicine interactions: anticoagulants-antiplatelets, insufficient (REF-8239,
+  REF-0082).'
 synonyms:
 - Crataegus oxyacantha

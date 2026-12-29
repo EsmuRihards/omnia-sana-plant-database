@@ -432,11 +432,26 @@ contraindications:
   - REF-0328
   - REF-0332
   status: verified
-- note: Avoid medicinal use in anyone with a blocked bile duct or gallstones; use caution with gallbladder
-    or serious liver disease.
+- note: Dandelion leaf must not be used as a medicine by people with a blocked or inflamed bile duct,
+    gallstones or another bile disorder, liver disease, or an active stomach or duodenal ulcer. Dandelion
+    root is not recommended for people with a blocked or inflamed bile duct, gallstones or another bile
+    disorder, or liver disease, because it may stimulate the flow of bile (EU herbal monographs).
   severity: caution
   reference_ids:
-  - REF-0328
+  - REF-8232
+  - REF-8233
+  status: verified
+- note: 'Kidneys, heart and diabetes: the EU herbal monograph advises against using dandelion leaf in
+    kidney failure, heart failure or diabetes, because of a possible rise in blood potassium. The EU monograph
+    on the root does not recommend it for people who have been advised to reduce their fluid intake. Health
+    Canada advises people with diabetes or a blood pressure, kidney or heart disorder, and people taking
+    heart medicines or other products containing diuretics (water tablets), not to use products providing
+    10 g or more of dried dandelion leaf or root per day.'
+  severity: caution
+  reference_ids:
+  - REF-8232
+  - REF-8233
+  - REF-8235
   status: verified
 - note: May potentiate prescription diuretics; possible interactions with lithium and drugs metabolised
     by the liver.
@@ -530,13 +545,36 @@ references:
 - REF-7857
 - REF-7858
 - REF-7859
+drug_class_interactions:
+- drug_class: antidiabetics
+  severity: caution
+  mechanism: One published case describes low blood sugar after dandelion was taken by mouth, in a woman
+    with type 2 diabetes who used insulin. A single report cannot establish that dandelion was the cause.
+    The US National Institutes of Health state that there are theoretical reasons to suspect an interaction
+    between dandelion and diabetes medicines.
+  reference_ids:
+  - REF-8236
+  - REF-8234
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-29'
+- drug_class: anticoagulants-antiplatelets
+  severity: insufficient
+  mechanism: The US National Institutes of Health state that there are theoretical reasons to suspect
+    an interaction between dandelion and medicines that prevent blood clots (anticoagulants and antiplatelet
+    drugs). They advise people taking any medicine to consult a healthcare professional before using dandelion.
+  reference_ids:
+  - REF-8234
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-29'
 lookalikes_review:
   outcome: none-known
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-07-07'
 provenance: website+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-29'
 internal_notes: 'Worked example. Curated from the omniasana.bio Materia Medica post (https://omniasana.bio/dandelion-taraxacum-officinale/).
   Unlike the bulk book-ingested records, actions are mapped to specific parts and references per the source
   post. The Kew Plants of the World Online entry is shared with the book ingestion (REF-0248). | 2026-06-15:
@@ -574,4 +612,10 @@ internal_notes: 'Worked example. Curated from the omniasana.bio Materia Medica p
   (other species), lab and animal studies.
   | 2026-12-01: symptom-source audit research-deepening batch 35 - Cross-plant addition from batch
   35: the 2003 erythema multiforme patch-test case (REF-5667, cited for chickweed) names
-  dandelion, with photoaggravation; added as a skin caution.'
+  dandelion, with photoaggravation; added as a skin caution.
+  | 2026-12-29 (missing warnings, wording approved by the owner): Contraindications[1] now gives the
+  EU wording for leaf and root (before: "Avoid medicinal use in anyone with a blocked bile duct or
+  gallstones; use caution with gallbladder or serious liver disease.", REF-0328). New caution
+  "Kidneys, heart and diabetes" (REF-8232, REF-8233, REF-8235). New medicine interactions:
+  antidiabetics, caution (REF-8236, REF-8234); anticoagulants-antiplatelets, insufficient
+  (REF-8234).'

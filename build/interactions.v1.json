@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/interactions@1",
- "count": 137,
+ "count": 146,
  "drug_classes": [
   {
    "id": "antibiotics",
@@ -525,6 +525,36 @@
    "scientific": "Matricaria chamomilla",
    "common_slug": "chamomile",
    "wp_post_id": null,
+   "drug_class": "hormonal-therapies",
+   "drug_class_label": "Hormonal therapies",
+   "severity": "insufficient",
+   "mechanism": "The US National Institutes of Health refer to preliminary studies suggesting that chamomile might reduce the effect of the contraceptive pill. People taking hormonal medicines should consult a healthcare professional before using chamomile.",
+   "references": [
+    "REF-8229"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "matricaria-chamomilla",
+   "plant": "Chamomile",
+   "scientific": "Matricaria chamomilla",
+   "common_slug": "chamomile",
+   "wp_post_id": null,
+   "drug_class": "immunosuppressants",
+   "drug_class_label": "Immunosuppressants",
+   "severity": "caution",
+   "mechanism": "The EU herbal monograph states that interactions have been reported in kidney transplant patients taking high doses of chamomile for about two months. People taking medicines after an organ transplant should consult their doctor before using chamomile.",
+   "references": [
+    "REF-0079"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "matricaria-chamomilla",
+   "plant": "Chamomile",
+   "scientific": "Matricaria chamomilla",
+   "common_slug": "chamomile",
+   "wp_post_id": null,
    "drug_class": "sedatives-cns-depressants",
    "drug_class_label": "Sedatives / CNS depressants",
    "severity": "caution",
@@ -613,6 +643,37 @@
    "status": "approved"
   },
   {
+   "plant_id": "taraxacum-officinale",
+   "plant": "Dandelion",
+   "scientific": "Taraxacum officinale",
+   "common_slug": "dandelion",
+   "wp_post_id": 183,
+   "drug_class": "anticoagulants-antiplatelets",
+   "drug_class_label": "Anticoagulants / antiplatelets",
+   "severity": "insufficient",
+   "mechanism": "The US National Institutes of Health state that there are theoretical reasons to suspect an interaction between dandelion and medicines that prevent blood clots (anticoagulants and antiplatelet drugs). They advise people taking any medicine to consult a healthcare professional before using dandelion.",
+   "references": [
+    "REF-8234"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "taraxacum-officinale",
+   "plant": "Dandelion",
+   "scientific": "Taraxacum officinale",
+   "common_slug": "dandelion",
+   "wp_post_id": 183,
+   "drug_class": "antidiabetics",
+   "drug_class_label": "Antidiabetic medicines",
+   "severity": "caution",
+   "mechanism": "One published case describes low blood sugar after dandelion was taken by mouth, in a woman with type 2 diabetes who used insulin. A single report cannot establish that dandelion was the cause. The US National Institutes of Health state that there are theoretical reasons to suspect an interaction between dandelion and diabetes medicines.",
+   "references": [
+    "REF-8236",
+    "REF-8234"
+   ],
+   "status": "approved"
+  },
+  {
    "plant_id": "filipendula-vulgaris",
    "plant": "Dropwort",
    "scientific": "Filipendula vulgaris",
@@ -655,6 +716,36 @@
    "references": [
     "REF-2734",
     "REF-2031"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "solidago-virgaurea",
+   "plant": "European goldenrod",
+   "scientific": "Solidago virgaurea",
+   "common_slug": "european-goldenrod",
+   "wp_post_id": null,
+   "drug_class": "diuretics",
+   "drug_class_label": "Diuretics (water tablets)",
+   "severity": "caution",
+   "mechanism": "The EU herbal monograph does not recommend taking European goldenrod together with synthetic diuretics (water tablets).",
+   "references": [
+    "REF-0069"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "foeniculum-vulgare",
+   "plant": "Fennel",
+   "scientific": "Foeniculum vulgare",
+   "common_slug": "fennel",
+   "wp_post_id": null,
+   "drug_class": "antibiotics",
+   "drug_class_label": "Antibiotics",
+   "severity": "insufficient",
+   "mechanism": "In rats, a water extract of fennel given together with the antibiotic ciprofloxacin reduced the peak level of the antibiotic in the blood by 83%. No studies in humans have been identified. The authors advise leaving an adequate interval between the two.",
+   "references": [
+    "REF-8241"
    ],
    "status": "approved"
   },
@@ -953,6 +1044,22 @@
    "references": [
     "REF-2465",
     "REF-2466"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "crataegus-monogyna",
+   "plant": "Hawthorn",
+   "scientific": "Crataegus monogyna",
+   "common_slug": "hawthorn",
+   "wp_post_id": null,
+   "drug_class": "anticoagulants-antiplatelets",
+   "drug_class_label": "Anticoagulants / antiplatelets",
+   "severity": "insufficient",
+   "mechanism": "In rats, an extract of hawthorn leaf and flower altered two blood-clotting markers, and the authors advise caution when hawthorn is combined with medicines that prevent blood clots (anticoagulants and antiplatelet drugs). The EU herbal monograph reports no interactions with medicines.",
+   "references": [
+    "REF-8238",
+    "REF-0082"
    ],
    "status": "approved"
   },
@@ -1380,6 +1487,22 @@
    "scientific": "Crataegus laevigata",
    "common_slug": "midland-hawthorn",
    "wp_post_id": null,
+   "drug_class": "anticoagulants-antiplatelets",
+   "drug_class_label": "Anticoagulants / antiplatelets",
+   "severity": "insufficient",
+   "mechanism": "In the laboratory, an extract of the flower heads inhibited the formation of thromboxane A2, a substance that promotes blood clotting. Whether this affects people taking medicines that prevent blood clots (anticoagulants and antiplatelet drugs) has not been established, and the EU herbal monograph reports no interactions with medicines.",
+   "references": [
+    "REF-8239",
+    "REF-0082"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "crataegus-laevigata",
+   "plant": "Midland Hawthorn",
+   "scientific": "Crataegus laevigata",
+   "common_slug": "midland-hawthorn",
+   "wp_post_id": null,
    "drug_class": "antihypertensives",
    "drug_class_label": "Antihypertensives (blood-pressure medicines)",
    "severity": "caution",
@@ -1792,6 +1915,21 @@
    "references": [
     "REF-1108",
     "REF-2495"
+   ],
+   "status": "approved"
+  },
+  {
+   "plant_id": "trifolium-pratense",
+   "plant": "Red Clover",
+   "scientific": "Trifolium pratense",
+   "common_slug": "red-clover",
+   "wp_post_id": 729,
+   "drug_class": "immunosuppressants",
+   "drug_class_label": "Immunosuppressants",
+   "severity": "caution",
+   "mechanism": "One published case describes severe vomiting and upper stomach pain in a woman receiving weekly methotrexate injections for psoriasis, after three days of taking red clover capsules. Her symptoms suggested methotrexate toxicity, and she recovered after stopping red clover. A single report cannot establish that red clover was the cause, but people taking methotrexate should consult their doctor before using red clover.",
+   "references": [
+    "REF-8240"
    ],
    "status": "approved"
   },

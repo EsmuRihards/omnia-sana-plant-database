@@ -254,6 +254,16 @@ references:
 - REF-7794
 - REF-7795
 - REF-7796
+drug_class_interactions:
+- drug_class: diuretics
+  severity: caution
+  mechanism: The EU herbal monograph does not recommend taking European goldenrod together with synthetic
+    diuretics (water tablets).
+  reference_ids:
+  - REF-0069
+  status: approved
+  reviewed_by: Omnia Sana (owner-authorized)
+  reviewed_date: '2026-12-29'
 lookalikes_review:
   outcome: has-lookalikes
   reviewed_by: Omnia Sana (owner-authorized)
@@ -296,7 +306,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-23'
+last_updated: '2026-12-29'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -339,4 +349,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   contact-dermatitis review whose abstract gives no goldenrod-specific findings, and a 1998
   systemic contact dermatitis case (no abstract). Settled.
 
-  2026-12-23 (weak identification tests, the owner asked for these fixes): ragwort test was wrong for this species: its flower heads are 10-25 mm across (REF-8205), not tiny, so size does not separate it from ragwort (1.5 to 2 cm, REF-8203). Spray on all sides of the stem: REF-8204. The lowest ragwort leaves can be undivided (REF-8203), and Senecio ovatus has undivided leaves in a flat-topped cluster (REF-8206).'
+  2026-12-23 (weak identification tests, the owner asked for these fixes): ragwort test was wrong for this species: its flower heads are 10-25 mm across (REF-8205), not tiny, so size does not separate it from ragwort (1.5 to 2 cm, REF-8203). Spray on all sides of the stem: REF-8204. The lowest ragwort leaves can be undivided (REF-8203), and Senecio ovatus has undivided leaves in a flat-topped cluster (REF-8206).
+  | 2026-12-29 (missing warnings, wording approved by the owner): New medicine interactions:
+  diuretics, caution (REF-0069).'

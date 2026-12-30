@@ -14,6 +14,7 @@ summary: >-
 external_ids:
   gbif: 3001956
   wikidata: Q156865
+wp_post_id: 1005
 parts_used:
 - Aerial parts (flowering herb)
 constituents:
@@ -328,7 +329,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-24'
+last_updated: '2026-12-30'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (EMA monograph, Herbal Reality, peer-reviewed
   review). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (diarrhea,
   sore-throat, indigestion, wounds); symptom associations retained and now part-mapped and cited. Further

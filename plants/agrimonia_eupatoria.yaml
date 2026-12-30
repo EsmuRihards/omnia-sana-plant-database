@@ -297,12 +297,13 @@ contraindications:
   reference_ids:
   - REF-0386
   status: verified
-- note: Tannin-rich; very high or prolonged intake may cause gastrointestinal upset or constipation and
-    can reduce the absorption of iron and some medicines taken at the same time.
+- note: 'Iron: agrimony contains tannins, which are polyphenols. In adults given a bread meal, black tea,
+    cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending
+    on how much of these compounds they contained. Agrimony tea was not among the drinks tested.'
   severity: info
   reference_ids:
-  - REF-0387
-  - REF-0386
+  - REF-5680
+  - REF-2334
   status: verified
 references:
 - REF-0681
@@ -378,4 +379,11 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (EMA
   mark of silverweed (Potentilla anserina). REF-0386 contains no plant description; REF-0681 is
   paywalled and was not opened. Sources disagree on two other points, left unchanged: basal rosette
   (yes: REF-8218 and Krasnopolska et al. 2020, doi 10.5281/zenodo.12649302; no basal leaves: REF-8217)
-  and unbranched stem (usually unbranched: REF-3191; usually branched at the top: REF-8218).'
+  and unbranched stem (usually unbranched: REF-3191; usually branched at the top: REF-8218).
+  | 2026-12-30: safety note on tannins corrected, asked for by the owner. It said that high or prolonged
+  intake may cause stomach upset or constipation and reduce the absorption of iron and some medicines,
+  and cited REF-0386 and REF-0387. Neither says this about agrimony (EU monograph read in full;
+  Herbal Reality: safety, interactions and contraindications read; no hit in the EMA assessment report
+  EMA/HMPC/680595/2013). PubMed has no
+  paper on it. Kept: iron only, from the 1999 radio-iron study of other polyphenol-rich drinks
+  (REF-5680), saying that agrimony was not tested. Removed: stomach upset, constipation, medicines.'

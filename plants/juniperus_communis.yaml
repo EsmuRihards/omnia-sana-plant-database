@@ -3,9 +3,7 @@ scientific_name: Juniperus communis
 common_names:
 - Common Juniper
 - Juniper
-- Juniper “berries” / juniper cone berries
-- Eneberries / Enebær
-- Jeneverbes
+- Juniper berries
 family: Cupressaceae
 summary: >-
   Common juniper is an evergreen conifer of heaths, moors and rocky hillsides, and its berry-like
@@ -329,7 +327,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-22'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-22'
+last_updated: '2026-12-31'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -386,4 +384,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   | 2026-12-29 (EU monograph dates, docs/audits/2026-12-29-eu-monograph-years.md): REF-3066 checked:
   15 March 2023, EMA/HMPC/241320/2021 Revision 1. Doses stand. OPEN, put to the owner: for
   breastfeeding contraindications[0] says ask first, the text does not recommend it; dosage[0] says
-  contraindicated in severe renal disease, the text says not recommended.'
+  contraindicated in severe renal disease, the text says not recommended.
+  | 2026-12-31 (names, the owner asked for this): "Juniper berries" replaces a double entry; the Danish
+  and Dutch names are taken out of the English names, they stand in names/juniperus-communis.yaml.'

@@ -3,9 +3,6 @@ scientific_name: Cordyceps militaris
 common_names:
 - Cordyceps
 - caterpillar fungus
-- Dong Chong Xia Cao (冬蟲夏草)
-- Ziemas tārps – vasaras zāle
-- Yartsa gunbu
 family: Cordycipitaceae
 summary: >-
   Cordyceps is a fungus that grows on insect larvae and pupae in cool, moist soils of East Asia and
@@ -62,12 +59,14 @@ harvest_readiness:
   status: provisional
   notes: "Out-Grow cultivation guide (REF-3236) for Cordyceps militaris. The parts_used label 'Whole Plant' resolves to the fungal fruiting body. Single source -> provisional."
 traditional_uses:
-  text: Cordyceps has a centuries-long reputation in Chinese and Tibetan traditional medicine as a tonic
-    ('Dong Chong Xia Cao' - winter worm, summer grass) for vitality, stamina, respiratory and kidney support,
-    and recovery from fatigue and illness, and remains a prized adaptogenic tonic today.
+  text: The long reputation of cordyceps in Chinese and Tibetan medicine belongs to a different fungus, Ophiocordyceps
+    sinensis (formerly Cordyceps sinensis), a traditional tonic food and herbal medicine in China. It is known
+    as 'Dong Chong Xia Cao' (winter worm, summer grass) in Chinese and as 'yartsa gunbu' in Tibetan. Cordyceps
+    militaris, the species described here, is often used as a substitute for it.
   reference_ids:
-  - REF-0218
   - REF-0318
+  - REF-8253
+  - REF-8254
   status: verified
 preparations:
 - name: Standardised extract
@@ -259,7 +258,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-23'
+last_updated: '2026-12-31'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -301,4 +300,10 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   and runner anaemia trials have no vocab condition; Ophiocordyceps sinensis and Cordyceps spp.
   reviews are other species.
 
-  2026-12-23 (weak identification tests, the owner asked for these fixes): poison fire coral test no longer tells people to dig up the base: the pupa is buried (REF-8177) and the juice harms the skin (REF-8176). Colour and shape overlap: orange to red, slender fingers, single or in groups (REF-8176); bright orange or scarlet-orange, rarely branching (REF-8177). harvesting.text no longer tells people to dig up wild ones.'
+  2026-12-23 (weak identification tests, the owner asked for these fixes): poison fire coral test no longer tells people to dig up the base: the pupa is buried (REF-8177) and the juice harms the skin (REF-8176). Colour and shape overlap: orange to red, slender fingers, single or in groups (REF-8176); bright orange or scarlet-orange, rarely branching (REF-8177). harvesting.text no longer tells people to dig up wild ones.
+  | 2026-12-31 (names, the owner asked for this): "Dong Chong Xia Cao", "Yartsa gunbu" and the Latvian
+  form of the same name are taken out of common_names. They are names of another species, Ophiocordyceps
+  sinensis (REF-8253). "caterpillar fungus" stays, it is used for C. militaris too (REF-8254, title).
+  traditional_uses told the history of O. sinensis as if it were this species; it now says whose history it is
+  (REF-0318 is a review of C. sinensis, REF-8253 for the names, REF-8254 for the use as a substitute). REF-0218
+  is only the start page of a plant database and is no longer cited there. Do not add the names back.'

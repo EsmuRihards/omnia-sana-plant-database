@@ -6,10 +6,10 @@ common_names:
 - European blackberry
 family: Rosaceae
 summary: >-
-  Blackberry is a thorny, scrambling shrub of hedgerows and woodland edges whose leaves are rich in
+  Blackberry is a thorny, scrambling shrub of hedgerows and woodland edges whose leaves contain
   tannins. The leaf is a folk remedy for mild diarrhoea, sore throats and mouth ulcers. Effects on
-  wounds and cancer cells have been seen only in the laboratory. High or prolonged intake can upset
-  the stomach and reduce iron absorption.
+  wounds and cancer cells have been seen only in the laboratory. In one study, black tea and several
+  herb teas reduced the iron absorbed from a meal; blackberry leaf tea was not tested.
 external_ids:
   gbif: 8436459
   wikidata: Q13541716
@@ -198,10 +198,12 @@ indications:
   - REF-3726
   status: needs-review
 contraindications:
-- note: 'Tannin-rich: high or prolonged intake may cause stomach upset or constipation and can reduce
-    the absorption of iron and some medicines taken at the same time.'
+- note: 'Iron: blackberry leaf contains tannins, which are polyphenols. In adults given a bread meal, black
+    tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending
+    on how much of these compounds they contained. Blackberry leaf tea was not among the drinks tested.'
   severity: info
   reference_ids:
+  - REF-5680
   - REF-2549
   status: verified
 - note: Traditional use only; diarrhoea that persists (especially in children) needs medical assessment
@@ -231,7 +233,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Pharmacognosy Reviews herbal-medicine
   review; Molecules antioxidant/antibacterial study). Note: Rubus fruticosus is an aggregate of many microspecies.
   Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (diarrhea, sore-throat,
@@ -262,4 +264,12 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Pha
   harvest_readiness for the leaf no longer says "in spring, as they emerge". PFAF (REF-3324), read
   again, says that only of the young shoots that are eaten raw. OPEN, reported to the owner:
   harvesting.text (leaves picked throughout the growing season, berries in late summer) cites
-  REF-2549, and that paper says nothing about when leaves are picked.'
+  REF-2549, and that paper says nothing about when leaves are picked.
+  | 2026-12-31 (iron and tannins, the owner asked for this): contraindications[0] said that the leaf
+  "can reduce the absorption of iron and some medicines" and may cause stomach upset or constipation, citing
+  REF-2549 (Verma 2014). Read in full: the paper says only that the leaf contains tannins. REF-0713 read in
+  full as well, nothing there either; PubMed has no study of blackberry leaf and iron absorption. The note now
+  follows agrimony (REF-5680, REF-2549 only for the tannins). Medicines, stomach upset and constipation are
+  out: no source for this species. The summary had the same sentence and "rich in tannins". OPEN: the dose
+  (2-4 g per cup), the advice on persistent diarrhoea and the picking time also cite REF-2549, which contains
+  none of them.'

@@ -4,7 +4,8 @@ common_names:
 - Coriander
 - cilantro
 - Chinese parsley
-- dhania/dhanya
+- dhania
+- dhanya
 - pak chee
 family: Apiaceae
 summary: >-
@@ -370,7 +371,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-23'
+last_updated: '2026-12-31'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -420,4 +421,5 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
 
   2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: smell is no longer a test that clears a plant, because a pleasant smell on the hands or from the next plant can hide a poison hemlock in the bunch, and King County (REF-2611) advises against skin contact with it. The visible signs come first; spots can be missing (REF-2642). Overclaims ("decisive", "rock-solid", "never carry purple blotches", "safe") removed.
 
-  2026-12-23 (weak identification tests, the owner asked for these fixes): fool''s parsley smells unpleasant, but it can also smell slightly of parsley or garlic (REF-8216). ''Foul and mouse-like'' is out, neither cited source says it.'
+  2026-12-23 (weak identification tests, the owner asked for these fixes): fool''s parsley smells unpleasant, but it can also smell slightly of parsley or garlic (REF-8216). ''Foul and mouse-like'' is out, neither cited source says it.
+  | 2026-12-31 (names): "dhania/dhanya" split into two names.'

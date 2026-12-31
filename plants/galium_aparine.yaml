@@ -3,7 +3,8 @@ scientific_name: Galium aparine
 common_names:
 - Cleavers
 - clivers
-- goose grass/goosegrass
+- goose grass
+- goosegrass
 - stickyweed
 - stickywilly
 - catchweed bedstraw
@@ -237,7 +238,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-31'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -272,4 +273,5 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   | 2026-11-19 (monograph-source audit): botanical_description, habitat and traditional_uses cited only REF-1720 (lab study). RE-SOURCED: Grieve Clivers (REF-4001, new) + PFAF REF-3260. Dropped as unsupported: 1-2 m, shallow fibrous root, four-petalled, twin nutlet, May-September, North Africa, widely naturalised, lymphatic tonic and drainage, topical emollient wash or poultice.
   | 2026-11-25: symptom-source audit research-deepening batch 14 - Searched PubMed (Galium aparine
   / cleavers / goosegrass tiab: 1 HT, 0 SR, 11 SAFE hits, mostly weed science), Europe PMC,
-  ClinicalTrials.gov (0) and OpenAlex. No human study of cleavers. Settled.'
+  ClinicalTrials.gov (0) and OpenAlex. No human study of cleavers. Settled.
+  | 2026-12-31 (names): "goose grass/goosegrass" split into two names.'

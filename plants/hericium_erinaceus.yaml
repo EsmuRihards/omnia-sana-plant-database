@@ -1,8 +1,8 @@
 id: hericium-erinaceus
 scientific_name: Hericium erinaceus
 common_names:
-- Lions mane
-- Lauvas krēpes
+- Lion's mane
+common_slug: lions-mane
 family: Hericiaceae
 summary: >-
   Lion's mane is a white, spine-covered fungus that grows on old oak and beech trees and is widely
@@ -263,7 +263,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2026-12-31'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -
@@ -320,4 +320,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   adults (no control group), 2010 depression and anxiety RCT (already judged: within-group change
   only), guayusa and lion''s mane acute cognition study (two products), a liver-injury case
   attributed to Agaricus blazei in a mixed mushroom powder, a 1985 atrophic gastritis study (no
-  abstract), toxicology in rodents.'
+  abstract), toxicology in rodents.
+  | 2026-12-31 (names, the owner asked for this): "Lions mane" corrected to "Lion''s mane"; common_slug
+  keeps the address /plants/lions-mane/. The Latvian name "Lauvas krēpes" is taken out of the English names.'

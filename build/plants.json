@@ -17108,10 +17108,7 @@
    "scientific_name": "Cordyceps militaris",
    "common_names": [
     "Cordyceps",
-    "caterpillar fungus",
-    "Dong Chong Xia Cao (冬蟲夏草)",
-    "Ziemas tārps – vasaras zāle",
-    "Yartsa gunbu"
+    "caterpillar fungus"
    ],
    "family": "Cordycipitaceae",
    "summary": "Cordyceps is a fungus that grows on insect larvae and pupae in cool, moist soils of East Asia and is now cultivated. One randomized trial in healthy men suggests a moderate effect on immune cells, while most other uses have not been confirmed in people. Wild fruiting bodies can be confused with the deadly poison fire coral.",
@@ -17171,10 +17168,11 @@
     }
    ],
    "traditional_uses": {
-    "text": "Cordyceps has a centuries-long reputation in Chinese and Tibetan traditional medicine as a tonic ('Dong Chong Xia Cao' - winter worm, summer grass) for vitality, stamina, respiratory and kidney support, and recovery from fatigue and illness, and remains a prized adaptogenic tonic today.",
+    "text": "The long reputation of cordyceps in Chinese and Tibetan medicine belongs to a different fungus, Ophiocordyceps sinensis (formerly Cordyceps sinensis), a traditional tonic food and herbal medicine in China. It is known as 'Dong Chong Xia Cao' (winter worm, summer grass) in Chinese and as 'yartsa gunbu' in Tibetan. Cordyceps militaris, the species described here, is often used as a substitute for it.",
     "reference_ids": [
-     "REF-0218",
-     "REF-0318"
+     "REF-0318",
+     "REF-8253",
+     "REF-8254"
     ],
     "status": "verified"
    },
@@ -17397,7 +17395,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-31",
    "common_slug": "cordyceps"
   },
   {
@@ -17407,7 +17405,8 @@
     "Coriander",
     "cilantro",
     "Chinese parsley",
-    "dhania/dhanya",
+    "dhania",
+    "dhanya",
     "pak chee"
    ],
    "family": "Apiaceae",
@@ -17823,7 +17822,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-31",
    "common_slug": "coriander"
   },
   {
@@ -19427,9 +19426,11 @@
    "scientific_name": "Curcuma longa",
    "common_names": [
     "Turmeric",
-    "Tumeric",
     "common turmeric",
     "Indian saffron"
+   ],
+   "former_slugs": [
+    "tumeric"
    ],
    "family": "Zingiberaceae",
    "summary": "Turmeric is a tropical plant of the ginger family from South and Southeast Asia, used for its orange rhizome. Meta-analyses of randomized trials show that its extracts ease arthritis symptoms and the mouth sores of radiotherapy, although many trials are of low quality. It is very safe in food, but high-dose supplements have caused rare, serious liver injury.",
@@ -19993,7 +19994,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-31",
    "common_slug": "turmeric"
   },
   {
@@ -21749,7 +21750,7 @@
     "Green cardamom",
     "true cardamom",
     "small cardamom",
-    "“elaichi” Note: Not the same as black cardamom  - that one is smokier and used differently in cooking"
+    "elaichi"
    ],
    "family": "Zingiberaceae",
    "summary": "Cardamom is a reed-like perennial of the ginger family from the moist forests of southern India and Sri Lanka, grown for its aromatic seed pods. Meta-analyses of small randomized trials show lower markers of inflammation and a very small fall in blood pressure. It is considered safe in food amounts, and supplements occasionally cause mild digestive discomfort.",
@@ -22142,7 +22143,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-31",
    "common_slug": "cardamom"
   },
   {
@@ -26908,7 +26909,8 @@
    "common_names": [
     "Cleavers",
     "clivers",
-    "goose grass/goosegrass",
+    "goose grass",
+    "goosegrass",
     "stickyweed",
     "stickywilly",
     "catchweed bedstraw"
@@ -27196,7 +27198,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-31",
    "common_slug": "cleavers"
   },
   {
@@ -30673,9 +30675,9 @@
    "id": "hericium-erinaceus",
    "scientific_name": "Hericium erinaceus",
    "common_names": [
-    "Lions mane",
-    "Lauvas krēpes"
+    "Lion's mane"
    ],
+   "common_slug": "lions-mane",
    "family": "Hericiaceae",
    "summary": "Lion's mane is a white, spine-covered fungus that grows on old oak and beech trees and is widely cultivated. Small placebo-controlled trials suggest improved thinking in mild cognitive impairment and early Alzheimer's disease. Effects on cancer cells are known only from the laboratory. Mild stomach upset is the most common side effect, and allergic reactions are rare.",
    "external_ids": {
@@ -31006,8 +31008,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
-   "common_slug": "lions-mane"
+   "last_updated": "2026-12-31"
   },
   {
    "id": "hibiscus-sabdariffa",
@@ -34313,9 +34314,7 @@
    "common_names": [
     "Common Juniper",
     "Juniper",
-    "Juniper “berries” / juniper cone berries",
-    "Eneberries / Enebær",
-    "Jeneverbes"
+    "Juniper berries"
    ],
    "family": "Cupressaceae",
    "summary": "Common juniper is an evergreen conifer of heaths, moors and rocky hillsides, and its berry-like cones flavour gin. Single randomized trials suggest a moderate benefit for indigestion and period pain, while effects on cancers are known only from laboratory and animal studies. It is avoided in pregnancy and kidney disease, and savin juniper is poisonous.",
@@ -34692,7 +34691,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-31",
    "common_slug": "common-juniper"
   },
   {
@@ -55671,7 +55670,7 @@
     "European blackberry"
    ],
    "family": "Rosaceae",
-   "summary": "Blackberry is a thorny, scrambling shrub of hedgerows and woodland edges whose leaves are rich in tannins. The leaf is a folk remedy for mild diarrhoea, sore throats and mouth ulcers. Effects on wounds and cancer cells have been seen only in the laboratory. High or prolonged intake can upset the stomach and reduce iron absorption.",
+   "summary": "Blackberry is a thorny, scrambling shrub of hedgerows and woodland edges whose leaves contain tannins. The leaf is a folk remedy for mild diarrhoea, sore throats and mouth ulcers. Effects on wounds and cancer cells have been seen only in the laboratory. In one study, black tea and several herb teas reduced the iron absorbed from a meal; blackberry leaf tea was not tested.",
    "external_ids": {
     "gbif": 8436459,
     "wikidata": "Q13541716"
@@ -55948,9 +55947,10 @@
    ],
    "contraindications": [
     {
-     "note": "Tannin-rich: high or prolonged intake may cause stomach upset or constipation and can reduce the absorption of iron and some medicines taken at the same time.",
+     "note": "Iron: blackberry leaf contains tannins, which are polyphenols. In adults given a bread meal, black tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending on how much of these compounds they contained. Blackberry leaf tea was not among the drinks tested.",
      "severity": "info",
      "reference_ids": [
+      "REF-5680",
       "REF-2549"
      ],
      "status": "verified"
@@ -55987,7 +55987,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-29",
+   "last_updated": "2026-12-31",
    "common_slug": "blackberry-leaf"
   },
   {
@@ -67517,7 +67517,7 @@
     "Bird’s foot",
     "goat’s horn",
     "Greek clover",
-    "and alholva"
+    "alholva"
    ],
    "family": "Fabaceae",
    "summary": "Fenugreek is an annual of the pea family grown for its bitter, maple-scented seeds, used as a spice and a medicine. Meta-analyses of trials give strong evidence that it lowers blood sugar in type 2 diabetes and improves cholesterol. It stimulates the womb and must be avoided in pregnancy, and diabetes medicines may need adjusting by a doctor.",
@@ -67983,7 +67983,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-31",
    "common_slug": "fenugreek"
   },
   {

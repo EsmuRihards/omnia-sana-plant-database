@@ -1037,6 +1037,17 @@ def main():
     # No name may exist without >=1 source. This mirrors the pipeline's accept rule so a
     # hand edit or a pipeline regression can never ship an unverified translation.
     CURATED_PREFIXES = ("eppo:", "powo:", "col:")
+    # Names that must not be published under a language (see the header of the file).
+    name_excl = set()
+    for i, r in enumerate(yaml.safe_load(open(os.path.join(VOCAB, "name_exclusions.yaml"), encoding="utf-8")) or []):
+        if not all(str(r.get(k, "")).strip() for k in ("plant", "lang", "name", "reason")):
+            errors.append(f"name_exclusions.yaml: entry {i + 1} needs plant, lang, name and reason")
+            continue
+        if r["plant"] not in seen_ids:
+            errors.append(f"name_exclusions.yaml: plant '{r['plant']}' has no plant record")
+        if r["lang"] not in LANG_CODES:
+            errors.append(f"name_exclusions.yaml: language '{r['lang']}' not in languages.yaml")
+        name_excl.add((r["plant"], r["lang"], str(r["name"]).strip().casefold()))
     name_files = sorted(glob.glob(os.path.join(NAMESDIR, "*.yaml")))
     for path in name_files:
         nm = "names/" + os.path.basename(path)
@@ -1067,6 +1078,8 @@ def main():
                 if not isinstance(e, dict) or not str(e.get("name", "")).strip():
                     errors.append(f"{nm}: {lang} has an entry with no name")
                     continue
+                if (nid, lang, str(e["name"]).strip().casefold()) in name_excl:
+                    errors.append(f"{nm}: {lang} '{e['name']}' is on vocabularies/name_exclusions.yaml")
                 srcs = e.get("sources") or []
                 if not isinstance(srcs, list) or not srcs:
                     errors.append(f"{nm}: {lang} '{e.get('name')}' has no sources")

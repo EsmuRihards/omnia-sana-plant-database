@@ -263,13 +263,15 @@ references:
 drug_class_interactions:
 - drug_class: antidiabetics
   severity: caution
-  mechanism: Cinnamon can lower blood sugar (a meta-analysis of 28 trials in type 2 diabetes found reduced
-    fasting glucose and HbA1c), so combining it with diabetes medicines such as insulin, metformin or
-    sulfonylureas may increase the risk of hypoglycaemia; monitor blood glucose.
-  reference_ids: []
+  mechanism: Cinnamon can lower blood sugar (in a 12-week trial, an extract of true cinnamon reduced
+    fasting blood sugar more than placebo), so combining it with diabetes medicines such as insulin,
+    metformin or sulfonylureas may increase the risk of hypoglycaemia; monitor blood glucose.
+  reference_ids:
+  - REF-2413
+  - REF-8252
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-03'
+  reviewed_date: '2026-12-31'
 pairings:
 - partner_id: trigonella-foenum-graecum
   type: caution
@@ -296,7 +298,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2026-12-31'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -344,6 +346,8 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   spray (IND02) in seasonal allergic rhinitis. Not added: the 2025 Sri Lankan T2DM trial report
   (SLCTR/2017/010; same trial as REF-2413, and its abstract reports within-group changes) and its
   2017 protocol; C. zeylanicum essential oil vs nystatin for oral candidiasis (active comparator
-  only); trials naming only "cinnamon" (assigned to cassia, inv. 10).'
+  only); trials naming only "cinnamon" (assigned to cassia, inv. 10).
+
+  2026-12-31 (corrections the owner asked for): the antidiabetics interaction had no reference and quoted a meta-analysis of 28 trials that belongs to cassia (REF-0599). Now REF-2413 (RCT in C. zeylanicum, fasting blood sugar 8.59 mg/dL lower than placebo at 12 weeks, p = 0.036) and REF-8252 (review: cinnamon among products that may add to the hypoglycaemic effect of medicines).'
 synonyms:
 - Cinnamomum zeylanicum

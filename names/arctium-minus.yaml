@@ -80,10 +80,6 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:grin-taxonomy
     - gbif:martha-s-vineyard-species-checklist
-  - name: llepassa
-    sources:
-    - col:catalogue-of-life
-    - gbif:checklist-of-vermont-species
   - name: Lesser Burrdock
     sources:
     - gbif:checklist-of-vermont-species

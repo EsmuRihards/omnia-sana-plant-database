@@ -2214,8 +2214,11 @@
    "drug_class": "antidiabetics",
    "drug_class_label": "Antidiabetic medicines",
    "severity": "caution",
-   "mechanism": "Cinnamon can lower blood sugar (a meta-analysis of 28 trials in type 2 diabetes found reduced fasting glucose and HbA1c), so combining it with diabetes medicines such as insulin, metformin or sulfonylureas may increase the risk of hypoglycaemia; monitor blood glucose.",
-   "references": [],
+   "mechanism": "Cinnamon can lower blood sugar (in a 12-week trial, an extract of true cinnamon reduced fasting blood sugar more than placebo), so combining it with diabetes medicines such as insulin, metformin or sulfonylureas may increase the risk of hypoglycaemia; monitor blood glucose.",
+   "references": [
+    "REF-2413",
+    "REF-8252"
+   ],
    "status": "approved"
   },
   {

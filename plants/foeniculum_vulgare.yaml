@@ -422,7 +422,7 @@ dangerous_lookalikes:
     leaves and white umbels, fool's parsley falls into the same lacy white-flowered umbellifer pool a
     fennel forager must rule out.
   confusion_context: Aethusa cynapium (fool's parsley, dog poison, lesser hemlock) is a toxic umbellifer
-    historically confused with edible parsley-family plants. It contains toxic alkaloids; documented effects
+    historically confused with edible parsley-family plants. It contains polyacetylenes; documented effects
     include inflammation of the mouth and throat, abdominal pain, confusion, blurred vision and pupil
     dilation, and its genuine toxicity is confirmed experimentally (Teuscher et al. 1990). Direct fennel
     confusion is weaker than for hemlock because fool's-parsley leaves are flat and parsley-like rather
@@ -445,12 +445,13 @@ dangerous_lookalikes:
   - REF-2643
   - REF-0537
   - REF-8216
+  - REF-8250
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
   reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. Enriched
@@ -534,4 +535,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
 
   2026-12-23 (weak identification tests, the owner asked for these fixes): fool''s parsley smells unpleasant (REF-8216). ''Acrid'' is out, no cited source says it.
   | 2026-12-29 (missing warnings, wording approved by the owner): New medicine interactions:
-  antibiotics, insufficient (REF-8241).'
+  antibiotics, insufficient (REF-8241).
+
+  2026-12-31 (corrections the owner asked for): fool''s parsley contains polyacetylenes (REF-8250), not ''toxic alkaloids''; same correction as in daucus_carota.yaml.'

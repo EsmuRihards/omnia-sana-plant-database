@@ -1,5 +1,5 @@
-<!-- structure-fingerprint: ef8f28388f94 -->
-<!-- doc-version: 1.4  ·  last-updated: 2026-11-10 -->
+<!-- structure-fingerprint: b3ce1eeae978 -->
+<!-- doc-version: 1.8  ·  last-updated: 2026-12-31 -->
 
 # Omnia Sana — Data Principles (canonical, model-agnostic)
 
@@ -367,6 +367,10 @@ Name these plainly so no one mistakes green checks for safety:
 
 ## 10. Changelog
 
+- **v1.8 - 2026-12-31.** Added the vocabulary file **`vocabularies/name_exclusions.yaml`**: names
+  the automatic sources list under the wrong language, or that belong to another, harmful plant.
+  `verify_names.py` skips them while harvesting and `validate.py` fails if one is published. Until
+  then a name deleted by hand from `names/*.yaml` came back with the monthly refresh.
 - **v1.7 - 2026-12-17.** Added the additive plant field **`summary`** (opening paragraph of the
   plant page, 40-70 words, hand-written for all 189 plants from their own records, including
   contrary trials and reviews). `validate.py` checks length, dashes and the final full stop;

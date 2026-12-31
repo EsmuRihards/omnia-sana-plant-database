@@ -80,10 +80,6 @@ names:
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:martha-s-vineyard-species-checklist
     - gbif:united-kingdom-species-inventory-uksi
-  - name: Lan
-    sources:
-    - col:catalogue-of-life
-    - gbif:checklist-of-vermont-species
   - name: Linen flax
     sources:
     - col:catalogue-of-life

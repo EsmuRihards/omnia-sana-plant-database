@@ -10,6 +10,9 @@ path: a name is only published (status: verified) when it is attested by
     >= 1 curated authority (Catalogue of Life / POWO-WCVP / EPPO)   OR
     >= 2 independent sources agreeing.
 
+Names in vocabularies/name_exclusions.yaml are skipped even when they pass that bar (a
+foreign name the sources file under English, or the usual name of a harmful plant).
+
 Everything below that bar is kept as status: needs-review and is NEVER served publicly
 (build.py drops it from build/names.json).
 
@@ -113,6 +116,13 @@ def dataset_slug(source):
 def strip_disambig(title):
     # Wikipedia titles: drop a trailing " (…)" disambiguation and underscores.
     return norm(re.sub(r"\s*\([^()]*\)\s*$", "", str(title).replace("_", " ")))
+
+
+def load_exclusions():
+    """{(plant id, lang, normkey(name))} from vocabularies/name_exclusions.yaml: names the
+    sources list under the wrong language, or that belong to another, harmful plant."""
+    rows = yaml.safe_load(open(os.path.join(VOCAB, "name_exclusions.yaml"), encoding="utf-8")) or []
+    return {(r["plant"], r["lang"], normkey(r["name"])) for r in rows}
 
 
 # ---------------------------------------------------------------- language maps
@@ -263,7 +273,7 @@ def source_token(provider, dataset=""):
     return provider
 
 
-def harvest(plant, langset, iso_to_code, refresh=False):
+def harvest(plant, langset, iso_to_code, refresh=False, excluded=frozenset()):
     sci = plant["scientific_name"]
     synonyms = plant.get("synonyms", [])
     ids, queried = {}, []
@@ -278,6 +288,8 @@ def harvest(plant, langset, iso_to_code, refresh=False):
             return                       # skip the Latin binomial itself
         if re.search(r"\d", nm) or "×" in nm:
             return
+        if (plant["id"], lang, normkey(nm)) in excluded:
+            return                       # vocabularies/name_exclusions.yaml
         d = cand.setdefault(lang, {}).setdefault(normkey(nm), {"forms": {}, "sources": set()})
         d["forms"][nm] = d["forms"].get(nm, 0) + 1
         d["sources"].add(token)
@@ -466,6 +478,7 @@ def main():
     ids_arg = [a for a in args if not a.startswith("--")]
 
     langset, order, iso_to_code = load_langs()
+    excluded = load_exclusions()
     load_cache()
 
     files = sorted(glob.glob(os.path.join(PLANTS, "*.yaml")))
@@ -487,7 +500,7 @@ def main():
             continue
         plant, path = by_id[pid]
         sci = plant["scientific_name"]
-        ids, cand, queried = harvest(plant, langset, iso_to_code, refresh=refresh)
+        ids, cand, queried = harvest(plant, langset, iso_to_code, refresh=refresh, excluded=excluded)
         names = build_names(cand, order, plant.get("common_names", []))
         nv = sum(1 for lang in names for e in names[lang] if e.get("status") != "needs-review")
         nr = sum(1 for lang in names for e in names[lang] if e.get("status") == "needs-review")

@@ -92,10 +92,6 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:grin-taxonomy
     - gbif:martha-s-vineyard-species-checklist
-  - name: Boražina
-    sources:
-    - col:catalogue-of-life
-    - gbif:checklist-of-vermont-species
   - name: Bee Plant
     sources:
     - gbif:martha-s-vineyard-species-checklist

@@ -5,7 +5,7 @@ common_names:
 - tree oyster mushroom
 family: Pleurotaceae
 summary: >-
-  Oyster mushroom is an edible, shelf-shaped fungus that grows in clusters on dead broadleaf trees.
+  Oyster mushroom is an edible, shelf-shaped fungus that grows in clusters, mainly on dead broadleaf trees.
   Clinical trials suggest that eating it lowers blood sugar and blood lipids, and its beta-glucan
   reduced respiratory infections in athletes and children. It is very safe as food, although allergy
   occurs. Angel wing and jack-o'-lantern mushrooms are poisonous lookalikes.
@@ -32,14 +32,15 @@ botanical_description:
     climates)
   status: draft
 habitat:
-  text: Grows naturally on dead or dying broadleaf (hardwood) trees - beech, oak, poplar and others -
-    in temperate forests worldwide; widely cultivated commercially on straw, sawdust and other lignocellulosic
+  text: Grows naturally on dead or dying trees in temperate forests worldwide, mainly broadleaf (hardwood)
+    trees - beech, oak, poplar and others - and sometimes conifers; widely cultivated commercially on straw, sawdust and other lignocellulosic
     substrates.
   status: draft
 harvesting:
   text: 'Oyster mushrooms are best harvested before the edges of the caps flatten out completely or flip
     up, while they still have a slight roll; this keeps the best texture and storability and limits spore
-    release. In the wild the oyster mushroom grows on dead and dying hardwood. Its dangerous lookalike,
+    release. In the wild the oyster mushroom grows mainly on dead and dying hardwood, and sometimes on
+    conifers. Its dangerous lookalike,
     angel wings (Pleurocybella porrigens), grows on dead or dying conifer wood from late summer into autumn
     and was linked to fatal poisonings in Japan in 2004, so check the host wood before picking: conifer
     means caution.'
@@ -48,6 +49,7 @@ harvesting:
   reference_ids:
   - REF-3318
   - REF-3965
+  - REF-8246
   - REF-2629
   - REF-2627
   status: verified
@@ -293,21 +295,26 @@ dangerous_lookalikes:
     crucially, had reduced kidney function. Because it can be fatal in anyone with impaired kidneys while
     looking and tasting like an ordinary edible, it is now regarded as unsafe.
   distinguishing_features:
-  - Angel wing grows ONLY on dead conifer (softwood) wood - spruce, fir, pine; wild oyster mushrooms grow
-    on hardwood (broadleaf) trees. The host tree is the single most reliable difference.
+  - Angel wing grows on dead conifer (softwood) wood, often old and covered in moss. Wild oyster mushrooms
+    grow mainly on hardwood (broadleaf) trees, but sometimes also on conifers. Conifer wood is therefore
+    a clear warning sign, although the wood alone does not show which of the two mushrooms it is.
   - Angel wing is pure chalk-white all over; oysters are usually grey, tan or brown, and only rarely white.
   - Angel-wing flesh is very thin, floppy and almost translucent at the edge, and the caps are small;
     oyster flesh is thick, dense and meaty, often forming large shelves.
-  key_test: 'Identify the wood: angel wing grows on conifer (softwood) wood and is thin, small and pure
-    white. If you cannot confirm the host is a hardwood (broadleaf) tree, do not eat a white oyster-like
-    mushroom - anyone with reduced kidney function is at particular risk.'
+  key_test: 'Identify the wood, then look at the cap. Angel wing grows on conifer (softwood) wood and is
+    thin, small and pure white. Oyster mushrooms sometimes grow on conifers too, so do not eat any white
+    oyster-like mushroom from a conifer, or from wood that you cannot identify. Anyone with reduced kidney
+    function is at particular risk.'
   reference_ids:
   - REF-2627
   - REF-2628
   - REF-2629
+  - REF-8172
+  - REF-8246
+  - REF-8247
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-07-06'
+  reviewed_date: '2026-12-31'
 - dangerous_plant: omphalotus-olearius
   severity: dangerous
   confused_part: The whole cap-and-gilled fruiting body; jack-o'-lantern grows in oyster-like clusters
@@ -357,7 +364,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-23'
+last_updated: '2026-12-31'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -403,4 +410,6 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   together), fungal beta-glucan and mushroom-intake systematic reviews (pool other species),
   single-meal GLP-1 studies (acute, surrogate), 2026 occupational allergy letter (no abstract).
 
-  2026-12-23 (weak identification tests, the owner asked for these fixes): added omphalotus-japonicus. Oyster mushroom named as an edible look-alike, brown cap, dark patch, ridge, short side stem: REF-8138. Figures 2016-2025: REF-8139. White flesh: REF-8138. Gills running down the stem, no stem ring, brown forms: REF-8172.'
+  2026-12-23 (weak identification tests, the owner asked for these fixes): added omphalotus-japonicus. Oyster mushroom named as an edible look-alike, brown cap, dark patch, ridge, short side stem: REF-8138. Figures 2016-2025: REF-8139. White flesh: REF-8138. Gills running down the stem, no stem ring, brown forms: REF-8172.
+
+  2026-12-31 (corrections the owner asked for): dangerous_lookalikes (angel wing) no longer says that angel wing grows ONLY on conifers and oysters only on hardwood, nor that the host tree is the single most reliable difference. MushroomExpert (REF-8246): oysters primarily on hardwoods, but sometimes on conifers; First Nature (REF-8172): only very rarely on conifers. First Nature (REF-8247): angel wing on dead conifer stumps and fallen trunks, usually moss-covered. The tree list spruce, fir, pine is out, no cited source gives it. The safe rule stays and is now wider: no white oyster-like mushroom from a conifer or from unidentified wood. Summary, habitat and harvesting follow.'

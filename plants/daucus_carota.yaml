@@ -528,9 +528,9 @@ dangerous_lookalikes:
   severity: dangerous
   confused_part: The finely divided leaves and small white umbels, especially of young plants.
   confusion_context: Fool's parsley grows in the same gardens, field margins and waste ground as wild
-    carrot and its relatives and has similar ferny leaves and small white umbels; it contains coniine-like
-    alkaloids and has caused serious and fatal poisonings, particularly when mistaken for parsley or wild
-    carrot leaf.
+    carrot and its relatives and has similar ferny leaves and small white umbels. It contains polyacetylenes.
+    Eating it causes burning in the mouth and throat, and even small amounts can cause pain, vomiting
+    and confused vision.
   distinguishing_features:
   - Beneath each little umbel, fool's parsley has 3-4 long, narrow bracts that hang DOWNWARDS like a beard;
     wild carrot has a ruff of three-forked feathery bracts and a domed umbel with a dark central floret.
@@ -542,9 +542,12 @@ dangerous_lookalikes:
   reference_ids:
   - REF-2613
   - REF-2614
+  - REF-8216
+  - REF-8250
+  - REF-8251
   status: approved
   reviewed_by: Omnia Sana (owner-authorized)
-  reviewed_date: '2026-12-22'
+  reviewed_date: '2026-12-31'
 - dangerous_plant: oenanthe-crocata
   severity: fatal
   confused_part: 'Wet-habitat plant: the fleshy root tubers and celery/parsley-like leaves and white umbels.'
@@ -594,7 +597,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-22'
 provenance: pubmed
 status: verified
-last_updated: '2026-12-22'
+last_updated: '2026-12-31'
 internal_notes: 'Created 2026-07-10 as a new medicinal-plant record (wild carrot, Daucus carota). 17 PubMed-verified @article
   sources (REF-2708..REF-2724), each adversarially checked to be genuinely Daucus carota (rejected
   wrong-species Daucus gracilis, parsnip, Panax panaxydol papers, a retracted CVD review, and
@@ -651,4 +654,6 @@ internal_notes: 'Created 2026-07-10 as a new medicinal-plant record (wild carrot
   wild-carrot halva (multi-herb), phytophotodermatitis letter 2011 and 2013 threshold-dose letter
   (no abstract), gastric-cancer intake MA (dietary, risk-only), Dau c 1 lab characterisation.
 
-  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: "SOLID" stem removed here and in botanical_description (Iowa State Agronomy 217 describes the wild carrot stem as hollow; REF-2708 only says hairy). Water hemlock: removed the advice to slice the rootstock - cutting it releases highly poisonous liquid (REF-8129, REF-8130, both new). Smell no longer clears a plant. dangerous_lookalikes[2] (hemlock water-dropwort): the key test no longer asks readers to examine the roots of an unknown plant; same facts, new order.'
+  2026-12-22 (integrity audit; the owner asked for these fixes): dangerous_lookalikes: "SOLID" stem removed here and in botanical_description (Iowa State Agronomy 217 describes the wild carrot stem as hollow; REF-2708 only says hairy). Water hemlock: removed the advice to slice the rootstock - cutting it releases highly poisonous liquid (REF-8129, REF-8130, both new). Smell no longer clears a plant. dangerous_lookalikes[2] (hemlock water-dropwort): the key test no longer asks readers to examine the roots of an unknown plant; same facts, new order.
+
+  2026-12-31 (corrections the owner asked for): fool''s parsley no longer ''contains coniine-like alkaloids and has caused serious and fatal poisonings'': no cited source says either, and vocabularies/dangerous_plants.yaml names polyacetylenes. Polyacetylenes in Aethusa cynapium: REF-8250 (Raman analysis). Burning in mouth and throat: REF-8216. Pain, vomiting, confused vision, less poisonous than Conium: REF-8251 (PFAF).'

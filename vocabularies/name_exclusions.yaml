@@ -1,0 +1,60 @@
+# Names that the automatic sources list for a plant but that must NOT be published
+# under that language. scripts/verify_names.py skips every entry here while it
+# harvests, so the monthly refresh cannot bring the name back, and
+# scripts/validate.py fails if an excluded name is found in names/<plant>.yaml.
+#
+# Fields: plant (id), lang (code from languages.yaml), name (compared without regard
+# to capitals), reason. Add an entry only when the fault is certain. The same word
+# stays allowed in its own language.
+
+- plant: achillea-millefolium
+  lang: en
+  name: Milenrama
+  reason: Spanish name; it is listed under Spanish.
+- plant: achillea-millefolium
+  lang: en
+  name: plumajillo
+  reason: Spanish name ("little feather").
+- plant: angelica-archangelica
+  lang: en
+  name: Ætihvönn
+  reason: Icelandic name; it is listed under Icelandic.
+- plant: angelica-archangelica
+  lang: en
+  name: wild parsnip
+  reason: >-
+    Safety. Wild parsnip is the usual English name of Pastinaca sativa, whose sap burns the skin in
+    sunlight. Two plant lists (Catalogue of Life, GRIN) also give the name for angelica, but it would
+    send a reader who gathers plants to the wrong one.
+- plant: arctium-minus
+  lang: en
+  name: llepassa
+  reason: Catalan name (llapassa, repalassa).
+- plant: artemisia-vulgaris
+  lang: en
+  name: Hierba De San Juan
+  reason: Spanish name; it is listed under Spanish.
+- plant: borago-officinalis
+  lang: en
+  name: Boražina
+  reason: Croatian name; it is listed under Croatian.
+- plant: foeniculum-vulgare
+  lang: en
+  name: Venkel
+  reason: Dutch name; it is listed under Dutch.
+- plant: geum-rivale
+  lang: en
+  name: Fjalldalafífill
+  reason: Icelandic name; it is listed under Icelandic.
+- plant: glycyrrhiza-glabra
+  lang: en
+  name: Drop
+  reason: Dutch word for liquorice, the sweet.
+- plant: linum-usitatissimum
+  lang: en
+  name: Lan
+  reason: Croatian and Serbian word for flax (Pravi lan, Лан); those names are listed there.
+- plant: valeriana-officinalis
+  lang: en
+  name: Garðabrúða
+  reason: Icelandic name; it is listed under Icelandic.

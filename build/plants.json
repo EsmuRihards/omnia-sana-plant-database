@@ -16396,11 +16396,14 @@
     {
      "drug_class": "antidiabetics",
      "severity": "caution",
-     "mechanism": "Cinnamon can lower blood sugar (a meta-analysis of 28 trials in type 2 diabetes found reduced fasting glucose and HbA1c), so combining it with diabetes medicines such as insulin, metformin or sulfonylureas may increase the risk of hypoglycaemia; monitor blood glucose.",
-     "reference_ids": [],
+     "mechanism": "Cinnamon can lower blood sugar (in a 12-week trial, an extract of true cinnamon reduced fasting blood sugar more than placebo), so combining it with diabetes medicines such as insulin, metformin or sulfonylureas may increase the risk of hypoglycaemia; monitor blood glucose.",
+     "reference_ids": [
+      "REF-2413",
+      "REF-8252"
+     ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-03"
+     "reviewed_date": "2026-12-31"
     }
    ],
    "pairings": [
@@ -16434,7 +16437,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-31",
    "synonyms": [
     "Cinnamomum zeylanicum"
    ],
@@ -20991,7 +20994,7 @@
      "dangerous_plant": "aethusa-cynapium",
      "severity": "dangerous",
      "confused_part": "The finely divided leaves and small white umbels, especially of young plants.",
-     "confusion_context": "Fool's parsley grows in the same gardens, field margins and waste ground as wild carrot and its relatives and has similar ferny leaves and small white umbels; it contains coniine-like alkaloids and has caused serious and fatal poisonings, particularly when mistaken for parsley or wild carrot leaf.",
+     "confusion_context": "Fool's parsley grows in the same gardens, field margins and waste ground as wild carrot and its relatives and has similar ferny leaves and small white umbels. It contains polyacetylenes. Eating it causes burning in the mouth and throat, and even small amounts can cause pain, vomiting and confused vision.",
      "distinguishing_features": [
       "Beneath each little umbel, fool's parsley has 3-4 long, narrow bracts that hang DOWNWARDS like a beard; wild carrot has a ruff of three-forked feathery bracts and a domed umbel with a dark central floret.",
       "Fool's parsley has a smooth, hairless stem; wild carrot has a bristly-hairy stem.",
@@ -21000,11 +21003,14 @@
      "key_test": "Look under the umbel: long narrow bracts hanging down like a beard, on a smooth hairless stem = fool's parsley - do not eat. Wild carrot has forked bracts and a hairy stem. A carrot smell is not proof.",
      "reference_ids": [
       "REF-2613",
-      "REF-2614"
+      "REF-2614",
+      "REF-8216",
+      "REF-8250",
+      "REF-8251"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-12-22"
+     "reviewed_date": "2026-12-31"
     },
     {
      "dangerous_plant": "oenanthe-crocata",
@@ -21049,7 +21055,7 @@
    ],
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-12-22"
+   "last_updated": "2026-12-31"
   },
   {
    "id": "dioscorea-villosa",
@@ -26295,7 +26301,7 @@
      "dangerous_plant": "aethusa-cynapium",
      "severity": "dangerous",
      "confused_part": "Finely divided foliage and small white compound umbels. As a slender Apiaceae with dissected leaves and white umbels, fool's parsley falls into the same lacy white-flowered umbellifer pool a fennel forager must rule out.",
-     "confusion_context": "Aethusa cynapium (fool's parsley, dog poison, lesser hemlock) is a toxic umbellifer historically confused with edible parsley-family plants. It contains toxic alkaloids; documented effects include inflammation of the mouth and throat, abdominal pain, confusion, blurred vision and pupil dilation, and its genuine toxicity is confirmed experimentally (Teuscher et al. 1990). Direct fennel confusion is weaker than for hemlock because fool's-parsley leaves are flat and parsley-like rather than thread-fine, but it shares the fennel umbel gestalt and is dangerous, so it must be ruled out.",
+     "confusion_context": "Aethusa cynapium (fool's parsley, dog poison, lesser hemlock) is a toxic umbellifer historically confused with edible parsley-family plants. It contains polyacetylenes; documented effects include inflammation of the mouth and throat, abdominal pain, confusion, blurred vision and pupil dilation, and its genuine toxicity is confirmed experimentally (Teuscher et al. 1990). Direct fennel confusion is weaker than for hemlock because fool's-parsley leaves are flat and parsley-like rather than thread-fine, but it shares the fennel umbel gestalt and is dangerous, so it must be ruled out.",
      "distinguishing_features": [
       "BRACTEOLE 'beard' (in flower): below each secondary umbel, fool's parsley bears three to four long, narrow, downward-hanging strongly reflexed bracteoles forming a distinctive drooping beard. Fennel has no such conspicuous drooping bracteoles under its umbellets.",
       "Flowers: fennel's are yellow; fool's parsley's are white.",
@@ -26308,7 +26314,8 @@
       "REF-2614",
       "REF-2643",
       "REF-0537",
-      "REF-8216"
+      "REF-8216",
+      "REF-8250"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
@@ -26317,7 +26324,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-29",
+   "last_updated": "2026-12-31",
    "common_slug": "fennel"
   },
   {
@@ -50850,7 +50857,7 @@
     "tree oyster mushroom"
    ],
    "family": "Pleurotaceae",
-   "summary": "Oyster mushroom is an edible, shelf-shaped fungus that grows in clusters on dead broadleaf trees. Clinical trials suggest that eating it lowers blood sugar and blood lipids, and its beta-glucan reduced respiratory infections in athletes and children. It is very safe as food, although allergy occurs. Angel wing and jack-o'-lantern mushrooms are poisonous lookalikes.",
+   "summary": "Oyster mushroom is an edible, shelf-shaped fungus that grows in clusters, mainly on dead broadleaf trees. Clinical trials suggest that eating it lowers blood sugar and blood lipids, and its beta-glucan reduced respiratory infections in athletes and children. It is very safe as food, although allergy occurs. Angel wing and jack-o'-lantern mushrooms are poisonous lookalikes.",
    "external_ids": {
     "gbif": 2526530,
     "wikidata": "Q186451"
@@ -50872,17 +50879,18 @@
     "status": "draft"
    },
    "habitat": {
-    "text": "Grows naturally on dead or dying broadleaf (hardwood) trees - beech, oak, poplar and others - in temperate forests worldwide; widely cultivated commercially on straw, sawdust and other lignocellulosic substrates.",
+    "text": "Grows naturally on dead or dying trees in temperate forests worldwide, mainly broadleaf (hardwood) trees - beech, oak, poplar and others - and sometimes conifers; widely cultivated commercially on straw, sawdust and other lignocellulosic substrates.",
     "status": "draft"
    },
    "harvesting": {
-    "text": "Oyster mushrooms are best harvested before the edges of the caps flatten out completely or flip up, while they still have a slight roll; this keeps the best texture and storability and limits spore release. In the wild the oyster mushroom grows on dead and dying hardwood. Its dangerous lookalike, angel wings (Pleurocybella porrigens), grows on dead or dying conifer wood from late summer into autumn and was linked to fatal poisonings in Japan in 2004, so check the host wood before picking: conifer means caution.",
+    "text": "Oyster mushrooms are best harvested before the edges of the caps flatten out completely or flip up, while they still have a slight roll; this keeps the best texture and storability and limits spore release. In the wild the oyster mushroom grows mainly on dead and dying hardwood, and sometimes on conifers. Its dangerous lookalike, angel wings (Pleurocybella porrigens), grows on dead or dying conifer wood from late summer into autumn and was linked to fatal poisonings in Japan in 2004, so check the host wood before picking: conifer means caution.",
     "parts": [
      "Fruiting body (mycelium/whole mushroom)"
     ],
     "reference_ids": [
      "REF-3318",
      "REF-3965",
+     "REF-8246",
      "REF-2629",
      "REF-2627"
     ],
@@ -51210,19 +51218,22 @@
      "confused_part": "The fruiting body - a white, shelf-like gilled mushroom on wood, which looks like a small white oyster mushroom.",
      "confusion_context": "Angel wing was eaten as a traditional food in Japan until an outbreak of acute brain inflammation (encephalopathy) in autumn 2004 killed several people; most victims were elderly and, crucially, had reduced kidney function. Because it can be fatal in anyone with impaired kidneys while looking and tasting like an ordinary edible, it is now regarded as unsafe.",
      "distinguishing_features": [
-      "Angel wing grows ONLY on dead conifer (softwood) wood - spruce, fir, pine; wild oyster mushrooms grow on hardwood (broadleaf) trees. The host tree is the single most reliable difference.",
+      "Angel wing grows on dead conifer (softwood) wood, often old and covered in moss. Wild oyster mushrooms grow mainly on hardwood (broadleaf) trees, but sometimes also on conifers. Conifer wood is therefore a clear warning sign, although the wood alone does not show which of the two mushrooms it is.",
       "Angel wing is pure chalk-white all over; oysters are usually grey, tan or brown, and only rarely white.",
       "Angel-wing flesh is very thin, floppy and almost translucent at the edge, and the caps are small; oyster flesh is thick, dense and meaty, often forming large shelves."
      ],
-     "key_test": "Identify the wood: angel wing grows on conifer (softwood) wood and is thin, small and pure white. If you cannot confirm the host is a hardwood (broadleaf) tree, do not eat a white oyster-like mushroom - anyone with reduced kidney function is at particular risk.",
+     "key_test": "Identify the wood, then look at the cap. Angel wing grows on conifer (softwood) wood and is thin, small and pure white. Oyster mushrooms sometimes grow on conifers too, so do not eat any white oyster-like mushroom from a conifer, or from wood that you cannot identify. Anyone with reduced kidney function is at particular risk.",
      "reference_ids": [
       "REF-2627",
       "REF-2628",
-      "REF-2629"
+      "REF-2629",
+      "REF-8172",
+      "REF-8246",
+      "REF-8247"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-06"
+     "reviewed_date": "2026-12-31"
     },
     {
      "dangerous_plant": "omphalotus-olearius",
@@ -51268,7 +51279,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-31",
    "common_slug": "oyster-mushroom"
   },
   {
@@ -66112,7 +66123,7 @@
     "yun zhi"
    ],
    "family": "Polyporaceae",
-   "summary": "Turkey tail is a thin, banded bracket fungus that grows in tiers on dead hardwood worldwide. Meta-analyses give strong evidence that its extracts, PSK and PSP, improve survival when added to standard cancer treatment, mainly in gastric, breast and colorectal cancer, although a Cochrane review rated the certainty as low. It is an addition to treatment, not a replacement.",
+   "summary": "Turkey tail is a thin, banded bracket fungus that grows in tiers on dead hardwood worldwide. A meta-analysis of 13 clinical trials found improved survival when turkey tail preparations were added to standard cancer treatment, mainly in gastric, breast and colorectal cancer. A Cochrane review of trials in colorectal cancer found a small survival benefit and rated the certainty of this evidence as low. Turkey tail is an addition to cancer treatment, not a replacement.",
    "external_ids": {
     "gbif": 2548311,
     "wikidata": "Q753833"
@@ -66430,24 +66441,26 @@
      "confused_part": "The whole fan-shaped bracket (the concentrically zoned shelf growing on dead hardwood), especially the top surface, which looks almost identical from above.",
      "confusion_context": "False turkey tail (Stereum hirsutum, and the near-identical Stereum ostrea) is the commonest fungus mistaken for medicinal turkey tail. Seen from above the two are near-identical: overlapping, fan-shaped, concentrically banded, fuzzy-topped brackets on dead wood. Stereum is NOT poisonous - it is simply inedible (too thin and leathery) and there are no documented poisonings. The problem is that it is a crust fungus lacking the medicinal polysaccharides of true turkey tail, so anyone who brews it gets a worthless tea. This record exists to prevent a wasted, ineffective harvest, not to warn of poisoning.",
      "distinguishing_features": [
-      "UNDERSIDE (decisive): true turkey tail has a whitish PORE surface underneath, densely covered with tiny pores/tubes (about 2-5 per mm, visible with a hand lens). False turkey tail (Stereum) has a completely SMOOTH, poreless underside - it is a crust fungus, not a polypore.",
+      "UNDERSIDE (decisive): true turkey tail has a whitish PORE surface underneath, densely covered with tiny pores/tubes (approximately 3-6 per mm, visible with a hand lens). False turkey tail (Stereum) has a completely SMOOTH, poreless underside - it is a crust fungus, not a polypore.",
       "Underside colour: true turkey tail's pore surface is white to off-white. Stereum's smooth underside is typically tan, yellowish, greyish or pale reddish-brown; a coloured, non-white underside is a red flag.",
       "Texture: true turkey tail is thin and flexible; Stereum tends to be tougher, more leathery and often wavier at the margin."
      ],
-     "key_test": "Turn the bracket over and look at the underside with a hand lens. Genuine turkey tail shows a white surface densely covered in tiny pores (roughly 2-5 per mm). If the underside is SMOOTH and poreless (and often tan/orange/brown rather than white), it is false turkey tail (Stereum) - discard it. Smooth underside = not turkey tail.",
+     "key_test": "Turn the bracket over and look at the underside with a hand lens. Genuine turkey tail shows a white surface densely covered in tiny pores (approximately 3-6 per mm). If the underside is SMOOTH and poreless (and often tan/orange/brown rather than white), it is false turkey tail (Stereum) - discard it. Smooth underside = not turkey tail.",
      "reference_ids": [
       "REF-2644",
       "REF-2645",
-      "REF-2646"
+      "REF-2646",
+      "REF-8248",
+      "REF-8249"
      ],
      "status": "approved",
      "reviewed_by": "Omnia Sana (owner-authorized)",
-     "reviewed_date": "2026-07-07"
+     "reviewed_date": "2026-12-31"
     }
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-31",
    "drug_class_interactions": [],
    "common_slug": "turkey-tail"
   },

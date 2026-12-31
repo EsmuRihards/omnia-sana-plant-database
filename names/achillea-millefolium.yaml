@@ -161,10 +161,6 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-  - name: plumajillo
-    sources:
-    - col:catalogue-of-life
-    - gbif:checklist-of-vermont-species
   - name: staunchweed
     sources:
     - col:catalogue-of-life
@@ -233,11 +229,6 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-  - name: Milenrama
-    sources:
-    - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
-    - gbif:martha-s-vineyard-species-checklist
   - name: Nose Bleed
     sources:
     - gbif:martha-s-vineyard-species-checklist

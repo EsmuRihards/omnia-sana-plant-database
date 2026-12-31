@@ -4,7 +4,6 @@ common_names:
 - Tormentil
 - Common tormentil
 - Septfoil
-- Bloodroot
 family: Rosaceae
 summary: >-
   Tormentil is a small yellow-flowered perennial of heaths, moors and acidic grassland, with a root
@@ -36,8 +35,7 @@ botanical_description:
   text: Low, sprawling to semi-erect perennial herb (Rosaceae) with wiry stems. Leaves are palmate, typically
     with 4-5 leaflets and large leaf-like stipules that give the impression of more leaflets. Flowers
     are small, yellow and four-petalled - unusual among Potentilla species, most of which have five petals.
-    The thick, woody rhizome is reddish inside when cut, the origin of the old name 'bloodroot' for this
-    European species.
+    The thick, woody rhizome is reddish inside when cut.
   height: Low, sprawling to semi-erect, stems to about 30-45 cm
   habit: Low, sprawling to semi-erect perennial herb
   leaves: Palmate, typically 4-5 leaflets, with large leaf-like stipules
@@ -244,7 +242,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-25'
+last_updated: '2026-12-31'
 internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature (EMA HMPC and ESCOP monographs
   for Tormentillae rhizoma). Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup
   tool (diarrhea, sore-throat, ibd); associations retained and now part-mapped and cited. Further enriched
@@ -286,4 +284,9 @@ internal_notes: 'Enriched 2026-06-12 from regulatory and phytotherapy literature
   | 2026-12-29 (EU monograph dates, docs/audits/2026-12-29-eu-monograph-years.md): REF-0520 had no
   year: adopted on 25 November 2010 (EMA/HMPC/5513/2010). OPEN, put to the owner: dosage[0] gives
   4-6 g a day; the text gives 1.4-4 g per dose as an infusion (max. 12 g a day) or 1.4-3 g as a
-  decoction (max. 6 g a day).'
+  decoction (max. 6 g a day).
+  | 2026-12-31 (names, the owner asked for this): "bloodroot" is taken out of common_names and out of the
+  description. Reference lists do use it for this species (Catalogue of Life, GRIN - see
+  names/potentilla-erecta.yaml, unchanged), but it is also the usual name of Sanguinaria canadensis, a
+  poison in vocabularies/dangerous_plants.yaml, so a search for it must not lead to tormentil. Do not add
+  it back.'

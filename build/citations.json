@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/knowledge-finder@2",
- "count": 7029,
+ "count": 7033,
  "citations": [
   {
    "ref_id": "REF-5100",
@@ -2385,6 +2385,30 @@
    "scientific": [
     "Boswellia serrata"
    ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8257",
+   "key": "doccheck2026brombeere",
+   "type": "misc",
+   "title": "Brombeere (blackberry as a medicinal plant, in German)",
+   "authors": "DocCheck Flexikon",
+   "journal": "",
+   "year": "2026",
+   "doi": "",
+   "url": "https://flexikon.doccheck.com/de/Brombeere",
+   "link": "https://flexikon.doccheck.com/de/Brombeere",
+   "link_type": "url",
+   "citation": "DocCheck Flexikon (2026) 'Brombeere (blackberry as a medicinal plant, in German)'. Available at: https://flexikon.doccheck.com/de/Brombeere",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Brombeere (blackberry as a medicinal plant, in German)",
+   "plants": [],
+   "scientific": [],
    "actions": [],
    "conditions": []
   },
@@ -122345,6 +122369,30 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8258",
+   "key": "apotheken2018brombeere",
+   "type": "misc",
+   "title": "Brombeere (blackberry as a medicinal plant, in German)",
+   "authors": "apotheken.de",
+   "journal": "",
+   "year": "2018",
+   "doi": "",
+   "url": "https://www.apotheken.de/alternativmedizin/heilpflanzen/9910-brombeere",
+   "link": "https://www.apotheken.de/alternativmedizin/heilpflanzen/9910-brombeere",
+   "link_type": "url",
+   "citation": "apotheken.de (2018) 'Brombeere (blackberry as a medicinal plant, in German)'. Available at: https://www.apotheken.de/alternativmedizin/heilpflanzen/9910-brombeere",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Brombeere (blackberry as a medicinal plant, in German)",
+   "plants": [],
+   "scientific": [],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-2124",
    "key": "cruceriu2018calendula",
    "type": "article",
@@ -148210,6 +148258,36 @@
    ]
   },
   {
+   "ref_id": "REF-8256",
+   "key": "peacehealth2015blackberry",
+   "type": "misc",
+   "title": "Blackberry (Health Information Library)",
+   "authors": "PeaceHealth",
+   "journal": "",
+   "year": "2015",
+   "doi": "",
+   "url": "https://www.peacehealth.org/medical-topics/id/hn-2045002",
+   "link": "https://www.peacehealth.org/medical-topics/id/hn-2045002",
+   "link_type": "url",
+   "citation": "PeaceHealth (2015) 'Blackberry (Health Information Library)'. Available at: https://www.peacehealth.org/medical-topics/id/hn-2045002",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Blackberry (Health Information Library)",
+   "plants": [
+    "Blackberry Leaf",
+    "Bramble",
+    "European blackberry"
+   ],
+   "scientific": [
+    "Rubus fruticosus"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-6139",
    "key": "catanzaro2015serrata",
    "type": "article",
@@ -164565,6 +164643,36 @@
    ],
    "scientific": [
     "Artemisia absinthium"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8255",
+   "key": "bombastus2013brombeerblaetter",
+   "type": "misc",
+   "title": "Gebrauchsinformation: Brombeerblätter, Arzneitee (package leaflet of a German medicinal tea, in German)",
+   "authors": "Bombastus-Werke AG",
+   "journal": "",
+   "year": "2013",
+   "doi": "",
+   "url": "https://www.pestalozzi.de/documents/products/PDF/05488868.pdf",
+   "link": "https://www.pestalozzi.de/documents/products/PDF/05488868.pdf",
+   "link_type": "url",
+   "citation": "Bombastus-Werke AG (2013) 'Gebrauchsinformation: Brombeerblätter, Arzneitee (package leaflet of a German medicinal tea, in German)'. Available at: https://www.pestalozzi.de/documents/products/PDF/05488868.pdf",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Gebrauchsinformation: Brombeerblätter, Arzneitee (package leaflet of a German medicinal tea, in German)",
+   "plants": [
+    "Blackberry Leaf",
+    "Bramble",
+    "European blackberry"
+   ],
+   "scientific": [
+    "Rubus fruticosus"
    ],
    "actions": [],
    "conditions": []
@@ -203421,8 +203529,10 @@
    ],
    "display": "Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages",
    "plants": [
+    "Adderwort",
     "Agrimony",
     "Basswood",
+    "Bistort",
     "Blackberry Leaf",
     "Bramble",
     "Cacao",
@@ -203432,7 +203542,10 @@
     "Cocoa",
     "Cocoa bean",
     "Common agrimony",
+    "Common bistort",
+    "Common tormentil",
     "Common vervain",
+    "Easter-ledges",
     "European blackberry",
     "German chamomile",
     "Herb of the cross",
@@ -203441,24 +203554,38 @@
     "Linden",
     "Peppermint",
     "Scented Mayweed",
+    "Septfoil",
     "Small-leaved lime",
+    "Snakeroot",
     "Sticklewort",
     "Tea",
+    "Tormentil",
     "Vervain",
+    "Water avens",
+    "Yellow loosestrife",
     "balm mint",
     "black tea",
     "blue chamomile",
     "brandy mint",
+    "chocolate root",
+    "garden loosestrife",
     "green tea",
+    "nodding avens",
     "oolong",
+    "purple avens",
     "white tea",
-    "wild chamomile"
+    "wild chamomile",
+    "yellow willowherb (loosestrife)"
    ],
    "scientific": [
     "Agrimonia eupatoria",
+    "Bistorta officinalis",
     "Camellia sinensis",
+    "Geum rivale",
+    "Lysimachia vulgaris",
     "Matricaria chamomilla",
     "Mentha × piperita",
+    "Potentilla erecta",
     "Rubus fruticosus",
     "Theobroma cacao",
     "Tilia cordata",
@@ -208553,8 +208680,16 @@
     "clinical"
    ],
    "display": "Bistort (Polygonum bistorta) - A Modern Herbal",
-   "plants": [],
-   "scientific": [],
+   "plants": [
+    "Adderwort",
+    "Bistort",
+    "Common bistort",
+    "Easter-ledges",
+    "Snakeroot"
+   ],
+   "scientific": [
+    "Bistorta officinalis"
+   ],
    "actions": [],
    "conditions": []
   },
@@ -214686,8 +214821,15 @@
     "clinical"
    ],
    "display": "Geum rivale (Water Avens)",
-   "plants": [],
-   "scientific": [],
+   "plants": [
+    "Water avens",
+    "chocolate root",
+    "nodding avens",
+    "purple avens"
+   ],
+   "scientific": [
+    "Geum rivale"
+   ],
    "actions": [],
    "conditions": []
   },

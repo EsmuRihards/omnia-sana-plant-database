@@ -57,13 +57,15 @@ habitat:
   - REF-2549
   status: verified
 harvesting:
-  text: Leaves are picked fresh throughout the growing season and dried for tea; berries are picked in
-    late summer once fully ripe.
+  text: Leaves are collected while the plant is in flower and dried for tea; the young leaves are considered
+    the best. Depending on the type of blackberry, ripe berries can be collected from late July to November.
   parts:
   - Leaf
-  season: Leaf throughout the growing season
+  season: Leaf at flowering (June to August); ripe berries from late July to November
   reference_ids:
-  - REF-2549
+  - REF-8257
+  - REF-8258
+  - REF-3324
   status: verified
 harvest_readiness:
 - part: leaf
@@ -87,13 +89,16 @@ traditional_uses:
   status: verified
 preparations:
 - name: Infusion (tea)
-  text: Dried leaf steeped in hot water, taken internally or used as a gargle/mouthwash.
+  text: Dried leaf steeped in boiling water for 10 to 15 minutes, taken internally or used as a gargle/mouthwash.
   reference_ids:
+  - REF-8255
   - REF-2549
   status: verified
 - name: Gargle/mouthwash
-  text: A stronger leaf infusion used topically for sore throat and mouth irritation.
+  text: The lukewarm leaf tea, or a decoction of the leaves, used for mild inflammation of the mouth and
+    throat.
   reference_ids:
+  - REF-8255
   - REF-2549
   status: verified
 - name: Fresh or dried berries
@@ -101,10 +106,14 @@ preparations:
   status: draft
 dosage:
 - name: Infusion (tea)
-  text: Traditional guidance suggests roughly 2-4 g dried leaf per cup as an infusion, up to three times
-    daily, or used as a gargle at similar strength. Educational reference only, not a prescription.
+  text: The leaflet of a German medicinal tea made only of blackberry leaves gives about 1.5 g (2 teaspoons)
+    of the leaf in about 150 ml of boiling water, steeped for 10 to 15 minutes, three times daily between
+    meals. This corresponds to the 4.5 g per day recommended by the German Commission E, an expert committee
+    on herbal medicines. For rinsing the mouth or gargling, the same tea is used lukewarm. Educational reference
+    only, not a prescription.
   reference_ids:
-  - REF-2549
+  - REF-8255
+  - REF-8256
   status: verified
 actions:
 - action: anti-inflammatory
@@ -206,11 +215,17 @@ contraindications:
   - REF-5680
   - REF-2549
   status: verified
-- note: Traditional use only; diarrhoea that persists (especially in children) needs medical assessment
-    and attention to rehydration.
+- note: A doctor should be consulted if diarrhoea lasts longer than 2 days or comes with blood in the stool
+    or fever, and always if a baby or small child has diarrhoea. Replacing lost fluid and salts is the most
+    important measure.
   severity: info
   reference_ids:
-  - REF-2549
+  - REF-8255
+  status: verified
+- note: In people with a sensitive stomach, the tannins in the leaf can cause nausea and even vomiting.
+  severity: info
+  reference_ids:
+  - REF-8256
   status: verified
 references:
 - REF-0713
@@ -233,7 +248,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+symptom-tool+pubmed
 status: verified
-last_updated: '2026-12-31'
+last_updated: '2027-01-02'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Pharmacognosy Reviews herbal-medicine
   review; Molecules antioxidant/antibacterial study). Note: Rubus fruticosus is an aggregate of many microspecies.
   Originally a skeleton imported from the omniasana.bio Symptom-to-Plant Lookup tool (diarrhea, sore-throat,
@@ -272,4 +287,15 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Pha
   follows agrimony (REF-5680, REF-2549 only for the tannins). Medicines, stomach upset and constipation are
   out: no source for this species. The summary had the same sentence and "rich in tannins". OPEN: the dose
   (2-4 g per cup), the advice on persistent diarrhoea and the picking time also cite REF-2549, which contains
-  none of them.'
+  none of them.
+  | 2027-01-02 (dose, picking time, lasting diarrhoea; the owner asked for this; closes the OPEN point of
+  2026-12-31): all three cited REF-2549 (Verma 2014), which has none of them. The dose was also too high: 2-4 g
+  per cup, up to 12 g per day, against 1.5 g per cup and 4.5 g per day in the sources. New sources: REF-8255,
+  the package leaflet of a medicinal tea of blackberry leaves only (read in the original: dose, boiling water, 10
+  to 15 minutes, between meals, doctor after 2 days or with blood or fever and always for babies and small
+  children, fluid and salts); REF-8256, PeaceHealth (Commission E: 4.5 g per day; nausea and vomiting in people
+  with sensitive stomachs); REF-8257 and REF-8258 (leaves collected at flowering time); REF-3324 (young leaves,
+  berries). The gargle is not stronger than the tea, as the record said. The stomach note taken out on 2026-12-31
+  is back with a source; the leaflet itself lists no known side effects or interactions. The text of the
+  Commission E monograph could not be opened, only reports of it. The leaflet also advises against use under 12
+  years, in pregnancy and breastfeeding for lack of studies: NOT added, reported to the owner.'

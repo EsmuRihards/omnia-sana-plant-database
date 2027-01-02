@@ -10,8 +10,9 @@ family: Polygonaceae
 summary: >-
   Bistort is a perennial of temperate Europe and Asia with an S-shaped root that contains about 20%
   tannin, making it one of the strongest astringent herbs. It was used to stop bleeding and for mild
-  diarrhoea. Antibacterial and anticancer effects have been shown only in the laboratory. High or
-  prolonged intake can upset the stomach and reduce iron absorption.
+  diarrhoea. Antibacterial and anticancer effects have been shown only in the laboratory. In one
+  study, black tea and several herb teas reduced the iron absorbed from a meal; bistort was not
+  tested.
 external_ids:
   gbif: 7925535
   wikidata: Q112917
@@ -211,10 +212,14 @@ indications:
   mechanistic_exclude_ids:
   - REF-0746
 contraindications:
-- note: 'Very tannin-rich: high or prolonged intake may cause stomach upset or constipation and can reduce
-    the absorption of iron and some medicines taken at the same time.'
+- note: 'Iron: bistort contains tannins, which are polyphenols. In adults given a bread meal, black tea,
+    cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending
+    on how much of these compounds they contained. Bistort was not among the drinks tested.'
   severity: info
-  reference_ids: []
+  reference_ids:
+  - REF-5680
+  - REF-3997
+  - REF-0746
   status: verified
 - note: Traditional use only; diarrhoea persisting beyond a few days, or mouth/throat inflammation that
     does not settle, needs medical assessment.
@@ -249,7 +254,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: website+pubmed+symptom-tool
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2027-01-02'
 internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Journal of Ethnopharmacology activity study;
   WebMD monograph). Bistorta officinalis = Persicaria bistorta = Polygonum bistorta. Originally a skeleton
   imported from the omniasana.bio Symptom-to-Plant Lookup tool (diarrhea, sore-throat, wounds); associations
@@ -291,4 +296,12 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Jou
   Europe PMC, ClinicalTrials.gov (0) and OpenAlex (5). No human study exists; hits were a
   veterinary Polygonaceae review, Chinese multi-herb cancer mixtures (antitumor B, PV-1), a
   Bistortae Rhizoma authentication paper and a piglet tannin feed trial. Settled for now. Open
-  item: the two tannin/medical-assessment info notes and the pregnancy caution carry no reference.'
+  item: the two tannin/medical-assessment info notes and the pregnancy caution carry no reference.
+  | 2027-01-02 (iron and tannins, the owner asked for this): contraindications[0] said without a source that
+  bistort may cause stomach upset or constipation and can reduce the absorption of iron and some medicines;
+  the summary had the same. Looked for it in Grieve (REF-3997), Useful Temperate Plants (REF-3214), REF-0746,
+  PubMed (species names with iron, ferritin, anaemia, constipation, adverse or side effects in title and
+  abstract: nothing) and the TRC Natural Medicines monograph at vital.ly (not enough is known about side effects
+  or interactions). The note now follows agrimony and blackberry leaf: REF-5680 for the iron, REF-3997 and
+  REF-0746 only for the tannins. OPEN: the notes on persistent diarrhoea and on pregnancy still carry no source;
+  the TRC monograph advises against use in pregnancy and breastfeeding for lack of data.'

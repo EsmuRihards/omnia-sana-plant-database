@@ -9,9 +9,10 @@ common_slug: water-avens
 family: Rosaceae
 summary: >-
   Water avens is a perennial of damp woods and streamsides, with nodding, purplish, bell-shaped
-  flowers. Its astringent root was traditionally used for diarrhoea and stomach complaints, and
-  anti-inflammatory and antibacterial effects have been seen only in the laboratory. The high tannin
-  content can upset digestion and reduce the absorption of iron and some medicines.
+  flowers. Its astringent, tannin-rich root was traditionally used for diarrhoea and stomach
+  complaints, and anti-inflammatory and antibacterial effects have been seen only in the laboratory.
+  In one study, black tea and several herb teas reduced the iron absorbed from a meal; water avens
+  was not tested.
 external_ids:
   gbif: 5369701
   powo: urn:lsid:ipni.org:names:725355-1
@@ -268,13 +269,14 @@ indications:
   reference_ids: []
   status: needs-review
 contraindications:
-- note: The root and herb are rich in tannins; large or prolonged doses may cause digestive upset or constipation
-    and can reduce the absorption of iron and some medicines - take apart from iron supplements and other
-    drugs.
-  severity: caution
+- note: 'Iron: water avens contains tannins, which are polyphenols. In adults given a bread meal, black
+    tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending
+    on how much of these compounds they contained. Water avens was not among the drinks tested.'
+  severity: info
   reference_ids:
-  - REF-2768
+  - REF-5680
   - REF-2761
+  - REF-3267
   status: verified
 - note: Safety in pregnancy and breastfeeding has not been established; avoid medicinal doses during pregnancy
     and lactation.
@@ -348,7 +350,7 @@ lookalikes_review:
   - REF-2769
 provenance: pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2027-01-02'
 internal_notes: 'Created 2026-07-10. 17 refs REF-2761..REF-2777: 9 genuine Geum rivale (its species-specific
   literature is thin - phytochem-heavy) + 8 clearly-labelled Geum urbanum (wood avens) congener refs supplying
   the antimicrobial/anticancer/antiviral/antidiabetic pharmacology. >=15 total met via genuine + labelled
@@ -402,4 +404,12 @@ internal_notes: 'Created 2026-07-10. 17 refs REF-2761..REF-2777: 9 genuine Geum 
   mild-anaesthetic claims are dropped.
   | 2026-11-26: symptom-source audit research-deepening batch 15 - Searched PubMed (Geum rivale /
   water avens tiab): 0 HT, 0 SR, 0 SAFE hits; Europe PMC, ClinicalTrials.gov and OpenAlex found no
-  human study. Settled.'
+  human study. Settled.
+  | 2027-01-02 (iron and tannins, the owner asked for this): contraindications[0] said that large or
+  prolonged doses may cause digestive upset or constipation and can reduce the absorption of iron and some
+  medicines, citing REF-2768 and REF-2761, which only measure or identify tannins; the summary had the same.
+  Nothing on this in PFAF (REF-3267), PubMed or the TRC Natural Medicines monograph at vital.ly (not enough is
+  known about side effects or interactions). The note now follows agrimony and blackberry leaf: REF-5680 for the
+  iron, REF-2761 (four tannins in the herb) and REF-3267 ("The root is rich in tannin") only for the tannins;
+  severity caution -> info as on those pages. OPEN: the pregnancy note still carries no source; the TRC monograph
+  advises against use in pregnancy and breastfeeding for lack of data.'

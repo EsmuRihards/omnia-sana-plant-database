@@ -285,11 +285,13 @@ contraindications:
     and breastfeeding.
   severity: caution
   status: needs-review
-- note: Contains astringent tannins and flavonoids; large or prolonged doses may cause digestive upset
-    and can reduce absorption of iron and some medicines.
+- note: 'Iron: yellow loosestrife contains tannins, which are polyphenols. In adults given a bread meal,
+    black tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%,
+    depending on how much of these compounds they contained. Yellow loosestrife was not among the drinks
+    tested.'
   severity: info
   reference_ids:
-  - REF-2798
+  - REF-5680
   - REF-2796
   status: verified
 - note: Much of the pharmacological data are for Lysimachia vulgaris var. davurica and closely related
@@ -345,7 +347,7 @@ lookalikes_review:
   - REF-2796
 provenance: pubmed
 status: verified
-last_updated: '2026-12-17'
+last_updated: '2027-01-02'
 internal_notes: 'Created 2026-07-10 (inline research; the research-workflow agent for this plant failed
   on the session limit). 15 refs REF-2793..REF-2807: 9 genuine Lysimachia vulgaris (incl. var. davurica,
   a variety of the species - PCSK9/lipid-lowering, liver-fibrosis/NASH, IBS-D, antibacterial/antitumor/antioxidant,
@@ -387,4 +389,9 @@ internal_notes: 'Created 2026-07-10 (inline research; the research-workflow agen
   | 2026-11-26: symptom-source audit research-deepening batch 20 - Searched PubMed (Lysimachia
   vulgaris / yellow loosestrife / garden loosestrife tiab): 0 HT, 0 SR, 1 SAFE hit (the HPLC
   method paper already held); Europe PMC, ClinicalTrials.gov (0) and OpenAlex (38 no-PMID hits:
-  invasive-plant ecology and lab work) found no human study. Settled.'
+  invasive-plant ecology and lab work) found no human study. Settled.
+  | 2027-01-02 (iron and tannins, the owner asked for this): contraindications[1] said that large or
+  prolonged doses may cause digestive upset and can reduce the absorption of iron and some medicines, citing
+  REF-2798 (flavonoids) and REF-2796. REF-2796 read in full: it names tannins among the contents and says
+  nothing about side effects, iron or medicines; PubMed has nothing either. The note now follows agrimony and
+  blackberry leaf: REF-5680 for the iron, REF-2796 only for the tannins.'

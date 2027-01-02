@@ -10357,7 +10357,7 @@
     "Adderwort"
    ],
    "family": "Polygonaceae",
-   "summary": "Bistort is a perennial of temperate Europe and Asia with an S-shaped root that contains about 20% tannin, making it one of the strongest astringent herbs. It was used to stop bleeding and for mild diarrhoea. Antibacterial and anticancer effects have been shown only in the laboratory. High or prolonged intake can upset the stomach and reduce iron absorption.",
+   "summary": "Bistort is a perennial of temperate Europe and Asia with an S-shaped root that contains about 20% tannin, making it one of the strongest astringent herbs. It was used to stop bleeding and for mild diarrhoea. Antibacterial and anticancer effects have been shown only in the laboratory. In one study, black tea and several herb teas reduced the iron absorbed from a meal; bistort was not tested.",
    "external_ids": {
     "gbif": 7925535,
     "wikidata": "Q112917"
@@ -10616,9 +10616,13 @@
    ],
    "contraindications": [
     {
-     "note": "Very tannin-rich: high or prolonged intake may cause stomach upset or constipation and can reduce the absorption of iron and some medicines taken at the same time.",
+     "note": "Iron: bistort contains tannins, which are polyphenols. In adults given a bread meal, black tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending on how much of these compounds they contained. Bistort was not among the drinks tested.",
      "severity": "info",
-     "reference_ids": [],
+     "reference_ids": [
+      "REF-5680",
+      "REF-3997",
+      "REF-0746"
+     ],
      "status": "verified"
     },
     {
@@ -10660,7 +10664,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2027-01-02",
    "common_slug": "bistort"
   },
   {
@@ -27900,7 +27904,7 @@
    ],
    "common_slug": "water-avens",
    "family": "Rosaceae",
-   "summary": "Water avens is a perennial of damp woods and streamsides, with nodding, purplish, bell-shaped flowers. Its astringent root was traditionally used for diarrhoea and stomach complaints, and anti-inflammatory and antibacterial effects have been seen only in the laboratory. The high tannin content can upset digestion and reduce the absorption of iron and some medicines.",
+   "summary": "Water avens is a perennial of damp woods and streamsides, with nodding, purplish, bell-shaped flowers. Its astringent, tannin-rich root was traditionally used for diarrhoea and stomach complaints, and anti-inflammatory and antibacterial effects have been seen only in the laboratory. In one study, black tea and several herb teas reduced the iron absorbed from a meal; water avens was not tested.",
    "external_ids": {
     "gbif": 5369701,
     "powo": "urn:lsid:ipni.org:names:725355-1",
@@ -28232,11 +28236,12 @@
    ],
    "contraindications": [
     {
-     "note": "The root and herb are rich in tannins; large or prolonged doses may cause digestive upset or constipation and can reduce the absorption of iron and some medicines - take apart from iron supplements and other drugs.",
-     "severity": "caution",
+     "note": "Iron: water avens contains tannins, which are polyphenols. In adults given a bread meal, black tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending on how much of these compounds they contained. Water avens was not among the drinks tested.",
+     "severity": "info",
      "reference_ids": [
-      "REF-2768",
-      "REF-2761"
+      "REF-5680",
+      "REF-2761",
+      "REF-3267"
      ],
      "status": "verified"
     },
@@ -28329,7 +28334,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17"
+   "last_updated": "2027-01-02"
   },
   {
    "id": "ginkgo-biloba",
@@ -38152,10 +38157,10 @@
      "status": "needs-review"
     },
     {
-     "note": "Contains astringent tannins and flavonoids; large or prolonged doses may cause digestive upset and can reduce absorption of iron and some medicines.",
+     "note": "Iron: yellow loosestrife contains tannins, which are polyphenols. In adults given a bread meal, black tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending on how much of these compounds they contained. Yellow loosestrife was not among the drinks tested.",
      "severity": "info",
      "reference_ids": [
-      "REF-2798",
+      "REF-5680",
       "REF-2796"
      ],
      "status": "verified"
@@ -38223,7 +38228,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17"
+   "last_updated": "2027-01-02"
   },
   {
    "id": "mahonia-aquifolium",
@@ -51553,10 +51558,28 @@
    ],
    "contraindications": [
     {
-     "note": "Tannin-rich: high or prolonged intake may cause stomach upset or constipation and can reduce the absorption of iron and some medicines taken at the same time.",
+     "note": "Taken internally, tormentil may delay the absorption of other medicines. It should therefore be taken at least 1 hour before or after them.",
      "severity": "info",
      "reference_ids": [
       "REF-0520"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Mild stomach and bowel complaints, such as nausea and vomiting, may occur. In a study involving 16 people with ulcerative colitis, six had mild discomfort in the upper abdomen while taking tormentil extract.",
+     "severity": "info",
+     "reference_ids": [
+      "REF-0520",
+      "REF-3402"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Iron: tormentil contains tannins, which are polyphenols. In adults given a bread meal, black tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending on how much of these compounds they contained. Tormentil was not among the drinks tested.",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5680",
+      "REF-0971"
      ],
      "status": "verified"
     },
@@ -51597,7 +51620,7 @@
    },
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-31",
+   "last_updated": "2027-01-02",
    "common_slug": "tormentil"
   },
   {
@@ -55730,13 +55753,15 @@
     "status": "verified"
    },
    "harvesting": {
-    "text": "Leaves are picked fresh throughout the growing season and dried for tea; berries are picked in late summer once fully ripe.",
+    "text": "Leaves are collected while the plant is in flower and dried for tea; the young leaves are considered the best. Depending on the type of blackberry, ripe berries can be collected from late July to November.",
     "parts": [
      "Leaf"
     ],
-    "season": "Leaf throughout the growing season",
+    "season": "Leaf at flowering (June to August); ripe berries from late July to November",
     "reference_ids": [
-     "REF-2549"
+     "REF-8257",
+     "REF-8258",
+     "REF-3324"
     ],
     "status": "verified"
    },
@@ -55767,16 +55792,18 @@
    "preparations": [
     {
      "name": "Infusion (tea)",
-     "text": "Dried leaf steeped in hot water, taken internally or used as a gargle/mouthwash.",
+     "text": "Dried leaf steeped in boiling water for 10 to 15 minutes, taken internally or used as a gargle/mouthwash.",
      "reference_ids": [
+      "REF-8255",
       "REF-2549"
      ],
      "status": "verified"
     },
     {
      "name": "Gargle/mouthwash",
-     "text": "A stronger leaf infusion used topically for sore throat and mouth irritation.",
+     "text": "The lukewarm leaf tea, or a decoction of the leaves, used for mild inflammation of the mouth and throat.",
      "reference_ids": [
+      "REF-8255",
       "REF-2549"
      ],
      "status": "verified"
@@ -55785,9 +55812,10 @@
    "dosage": [
     {
      "name": "Infusion (tea)",
-     "text": "Traditional guidance suggests roughly 2-4 g dried leaf per cup as an infusion, up to three times daily, or used as a gargle at similar strength. Educational reference only, not a prescription.",
+     "text": "The leaflet of a German medicinal tea made only of blackberry leaves gives about 1.5 g (2 teaspoons) of the leaf in about 150 ml of boiling water, steeped for 10 to 15 minutes, three times daily between meals. This corresponds to the 4.5 g per day recommended by the German Commission E, an expert committee on herbal medicines. For rinsing the mouth or gargling, the same tea is used lukewarm. Educational reference only, not a prescription.",
      "reference_ids": [
-      "REF-2549"
+      "REF-8255",
+      "REF-8256"
      ],
      "status": "verified"
     }
@@ -55956,10 +55984,18 @@
      "status": "verified"
     },
     {
-     "note": "Traditional use only; diarrhoea that persists (especially in children) needs medical assessment and attention to rehydration.",
+     "note": "A doctor should be consulted if diarrhoea lasts longer than 2 days or comes with blood in the stool or fever, and always if a baby or small child has diarrhoea. Replacing lost fluid and salts is the most important measure.",
      "severity": "info",
      "reference_ids": [
-      "REF-2549"
+      "REF-8255"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "In people with a sensitive stomach, the tannins in the leaf can cause nausea and even vomiting.",
+     "severity": "info",
+     "reference_ids": [
+      "REF-8256"
      ],
      "status": "verified"
     }
@@ -55987,7 +56023,7 @@
    },
    "provenance": "website+symptom-tool+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-31",
+   "last_updated": "2027-01-02",
    "common_slug": "blackberry-leaf"
   },
   {

@@ -207,6 +207,12 @@ indications:
   - REF-3726
   status: needs-review
 contraindications:
+- note: Blackberry leaf tea is not recommended for children under 12 years of age or during pregnancy and
+    breastfeeding, because studies are lacking (package leaflet of a German medicinal tea).
+  severity: caution
+  reference_ids:
+  - REF-8255
+  status: verified
 - note: 'Iron: blackberry leaf contains tannins, which are polyphenols. In adults given a bread meal, black
     tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending
     on how much of these compounds they contained. Blackberry leaf tea was not among the drinks tested.'
@@ -298,4 +304,7 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Pha
   berries). The gargle is not stronger than the tea, as the record said. The stomach note taken out on 2026-12-31
   is back with a source; the leaflet itself lists no known side effects or interactions. The text of the
   Commission E monograph could not be opened, only reports of it. The leaflet also advises against use under 12
-  years, in pregnancy and breastfeeding for lack of studies: NOT added, reported to the owner.'
+  years, in pregnancy and breastfeeding for lack of studies: NOT added, reported to the owner.
+  | 2027-01-02 (age and pregnancy, the owner asked for this; closes the last point of the note above): the
+  advice of the leaflet REF-8255 is added: not under 12 years, not in pregnancy and breastfeeding, for lack of
+  studies.'

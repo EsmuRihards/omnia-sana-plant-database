@@ -1,6 +1,6 @@
 {
  "schema": "omnia-sana/knowledge-finder@2",
- "count": 7033,
+ "count": 7037,
  "citations": [
   {
    "ref_id": "REF-5100",
@@ -16146,6 +16146,38 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8259",
+   "key": "trc2025bistort",
+   "type": "misc",
+   "title": "Bistort (Natural Medicines consumer monograph)",
+   "authors": "TRC Healthcare",
+   "journal": "",
+   "year": "2025",
+   "doi": "",
+   "url": "https://www.vital.ly/trc/Bistort/monograph=178",
+   "link": "https://www.vital.ly/trc/Bistort/monograph=178",
+   "link_type": "url",
+   "citation": "TRC Healthcare (2025) 'Bistort (Natural Medicines consumer monograph)'. Available at: https://www.vital.ly/trc/Bistort/monograph=178",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Bistort (Natural Medicines consumer monograph)",
+   "plants": [
+    "Adderwort",
+    "Bistort",
+    "Common bistort",
+    "Easter-ledges",
+    "Snakeroot"
+   ],
+   "scientific": [
+    "Bistorta officinalis"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-7191",
    "key": "ahmed2025sativa",
    "type": "article",
@@ -29281,6 +29313,37 @@
    ],
    "scientific": [
     "Hypericum perforatum"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
+   "ref_id": "REF-8260",
+   "key": "trc2025wateravens",
+   "type": "misc",
+   "title": "Water avens (Natural Medicines consumer monograph)",
+   "authors": "TRC Healthcare",
+   "journal": "",
+   "year": "2025",
+   "doi": "",
+   "url": "https://www.vital.ly/trc/Water-avens/monograph=1365",
+   "link": "https://www.vital.ly/trc/Water-avens/monograph=1365",
+   "link_type": "url",
+   "citation": "TRC Healthcare (2025) 'Water avens (Natural Medicines consumer monograph)'. Available at: https://www.vital.ly/trc/Water-avens/monograph=1365",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Water avens (Natural Medicines consumer monograph)",
+   "plants": [
+    "Water avens",
+    "chocolate root",
+    "nodding avens",
+    "purple avens"
+   ],
+   "scientific": [
+    "Geum rivale"
    ],
    "actions": [],
    "conditions": []
@@ -44295,6 +44358,38 @@
    "conditions": []
   },
   {
+   "ref_id": "REF-8262",
+   "key": "nhs2024sorethroat",
+   "type": "misc",
+   "title": "Sore throat",
+   "authors": "National Health Service (NHS)",
+   "journal": "",
+   "year": "2024",
+   "doi": "",
+   "url": "https://www.nhs.uk/symptoms/sore-throat/",
+   "link": "https://www.nhs.uk/symptoms/sore-throat/",
+   "link_type": "url",
+   "citation": "National Health Service (NHS) (2024) 'Sore throat'. Available at: https://www.nhs.uk/symptoms/sore-throat/",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Sore throat",
+   "plants": [
+    "Adderwort",
+    "Bistort",
+    "Common bistort",
+    "Easter-ledges",
+    "Snakeroot"
+   ],
+   "scientific": [
+    "Bistorta officinalis"
+   ],
+   "actions": [],
+   "conditions": []
+  },
+  {
    "ref_id": "REF-1648",
    "key": "kitic2024gentiana",
    "type": "article",
@@ -44546,6 +44641,38 @@
    "conditions": [
     "Cardiovascular / heart health"
    ]
+  },
+  {
+   "ref_id": "REF-8261",
+   "key": "niddk2024diarrhea",
+   "type": "misc",
+   "title": "Symptoms & Causes of Diarrhea",
+   "authors": "National Institute of Diabetes and Digestive and Kidney Diseases",
+   "journal": "",
+   "year": "2024",
+   "doi": "",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes",
+   "link": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes",
+   "link_type": "url",
+   "citation": "National Institute of Diabetes and Digestive and Kidney Diseases (2024) 'Symptoms & Causes of Diarrhea'. Available at: https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes",
+   "abstract": "",
+   "tier": "traditional",
+   "corpus": [
+    "clinical"
+   ],
+   "display": "Symptoms & Causes of Diarrhea",
+   "plants": [
+    "Adderwort",
+    "Bistort",
+    "Common bistort",
+    "Easter-ledges",
+    "Snakeroot"
+   ],
+   "scientific": [
+    "Bistorta officinalis"
+   ],
+   "actions": [],
+   "conditions": []
   },
   {
    "ref_id": "REF-7769",
@@ -203547,9 +203674,11 @@
     "Common vervain",
     "Easter-ledges",
     "European blackberry",
+    "Fireweed",
     "German chamomile",
     "Herb of the cross",
     "Holy herb",
+    "Ivan-chai",
     "Lime flower",
     "Linden",
     "Peppermint",
@@ -203568,19 +203697,24 @@
     "blue chamomile",
     "brandy mint",
     "chocolate root",
+    "epilobium",
     "garden loosestrife",
+    "great willowherb",
     "green tea",
     "nodding avens",
     "oolong",
     "purple avens",
+    "rosebay willowherb",
     "white tea",
     "wild chamomile",
+    "willowherb",
     "yellow willowherb (loosestrife)"
    ],
    "scientific": [
     "Agrimonia eupatoria",
     "Bistorta officinalis",
     "Camellia sinensis",
+    "Chamerion angustifolium",
     "Geum rivale",
     "Lysimachia vulgaris",
     "Matricaria chamomilla",
@@ -217210,8 +217344,15 @@
     "clinical"
    ],
    "display": "Oxalis stricta (Yellow Wood Sorrel, Upright Yellow-sorrel)",
-   "plants": [],
-   "scientific": [],
+   "plants": [
+    "Common yellow woodsorrel",
+    "sheep sorrel (woodsorrel)",
+    "sourgrass",
+    "upright yellow-sorrel"
+   ],
+   "scientific": [
+    "Oxalis stricta"
+   ],
    "actions": [],
    "conditions": []
   },

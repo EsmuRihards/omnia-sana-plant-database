@@ -221,15 +221,21 @@ contraindications:
   - REF-3997
   - REF-0746
   status: verified
-- note: Traditional use only; diarrhoea persisting beyond a few days, or mouth/throat inflammation that
-    does not settle, needs medical assessment.
+- note: Traditional use only; good scientific evidence for the uses of bistort is lacking. Diarrhoea lasting
+    longer than 2 days in adults or longer than a day in children, or with high fever or blood in the
+    stool, needs medical care. So does a sore throat that does not improve within a week, or a mouth ulcer
+    that lasts longer than 3 weeks.
   severity: info
-  reference_ids: []
+  reference_ids:
+  - REF-8259
+  - REF-8261
+  - REF-8262
   status: verified
 - note: Safety in pregnancy and breastfeeding is not established; avoid medicinal doses.
   severity: caution
-  reference_ids: []
-  status: needs-review
+  reference_ids:
+  - REF-8259
+  status: verified
 references:
 - REF-0627
 - REF-0746
@@ -304,4 +310,9 @@ internal_notes: 'Enriched 2026-06-12 from scientific and general literature (Jou
   abstract: nothing) and the TRC Natural Medicines monograph at vital.ly (not enough is known about side effects
   or interactions). The note now follows agrimony and blackberry leaf: REF-5680 for the iron, REF-3997 and
   REF-0746 only for the tannins. OPEN: the notes on persistent diarrhoea and on pregnancy still carry no source;
-  the TRC monograph advises against use in pregnancy and breastfeeding for lack of data.'
+  the TRC monograph advises against use in pregnancy and breastfeeding for lack of data.
+  | 2027-01-02 (the two notes without a source, the owner asked for this; closes the OPEN point above):
+  pregnancy and breastfeeding now cite REF-8259 (advises against use, too little is known). No source gives a
+  time for lasting diarrhoea or sore throat for bistort itself, so that note now gives the general advice of two
+  public health services: REF-8261 (2 days in adults, a day in children, high fever, blood) and REF-8262 (sore
+  throat a week, mouth ulcer 3 weeks). Traditional use only is backed by REF-8259 (no good scientific evidence).'

@@ -57,7 +57,7 @@ harvest_readiness:
   signals:
   - "Harvest the female flowering tops when most of the resin glands (trichomes) have turned from clear to milky/cloudy, with only a small fraction turning amber - the point of peak cannabinoid and terpene development."
   basis: both
-  constituent_note: "Peak cannabinoid maturity is judged by trichome colour: '80-90% of trichomes are milky/cloudy' with '5-15% of trichomes are amber' (Ed Rosenthal, REF-3222)."
+  constituent_note: "Peak cannabinoid maturity is judged by trichome colour: '80-90% of trichomes are milky/cloudy' with '5-15% of trichomes are amber' (Ed Rosenthal)."
   source_quote: "When most trichomes are milky with a small percentage turning amber, cannabinoids and terpenes have reached peak development."
   reference_ids:
   - REF-3222
@@ -396,7 +396,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2027-01-02'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx). reference_ids are
   plant-level: the book lists parts and actions as flat, unmapped lists, so the full set of references cited
   for this plant is attached to each action rather than split per action. constituents not yet extracted -

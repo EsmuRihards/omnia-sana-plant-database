@@ -81,6 +81,11 @@ jobs:
             python scripts/verify_names.py --new
           fi
 
+      - name: Date the plants that the step above changed
+        # It can correct a plant's GBIF/Wikidata id. validate.py refuses a changed plant with an
+        # old last_updated, which stopped the monthly run of 2027-01-01 before it saved anything.
+        run: python scripts/stamp_dates.py
+
       - name: Validate
         run: python scripts/validate.py
 

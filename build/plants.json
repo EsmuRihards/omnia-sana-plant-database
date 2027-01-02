@@ -1221,7 +1221,7 @@
       "Confirm identity of the woodland plant before digging - the rhizome is confusable with toxic baneberry (Actaea pachypoda). See this plant's Dangerous Lookalikes."
      ],
      "basis": "both",
-     "constituent_note": "NC State Extension (REF-3188) ties the autumn timing to a constituent peak: 'Most black cohosh is harvested in the fall, primarily because that is when the roots are at their peak in weight and bioactive constituents.'",
+     "constituent_note": "NC State Extension ties the autumn timing to a constituent peak: 'Most black cohosh is harvested in the fall, primarily because that is when the roots are at their peak in weight and bioactive constituents.'",
      "source_quote": "The part used in medicine is the rhizome, gathered in the autumn and carefully dried in the shade.",
      "reference_ids": [
       "REF-3187",
@@ -1508,7 +1508,7 @@
    ],
    "provenance": "website+pubmed+symptom-tool",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2027-01-02",
    "drug_class_interactions": [
     {
      "drug_class": "cyp3a4-substrates",
@@ -10626,16 +10626,22 @@
      "status": "verified"
     },
     {
-     "note": "Traditional use only; diarrhoea persisting beyond a few days, or mouth/throat inflammation that does not settle, needs medical assessment.",
+     "note": "Traditional use only; good scientific evidence for the uses of bistort is lacking. Diarrhoea lasting longer than 2 days in adults or longer than a day in children, or with high fever or blood in the stool, needs medical care. So does a sore throat that does not improve within a week, or a mouth ulcer that lasts longer than 3 weeks.",
      "severity": "info",
-     "reference_ids": [],
+     "reference_ids": [
+      "REF-8259",
+      "REF-8261",
+      "REF-8262"
+     ],
      "status": "verified"
     },
     {
      "note": "Safety in pregnancy and breastfeeding is not established; avoid medicinal doses.",
      "severity": "caution",
-     "reference_ids": [],
-     "status": "needs-review"
+     "reference_ids": [
+      "REF-8259"
+     ],
+     "status": "verified"
     }
    ],
    "references": [
@@ -12721,7 +12727,7 @@
       "Harvest the female flowering tops when most of the resin glands (trichomes) have turned from clear to milky/cloudy, with only a small fraction turning amber - the point of peak cannabinoid and terpene development."
      ],
      "basis": "both",
-     "constituent_note": "Peak cannabinoid maturity is judged by trichome colour: '80-90% of trichomes are milky/cloudy' with '5-15% of trichomes are amber' (Ed Rosenthal, REF-3222).",
+     "constituent_note": "Peak cannabinoid maturity is judged by trichome colour: '80-90% of trichomes are milky/cloudy' with '5-15% of trichomes are amber' (Ed Rosenthal).",
      "source_quote": "When most trichomes are milky with a small percentage turning amber, cannabinoids and terpenes have reached peak development.",
      "reference_ids": [
       "REF-3222"
@@ -13144,7 +13150,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2027-01-02",
    "common_slug": "hemp"
   },
   {
@@ -15282,12 +15288,21 @@
    ],
    "contraindications": [
     {
-     "note": "Generally considered safe at culinary and traditional tea-preparation doses. No major contraindications established for healthy adults in normal use. The young shoots and leaves are widely eaten as a spring vegetable in many cultures without adverse effects. At higher supplemental doses, limited human safety data are available; caution is advised during pregnancy and breastfeeding due to lack of robust safety studies. Tannin content may cause digestive upset or constrain iron absorption at very high doses. Rarely, contact dermatitis has been reported with topical preparations in sensitive individuals (Kozhevnikov and Kozhevnikova, 2021).",
+     "note": "Generally considered safe at culinary and traditional tea-preparation doses. No major contraindications established for healthy adults in normal use. The young shoots and leaves are widely eaten as a spring vegetable in many cultures without adverse effects. At higher supplemental doses, limited human safety data are available; caution is advised during pregnancy and breastfeeding due to lack of robust safety studies. Rarely, contact dermatitis has been reported with topical preparations in sensitive individuals (Kozhevnikov and Kozhevnikova, 2021).",
      "severity": "caution",
      "reference_ids": [
       "REF-0022",
       "REF-0118",
       "REF-0216"
+     ],
+     "status": "verified"
+    },
+    {
+     "note": "Iron: fireweed contains tannins, which are polyphenols. In adults given a bread meal, black tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending on how much of these compounds they contained. Fireweed was not among the drinks tested.",
+     "severity": "info",
+     "reference_ids": [
+      "REF-5680",
+      "REF-2297"
      ],
      "status": "verified"
     },
@@ -15353,7 +15368,7 @@
    ],
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-23",
+   "last_updated": "2027-01-02",
    "common_slug": "fireweed"
   },
   {
@@ -19440,7 +19455,7 @@
    "summary": "Turmeric is a tropical plant of the ginger family from South and Southeast Asia, used for its orange rhizome. Meta-analyses of randomized trials show that its extracts ease arthritis symptoms and the mouth sores of radiotherapy, although many trials are of low quality. It is very safe in food, but high-dose supplements have caused rare, serious liver injury.",
    "external_ids": {
     "gbif": 2757624,
-    "wikidata": "L1370439-S1"
+    "wikidata": "Q42562"
    },
    "parts_used": [
     "Rhizome"
@@ -19998,7 +20013,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-31",
+   "last_updated": "2027-01-02",
    "common_slug": "turmeric"
   },
   {
@@ -28248,7 +28263,10 @@
     {
      "note": "Safety in pregnancy and breastfeeding has not been established; avoid medicinal doses during pregnancy and lactation.",
      "severity": "caution",
-     "status": "needs-review"
+     "reference_ids": [
+      "REF-8260"
+     ],
+     "status": "verified"
     },
     {
      "note": "In-vivo toxicity testing of avens (Geum) extract showed a favourable profile at the doses studied, but high-dose or long-term safety is not established.",
@@ -44172,7 +44190,7 @@
       "Leaves taken in autumn carry the highest phenolic content and antioxidant activity, followed by summer, then spring, then winter."
      ],
      "basis": "constituent",
-     "constituent_note": "Phenolic composition and antioxidant/antiproliferative capacity of olive-leaf extracts were highest in leaves harvested in autumn, then summer, spring and winter (Losada-Echeberria et al. 2022, REF-3380).",
+     "constituent_note": "Phenolic composition and antioxidant/antiproliferative capacity of olive-leaf extracts were highest in leaves harvested in autumn, then summer, spring and winter (Losada-Echeberria et al. 2022).",
      "source_quote": "Increased phenolic composition and antioxidant and antiproliferative capacity are noted in the extracts obtained from leaves harvested in autumn, followed by summer, spring and winter.",
      "reference_ids": [
       "REF-3380"
@@ -44606,7 +44624,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2027-01-02",
    "common_slug": "olive"
   },
   {
@@ -46115,10 +46133,11 @@
    ],
    "contraindications": [
     {
-     "note": "Yellow woodsorrel is RICH IN OXALIC ACID and soluble oxalates (the source of its sour taste). Avoid large or frequent quantities, and especially avoid it if you are prone to calcium-oxalate kidney stones, have gout, or have kidney disease. Oxalates also bind calcium and iron, reducing their absorption. Use only modest amounts, and cooking reduces soluble oxalate.",
+     "note": "Yellow woodsorrel is RICH IN OXALIC ACID and soluble oxalates (the source of its sour taste). Avoid large or frequent quantities, and especially avoid it if you are prone to calcium-oxalate kidney stones, have gout, or have kidney disease. Oxalic acid can also bind calcium, which leaves less of it available to the body. Use only modest amounts; cooking the leaves reduces their oxalic acid content.",
      "severity": "warning",
      "reference_ids": [
-      "REF-2778"
+      "REF-2778",
+      "REF-3305"
      ],
      "status": "verified"
     },
@@ -46166,7 +46185,7 @@
    },
    "provenance": "pubmed",
    "status": "verified",
-   "last_updated": "2026-12-17",
+   "last_updated": "2027-01-02",
    "indications": []
   },
   {
@@ -53853,7 +53872,7 @@
       "Within a season the rosavin content of the dried rhizome is at its highest at flowering."
      ],
      "basis": "both",
-     "constituent_note": "Total rosavins in the dried rhizome peak at flowering, and root dry weight falls to a minimum at budding/full flowering before rising again towards a harvest taken after wilting (ISHS Acta Horticulturae, REF-3385).",
+     "constituent_note": "Total rosavins in the dried rhizome peak at flowering, and root dry weight falls to a minimum at budding/full flowering before rising again towards a harvest taken after wilting (ISHS Acta Horticulturae).",
      "source_quote": "Rhodiola rosea is grown as a perennial, but the roots are harvested once at the end of four or five years.",
      "reference_ids": [
       "REF-3384",
@@ -53871,7 +53890,7 @@
       "Root dry weight falls to a minimum around budding and full flowering, then rises again towards a harvest taken after the tops have wilted."
      ],
      "basis": "both",
-     "constituent_note": "Rhizomes of R. rosea contain more phenylpropenoids than the roots, and root dry weight is lowest at budding/full flowering, recovering towards the post-wilting harvest (ISHS Acta Horticulturae, REF-3385).",
+     "constituent_note": "Rhizomes of R. rosea contain more phenylpropenoids than the roots, and root dry weight is lowest at budding/full flowering, recovering towards the post-wilting harvest (ISHS Acta Horticulturae).",
      "source_quote": "the dry weight of the root decreased until budding/full flowering, followed by an increase towards the last harvest after wilting",
      "reference_ids": [
       "REF-3384",
@@ -54306,7 +54325,7 @@
    },
    "provenance": "book+pubmed",
    "status": "verified",
-   "last_updated": "2026-12-18",
+   "last_updated": "2027-01-02",
    "common_slug": "rhodiola-rosea"
   },
   {
@@ -55974,6 +55993,14 @@
     }
    ],
    "contraindications": [
+    {
+     "note": "Blackberry leaf tea is not recommended for children under 12 years of age or during pregnancy and breastfeeding, because studies are lacking (package leaflet of a German medicinal tea).",
+     "severity": "caution",
+     "reference_ids": [
+      "REF-8255"
+     ],
+     "status": "verified"
+    },
     {
      "note": "Iron: blackberry leaf contains tannins, which are polyphenols. In adults given a bread meal, black tea, cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending on how much of these compounds they contained. Blackberry leaf tea was not among the drinks tested.",
      "severity": "info",

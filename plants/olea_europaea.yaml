@@ -72,7 +72,7 @@ harvest_readiness:
   - "The olive is evergreen, so the leaf has no seasonal window and can be stripped at any time - typically at pruning."
   - "Leaves taken in autumn carry the highest phenolic content and antioxidant activity, followed by summer, then spring, then winter."
   basis: constituent
-  constituent_note: "Phenolic composition and antioxidant/antiproliferative capacity of olive-leaf extracts were highest in leaves harvested in autumn, then summer, spring and winter (Losada-Echeberria et al. 2022, REF-3380)."
+  constituent_note: "Phenolic composition and antioxidant/antiproliferative capacity of olive-leaf extracts were highest in leaves harvested in autumn, then summer, spring and winter (Losada-Echeberria et al. 2022)."
   source_quote: "Increased phenolic composition and antioxidant and antiproliferative capacity are noted in the extracts obtained from leaves harvested in autumn, followed by summer, spring and winter."
   reference_ids:
   - REF-3380
@@ -404,7 +404,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-18'
+last_updated: '2027-01-02'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents

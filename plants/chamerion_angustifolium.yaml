@@ -245,14 +245,21 @@ contraindications:
     established for healthy adults in normal use. The young shoots and leaves are widely eaten as a spring
     vegetable in many cultures without adverse effects. At higher supplemental doses, limited human safety
     data are available; caution is advised during pregnancy and breastfeeding due to lack of robust safety
-    studies. Tannin content may cause digestive upset or constrain iron absorption at very high doses.
-    Rarely, contact dermatitis has been reported with topical preparations in sensitive individuals (Kozhevnikov
-    and Kozhevnikova, 2021).
+    studies. Rarely, contact dermatitis has been reported with topical preparations in sensitive individuals
+    (Kozhevnikov and Kozhevnikova, 2021).
   severity: caution
   reference_ids:
   - REF-0022
   - REF-0118
   - REF-0216
+  status: verified
+- note: 'Iron: fireweed contains tannins, which are polyphenols. In adults given a bread meal, black tea,
+    cocoa and five herb teas taken with the meal reduced the iron absorbed from it by 47-94%, depending
+    on how much of these compounds they contained. Fireweed was not among the drinks tested.'
+  severity: info
+  reference_ids:
+  - REF-5680
+  - REF-2297
   status: verified
 - note: Duke (2002) includes fireweed (Epilobium angustifolium) as ++ with primarily experimental (score
     1) evidence. It is used in European phytomedicine as an anti-inflammatory and astringent for gastrointestinal
@@ -318,7 +325,7 @@ dangerous_lookalikes:
   reviewed_date: '2026-12-23'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-23'
+last_updated: '2027-01-02'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -368,4 +375,11 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   (OWNER_REVIEW.md): F10 - REF-2297 and REF-2299 (oenothein B isolated from E. angustifolium)
   moved here from small-flowered willowherb, on the tannins constituent.
 
-  2026-12-23 (weak identification tests, the owner asked for these fixes): white hellebore test: the danger sign comes first, and the fireweed signs only ''point to'' fireweed. Same sources.'
+  2026-12-23 (weak identification tests, the owner asked for these fixes): white hellebore test: the danger sign comes first, and the fireweed signs only ''point to'' fireweed. Same sources.
+  | 2027-01-02 (iron sentence, the owner asked for this): contraindications[0] said that the tannin content
+  may cause digestive upset or constrain iron absorption at very high doses. REF-0022 (antimicrobial study),
+  REF-0118 and REF-0216 (botanical pages) say nothing about it, and PubMed has no study of fireweed and iron, so
+  the sentence is out. The new iron note has the wording of agrimony and blackberry leaf: REF-5680 for the iron,
+  REF-2297 only for the tannins (oenothein B, a polyphenol and ellagitannin isolated from this species). NOT
+  checked, reported to the owner: the sentence on contact dermatitis names Kozhevnikov and Kozhevnikova 2021,
+  which is not in the bibliography.'

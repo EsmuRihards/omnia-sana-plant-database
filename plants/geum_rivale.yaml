@@ -281,7 +281,9 @@ contraindications:
 - note: Safety in pregnancy and breastfeeding has not been established; avoid medicinal doses during pregnancy
     and lactation.
   severity: caution
-  status: needs-review
+  reference_ids:
+  - REF-8260
+  status: verified
 - note: In-vivo toxicity testing of avens (Geum) extract showed a favourable profile at the doses studied,
     but high-dose or long-term safety is not established.
   severity: info
@@ -412,4 +414,6 @@ internal_notes: 'Created 2026-07-10. 17 refs REF-2761..REF-2777: 9 genuine Geum 
   known about side effects or interactions). The note now follows agrimony and blackberry leaf: REF-5680 for the
   iron, REF-2761 (four tannins in the herb) and REF-3267 ("The root is rich in tannin") only for the tannins;
   severity caution -> info as on those pages. OPEN: the pregnancy note still carries no source; the TRC monograph
-  advises against use in pregnancy and breastfeeding for lack of data.'
+  advises against use in pregnancy and breastfeeding for lack of data.
+  | 2027-01-02 (pregnancy note without a source, the owner asked for this; closes the OPEN point above): it
+  now cites REF-8260, which advises against use in pregnancy and breastfeeding because too little is known.'

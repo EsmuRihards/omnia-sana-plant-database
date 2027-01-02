@@ -14,7 +14,7 @@ summary: >-
   food, but high-dose supplements have caused rare, serious liver injury.
 external_ids:
   gbif: 2757624
-  wikidata: L1370439-S1
+  wikidata: Q42562
 parts_used:
 - Rhizome
 botanical_description:
@@ -447,7 +447,7 @@ lookalikes_review:
   reviewed_date: '2026-07-07'
 provenance: book+pubmed
 status: verified
-last_updated: '2026-12-31'
+last_updated: '2027-01-02'
 internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok_with_additions.docx).
   reference_ids are plant-level: the book lists parts and actions as flat, unmapped lists, so the full
   set of references cited for this plant is attached to each action rather than split per action. constituents
@@ -516,4 +516,7 @@ internal_notes: 'Bulk-ingested from the Omnia Sana book manuscript (Koffetablbok
   significant), chemotherapy-neuropathy RCTs (sensory symptoms, not pain: near-miss), curcumin vs
   triamcinolone for mouth ulcers (active comparator), preprints.
   | 2026-12-31 (names, the owner asked for this): the misspelling "Tumeric" is taken out of
-  common_names. former_slugs keeps the old addresses redirecting, and the plant search still finds it.'
+  common_names. former_slugs keeps the old addresses redirecting, and the plant search still finds it.
+  | 2027-01-02 (Wikidata, the owner asked for this): external_ids.wikidata was L1370439-S1, an address that does
+  not exist; now Q42562, the species (its taxon name there is Curcuma longa). The wrong value had stopped the
+  monthly name update on 2027-01-01.'

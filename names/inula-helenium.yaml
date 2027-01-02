@@ -51,7 +51,7 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - gbif:united-kingdom-species-inventory-uksi
     - gbif:world-register-of-marine-species
@@ -61,7 +61,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: horseheal
     sources:
     - col:catalogue-of-life
@@ -71,12 +71,12 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: elecampane inula
     sources:
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q697416
   et:
   - name: Aedvaak
@@ -112,7 +112,7 @@ names:
     - col:catalogue-of-life
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:fr
   - name: inule aunée
     sources:
@@ -132,7 +132,7 @@ names:
   - name: inule
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: inule aulnée
     sources:
     - col:catalogue-of-life
@@ -153,7 +153,7 @@ names:
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
     - gbif:red-list-vascular-plants-2018-germany-ro
     - gbif:taxon-list-of-vascular-plants-from-bavar
@@ -162,7 +162,7 @@ names:
   - name: Helenenkraut
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   hu:
   - name: Örménygyökér
     sources:
@@ -197,7 +197,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   ro:
   - name: Iarbă mare
     sources:
@@ -213,26 +213,26 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sv:
   - name: ålandsrot
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
     - wikipedia:sv
   - name: alant
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
   - name: elinsrot
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
   - name: Knärot
     sources:
@@ -255,14 +255,14 @@ names:
     - gbif:daisie-inventory-of-alien-invasive-speci
     status: needs-review
   ru:
-  - name: devjasil vysokij
+  - name: Девясил высокий
     preferred: true
     sources:
-    - col:catalogue-of-life
-  - name: Девясил высокий
-    sources:
+    - gbif:an-annotated-checklist-of-vascular-plant
     - wikipedia:ru
-    status: needs-review
+  - name: devjasil vysokij
+    sources:
+    - col:catalogue-of-life
   uk:
   - name: Оман високий
     preferred: true
@@ -293,6 +293,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q697416
   - name: Knerot
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
@@ -301,6 +302,11 @@ names:
   - name: Herba de l'ala
     sources:
     - wikipedia:ca
+    status: needs-review
+  be:
+  - name: Дзівасіл высокі
+    sources:
+    - wikipedia:be
     status: needs-review
 verification:
   checked_languages:
@@ -342,5 +348,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

@@ -36,16 +36,16 @@ names:
     preferred: true
     sources:
     - gbif:checklist-dutch-caribbean-species-regist
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-iucn-red-list-of-threatened-species
     - wikidata:Q42385
   - name: Cocoa
     sources:
     - col:catalogue-of-life
     - gbif:checklist-dutch-caribbean-species-regist
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
   - name: Chocolate tree
     sources:
@@ -74,7 +74,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - wikipedia:fr
   - name: Cacao, Cacaoyer
@@ -90,11 +90,11 @@ names:
   - name: Kakaopflanze
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: echter Kakaobaum
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   el:
   - name: Κακαόδεντρο
     sources:
@@ -175,19 +175,19 @@ names:
   - name: cacaotero
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: forastero
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: calabacillo
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: árbol del cacao
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Kakau
     sources:
     - gbif:listado-de-plantas-de-uso-y-aprovechamie
@@ -245,7 +245,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   - name: Kakaoträd
     sources:
@@ -338,5 +338,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

@@ -50,7 +50,7 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
     - gbif:the-iucn-red-list-of-threatened-species
@@ -68,14 +68,14 @@ names:
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:the-iucn-red-list-of-threatened-species
   - name: Red Hawthorn
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: one-seeded hawthorn
     sources:
@@ -101,13 +101,13 @@ names:
     sources:
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Singleseed Hawthorn
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: May Thorn
     sources:
     - gbif:martha-s-vineyard-species-checklist
@@ -196,7 +196,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
   - name: Biancospino comune
     sources:
@@ -259,7 +259,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
   - name: majuelo
     sources:
@@ -276,8 +276,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
     - wikipedia:sv
   ru:
@@ -299,6 +299,7 @@ names:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q161511
     - wikipedia:no
   sr:
   - name: Бели глог
@@ -377,5 +378,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

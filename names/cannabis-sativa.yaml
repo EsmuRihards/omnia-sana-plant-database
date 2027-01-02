@@ -47,9 +47,9 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q26726
   - name: marijuana
@@ -58,27 +58,27 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q26726
   - name: pot
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q26726
   - name: grass
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q26726
   - name: hashish
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q26726
   - name: maryjane
     sources:
@@ -100,7 +100,7 @@ names:
   - name: Mary Jane
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q26726
   - name: Hemp, Marijuana, Hashish, Hash
     sources:
@@ -148,7 +148,7 @@ names:
   - name: chènevis chanvre
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Chanvre cultivé, Cannabis
     sources:
     - gbif:taxref
@@ -206,7 +206,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-cannabaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-cannabaceae
   lv:
   - name: Sējas kaņepe
@@ -296,8 +296,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   ru:
   - name: Конопля посевная
@@ -305,6 +305,10 @@ names:
     sources:
     - col:catalogue-of-life
     - wikipedia:ru
+  - name: Конопля сорная
+    sources:
+    - gbif:an-annotated-checklist-of-vascular-plant
+    status: needs-review
   uk:
   - name: Коноплі звичайні
     preferred: true
@@ -318,6 +322,7 @@ names:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q26726
   - name: Hn/Hamp
     sources:
     - wikipedia:no
@@ -387,5 +392,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

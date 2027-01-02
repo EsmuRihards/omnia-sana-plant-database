@@ -54,11 +54,11 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-iucn-red-list-of-threatened-species
     - wikidata:Q26325
   - name: Juniper
@@ -66,7 +66,7 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
@@ -76,8 +76,8 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-iucn-red-list-of-threatened-species
   - name: Ground Juniper
     sources:
@@ -91,7 +91,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:the-iucn-red-list-of-threatened-species
   - name: Mountain Juniper
@@ -142,14 +142,14 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
     - gbif:iucn-red-list-vascular-plants-2018-metro
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-iucn-red-list-of-threatened-species
     - wikidata:Q26325
   - name: Genévrier
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:red-list-vascular-plants-2016-switzerlan
     - gbif:the-iucn-red-list-of-threatened-species
     - wikidata:Q26325
@@ -169,7 +169,7 @@ names:
   - name: genièvre commun
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Genévrier commun, Genièvre, Peteron
     sources:
     - gbif:taxref
@@ -188,7 +188,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:belgian-species-list
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
     - wikidata:Q26325
   - name: Echter Wacholder
@@ -200,12 +200,12 @@ names:
   - name: Heide-Wacholder
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
   - name: Gemeine Wacholder
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
   - name: Zwergwacholder
     sources:
@@ -235,14 +235,14 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-cupressaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-cupressaceae
     - gbif:red-list-vascular-plants-2016-switzerlan
     - gbif:the-iucn-red-list-of-threatened-species
   - name: ginepro comune
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   lv:
   - name: Parastais kadiķis
     sources:
@@ -264,7 +264,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: cade
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
@@ -310,7 +310,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
     - wikidata:Q26325
   - name: Ginepro Nano
@@ -326,8 +326,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:the-iucn-red-list-of-threatened-species
     - wikipedia:sv
@@ -366,6 +366,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q26325
     - wikipedia:no
   - name: eine
     sources:
@@ -467,5 +468,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

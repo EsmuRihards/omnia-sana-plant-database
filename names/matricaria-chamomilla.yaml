@@ -48,35 +48,35 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q28437
   - name: German chamomile
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q28437
   - name: blue chamomile
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q28437
   - name: wild chamomile
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q28437
   - name: Scented Mayweed
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q28437
@@ -85,12 +85,12 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: matricaria
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: German mayweed
     sources:
     - col:catalogue-of-life
@@ -100,12 +100,12 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: common chamomile
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: fragrant chamomile
     sources:
     - col:catalogue-of-life
@@ -115,12 +115,12 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: sweet false chamomile
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: sweet-false chamomile
     sources:
     - col:catalogue-of-life
@@ -138,7 +138,7 @@ names:
     sources:
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
   - name: German camomile
     sources:
     - gbif:checklist-of-vascular-plants-in-korea
@@ -171,13 +171,13 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
   - name: camomille allemande
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: matricaire camomille
     sources:
     - col:catalogue-of-life
@@ -186,7 +186,7 @@ names:
   - name: matricaire
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: petite camomille
     sources:
     - col:catalogue-of-life
@@ -200,7 +200,7 @@ names:
     preferred: true
     sources:
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
     - gbif:red-list-vascular-plants-2018-germany-ro
     - gbif:taxon-list-of-vascular-plants-from-bavar
@@ -209,7 +209,7 @@ names:
   - name: Kamille
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   el:
   - name: Χαμομήλι
     preferred: true
@@ -271,7 +271,7 @@ names:
   - name: camomila
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q28437
   - name: camomilha
     sources:
@@ -331,29 +331,29 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q28437
   - name: camomila
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sv:
   - name: kamomill
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q28437
     - wikipedia:sv
   - name: sötblomster
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: äkta kamomill
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   ru:
   - name: Ромашка аптечная
     preferred: true
@@ -460,5 +460,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

@@ -18,8 +18,8 @@ names:
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q2701473
   - name: Mad-dog skullcap
     sources:
@@ -31,13 +31,13 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: mad-dog scullcap
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: side-flowering skullcap
     sources:
@@ -82,17 +82,19 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   'no':
   - name: amerikansk skjoldberar
     preferred: true
     sources:
     - col:catalogue-of-life
     - gbif:backbone
+    - wikidata:Q2701473
   - name: amerikansk skjoldbærer
     sources:
     - col:catalogue-of-life
     - gbif:backbone
+    - wikidata:Q2701473
 verification:
   checked_languages:
   - bg
@@ -133,5 +135,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

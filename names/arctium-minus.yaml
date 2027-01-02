@@ -53,10 +53,10 @@ names:
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q20996
   - name: Common burdock
@@ -64,53 +64,53 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:world-register-of-marine-species
     - wikidata:Q20996
   - name: Wild rhubarb
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Cuckoo-button
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: Lesser Burrdock
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
   - name: burdock
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Wild Burdock
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Small Burdock
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: beggar's button
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Smaller Burdock
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   et:
   - name: Väike takjas
     preferred: true
@@ -145,14 +145,14 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q20996
     - wikipedia:fr
   - name: bardane
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Bardane a petits capitules
     sources:
     - col:catalogue-of-life
@@ -218,7 +218,7 @@ names:
     - gbif:belgian-species-list
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
     - gbif:red-list-vascular-plants-2016-switzerlan
     - gbif:red-list-vascular-plants-2018-germany-ro
@@ -292,11 +292,11 @@ names:
   - name: bardana menor
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: lampazo menor
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: bardana
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
@@ -306,14 +306,14 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikipedia:sv
   - name: Småkardborre
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: Vägmålla
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
@@ -350,6 +350,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q20996
     - wikipedia:no
   - name: Bete
     sources:
@@ -441,5 +442,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

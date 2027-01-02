@@ -57,7 +57,7 @@ names:
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
     - gbif:united-kingdom-species-inventory-uksi
@@ -66,17 +66,17 @@ names:
     sources:
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: English plantain
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:world-register-of-marine-species
   - name: Lamb's tongue
     sources:
@@ -87,34 +87,34 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: ribwort
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: buckhorn plantain
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Buckhorn
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: Narrow-leaf Plantain
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: lance-leaved plantain
     sources:
@@ -177,13 +177,13 @@ names:
   - name: Lanceleaf Plantain
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Lanceleaf Indianwheat
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Black Plantain
     sources:
     - gbif:martha-s-vineyard-species-checklist
@@ -224,10 +224,10 @@ names:
   - name: petit plantain
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: plantain lancé olé
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   - name: Plantain lancéolé, Herbe-aux-cinq-coutures, herbe-à-cinq-côtes
     sources:
@@ -243,7 +243,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:belgian-species-list
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q157408
     - wikipedia:de
   - name: Spitz-Wegerich
@@ -322,7 +322,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Língua-de-ovelha
     sources:
     - col:catalogue-of-life
@@ -358,7 +358,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q157408
   - name: Siete Venas
     sources:
@@ -377,14 +377,14 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q157408
     - wikipedia:sv
   - name: Spetsgroblad
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - wikidata:Q157408
   ru:
   - name: Подорожник ланцетный
@@ -403,11 +403,11 @@ names:
   - name: Подорожник сомнительный
     sources:
     - col:catalogue-of-life
-  - name: Подорожник ланцетолист
-    sources:
-    - wikidata:Q157408
-    status: needs-review
   - name: Подорожник ланцетовидный
+    sources:
+    - gbif:an-annotated-checklist-of-vascular-plant
+    - wikidata:Q157408
+  - name: Подорожник ланцетолист
     sources:
     - wikidata:Q157408
     status: needs-review
@@ -533,5 +533,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

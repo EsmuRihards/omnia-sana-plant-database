@@ -19,8 +19,8 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-iucn-red-list-of-threatened-species
     - wikidata:Q1051710
     - wikipedia:en
@@ -33,12 +33,12 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: yellow-puccoon
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Golden-seal
     sources:
     - gbif:checklist-of-the-vascular-plants-tracheo
@@ -56,7 +56,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
   - name: hydraste du Canada
     sources:
@@ -66,21 +66,21 @@ names:
   - name: fard inolien
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: racirie jaunisse
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: hydrastis du Canada
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   de:
   - name: kanadische Orangewurz
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Kanadische Orangenwurzel
     sources:
     - wikipedia:de
@@ -117,17 +117,17 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: raíz de oro
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sv:
   - name: blodstilla
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   ru:
   - name: Желтокорень канадский
     preferred: true
@@ -188,5 +188,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

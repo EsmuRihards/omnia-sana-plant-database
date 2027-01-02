@@ -54,9 +54,9 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q25284
     - wikipedia:en
   - name: Garden parsley
@@ -66,7 +66,7 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
   - name: Common Parsley
     sources:
@@ -142,7 +142,7 @@ names:
   - name: prezzemolo
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   lv:
   - name: Pētersīļi
     sources:
@@ -208,19 +208,19 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
     - wikipedia:sv
   - name: Rotpersilja
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
   - name: Bladpersilja
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
   - name: Röd lungört
     sources:
@@ -251,6 +251,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q25284
     - wikipedia:no
   sr:
   - name: Першун
@@ -331,5 +332,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

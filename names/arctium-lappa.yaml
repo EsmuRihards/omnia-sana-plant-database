@@ -47,16 +47,16 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q26932
   - name: burdock
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: gobo
     sources:
     - gbif:checklist-of-vermont-species
@@ -67,26 +67,26 @@ names:
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - gbif:world-register-of-marine-species
   - name: edible burdock
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:world-register-of-marine-species
   - name: lappa
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: beggar's-buttons
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Harlock
     sources:
     - gbif:checklist-of-vascular-plants-in-korea
@@ -95,12 +95,12 @@ names:
   - name: Greater Burrdock
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Woodland Burdock
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Cuckold
     sources:
     - gbif:world-register-of-marine-species
@@ -137,7 +137,7 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - wikidata:Q26932
     - wikipedia:fr
@@ -165,7 +165,7 @@ names:
   - name: glouteron
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: bardane majeure
     sources:
     - col:catalogue-of-life
@@ -173,7 +173,7 @@ names:
   - name: oreille de géant
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: rhubarbe sauvage
     sources:
     - col:catalogue-of-life
@@ -181,10 +181,10 @@ names:
   - name: bardane comestible
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: bardane
     sources:
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     status: needs-review
   - name: Grande bardane, Bardane commune, Bardane élevée, Bardane à gros capitules, Bardane à grosses
       têtes
@@ -199,7 +199,7 @@ names:
     - gbif:belgian-species-list
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
     - gbif:red-list-vascular-plants-2018-germany-ro
     - gbif:taxon-list-of-vascular-plants-from-bavar
@@ -208,11 +208,11 @@ names:
   - name: eßbare Klettenwurzel
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: japanische Klettenwurzel
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   hu:
   - name: Közönséges bojtorján
     sources:
@@ -251,7 +251,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: gobô
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
@@ -293,16 +293,16 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: bardana
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: lampazo mayor
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: gobó
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
@@ -319,13 +319,13 @@ names:
   - name: stor kardborre
     preferred: true
     sources:
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   - name: Storkardborre
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: Benved
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
@@ -355,6 +355,7 @@ names:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q26932
     - wikipedia:no
   - name: Vassarve
     sources:
@@ -441,5 +442,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

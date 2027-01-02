@@ -57,11 +57,11 @@ names:
     - gbif:checklist-of-vascular-plants-in-korea
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q156635
@@ -76,37 +76,37 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: Chilean clover
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: Peavine Clover
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: cowgrass clover
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: Medium Red Clover
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: Mammoth Red Clover
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   et:
   - name: Aasristik
@@ -140,7 +140,7 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
     - wikidata:Q156635
@@ -149,7 +149,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q156635
   - name: Trefle des pres
     sources:
@@ -161,7 +161,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: trèfle commun
     sources:
     - col:catalogue-of-life
@@ -198,7 +198,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:belgian-species-list
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q156635
   - name: Saatklee
     sources:
@@ -232,13 +232,13 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-fabaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-fabaceae
     - gbif:red-list-vascular-plants-2016-switzerlan
   - name: trifoglio violetta
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: trifoglio rosso
     sources:
     - col:catalogue-of-life
@@ -275,7 +275,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: trevo vermelho
     sources:
     - col:catalogue-of-life
@@ -283,7 +283,7 @@ names:
   - name: trevo-dos-prados
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Trevo-vermelho
     sources:
     - col:catalogue-of-life
@@ -311,17 +311,17 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q156635
   - name: trébol común
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q156635
   - name: trébol violeta
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q156635
   - name: melga
     sources:
@@ -566,8 +566,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:nordic-crop-wild-relative-priority-list
     - wikidata:Q156635
@@ -586,6 +586,10 @@ names:
   - name: klever krasnyj
     sources:
     - col:catalogue-of-life
+  - name: Клевер луговой г
+    sources:
+    - gbif:an-annotated-checklist-of-vascular-plant
+    status: needs-review
   uk:
   - name: Конюшина лучна
     preferred: true
@@ -715,5 +719,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

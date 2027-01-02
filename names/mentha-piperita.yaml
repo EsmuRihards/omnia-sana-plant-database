@@ -31,29 +31,29 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
   - name: curly mint
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: black peppermint
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: hairy peppermint
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: white peppermint
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   et:
   - name: Piparmünt
     preferred: true
@@ -72,7 +72,7 @@ names:
     - col:catalogue-of-life
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
   - name: Menthe poivree
     sources:
@@ -92,11 +92,11 @@ names:
   - name: weiße Minze
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Pfefferminze
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Pfeffer-Minze (Artengruppe)
     sources:
     - gbif:red-list-vascular-plants-2018-germany-ro
@@ -125,7 +125,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:daisie-inventory-of-alien-invasive-speci
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sk:
   - name: Mäta prieporná
     preferred: true
@@ -136,14 +136,14 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sv:
   - name: pepparmynta
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
   - name: piparminttu
@@ -219,5 +219,5 @@ verification:
   - tr
   sources_queried:
   - gbif
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

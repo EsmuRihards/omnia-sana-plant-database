@@ -14,8 +14,8 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q160265
   - name: Tall Bedstraw
     sources:
@@ -111,6 +111,7 @@ names:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q160265
   - name: engstormaure
     sources:
     - col:catalogue-of-life
@@ -168,5 +169,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

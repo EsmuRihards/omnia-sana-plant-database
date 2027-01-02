@@ -92,16 +92,16 @@ names:
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q146066
   - name: dogbrier
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: dog briar
     sources:
     - col:catalogue-of-life
@@ -116,7 +116,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   et:
   - name: Koer-kibuvits
     preferred: true
@@ -147,7 +147,7 @@ names:
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-helvetica-rosaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-rosaceae
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
@@ -160,7 +160,7 @@ names:
   - name: eglantier commun
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: églantier commun
     sources:
     - col:catalogue-of-life
@@ -191,7 +191,7 @@ names:
     - col:catalogue-of-life
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-rosaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-rosaceae
     - gbif:red-list-vascular-plants-2016-switzerlan
     - gbif:red-list-vascular-plants-2018-germany-ro
@@ -310,14 +310,14 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikidata:Q146066
     - wikipedia:sv
   - name: kal stenros
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: hundros
     sources:
     - col:catalogue-of-life
@@ -451,5 +451,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

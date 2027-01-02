@@ -51,13 +51,13 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Small-leaved lime
     sources:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:taxref
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
@@ -66,20 +66,20 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q158746
   - name: small-leaf lime
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: small-leaf linden
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: small-leaved linden
     sources:
     - col:catalogue-of-life
@@ -94,7 +94,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: small-leaved European linden
     sources:
     - col:catalogue-of-life
@@ -128,7 +128,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
     - wikidata:Q158746
@@ -145,7 +145,7 @@ names:
   - name: tilleul des bois
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: tilleul à feuilles en coeur
     sources:
     - col:catalogue-of-life
@@ -163,7 +163,7 @@ names:
     preferred: true
     sources:
     - gbif:belgian-species-list
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q158746
     - wikipedia:de
   - name: Winter-Linde
@@ -199,7 +199,7 @@ names:
   - name: tiglia selvatico
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   lv:
   - name: Parastā liepa
     preferred: true
@@ -251,14 +251,14 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikipedia:sv
   - name: skogslind
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q158746
   - name: metsälehmus
     sources:
@@ -379,5 +379,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

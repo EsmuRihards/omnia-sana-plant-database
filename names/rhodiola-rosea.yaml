@@ -35,7 +35,7 @@ names:
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Arctic root
     sources:
     - col:catalogue-of-life
@@ -45,15 +45,15 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q161665
   - name: rosewort
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: goldenroot
     sources:
     - col:catalogue-of-life
@@ -68,7 +68,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Rose-root rhodiola
     sources:
     - gbif:checklist-of-vascular-plants-in-korea
@@ -188,21 +188,21 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   - name: fjällkaktus
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: vanlig rosenrot
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: arktisk rosenrot
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   ru:
   - name: Родиола розовая
     preferred: true
@@ -225,6 +225,7 @@ names:
     sources:
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q161665
     - wikipedia:no
   - name: smørbuk
     sources:
@@ -297,5 +298,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

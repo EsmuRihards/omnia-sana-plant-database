@@ -76,10 +76,10 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
   - name: shepherds purse
     sources:
@@ -109,8 +109,8 @@ names:
   - name: Shepherdspurse
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Naengi (shepherd’s Purse)
     sources:
     - gbif:checklist-of-vascular-plants-in-korea
@@ -150,7 +150,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
   - name: Capselle bourse a pasteur
     sources:
@@ -173,7 +173,7 @@ names:
   - name: capselle à pasteur
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: bourse à pasteur commune
     sources:
     - col:catalogue-of-life
@@ -208,7 +208,7 @@ names:
   - name: Hirtentäschel
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Hirtentäschelkraut
     sources:
     - col:catalogue-of-life
@@ -282,12 +282,12 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:pt
   - name: erva-do-bom-pastor
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   ro:
   - name: Traista-ciobanului
     preferred: true
@@ -314,7 +314,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Mastuerzo
     sources:
     - col:catalogue-of-life
@@ -335,14 +335,14 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikipedia:sv
   - name: Lommeört
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: lutukka
     sources:
     - gbif:nordic-crop-wild-relative-cwr-checklist
@@ -381,6 +381,10 @@ names:
     sources:
     - col:catalogue-of-life
     - wikipedia:ru
+  - name: Пастушья сумка
+    sources:
+    - gbif:an-annotated-checklist-of-vascular-plant
+    status: needs-review
   uk:
   - name: Грицики звичайні
     preferred: true
@@ -395,12 +399,14 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q27264
     - wikipedia:no
   - name: gjetartaske
     sources:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
+    - wikidata:Q27264
   - name: hydetaske
     sources:
     - gbif:nordic-plant-uses-from-gunnerus-and-h-eg
@@ -489,5 +495,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

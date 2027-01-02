@@ -32,14 +32,14 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
     - wikidata:Q42081
   - name: English lavender
     sources:
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q42081
   - name: Garden Lavender
     sources:
@@ -74,7 +74,7 @@ names:
   - name: lavande
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Lavande officinale
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
@@ -99,7 +99,7 @@ names:
   - name: Lavendel
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Schmalblatt-Lavendel
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
@@ -159,8 +159,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
     - wikipedia:sv
@@ -181,6 +181,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q42081
   sr:
   - name: Лаванда
     sources:
@@ -241,5 +242,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

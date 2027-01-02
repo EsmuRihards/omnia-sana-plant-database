@@ -46,7 +46,7 @@ names:
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
     - gbif:united-kingdom-species-inventory-uksi
@@ -58,8 +58,8 @@ names:
     - gbif:checklist-of-vascular-plants-in-korea
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q1355107
   et:
   - name: Metsosi
@@ -83,9 +83,9 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q1355107
   - name: Prele des bois
     sources:
@@ -178,8 +178,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikidata:Q1355107
     - wikipedia:sv
@@ -278,5 +278,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

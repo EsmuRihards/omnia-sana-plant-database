@@ -71,20 +71,20 @@ names:
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
   - name: Common chickweed
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vascular-plants-in-korea
     - gbif:checklist-of-vermont-species
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - gbif:world-register-of-marine-species
     - wikidata:Q158711
@@ -100,8 +100,8 @@ names:
   - name: Nodding Chickweed
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Common Starwort
     sources:
     - gbif:martha-s-vineyard-species-checklist
@@ -137,7 +137,7 @@ names:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-helvetica-caryophyllaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-caryophyllaceae
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
@@ -189,14 +189,14 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-caryophyllaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-caryophyllaceae
     - gbif:red-list-vascular-plants-2016-switzerlan
     - wikidata:Q158711
   - name: Vogel-Sternmiere
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:red-list-vascular-plants-2018-germany-ro
     - wikidata:Q158711
   - name: Huehnerdarm
@@ -288,7 +288,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q158711
     - wikipedia:pt
   - name: merugem
@@ -376,12 +376,12 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q158711
   - name: picagallina
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q158711
   - name: fozón
     sources:
@@ -756,20 +756,20 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikidata:Q158711
     - wikipedia:sv
   - name: nate
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - wikidata:Q158711
   - name: natagräs
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - wikidata:Q158711
   - name: Vassarv
     sources:
@@ -794,6 +794,10 @@ names:
     sources:
     - col:catalogue-of-life
     - wikidata:Q158711
+  - name: Звездчатка мокрица
+    sources:
+    - gbif:an-annotated-checklist-of-vascular-plant
+    status: needs-review
   uk:
   - name: Зірочник середній
     preferred: true
@@ -910,5 +914,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

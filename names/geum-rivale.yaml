@@ -37,7 +37,7 @@ names:
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
@@ -47,8 +47,8 @@ names:
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q161625
   - name: chocolate-root
     sources:
@@ -172,8 +172,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikipedia:sv
   - name: ojakellukka
@@ -185,6 +185,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
+    - gbif:an-annotated-checklist-of-vascular-plant
     - wikipedia:ru
   uk:
   - name: Гравілат річковий
@@ -206,6 +207,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q161625
     - wikipedia:no
   - name: tørill
     sources:
@@ -288,5 +290,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

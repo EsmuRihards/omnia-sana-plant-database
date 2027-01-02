@@ -47,10 +47,10 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q26686
     - wikipedia:en
@@ -58,7 +58,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Dill-weed
     sources:
     - gbif:checklist-of-vermont-species
@@ -88,7 +88,7 @@ names:
     - col:catalogue-of-life
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:fr
   - name: Aneth odorant
     sources:
@@ -96,7 +96,7 @@ names:
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-helvetica-apiaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-apiaceae
     - gbif:iucn-red-list-vascular-plants-2018-metro
   - name: Fenouil batard
@@ -108,7 +108,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: anet
     sources:
     - col:catalogue-of-life
@@ -131,7 +131,7 @@ names:
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:flora-helvetica-apiaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-apiaceae
     - wikipedia:de
   - name: Echter Dill
@@ -141,7 +141,7 @@ names:
   - name: Gurkenkraut
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   el:
   - name: Άνηθος
     preferred: true
@@ -172,10 +172,10 @@ names:
   - name: oneto
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: aneto
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   lv:
   - name: Parastā dille
@@ -215,7 +215,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:pt
   - name: Funcho-bastardo
     sources:
@@ -256,15 +256,15 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: eneldo
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: anís alemán
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Abesón
     sources:
     - col:catalogue-of-life
@@ -275,8 +275,8 @@ names:
   - name: Dill
     preferred: true
     sources:
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   ru:
   - name: Укроп пахучий
@@ -305,6 +305,7 @@ names:
     sources:
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q26686
     - wikipedia:no
   sr:
   - name: Мирођија / Mirođija
@@ -387,5 +388,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

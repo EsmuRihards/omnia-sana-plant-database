@@ -118,7 +118,7 @@ names:
   - name: hollyleaved barberry
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q158303
   - name: Oregongrape
     sources:
@@ -151,16 +151,17 @@ names:
     - gbif:daisie-inventory-of-alien-invasive-speci
     - wikipedia:et
   fi:
-  - name: Mahonia
-    preferred: true
-    sources:
-    - gbif:nordic-crop-wild-relative-cwr-checklist
-    - wikipedia:fi
   - name: lännenmahonia
+    preferred: true
     sources:
     - col:catalogue-of-life
     - gbif:the-finbif-checklist-of-finnish-species
     - wikidata:Q158303
+    - wikipedia:fi
+  - name: mahonia
+    sources:
+    - gbif:nordic-crop-wild-relative-cwr-checklist
+    status: needs-review
   - name: Hopeahanhikki
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
@@ -268,7 +269,7 @@ names:
   - name: mahonia
     preferred: true
     sources:
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
     - wikipedia:sv
@@ -309,6 +310,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q158303
     - wikipedia:no
   - name: mahonia
     sources:
@@ -376,5 +378,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

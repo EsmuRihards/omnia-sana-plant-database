@@ -46,20 +46,20 @@ names:
     - gbif:checklist-of-vascular-plants-in-korea
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q272661
   - name: purple-coneflower
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q272661
   - name: eastern purple-coneflower
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q272661
   - name: broad-leaved purple coneflower
     sources:
@@ -100,7 +100,7 @@ names:
   - name: echinacée pourpre
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   de:
   - name: Purpur-Sonnenhut
     preferred: true
@@ -110,7 +110,7 @@ names:
   - name: roter Scheinsonnenhut
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxon-list-of-vascular-plants-from-bavar
   el:
   - name: Εχινάκεια η στενόφυλλη
@@ -172,13 +172,13 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - wikipedia:sv
   - name: röd rudbeckia
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
   ru:
   - name: Эхинацея пурпурная
     preferred: true
@@ -201,6 +201,7 @@ names:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q272661
   - name: Rød solhatt
     sources:
     - wikipedia:no
@@ -260,5 +261,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

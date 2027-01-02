@@ -22,19 +22,19 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
   - name: milkvetch
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-paleobiology-database
   - name: milk-vetch
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Milkvetches
     sources:
     - col:catalogue-of-life
@@ -63,7 +63,7 @@ names:
   - name: Astragales
     sources:
     - col:catalogue-of-life
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
   de:
   - name: Tragant
     preferred: true
@@ -105,7 +105,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: Vedelsläktet
     sources:
     - col:catalogue-of-life
@@ -179,5 +179,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

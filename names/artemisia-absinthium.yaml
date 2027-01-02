@@ -59,7 +59,7 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:united-kingdom-species-inventory-uksi
     - gbif:world-register-of-marine-species
@@ -75,17 +75,17 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q25686
   - name: absinthe wormwood
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: absinthe sagewort
     sources:
@@ -98,24 +98,24 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:world-register-of-marine-species
   - name: Common Sagewort
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: absinth sagewort
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: absinth wormwood
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Wormwood [plant]
     sources:
     - gbif:checklist-of-vermont-species
@@ -179,7 +179,7 @@ names:
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
@@ -187,7 +187,7 @@ names:
   - name: armoise amère
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: absinthe commune
     sources:
     - col:catalogue-of-life
@@ -204,7 +204,7 @@ names:
     - gbif:belgian-species-list
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:eunis-biodiversity-database
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:red-list-vascular-plants-2018-germany-ro
     - gbif:taxon-list-of-vascular-plants-from-bavar
     - wikidata:Q25686
@@ -213,13 +213,13 @@ names:
     - col:catalogue-of-life
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
   - name: Echter Wermut
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
     - gbif:red-list-vascular-plants-2016-switzerlan
   - name: Wermutkraut
@@ -276,13 +276,13 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:pt
   - name: losna
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: losma
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
@@ -352,25 +352,25 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q25686
   - name: absintio
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sv:
   - name: malört
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikipedia:sv
   - name: äkta malört
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: Stärnrams
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
@@ -392,14 +392,14 @@ names:
     - gbif:daisie-inventory-of-alien-invasive-speci
     status: needs-review
   ru:
-  - name: polyn gor'kaja
+  - name: Полынь горькая
     preferred: true
     sources:
-    - col:catalogue-of-life
-  - name: Полынь горькая
-    sources:
+    - gbif:an-annotated-checklist-of-vascular-plant
     - wikipedia:ru
-    status: needs-review
+  - name: polyn gor'kaja
+    sources:
+    - col:catalogue-of-life
   uk:
   - name: Полин гіркий
     sources:
@@ -413,6 +413,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q25686
     - wikipedia:no
   - name: ekte malurt
     sources:
@@ -496,5 +497,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

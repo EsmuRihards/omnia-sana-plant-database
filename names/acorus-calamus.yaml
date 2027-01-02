@@ -80,10 +80,10 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q158008
   - name: Sweet sedge
     sources:
@@ -96,9 +96,9 @@ names:
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q158008
   - name: myrtle-flag
@@ -106,20 +106,20 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: sweet calamus
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: Flagroot
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: flag-root
     sources:
@@ -131,7 +131,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: European sweetflag
     sources:
@@ -257,8 +257,8 @@ names:
     - gbif:checklist-of-vermont-species
   - name: Sweetflag
     sources:
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q158008
   - name: Common sweet flag
     sources:
@@ -322,7 +322,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - wikidata:Q158008
     - wikipedia:fr
@@ -330,7 +330,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-acoraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-acoraceae
     - gbif:iucn-red-list-vascular-plants-2018-metro
   - name: acore
@@ -343,7 +343,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-acoraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-acoraceae
   - name: acore roseau
     sources:
@@ -381,7 +381,7 @@ names:
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-acoraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-acoraceae
     - gbif:red-list-vascular-plants-2018-germany-ro
     - wikidata:Q158008
@@ -467,7 +467,7 @@ names:
   - name: calamo
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q158008
   - name: Acoro
     sources:
@@ -559,12 +559,12 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q158008
   - name: calamís
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Ácoro verdadero
     sources:
     - col:catalogue-of-life
@@ -582,8 +582,8 @@ names:
   - name: kalmus
     preferred: true
     sources:
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikidata:Q158008
     - wikipedia:sv
@@ -621,6 +621,7 @@ names:
   - name: Аир болотный
     sources:
     - col:catalogue-of-life
+    - gbif:an-annotated-checklist-of-vascular-plant
     - wikidata:Q158008
   - name: Аир тростниковый
     sources:
@@ -758,5 +759,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

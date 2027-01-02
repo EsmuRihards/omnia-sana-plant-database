@@ -65,7 +65,7 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q146604
@@ -75,7 +75,7 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q146604
   - name: garden black currant
     sources:
@@ -112,7 +112,7 @@ names:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:iucn-red-list-vascular-plants-2018-metro
   - name: groseillier noir
     sources:
@@ -120,19 +120,19 @@ names:
     - gbif:belgian-species-list
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:flora-helvetica-grossulariaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-grossulariaceae
     - wikidata:Q146604
   - name: cassissier
     sources:
     - col:catalogue-of-life
     - gbif:daisie-inventory-of-alien-invasive-speci
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: gadellier noir
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: cassissier, groseillier noir
     sources:
     - gbif:database-of-vascular-plants-of-canada-va
@@ -153,7 +153,7 @@ names:
     - gbif:belgian-species-list
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-grossulariaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-grossulariaceae
     - gbif:red-list-vascular-plants-2018-germany-ro
     - gbif:taxon-list-of-vascular-plants-from-bavar
@@ -162,7 +162,7 @@ names:
   - name: Ahlbeere
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Schwarze Ribisel
     sources:
     - col:catalogue-of-life
@@ -190,7 +190,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-grossulariaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-grossulariaceae
     - wikidata:Q146604
   lv:
@@ -234,7 +234,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: groselheira-negra
     sources:
     - col:catalogue-of-life
@@ -273,12 +273,12 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q146604
   - name: grosellero negro
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: grosella-negra
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
@@ -288,20 +288,20 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:nordic-crop-wild-relative-priority-list
     - wikipedia:sv
   - name: svart vinbär
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - wikidata:Q146604
   - name: tistron
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: mustaherukka
     sources:
     - gbif:nordic-crop-wild-relative-cwr-checklist
@@ -420,5 +420,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

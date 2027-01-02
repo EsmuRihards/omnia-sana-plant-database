@@ -48,7 +48,7 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - gbif:united-kingdom-species-inventory-uksi
     - gbif:world-register-of-marine-species
@@ -60,13 +60,13 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q43511
   - name: aniseed-weed
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   et:
   - name: Harilik apteegitill
     sources:
@@ -90,7 +90,7 @@ names:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-helvetica-apiaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-apiaceae
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:taxref
@@ -100,7 +100,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Fenouil commun, Lani, Anis doux, Fenouil
     sources:
     - gbif:taxref
@@ -112,7 +112,7 @@ names:
     - col:catalogue-of-life
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:flora-helvetica-apiaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-apiaceae
     - wikidata:Q43511
     - wikipedia:de
@@ -147,7 +147,7 @@ names:
   - name: finocchio
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   lv:
   - name: Parastais fenhelis
     sources:
@@ -173,7 +173,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:pt
   - name: erva-doce
     sources:
@@ -212,19 +212,19 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sv:
   - name: fänkål
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   - name: fänkol
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   ru:
   - name: Фенхель обыкновенный
     sources:
@@ -242,6 +242,7 @@ names:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q43511
     - wikipedia:no
   - name: finkel
     sources:
@@ -323,5 +324,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

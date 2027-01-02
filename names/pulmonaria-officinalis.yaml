@@ -48,7 +48,7 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q324331
@@ -57,20 +57,20 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q324331
   - name: Jerusalem cowslip
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: spotted-dog
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: blue lungwort
     sources:
     - col:catalogue-of-life
@@ -80,37 +80,37 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: boys-and-girls
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Jerusalem-sage
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Joseph-and-Mary
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Mary-spilt-the-milk
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: soldiers-and sailors
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: hundreds-and-thousands
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   et:
   - name: Harilik kopsurohi
     sources:
@@ -133,7 +133,7 @@ names:
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-helvetica-boraginaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-boraginaceae
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
@@ -153,7 +153,7 @@ names:
     - col:catalogue-of-life
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-boraginaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-boraginaceae
     - gbif:red-list-vascular-plants-2016-switzerlan
   - name: Gewoehnliches Lungenkraut
@@ -168,7 +168,7 @@ names:
   - name: kleingeflecktes Lungenkraut
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Gemeines Lungenkraut
     sources:
     - gbif:belgian-species-list
@@ -229,8 +229,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:the-swedish-red-list-2020
     - gbif:the-swedish-red-list-2025
@@ -238,25 +238,25 @@ names:
   - name: skånsk lungört
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:the-swedish-red-list-2020
     - gbif:the-swedish-red-list-2025
   - name: fläckig lungört
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:the-swedish-red-list-2020
     - gbif:the-swedish-red-list-2025
   - name: vitfläckig lungört
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:the-swedish-red-list-2020
     - gbif:the-swedish-red-list-2025
   - name: fläckbladig lungört
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:the-swedish-red-list-2020
     - gbif:the-swedish-red-list-2025
   ru:
@@ -283,10 +283,12 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:backbone
+    - wikidata:Q324331
   - name: lækjelungeurt
     sources:
     - col:catalogue-of-life
     - gbif:backbone
+    - wikidata:Q324331
   - name: lunge-urt
     sources:
     - gbif:nordic-plant-uses-from-gunnerus-and-h-eg
@@ -346,5 +348,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

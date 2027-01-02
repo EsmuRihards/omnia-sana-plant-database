@@ -113,9 +113,9 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:world-register-of-marine-species
   - name: bishop's lace
     sources:
@@ -125,7 +125,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
@@ -366,7 +366,7 @@ names:
   - name: morot
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:nordic-crop-wild-relative-priority-list
   - name: Korsört
     sources:
@@ -397,6 +397,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
+    - gbif:an-annotated-checklist-of-vascular-plant
     - wikipedia:ru
   uk:
   - name: Морква звичайна
@@ -416,6 +417,7 @@ names:
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:nordic-crop-wild-relative-priority-list
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q30056
     - wikipedia:no
   - name: Kanadagullris
     sources:
@@ -532,5 +534,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

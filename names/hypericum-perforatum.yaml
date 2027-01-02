@@ -86,8 +86,8 @@ names:
     - gbif:checklist-of-vascular-plants-in-korea
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Perforate St John's-wort
     sources:
     - col:catalogue-of-life
@@ -100,45 +100,45 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
   - name: perforate St. John's-wort
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:united-kingdom-species-inventory-uksi
   - name: Goatweed
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: Tiptonweed
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: Racecourseweed
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: St. John's wort
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: St. John's-wort
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: common St. John's-wort
     sources:
     - col:catalogue-of-life
@@ -184,20 +184,20 @@ names:
     sources:
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q158289
   - name: Klamathweed
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: St. Johnswort
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: St John's wort
     sources:
     - wikidata:Q158289
@@ -271,13 +271,13 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:eunis-biodiversity-database
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxon-list-of-vascular-plants-from-bavar
     - wikidata:Q158289
   - name: Tüpfel-Hartheu
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:red-list-vascular-plants-2018-germany-ro
     - wikidata:Q158289
   - name: Gemeines Johanniskraut
@@ -451,7 +451,10 @@ names:
   - name: ̝ľubovník bodkovaný
     sources:
     - col:catalogue-of-life
+  - name: ◌̝ľubovník bodkovaný
+    sources:
     - wikidata:Q158289
+    status: needs-review
   sl:
   - name: Šentjanževka
     preferred: true
@@ -630,20 +633,20 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikidata:Q158289
     - wikipedia:sv
   - name: johannesört
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - wikidata:Q158289
   - name: äkta mannablod
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: Movina
     sources:
     - wikidata:Q158289
@@ -661,6 +664,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
+    - gbif:an-annotated-checklist-of-vascular-plant
     - wikidata:Q158289
     - wikipedia:ru
   - name: zveroboj obyknovenny
@@ -838,5 +842,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

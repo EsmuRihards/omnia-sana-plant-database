@@ -6,8 +6,8 @@ names:
     preferred: true
     sources:
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:world-register-of-marine-species
     - wikidata:Q134609
   - name: Artichoke
@@ -105,5 +105,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

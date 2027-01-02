@@ -44,7 +44,7 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
@@ -52,25 +52,25 @@ names:
   - name: woodland hawthorn
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
+    - gbif:the-integrated-taxonomic-information-sys
   - name: smooth hawthorn
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q159553
   - name: whitethorn
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
+    - gbif:the-integrated-taxonomic-information-sys
   - name: English hawthorn
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
+    - gbif:the-integrated-taxonomic-information-sys
   et:
   - name: tömbilehine viirpuu
     preferred: true
@@ -220,15 +220,15 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikidata:Q159553
     - wikipedia:sv
   - name: hagtorn
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: pyöröorapihlaja
     sources:
     - gbif:nordic-crop-wild-relative-cwr-checklist
@@ -330,5 +330,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

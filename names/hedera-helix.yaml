@@ -53,8 +53,8 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:world-register-of-marine-species
     - wikidata:Q26354
   - name: Ivy
@@ -62,7 +62,7 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q26354
@@ -122,7 +122,7 @@ names:
     - gbif:belgian-species-list
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-araliaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-araliaceae
     - wikidata:Q26354
   - name: Gewöhnlicher Efeu
@@ -159,9 +159,10 @@ names:
     status: needs-review
   lt:
   - name: Gebenė lipikė
+    preferred: true
     sources:
+    - gbif:red-data-book-of-lithuania-animals-plant
     - wikipedia:lt
-    status: needs-review
   pl:
   - name: Bluszcz pospolity
     sources:
@@ -208,7 +209,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - wikipedia:sv
   ru:
   - name: Плющ обыкновенный
@@ -233,6 +234,7 @@ names:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q26354
     - wikipedia:no
   - name: Eføy
     sources:
@@ -298,5 +300,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

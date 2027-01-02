@@ -1,6 +1,26 @@
 id: curcuma-longa
 scientific_name: Curcuma longa
 names:
+  bg:
+  - name: Обикновена куркума
+    sources:
+    - wikipedia:bg
+    status: needs-review
+  hr:
+  - name: Kurkuma
+    sources:
+    - wikipedia:hr
+    status: needs-review
+  cs:
+  - name: Kurkuma
+    sources:
+    - wikipedia:cs
+    status: needs-review
+  da:
+  - name: Gurkemeje
+    sources:
+    - wikipedia:da
+    status: needs-review
   nl:
   - name: Geelwortel
     preferred: true
@@ -11,46 +31,52 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-iucn-red-list-of-threatened-species
+    - wikipedia:en
   - name: common turmeric
     sources:
     - col:catalogue-of-life
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
+    - wikidata:Q42562
   - name: Indian-saffron
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   et:
-  - name: harilik kurkum
+  - name: Harilik kollajuur
     preferred: true
+    sources:
+    - col:catalogue-of-life
+    - wikipedia:et
+  - name: harilik kurkum
     sources:
     - col:catalogue-of-life
   - name: harilik kurkuma
     sources:
     - col:catalogue-of-life
-  - name: harilik kollajuur
-    sources:
-    - col:catalogue-of-life
   fi:
-  - name: maustekurkuma
+  - name: Maustekurkuma
     preferred: true
     sources:
     - col:catalogue-of-life
+    - wikipedia:fi
   fr:
-  - name: curcuma
+  - name: Curcuma
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
+    - wikidata:Q42562
+    - wikipedia:fr
   - name: safran des Indes
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Curcuma long, Safran, Curcuma, Curry, Safran des Indes, Safran pays
     sources:
     - gbif:taxref
@@ -65,11 +91,27 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
+    - wikipedia:de
   - name: Gelbwurzel
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
+  el:
+  - name: Κουρκουμάς
+    sources:
+    - wikipedia:el
+    status: needs-review
+  hu:
+  - name: Kurkuma
+    sources:
+    - wikipedia:hu
+    status: needs-review
+  ga:
+  - name: Tuirmiric
+    sources:
+    - wikipedia:ga
+    status: needs-review
   it:
   - name: Turmerico
     preferred: true
@@ -78,57 +120,124 @@ names:
   - name: Zafferano delle indie
     sources:
     - col:catalogue-of-life
+  - name: Curcuma
+    sources:
+    - wikidata:Q42562
+    status: needs-review
+  lv:
+  - name: Kurkuma
+    sources:
+    - wikipedia:lv
+    status: needs-review
+  lt:
+  - name: Dažinė ciberžolė
+    sources:
+    - wikipedia:lt
+    status: needs-review
   pl:
-  - name: ostryż długi
+  - name: Ostryż długi
     preferred: true
     sources:
     - col:catalogue-of-life
+    - wikipedia:pl
   pt:
-  - name: açafrão-da-Índia
+  - name: Açafrão-da-terra
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
-  - name: açafroeira
+    - wikipedia:pt
+  - name: açafrão-da-Índia
     sources:
     - col:catalogue-of-life
-  - name: açafrão-da-terra
+    - gbif:germplasm-resources-information-network-
+  - name: açafroeira
     sources:
     - col:catalogue-of-life
   - name: gengibre-dourada
     sources:
     - col:catalogue-of-life
+  - name: Cúrcuma
+    sources:
+    - wikidata:Q42562
+    status: needs-review
+  ro:
+  - name: Zerdiceaf
+    sources:
+    - wikipedia:ro
+    status: needs-review
   sk:
-  - name: kurkuma pravá
+  - name: Kurkuma pravá
     preferred: true
     sources:
     - col:catalogue-of-life
+    - wikipedia:sk
+  sl:
+  - name: Kurkuma
+    preferred: true
+    sources:
+    - wikidata:Q42562
+    - wikipedia:sl
   es:
   - name: cúrcuma
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
+    - wikidata:Q42562
   - name: azafrán de la India
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sv:
   - name: gurkmeja
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
+    - wikipedia:sv
   ru:
   - name: Куркума длинная
     preferred: true
     sources:
     - col:catalogue-of-life
+    - wikipedia:ru
+  uk:
+  - name: Куркума довга
+    sources:
+    - wikipedia:uk
+    status: needs-review
+  'no':
+  - name: Gurkemeie
+    sources:
+    - wikipedia:no
+    status: needs-review
+  sr:
+  - name: Kurkuma
+    sources:
+    - wikipedia:sr
+    status: needs-review
+  bs:
+  - name: Kurkuma
+    sources:
+    - wikipedia:bs
+    status: needs-review
+  is:
+  - name: Túrmerik
+    sources:
+    - wikipedia:is
+    status: needs-review
+  ca:
+  - name: Cúrcuma
+    preferred: true
+    sources:
+    - wikidata:Q42562
+    - wikipedia:ca
   tr:
-  - name: zerdeçal
+  - name: Zerdeçal
     preferred: true
     sources:
     - col:catalogue-of-life
+    - wikipedia:tr
 verification:
   checked_languages:
   - bg
@@ -169,5 +278,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

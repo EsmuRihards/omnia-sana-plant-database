@@ -72,7 +72,7 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q157626
@@ -82,7 +82,7 @@ names:
     - gbif:checklist-of-vascular-plants-in-korea
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q157626
   - name: white henbit
@@ -99,7 +99,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   et:
   - name: Valge iminõges
     preferred: true
@@ -154,7 +154,7 @@ names:
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-lamiaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-lamiaceae
     - gbif:red-list-vascular-plants-2016-switzerlan
     - gbif:red-list-vascular-plants-2018-germany-ro
@@ -251,8 +251,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikidata:Q157626
     - wikipedia:sv
@@ -264,6 +264,7 @@ names:
   - name: Яснотка белая
     preferred: true
     sources:
+    - gbif:an-annotated-checklist-of-vascular-plant
     - wikidata:Q157626
     - wikipedia:ru
   - name: Глухая крапива
@@ -396,5 +397,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

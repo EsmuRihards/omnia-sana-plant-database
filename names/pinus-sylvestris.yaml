@@ -64,12 +64,12 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q133128
@@ -78,7 +78,7 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - wikidata:Q133128
   - name: Native Scots Pinewood
@@ -140,7 +140,7 @@ names:
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-helvetica-pinaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-pinaceae
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
@@ -159,7 +159,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:belgian-species-list
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q133128
     - wikipedia:de
   - name: Wald-Kiefer
@@ -172,7 +172,7 @@ names:
   - name: Föhre
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q133128
   - name: Daehle
     sources:
@@ -187,7 +187,7 @@ names:
   - name: Gemeine Kiefer
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:the-iucn-red-list-of-threatened-species
   - name: Gewöhnliche Kiefer
     sources:
@@ -226,7 +226,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-helvetica-pinaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-pinaceae
     - gbif:red-list-vascular-plants-2016-switzerlan
   - name: Pino rosso
@@ -325,7 +325,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: pino silvestre
     sources:
     - wikidata:Q133128
@@ -335,23 +335,23 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:the-iucn-red-list-of-threatened-species
     - wikipedia:sv
   - name: fur
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: fura
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: skogstall
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
   - name: Hundkäx
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
@@ -402,6 +402,7 @@ names:
     - gbif:nordic-plant-uses-from-gunnerus-and-h-eg
     - gbif:red-list-vascular-plants-2021-norway-r-d
     - gbif:the-iucn-red-list-of-threatened-species
+    - wikidata:Q133128
     - wikipedia:no
   - name: (vanleg furu)
     sources:
@@ -503,5 +504,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

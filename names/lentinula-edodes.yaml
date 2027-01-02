@@ -121,7 +121,7 @@ names:
   - name: Shiitake
     preferred: true
     sources:
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - wikipedia:sv
   ru:
   - name: Шиитаке
@@ -204,5 +204,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

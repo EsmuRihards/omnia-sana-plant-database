@@ -17,22 +17,18 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:the-iucn-red-list-of-threatened-species
     - wikidata:Q927607
   - name: saw-palmetto
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: scrub-palmetto
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
-  - name: Serenoa
-    sources:
-    - wikipedia:en
-    status: needs-review
+    - gbif:germplasm-resources-information-network-
   fi:
   - name: sahapalmu
     preferred: true
@@ -52,11 +48,11 @@ names:
   - name: Sägezahnpalme
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Strauchpalmettopalme
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   hu:
   - name: Fűrészpálma
     preferred: true
@@ -89,7 +85,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   ru:
   - name: Сереноя
     preferred: true
@@ -154,5 +150,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

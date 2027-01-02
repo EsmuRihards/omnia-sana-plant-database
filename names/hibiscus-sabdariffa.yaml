@@ -20,27 +20,27 @@ names:
   - name: Roselle
     preferred: true
     sources:
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q319390
     - wikipedia:en
   - name: Sorrel
     sources:
     - gbif:checklist-dutch-caribbean-species-regist
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: red-sorrel
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   - name: Indian-sorrel
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   - name: Jamaica-sorrel
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   fi:
   - name: Teehibiskus
@@ -51,7 +51,7 @@ names:
   - name: Oseille de Guinée
     preferred: true
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
   - name: Roselle
     sources:
@@ -68,11 +68,11 @@ names:
     status: needs-review
   - name: Rosella
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   - name: Malventee
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   hu:
   - name: Rozella
@@ -118,21 +118,21 @@ names:
   es:
   - name: serení
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   - name: rosa de Jamaica
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   - name: acedera de Guinea
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   sv:
   - name: Rosellhibiskus
     preferred: true
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   ru:
   - name: Розелла
@@ -184,5 +184,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

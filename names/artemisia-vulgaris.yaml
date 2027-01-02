@@ -46,10 +46,10 @@ names:
     - gbif:belgian-species-list
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - gbif:world-register-of-marine-species
     - wikidata:Q26663
@@ -61,7 +61,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: felon-herb
     sources:
@@ -73,7 +73,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:martha-s-vineyard-species-checklist
   - name: lobed wormwood
     sources:
@@ -91,14 +91,14 @@ names:
     sources:
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q26663
   - name: artemisia
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
     - gbif:martha-s-vineyard-species-checklist
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Mother Of Herbs
     sources:
     - gbif:martha-s-vineyard-species-checklist
@@ -125,7 +125,7 @@ names:
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
@@ -134,7 +134,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: herbe Saint-Jean
     sources:
     - col:catalogue-of-life
@@ -150,7 +150,7 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
     - gbif:red-list-vascular-plants-2016-switzerlan
     - wikidata:Q26663
@@ -158,7 +158,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:eunis-biodiversity-database
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:red-list-vascular-plants-2018-germany-ro
     - gbif:taxon-list-of-vascular-plants-from-bavar
   - name: Beifuß
@@ -213,7 +213,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: losna
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
@@ -289,18 +289,18 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: hierba de San Juan
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sv:
   - name: gråbo
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikidata:Q26663
     - wikipedia:sv
@@ -309,16 +309,20 @@ names:
     - gbif:nordic-crop-wild-relative-cwr-checklist
     status: needs-review
   ru:
-  - name: černobyl'nik
+  - name: Полынь обыкновенная
     preferred: true
+    sources:
+    - gbif:an-annotated-checklist-of-vascular-plant
+    - wikipedia:ru
+  - name: černobyl'nik
     sources:
     - col:catalogue-of-life
   - name: polyn obyknovennaya
     sources:
     - col:catalogue-of-life
-  - name: Полынь обыкновенная
+  - name: чернобыльник
     sources:
-    - wikipedia:ru
+    - gbif:an-annotated-checklist-of-vascular-plant
     status: needs-review
   uk:
   - name: Полин звичайний
@@ -333,6 +337,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q26663
     - wikipedia:no
   - name: bue
     sources:
@@ -405,5 +410,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

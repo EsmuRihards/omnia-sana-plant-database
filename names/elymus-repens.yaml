@@ -249,13 +249,14 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   ru:
   - name: Пырей ползучий
     preferred: true
     sources:
     - col:catalogue-of-life
+    - gbif:an-annotated-checklist-of-vascular-plant
     - wikipedia:ru
   - name: Пырей ложносизоватый
     sources:
@@ -344,5 +345,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

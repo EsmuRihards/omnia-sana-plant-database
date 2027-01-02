@@ -36,7 +36,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:checklist-of-vermont-fungi
+    - gbif:checklist-of-the-fungi-kingdom-fungi-mon
     - gbif:checklist-of-vermont-species
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:united-kingdom-species-inventory-uksi
@@ -44,7 +44,7 @@ names:
   - name: Lion's-mane Mushroom
     sources:
     - col:catalogue-of-life
-    - gbif:checklist-of-vermont-fungi
+    - gbif:checklist-of-the-fungi-kingdom-fungi-mon
     - gbif:checklist-of-vermont-species
   - name: hedgehog mushroom
     sources:
@@ -141,7 +141,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:the-iucn-red-list-of-threatened-species
     - gbif:the-swedish-red-list-2020
     - gbif:the-swedish-red-list-2025
@@ -149,7 +149,7 @@ names:
   - name: igelkottsvamp
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
+    - gbif:dyntaxa-swedish-taxonomic-database
     - gbif:the-swedish-red-list-2025
   ru:
   - name: Ежовик гребенчатый
@@ -235,5 +235,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

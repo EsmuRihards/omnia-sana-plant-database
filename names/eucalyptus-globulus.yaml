@@ -28,12 +28,12 @@ names:
   - name: southern blue gum
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q159528
   - name: blue gum
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q159528
   - name: Southern Blue-gum
     sources:
@@ -56,7 +56,7 @@ names:
   - name: bluegum eucalyptus
     sources:
     - col:catalogue-of-life
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
   - name: tasmanian-blue-gum
     sources:
     - col:catalogue-of-life
@@ -64,7 +64,7 @@ names:
   - name: Victorian blue gum
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: fever tree
     sources:
     - col:catalogue-of-life
@@ -77,7 +77,7 @@ names:
   - name: Tasmanian bluegum
     sources:
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q159528
   et:
   - name: Sinine eukalüpt
@@ -101,7 +101,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:daisie-inventory-of-alien-invasive-speci
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q159528
   - name: Eucalyptus commun
     sources:
@@ -110,7 +110,7 @@ names:
   - name: eucalyptus globuleux
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Eucalyptus à fruits globuleux, Gommier bleu
     sources:
     - gbif:taxref
@@ -125,11 +125,11 @@ names:
   - name: Fieberbaum
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Blaugummibaum
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Gewöhnlicher Eukalyptus
     sources:
     - col:catalogue-of-life
@@ -153,7 +153,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   lt:
   - name: Rutulinis eukaliptas
     preferred: true
@@ -177,7 +177,7 @@ names:
   - name: eucalipto-comum
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q159528
   - name: eucalipto-da-tasmânia
     sources:
@@ -191,7 +191,7 @@ names:
   - name: gomeiro-azul
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: mogno-branco
     sources:
     - col:catalogue-of-life
@@ -228,7 +228,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:daisie-inventory-of-alien-invasive-speci
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Eucalipto blanco
     sources:
     - col:catalogue-of-life
@@ -250,7 +250,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   ru:
   - name: Эвкалипт шаровидный
@@ -329,5 +329,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

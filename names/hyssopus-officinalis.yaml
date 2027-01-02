@@ -43,10 +43,10 @@ names:
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:flora-e-funga-do-brasil-lista-oficial
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q137931
   et:
@@ -76,7 +76,7 @@ names:
   - name: Hysope officinale
     sources:
     - gbif:flora-helvetica-lamiaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-lamiaceae
     - gbif:red-list-vascular-plants-2016-switzerlan
   - name: hissope
@@ -92,7 +92,7 @@ names:
     preferred: true
     sources:
     - gbif:eunis-biodiversity-database
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q137931
     - wikipedia:de
   - name: Echter Ysop
@@ -167,7 +167,7 @@ names:
     preferred: true
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: alfazema-de-caboclo
     sources:
     - gbif:flora-e-funga-do-brasil-lista-oficial
@@ -175,14 +175,14 @@ names:
   es:
   - name: hisopo
     sources:
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     status: needs-review
   sv:
   - name: isop
     preferred: true
     sources:
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:risk-assessment-of-alien-taxa-in-sweden-
     - wikidata:Q137931
@@ -209,6 +209,7 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q137931
     - wikipedia:no
   sr:
   - name: Милодух
@@ -274,5 +275,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

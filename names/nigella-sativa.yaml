@@ -38,7 +38,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q160575
   - name: Black Caraway
     sources:
@@ -47,29 +47,29 @@ names:
   - name: Black-cumin
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - gbif:united-kingdom-species-inventory-uksi
   - name: nigella
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: black-caraway
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: fennel-flower
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: nutmeg-flower
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Roman-coriander
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: black onion seed
     sources:
     - col:catalogue-of-life
@@ -102,11 +102,11 @@ names:
   - name: toute épice
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: nigelle de Crète
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Cumin noir
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
@@ -126,7 +126,7 @@ names:
   - name: Schwarzkümmel
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Saat-Schwarzkümmel
     sources:
     - col:catalogue-of-life
@@ -188,7 +188,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   ro:
   - name: Negrilică
     sources:
@@ -205,11 +205,11 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: arañuel
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Neguilla
     sources:
     - col:catalogue-of-life
@@ -218,8 +218,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q160575
     - wikipedia:sv
   ru:
@@ -244,6 +244,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:backbone
+    - wikidata:Q160575
   - name: svartkarve
     sources:
     - col:catalogue-of-life
@@ -323,5 +324,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

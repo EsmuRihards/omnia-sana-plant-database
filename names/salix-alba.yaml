@@ -164,6 +164,10 @@ names:
     sources:
     - wikidata:Q156918
     - wikipedia:no
+  - name: kvitpil
+    sources:
+    - wikidata:Q156918
+    status: needs-review
   sr:
   - name: Бела врба
     sources:
@@ -230,5 +234,5 @@ verification:
   sources_queried:
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

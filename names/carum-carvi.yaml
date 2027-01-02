@@ -68,10 +68,10 @@ names:
     - gbif:checklist-of-vermont-species
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
     - gbif:taxref
+    - gbif:the-integrated-taxonomic-information-sys
     - gbif:united-kingdom-species-inventory-uksi
     - wikidata:Q26811
     - wikipedia:en
@@ -89,7 +89,7 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Persian cumin
     sources:
     - col:catalogue-of-life
@@ -140,14 +140,14 @@ names:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q26811
     - wikipedia:fr
   - name: cumin des prés
     sources:
     - col:catalogue-of-life
     - gbif:database-of-vascular-plants-of-canada-va
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:iucn-red-list-vascular-plants-2018-metro
     - gbif:red-list-vascular-plants-2016-switzerlan
   - name: Cumin des pres
@@ -174,7 +174,7 @@ names:
   - name: anis des Vosges
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Cumin des prés, Carvi commun, Carvi, Anis des Vosges, Cumin des Vosges
     sources:
     - gbif:taxref
@@ -191,7 +191,7 @@ names:
   - name: Kümmel
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:red-list-vascular-plants-2016-switzerlan
   - name: Kuemmel
     sources:
@@ -241,7 +241,7 @@ names:
   - name: Carvi
     sources:
     - gbif:flora-helvetica-apiaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-apiaceae
   lv:
   - name: Pļavas ķimene
@@ -266,7 +266,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Alcaravia
     sources:
     - col:catalogue-of-life
@@ -314,7 +314,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Alcaravea
     sources:
     - col:catalogue-of-life
@@ -323,8 +323,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:nordic-crop-wild-relative-priority-list
     - wikipedia:sv
@@ -385,6 +385,7 @@ names:
     - gbif:nordic-crop-wild-relative-priority-list
     - gbif:nordic-plant-uses-from-gunnerus-and-h-eg
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q26811
     - wikipedia:no
   - name: Haremat
     sources:
@@ -496,5 +497,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

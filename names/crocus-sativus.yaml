@@ -31,17 +31,17 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
-  - name: autumn crocus
-    sources:
-    - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
+    - gbif:the-integrated-taxonomic-information-sys
   - name: Saffron Crocus
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:united-kingdom-species-inventory-uksi
+  - name: autumn crocus
+    sources:
+    - col:catalogue-of-life
+    - gbif:germplasm-resources-information-network-
   - name: Italian Crocus
     sources:
     - gbif:taxref
@@ -76,7 +76,7 @@ names:
     sources:
     - gbif:daisie-inventory-of-alien-invasive-speci
     - gbif:flora-helvetica-iridaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-iridaceae
   - name: Crocus cultivé
     sources:
@@ -95,7 +95,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:de
   - name: Echter Safran Nom
     sources:
@@ -239,7 +239,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   sk:
   - name: Šafran siaty
     preferred: true
@@ -257,14 +257,14 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q15041677
   sv:
   - name: saffranskrokus
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikipedia:sv
   ru:
   - name: Шафран посевной
@@ -298,6 +298,11 @@ names:
   - name: Safranera
     sources:
     - wikipedia:ca
+    status: needs-review
+  be:
+  - name: Шафран пасяўны
+    sources:
+    - wikipedia:be
     status: needs-review
   tr:
   - name: Safran
@@ -344,5 +349,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

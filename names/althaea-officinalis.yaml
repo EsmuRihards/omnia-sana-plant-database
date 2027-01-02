@@ -63,13 +63,13 @@ names:
     - col:catalogue-of-life
     - gbif:checklist-of-the-vascular-plants-tracheo
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q158496
   - name: white-mallow
     sources:
     - col:catalogue-of-life
     - gbif:checklist-of-vermont-species
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: European marsh-mallow
     sources:
     - col:catalogue-of-life
@@ -79,12 +79,12 @@ names:
     sources:
     - gbif:checklist-of-vermont-species
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q158496
   - name: common marsh-mallow
     sources:
     - gbif:checklist-of-vermont-species
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
   et:
   - name: Harilik altee
     preferred: true
@@ -108,10 +108,10 @@ names:
     - gbif:belgian-species-list
     - gbif:database-of-vascular-plants-of-canada-va
     - gbif:flora-helvetica-malvaceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-malvaceae
-    - gbif:integrated-taxonomic-information-system-
     - gbif:iucn-red-list-vascular-plants-2018-metro
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q158496
     - wikipedia:fr
   - name: guimauve
@@ -121,7 +121,7 @@ names:
   - name: guimauve sauvage
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Guimauve officinale, Guimauve sauvage
     sources:
     - gbif:taxref
@@ -147,7 +147,7 @@ names:
   - name: Eibisch
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Gebräuchlicher Eibisch
     sources:
     - gbif:belgian-species-list
@@ -240,7 +240,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - wikidata:Q158496
   - name: Bismalva
     sources:
@@ -251,8 +251,8 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - wikidata:Q158496
     - wikipedia:sv
@@ -268,6 +268,7 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
+    - gbif:an-annotated-checklist-of-vascular-plant
     - wikipedia:ru
   - name: altej lekarstvennyj
     sources:
@@ -290,11 +291,13 @@ names:
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q158496
   - name: lækjestokkrose
     sources:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:nordic-crop-wild-relative-cwr-checklist
+    - wikidata:Q158496
   sr:
   - name: Бели слез
     preferred: true
@@ -362,5 +365,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'

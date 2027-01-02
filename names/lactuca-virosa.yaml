@@ -35,22 +35,22 @@ names:
     preferred: true
     sources:
     - col:catalogue-of-life
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
   - name: Bitter lettuce
     sources:
     - col:catalogue-of-life
     - gbif:cichorieae-systematics-portal
     - gbif:database-of-vascular-plants-of-canada-va
+    - gbif:germplasm-resources-information-network-
     - gbif:global-register-of-introduced-and-invasi
-    - gbif:grin-taxonomy
-    - gbif:integrated-taxonomic-information-system-
+    - gbif:the-integrated-taxonomic-information-sys
     - wikidata:Q578927
   - name: Great Lettuce
     sources:
     - col:catalogue-of-life
     - gbif:belgian-species-list
     - gbif:cichorieae-systematics-portal
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:taxref
     - gbif:united-kingdom-species-inventory-uksi
     - gbif:world-register-of-marine-species
@@ -104,7 +104,7 @@ names:
     - gbif:cichorieae-systematics-portal
     - gbif:eunis-biodiversity-database
     - gbif:flora-helvetica-asteraceae
-    - gbif:grin-taxonomy
+    - gbif:germplasm-resources-information-network-
     - gbif:info-flora-schweiz-asteraceae
     - gbif:red-list-vascular-plants-2016-switzerlan
     - gbif:red-list-vascular-plants-2018-germany-ro
@@ -182,8 +182,8 @@ names:
     sources:
     - col:catalogue-of-life
     - gbif:cichorieae-systematics-portal
-    - gbif:dyntaxa-svensk-taxonomisk-databas
-    - gbif:grin-taxonomy
+    - gbif:dyntaxa-swedish-taxonomic-database
+    - gbif:germplasm-resources-information-network-
     - gbif:world-register-of-marine-species
     - wikipedia:sv
   ru:
@@ -198,6 +198,7 @@ names:
     - col:catalogue-of-life
     - gbif:backbone
     - gbif:red-list-vascular-plants-2021-norway-r-d
+    - wikidata:Q578927
   ca:
   - name: Enciam boscà
     sources:
@@ -247,5 +248,5 @@ verification:
   - gbif
   - wikidata
   - wikipedia
-  last_run: '2026-12-01'
-last_verified: '2026-12-01'
+  last_run: '2027-01-02'
+last_verified: '2027-01-02'
